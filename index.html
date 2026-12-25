@@ -28,7 +28,7 @@ $('#art').innerHTML='<svg class="city" viewBox="0 0 620 174" aria-hidden="true">
 }
 toronto()
 const pages=['Jobs','Agencies','Employers','Applications'], stages=['Unreviewed','Interested','Applied','Interview','Offer','Rejected','Closed','Ignored'], outreach=['New','Contacted','Replied','Follow up','Closed']
-let agencies=[],linkedin=[],directory={},ready=false,errors=[]
+let agencies=[],linkedin=[],official=[],directory={},ready=false,errors=[]
 const key='c16-local-v1',modal=$('dialog')
 let db={records:{},custom:[]},storageOK=true
 try{db=JSON.parse(localStorage.getItem(key))||db}catch{storageOK=false}
@@ -56,17 +56,18 @@ return
 }
 seen.add(x.id);matches.set(key,x);list.push(x)
 }
+for(let j of official)if(j.until>=today()&&age(j.seen)<=14)merge({...j,channel:'Job Bank',checked:j.seen,source:'Job Bank • Verify deadline '+j.until})
 for(let [board,data] of Object.entries(feed)){
 for(let j of data.rows||[]){
 let checked=j.seen||data.date,channel=labels[data.channel]||'Direct'
 let old=seed.find(x=>x.id===j.id)
 let x={...j,channel,checked,source:channel+' • '+checked+(data.error?' • Last refresh failed':j.seen&&j.seen!==data.date?' • Earlier feed entry':'')}
+if(j.id==='5514027008'){x.permit='Screening';x.lang='Required';x.notes+=' Form asks about existing authorization and sponsorship.'}
 if(old){for(let k of ['lang','fit','permit','salary'])if(['Unknown','Review','Unlisted','Check French'].includes(x[k])&&old[k]!=='Unspecified')x[k]=old[k];x.notes+=' '+old.notes}
 if(age(checked)>14||/product support sales|VIE -|(?:Portuguese|Mandarin|Cantonese|Spanish|Italian|German|Korean|Italien)(?!.*French)/i.test(j.title)&&!/French|français/i.test(j.title))continue
 merge(x)
 }}
 for(let x of linkedin)if(age(x.seen)<=14)merge({...x,source:'LinkedIn • '+x.seen+' • Verify opening',checked:x.seen,channel:'LinkedIn'})
-for(let x of seed)if(x.id==='3679518'&&!seen.has(x.id)&&today()<='2026-12-28')merge({...x,channel:'Research',source:'Research • Dec 25, 2026 • Verify opening'})
 for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&(d.saved||d.status||d.notes))list.push({...d.snapshot,channel:'Archive',source:'Archived • verify listing',archived:true})
 let score=x=>(x.archived?-100:0)+(x.permit==='Restricted'?-30:0)+(x.fit==='High'?10:0)+(/RIM|veeva/i.test(x.title)?5:0)+(['Required','Preferred','Check French'].includes(x.lang)?3:0)+(x.channel==='Direct'?1:0)
 return [...db.custom.filter(x=>!x.kind),...list.sort((a,b)=>score(b)-score(a)||String(b.checked||'').localeCompare(a.checked||''))]
@@ -107,7 +108,7 @@ let heads=org?['Organization',page==='Agencies'?'Registry · Dec 21':'Contact','
 $('thead').innerHTML='<tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr>'
 $('tbody').innerHTML=visible.map((x,i)=>{
 let d=info(x),p=d.permit||x.permit,mark=({'Air-tek':['#192847','Aᐟ'],CapIntel:['#5542b9','Cᵢ'],'ITECH Consulting Group':['#12649f','IT'],'Tali AI':['#007a75','✳'],Numeris:['#324b99','N'],'ChargeLab Inc.':['#171c24','ϟ'],'Volanté Systems':['#c54b39','V']})[x.company]||['#55657a',x.company.slice(0,2).toUpperCase()]
-let main='<div class="item"><div class="logo" style="color:white;background:'+mark[0]+'">'+esc(mark[1])+'</div><div><b>'+esc(org?x.company:x.title)+'</b><div class="sub">'+esc(org?x.title:x.company+' · '+((x.channel||'Local')+(x.source?.includes('failed')?' · Cached':'')))+(x.channel==='Research'||x.source?.startsWith('Absent')||x.source?.startsWith('Archived')||x.id==='Bilingual-Technical-Support-Specialist_R53084'?' · Verify opening':'')+(status(x)!=='Unreviewed'&&!org&&!app?' · '+esc(status(x)):'')+'</div></div></div>'
+let main='<div class="item"><div class="logo" style="color:white;background:'+mark[0]+'">'+esc(mark[1])+'</div><div><b>'+esc(org?x.company:x.title)+'</b><div class="sub">'+esc(org?x.title:x.company+' · '+((x.channel||'Local')+(x.source?.includes('failed')?' · Cached':'')))+(x.id==='3679518'||x.source?.startsWith('Absent')||x.source?.startsWith('Archived')||x.id==='Bilingual-Technical-Support-Specialist_R53084'?' · Verify opening':'')+(status(x)!=='Unreviewed'&&!org&&!app?' · '+esc(status(x)):'')+'</div></div></div>'
 let evidence=badge(p,p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':p==='Screening'?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
 let cells=org?[main,page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,esc(x.city),esc(x.salary),'<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.fit)+'</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
 cells.push((org?'':'<button title="Save job" aria-pressed="'+!!d.saved+'" class="icon '+(d.saved?'saved':'')+'">'+icon('save',18,d.saved)+'</button>')+'<a class="icon" aria-label="Open website" target="_blank" rel="noopener noreferrer" href="'+safe(x.url)+'">'+icon('open',18)+'</a>')
@@ -142,7 +143,7 @@ $('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.fil
 show()
 
 async function loadBoards(){
-const files=['feed.json','linkedin.json','agencies.json','employers.json']
+const files=['feed.json','linkedin.json','agencies.json','employers.json','jobbank.json']
 let remote='https://raw.githubusercontent.com/hhaitam95/canada-c16-job-finder/main/'
 async function load(file){
 for(let base of location.hostname.endsWith('.github.io')?[remote,'']:['']){
@@ -150,7 +151,7 @@ try{let r=await fetch(base+file,{cache:'no-store'});if(r.ok)return await r.json(
 }
 errors.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
 }
-;[feed,linkedin,agencies,directory]=await Promise.all(files.map(load))
+;[feed,linkedin,agencies,directory,official]=await Promise.all(files.map(load))
 ready=true;refresh()
 }
 loadBoards()

@@ -11,3 +11,4 @@ Toronto and remote-Canada technical support discovery. [Open the dashboard](http
 
 ## Local testing
 Install requests and beautifulsoup4 as pinned in the workflow. Run python3 collect.py and python3 -m http.server, then open the local site. Applications, saved roles, contacts and notes use localStorage within one browser origin. Export backups privately. Never commit them or alert emails.
+The daily research pass also checks Job Bank postings directly and supplements the Atom feed via jobbank.json. These links expire at the advertised deadline or 14 days after the last check, whichever comes first.
