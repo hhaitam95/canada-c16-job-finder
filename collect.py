@@ -1,5 +1,5 @@
 """Public vacancy feeds only. Preserve the last snapshot for a failed board."""
-import json,re,datetime,urllib.request
+import os,json,re,datetime,urllib.request
 from pathlib import Path
 boards={'air-tek':'Air-tek','numeris':'Numeris','chargelab-inc':'ChargeLab Inc.','tali-ai':'Tali AI','capintel':'CapIntel'}
 path=Path('feed.json')
@@ -17,14 +17,20 @@ def read(key,name):
         match=re.search(cities,location or '',re.I)
         if not match or not re.search('support|service desk|implementation|application analyst|customer success|soutien|assistance|veeva',title,re.I): continue
         rows.append(dict(id=str(job['id']),company=name,title=title,city=match[0],salary='Unlisted',lang='Check French' if re.search('biling|french|français',title,re.I) else 'Review',url=job['absolute_url' if gh else 'hostedUrl'],permit='Unknown',notes='Found on the company job board. Verify requirements before applying.',fit='Review'))
-    return rows
+    return rows, len(data["jobs"] if gh else data)
+summary=["| Employer | Published | GTA matches |","|---|---:|---:|"]
 success=0
 for key,name in boards.items():
     try:
-        feed[name]=dict(date=datetime.date.today().isoformat(),rows=read(key,name))
+        rows,total=read(key,name)
+        summary.append(f"| {name} | {total} | {len(rows)} |")
+        feed[name]=dict(date=datetime.date.today().isoformat(),rows=rows,total=total)
         print(name,len(feed[name]['rows']))
         success+=1
     except Exception as exc:
         print('::warning::',name,exc)
+        summary.append(f"| {name} | Failed | — |")
+if os.getenv("GITHUB_STEP_SUMMARY"):
+    Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text("\n".join(summary)+"\n")
 if not success: raise RuntimeError('No boards responded')
 path.write_text(json.dumps(feed,indent=2,ensure_ascii=False)+'\n')

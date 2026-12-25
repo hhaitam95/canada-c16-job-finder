@@ -1,5 +1,8 @@
 name: Refresh Toronto vacancies
 on:
+  push:
+    branches: [main]
+    paths: [collect.py, .github/workflows/refresh.yml]
   workflow_dispatch:
   schedule:
     - cron: '23 */6 * * *'
