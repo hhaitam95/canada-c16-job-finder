@@ -279,18 +279,6 @@
   "date": "2026-12-25",
   "rows": [
    {
-    "id": "7e80d59c-b671-4383-8b37-356ee907f666",
-    "company": "EQ Bank",
-    "title": "Bilingual Reverse Mortgage Fulfillment Support",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://jobs.lever.co/eqbank/7e80d59c-b671-4383-8b37-356ee907f666",
-    "fit": "Review",
-    "notes": "Lever • Toronto. Verify requirements and permit support at source."
-   },
-   {
     "id": "eb043e3f-bf05-44ad-836d-94e2ec3ba96d",
     "company": "EQ Bank",
     "title": "Manager, Risk Data & Model Implementation",
@@ -548,18 +536,6 @@
     "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source."
    },
    {
-    "id": "8417975",
-    "company": "Airbnb",
-    "title": "Spécialiste au Support Premium (Italien)",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Review",
-    "permit": "Unknown",
-    "url": "https://careers.airbnb.com/positions/8417975?gh_jid=8417975",
-    "fit": "Review",
-    "notes": "Greenhouse • Montréal, Canada / Toronto, Canada. Verify requirements and permit support at source."
-   },
-   {
     "id": "6852954",
     "company": "Airbnb",
     "title": "Support Specialist, Premium",
@@ -570,30 +546,6 @@
     "url": "https://careers.airbnb.com/positions/6852954?gh_jid=6852954",
     "fit": "Review",
     "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source."
-   },
-   {
-    "id": "8417974",
-    "company": "Airbnb",
-    "title": "Support Specialist, Premium (Italian)",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Review",
-    "permit": "Unknown",
-    "url": "https://careers.airbnb.com/positions/8417974?gh_jid=8417974",
-    "fit": "Review",
-    "notes": "Greenhouse • Montreal, Canada / Toronto, Canada. Verify requirements and permit support at source."
-   },
-   {
-    "id": "8510957",
-    "company": "Airbnb",
-    "title": "Support Specialist, Regulatory Response",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Review",
-    "permit": "Unknown",
-    "url": "https://careers.airbnb.com/positions/8510957?gh_jid=8510957",
-    "fit": "Review",
-    "notes": "Greenhouse • Montreal, Quebec, Canada / Toronto, Ontario, Canada. Verify requirements and permit support at source."
    }
   ],
   "total": 198,
@@ -674,20 +626,7 @@
  },
  "greenhouse d2l": {
   "date": "2026-12-25",
-  "rows": [
-   {
-    "id": "7696196",
-    "company": "D2L",
-    "title": "Bilingual Product Support Analyst (Portuguese)",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://www.d2l.com/careers/jobs/?job_id=7696196&gh_jid=7696196",
-    "fit": "High",
-    "notes": "Greenhouse • Kitchener Ontario, Toronto, Ontario, Ontario (Remote). Verify requirements and permit support at source."
-   }
-  ],
+  "rows": [],
   "total": 27,
   "channel": "ats"
  },
@@ -1132,32 +1071,93 @@
   "channel": "ats"
  },
  "Job Bank Ontario": {
-  "error": "ReadTimeout",
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3751095",
+    "company": "Black Pearl Transport",
+    "title": "network support technician",
+    "city": "Brampton",
+    "salary": "$36.50 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+    "fit": "Review",
+    "notes": "Job Bank #3751095 • Brampton (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651924524906124305",
+    "company": "Source Code",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$59.67 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991520",
+    "fit": "Review",
+    "notes": "Job Bank #651924524906124305 • Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651559851910695426",
+    "company": "Maarut",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$101.00 daily",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990885",
+    "fit": "Review",
+    "notes": "Job Bank #651559851910695426 • Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651817208528311313",
+    "company": "Source Code",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$76.28 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988070",
+    "fit": "Review",
+    "notes": "Job Bank #651817208528311313 • Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   }
+  ],
+  "total": 100,
   "channel": "bank",
-  "rows": []
+  "error": "ReadTimeout"
  },
  "Job Bank bilingual": {
-  "error": "ReadTimeout",
-  "channel": "bank",
-  "rows": []
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 11,
+  "channel": "bank"
  },
  "Job Bank analyst": {
-  "error": "ReadTimeout",
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 26,
   "channel": "bank",
-  "rows": []
+  "error": "ReadTimeout"
  },
  "Job Bank technical": {
-  "error": "ReadTimeout",
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
   "channel": "bank",
-  "rows": []
+  "error": "ReadTimeout"
  },
  "Job Bank software": {
-  "error": "ReadTimeout",
-  "channel": "bank",
-  "rows": []
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "bank"
  },
  "Job Bank support": {
-  "error": "ReadTimeout",
+  "error": "HTTPError",
   "channel": "bank",
   "rows": []
  },
@@ -1189,18 +1189,6 @@
     "notes": "Beyond Bilingual • Senior Bilingual Customer Service Representative Full-time Beyond Bilingual Inc. Greater Toronto Area, Canada Nov, 25. Verify requirements and permit support at source."
    },
    {
-    "id": "cae930cef9c07050d1a5",
-    "company": "Beyond Bilingual",
-    "title": "Bilingual Customer Service and Order Management",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://beyondbilingual.net/job/bilingual-customer-service-and-order-management-2/",
-    "fit": "Review",
-    "notes": "Beyond Bilingual • Bilingual Customer Service and Order Management Full-time Beyond Bilingual Inc. Toronto, Canada Nov, 25. Verify requirements and permit support at source."
-   },
-   {
     "id": "fdf27512f3daefc04046",
     "company": "Beyond Bilingual",
     "title": "Bilingual Customer Service Support Representative",
@@ -1223,18 +1211,6 @@
     "url": "https://beyondbilingual.net/job/bilingual-senior-customer-service/",
     "fit": "Review",
     "notes": "Beyond Bilingual • Bilingual Senior Customer Service Full-time Beyond Bilingual Inc. Greater Toronto Area, Canada Nov, 25. Verify requirements and permit support at source."
-   },
-   {
-    "id": "0e716fb93e8ca2f661be",
-    "company": "Beyond Bilingual",
-    "title": "Bilingual Customer Service Representative and Order Management",
-    "city": "GTA",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://beyondbilingual.net/job/bilingual-customer-service-representative-5/",
-    "fit": "Review",
-    "notes": "Beyond Bilingual • Bilingual Customer Service Representative and Order Management Full-time Beyond Bilingual Inc. West GTA, Canada Nov, 25. Verify requirements and permit support at source."
    },
    {
     "id": "70af95d269bf6e9a9fb1",
@@ -1851,18 +1827,6 @@
   "date": "2026-12-25",
   "rows": [
    {
-    "id": "0b1d288c3ca54125d0a3",
-    "company": "Moneris",
-    "title": "Bilingual (Cantonese/Mandarin) Customer Service Representative - Technical",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/bilingual-cantonese-mandarin-customer-service-representative-technical/13740927",
-    "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Sackville, NB, CAN 7 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source."
-   },
-   {
     "id": "6d1a8467621600f47be6",
     "company": "Moneris",
     "title": "Bilingual (English/French) Customer Service Representative - Technical",
@@ -1873,30 +1837,6 @@
     "url": "https://builtintoronto.com/job/customer-service-representative-ii-technical/13740908",
     "fit": "Review",
     "notes": "Built In Toronto • Toronto, ON, CAN Office, Machaze, Manica, MOZ Sackville, NB, CAN New Brunswick, NJ, USA 7 Days Ago Saved Remote or Hybri. Verify requirements and permit support at source."
-   },
-   {
-    "id": "aacbc8731516e0fd35d9",
-    "company": "Moneris",
-    "title": "Bilingual HR Service Centre Specialist",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/bilingual-hr-service-centre-specialist/13290344",
-    "fit": "Review",
-    "notes": "Built In Toronto • 11 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
-   },
-   {
-    "id": "d80667515d2977df5a8b",
-    "company": "Moneris",
-    "title": "Manager, Strategic Decision Support",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Review",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/manager-strategic-decision-support/13207440",
-    "fit": "Review",
-    "notes": "Built In Toronto • 13 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
    }
   ],
   "total": 20,
@@ -2380,20 +2320,7 @@
  },
  "Built In G Adventures": {
   "date": "2026-12-25",
-  "rows": [
-   {
-    "id": "967a7a06399e2ff0f248",
-    "company": "G Adventures",
-    "title": "Global Air Support Coordinator",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Review",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/global-air-support-coordinator/10564053",
-    "fit": "Review",
-    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
-   }
-  ],
+  "rows": [],
   "total": 12,
   "channel": "builtin"
  },
@@ -3508,18 +3435,6 @@
     "url": "https://builtintoronto.com/job/analyst-application-support-maintenance/12928957",
     "fit": "High",
     "notes": "Built In Toronto • 19 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
-   },
-   {
-    "id": "663af80e4d465a92dc92",
-    "company": "TMX group",
-    "title": "Bilingual Administrator - Investor Services",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/bilingual-administrator-investor-services/12865639",
-    "fit": "Review",
-    "notes": "Built In Toronto • 21 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
    }
   ],
   "total": 20,
@@ -4265,18 +4180,6 @@
     "url": "https://builtintoronto.com/job/application-support-technician/13718242",
     "fit": "High",
     "notes": "Built In Toronto • Québec, QC, CAN Toronto, ON, CAN Montréal, QC, CAN Vancouver, BC, CAN 8 Days Ago Saved In-Office or Remote 4 Locations. Verify requirements and permit support at source."
-   },
-   {
-    "id": "8199e63b3c08edc3b43b",
-    "company": "iA Financial Group",
-    "title": "Corporate Branch Manager - Support",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/corporate-branch-manager-support/13694654",
-    "fit": "Review",
-    "notes": "Built In Toronto • Québec, QC, CAN Toronto, ON, CAN Halifax, NS, CAN Montréal, QC, CAN 8 Days Ago Saved In-Office or Remote 4 Locations. Verify requirements and permit support at source."
    }
   ],
   "total": 20,
@@ -4747,20 +4650,7 @@
  },
  "Built In First National Financial LP": {
   "date": "2026-12-25",
-  "rows": [
-   {
-    "id": "d6ea20eace5d38005f91",
-    "company": "First National Financial LP",
-    "title": "Administrator II--Bilingual, Customer Administration",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/administrator-ii-bilingual-customer-administration/13700306",
-    "fit": "Review",
-    "notes": "Built In Toronto • 8 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
-   }
-  ],
+  "rows": [],
   "total": 18,
   "channel": "builtin"
  },
@@ -5030,20 +4920,7 @@
  },
  "Built In Aviso": {
   "date": "2026-12-25",
-  "rows": [
-   {
-    "id": "d14cc78749580e4a30ba",
-    "company": "Aviso",
-    "title": "Bilingual Trade Services Administrator",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/bilingual-trade-services-administrator/13400993",
-    "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Vancouver, BC, CAN 10 Days Ago Saved In-Office 2 Locations. Verify requirements and permit support at source."
-   }
-  ],
+  "rows": [],
   "total": 20,
   "channel": "builtin"
  },
@@ -5601,30 +5478,6 @@
  "Eluta Bilingual-Technical-Support": {
   "date": "2026-12-25",
   "rows": [
-   {
-    "id": "6af3b94046609ec661dd",
-    "company": "Equitable Bank",
-    "title": "Bilingual Reverse Mortgage Fulfillment Support",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/bilingual-reverse-mortgage-fulfillment-support-1c08b878871c8f929703968372412595",
-    "fit": "Review",
-    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
-   },
-   {
-    "id": "f55de5cad72ab4a6849f",
-    "company": "YuJa Inc.",
-    "title": "Support Engineer in Test (Bilingual – French\\/English)",
-    "city": "North York",
-    "salary": "Unlisted",
-    "lang": "Check French",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/support-engineer-in-test-bilingual-%E2%80%93-french-english-45d247c0d242af60ecfc9ab01d370501",
-    "fit": "High",
-    "notes": "Eluta • North York, ON. Verify requirements and permit support at source."
-   },
    {
     "id": "45f0991c4a4e60ff94ae",
     "company": "Float Financial Solutions Inc.",
