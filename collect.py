@@ -16,7 +16,7 @@ exclude = re.compile(r'personal support|family support|sales support|administrat
 def clean(t):
     return ' '.join(html.unescape(re.sub('<[^>]*>',' ',html.unescape(t or ''))).split())
 def get(url):
-    r=requests.get(url,timeout=(13,28),headers={'User-Agent':'C16JobFinder/2.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+    r=requests.get(url,timeout=(45,60) if "jobbank.gc.ca" in url else (13,28),headers={'User-Agent':'C16JobFinder/2.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
     r.raise_for_status()
     return r
 def text(node,sel):
@@ -26,6 +26,8 @@ def row(company,title,location,url,body='',salary='',jid='',source='',agency=Fal
     title=clean(title)
     location=clean(location)
     if not title or not company or not url.startswith('https://') or exclude.search(title):return
+    if re.search(r'Portuguese|Mandarin|Cantonese|Japanese|Spanish|Italian|German|Korean|Italiano|Italien',title,re.I) and not re.search('French|français',title,re.I):return
+    if re.search('mortgage|air support|hr service|decision support|trade services|branch manager|order management|investor services|customer administration|trading support|dealer support|regulatory response|support in test|support engineer in test',title,re.I):return
     french=biling.search(title) or agency
     if not target.search(title) and not (french and re.search('customer|client|service|expérience|technicien|technician',title,re.I)):return
     match=city.search(location)
@@ -118,7 +120,7 @@ def jobs():
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
     dirs={'Built In '+name:(builtin,p,name) for p,name in json.loads(Path('employers.json').read_text()).items()}
     atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
-    return [(sources,3),(dirs,4),(atslist,7)]
+    return [({k:v for k,v in sources.items() if v[0]==bank},1),({k:v for k,v in sources.items() if v[0]!=bank},3),(dirs,4),(atslist,7)]
 
 def norm(s):
     return re.sub('[^a-z0-9]','',re.sub(r'\b(inc|corp|ltd|canada|limited|technologies|corporation)\b','',s.lower()))
@@ -132,6 +134,8 @@ def publish(results):
     for source,res in sorted(results.items(),key=lambda x: ['ats','bank','bilingual','builtin','eluta'].index(x[1]['channel'])):
         channel=res['channel']
         prior=old.get(source,{})
+        if channel=='bank' and not prior.get('date'):
+            prior=json.loads(Path('bank-cache.json').read_text()).get(source,{})
         counts=stats.setdefault(channel,[0,0,0,0])
         counts[0]+=1
         if 'error' in res:
@@ -145,6 +149,7 @@ def publish(results):
                 res['rows'] += [x for x in prior.get('rows',[]) if x.get('seen') and (today-dt.date.fromisoformat(x['seen'])).days<=10]
         rows=[]
         for j in res['rows']:
+            if channel=='bank' and (today-dt.date.fromisoformat(j.get('seen',date))).days>10: continue
             ident=(norm(j['company']),norm(j['title']))
             if j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
             seen.update([j['id'],j['url'],ident])
@@ -157,5 +162,5 @@ def publish(results):
     if not sum(v[1] for v in stats.values()):raise RuntimeError('No boards responded')
     path.write_text(json.dumps(output,ensure_ascii=False,indent=1)+'\n')
 if __name__=='__main__':
-    with ThreadPoolExecutor(3) as pool:
+    with ThreadPoolExecutor(4) as pool:
         publish({k:v for group in pool.map(lambda p:batch(*p),jobs()) for k,v in group.items()})

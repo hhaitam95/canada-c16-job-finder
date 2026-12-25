@@ -1,0 +1,93 @@
+{
+ "Job Bank Ontario": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3751095",
+    "company": "Black Pearl Transport",
+    "title": "network support technician",
+    "city": "Brampton",
+    "salary": "$36.50 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+    "fit": "Review",
+    "notes": "Job Bank #3751095 \u2022 Brampton (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651924524906124305",
+    "company": "Source Code",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$59.67 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991520",
+    "fit": "Review",
+    "notes": "Job Bank #651924524906124305 \u2022 Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651559851910695426",
+    "company": "Maarut",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$101.00 daily",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990885",
+    "fit": "Review",
+    "notes": "Job Bank #651559851910695426 \u2022 Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   },
+   {
+    "id": "651817208528311313",
+    "company": "Source Code",
+    "title": "information technology (IT) analyst",
+    "city": "Toronto",
+    "salary": "$76.28 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988070",
+    "fit": "Review",
+    "notes": "Job Bank #651817208528311313 \u2022 Toronto (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   }
+  ],
+  "total": 100,
+  "channel": "bank"
+ },
+ "Job Bank analyst": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3751095",
+    "company": "Black Pearl Transport",
+    "title": "network support technician",
+    "city": "Brampton",
+    "salary": "$36.50 hourly",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+    "fit": "Review",
+    "notes": "Job Bank #3751095 \u2022 Brampton (ON). Verify requirements and permit support at source.",
+    "seen": "2026-12-25"
+   }
+  ],
+  "total": 26,
+  "channel": "bank"
+ },
+ "Job Bank technical": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "bank"
+ },
+ "Job Bank software": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "bank"
+ }
+}
