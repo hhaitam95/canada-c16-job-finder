@@ -147,7 +147,7 @@ const files=['feed.json','linkedin.json','agencies.json','employers.json','jobba
 let remote='https://raw.githubusercontent.com/hhaitam95/canada-c16-job-finder/main/'
 async function load(file){
 for(let base of location.hostname.endsWith('.github.io')?[remote,'']:['']){
-try{let r=await fetch(base+file,{cache:'no-store'});if(r.ok)return await r.json()}catch{}
+try{let r=await fetch(base+file+(base?'?refresh='+Math.floor(Date.now()/300000):''),{cache:'no-store'});if(r.ok)return await r.json()}catch{}
 }
 errors.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
 }
