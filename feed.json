@@ -1,116 +1,6301 @@
 {
-  "Air-tek": {
-    "date": "2026-12-25",
-    "rows": [
-      {
-        "id": "a9121d2e-9514-4eee-8dd4-45359f90c3ec",
-        "company": "Air-tek",
-        "title": "Application Support Analyst",
-        "city": "Toronto",
-        "salary": "Unlisted",
-        "lang": "Review",
-        "url": "https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      }
-    ],
-    "total": 12
-  },
-  "Numeris": {
-    "date": "2026-12-25",
-    "rows": [
-      {
-        "id": "b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
-        "company": "Numeris",
-        "title": "Service Desk Analyst",
-        "city": "Toronto",
-        "salary": "Unlisted",
-        "lang": "Review",
-        "url": "https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      }
-    ],
-    "total": 2
-  },
-  "ChargeLab Inc.": {
-    "date": "2026-12-25",
-    "rows": [
-      {
-        "id": "685e401f-52a0-44dc-b5b1-9315862ca330",
-        "company": "ChargeLab Inc.",
-        "title": "Bilingual Technical Support Specialist, EV Charging (French/ English)",
-        "city": "Etobicoke",
-        "salary": "Unlisted",
-        "lang": "Check French",
-        "url": "https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      },
-      {
-        "id": "db9169b4-2292-4d9f-9a5c-592321d4c747",
-        "company": "ChargeLab Inc.",
-        "title": "Technical Support Specialist, EV Charging",
-        "city": "Etobicoke",
-        "salary": "Unlisted",
-        "lang": "Review",
-        "url": "https://jobs.lever.co/chargelab-inc/db9169b4-2292-4d9f-9a5c-592321d4c747",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      }
-    ],
-    "total": 5
-  },
-  "Tali AI": {
-    "date": "2026-12-25",
-    "rows": [
-      {
-        "id": "bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
-        "company": "Tali AI",
-        "title": "Bilingual Customer Support Specialist",
-        "city": "Toronto",
-        "salary": "Unlisted",
-        "lang": "Check French",
-        "url": "https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      },
-      {
-        "id": "8617a0a7-f7a4-489a-81a2-918f9a4d880f",
-        "company": "Tali AI",
-        "title": "Customer Success Manager, Scaled Accounts",
-        "city": "Toronto",
-        "salary": "Unlisted",
-        "lang": "Review",
-        "url": "https://jobs.lever.co/tali-ai/8617a0a7-f7a4-489a-81a2-918f9a4d880f",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      }
-    ],
-    "total": 4
-  },
-  "CapIntel": {
-    "date": "2026-12-25",
-    "rows": [
-      {
-        "id": "5331419007",
-        "company": "CapIntel",
-        "title": "Bilingual Product Support Representative",
-        "city": "Toronto",
-        "salary": "Unlisted",
-        "lang": "Check French",
-        "url": "https://job-boards.greenhouse.io/capintel/jobs/5331419007",
-        "permit": "Unknown",
-        "notes": "Found on the company job board. Verify requirements before applying.",
-        "fit": "Review"
-      }
-    ],
-    "total": 8
-  }
+ "lever numeris": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
+    "company": "Numeris",
+    "title": "Service Desk Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
+    "fit": "Review",
+    "notes": "Lever • Toronto, Ontario. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 2,
+  "channel": "ats"
+ },
+ "lever pointclickcare": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "4b421804-280c-4913-9a0b-1be28ee3ff57",
+    "company": "PointClickCare",
+    "title": "(CAD) Customer Success Manager - 8 Month Contract - West",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57",
+    "fit": "Review",
+    "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "83ca2463-47c9-4efe-82fe-6e9dd288a48b",
+    "company": "PointClickCare",
+    "title": "(Canada) Software Implementation Consultant - Clinical & Pharmacy",
+    "city": "Mississauga",
+    "salary": "$73,000 - $91,200",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b",
+    "fit": "Review",
+    "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f1d4ca63-b465-499c-9a9c-a2ac603977df",
+    "company": "PointClickCare",
+    "title": "(Canada) Software Implementation Consultant II - Financial",
+    "city": "Mississauga",
+    "salary": "$76,600 - $95,700",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/f1d4ca63-b465-499c-9a9c-a2ac603977df",
+    "fit": "Review",
+    "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e",
+    "company": "PointClickCare",
+    "title": "(Canada) Software Implementation Consultant II - Senior Living",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e",
+    "fit": "Review",
+    "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "a7bbd56c-c85d-46d7-81b5-f07ca76ecedc",
+    "company": "PointClickCare",
+    "title": "(US) Software Implementation Consultant II - Senior Living",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/a7bbd56c-c85d-46d7-81b5-f07ca76ecedc",
+    "fit": "Review",
+    "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "56e13d29-7f5e-4c80-b9cf-8f12a17db1a0",
+    "company": "PointClickCare",
+    "title": "Ai Solution Engineer - (Technology Support)",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/56e13d29-7f5e-4c80-b9cf-8f12a17db1a0",
+    "fit": "Review",
+    "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c9e32e34-1a83-435a-9b10-e588cc82f402",
+    "company": "PointClickCare",
+    "title": "VP, Technical Services & Implementation Innovation",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/pointclickcare/c9e32e34-1a83-435a-9b10-e588cc82f402",
+    "fit": "Review",
+    "notes": "Lever • Remote or Mississauga. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 73,
+  "channel": "ats"
+ },
+ "lever tali-ai": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
+    "company": "Tali AI",
+    "title": "Bilingual Customer Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
+    "fit": "Review",
+    "notes": "Lever • Remote Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8617a0a7-f7a4-489a-81a2-918f9a4d880f",
+    "company": "Tali AI",
+    "title": "Customer Success Manager, Scaled Accounts",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/tali-ai/8617a0a7-f7a4-489a-81a2-918f9a4d880f",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 4,
+  "channel": "ats"
+ },
+ "lever chargelab-inc": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "685e401f-52a0-44dc-b5b1-9315862ca330",
+    "company": "ChargeLab Inc.",
+    "title": "Bilingual Technical Support Specialist, EV Charging (French/ English)",
+    "city": "Etobicoke",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330",
+    "fit": "High",
+    "notes": "Lever • Etobicoke. Verify requirements and permit support at source."
+   },
+   {
+    "id": "db9169b4-2292-4d9f-9a5c-592321d4c747",
+    "company": "ChargeLab Inc.",
+    "title": "Technical Support Specialist, EV Charging",
+    "city": "Etobicoke",
+    "salary": "Unlisted",
+    "lang": "Preferred",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/chargelab-inc/db9169b4-2292-4d9f-9a5c-592321d4c747",
+    "fit": "High",
+    "notes": "Lever • Etobicoke. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 5,
+  "channel": "ats"
+ },
+ "lever air-tek": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "a9121d2e-9514-4eee-8dd4-45359f90c3ec",
+    "company": "Air-tek",
+    "title": "Application Support Analyst",
+    "city": "Toronto",
+    "salary": "$60,000 to $90,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec",
+    "fit": "High",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e667ae89-b1ab-42ea-b0f0-a16cd3bb3f7d",
+    "company": "Air-tek",
+    "title": "Senior Technical Account Manager",
+    "city": "Toronto",
+    "salary": "$150,000 to $180,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/air-tek/e667ae89-b1ab-42ea-b0f0-a16cd3bb3f7d",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 12,
+  "channel": "ats"
+ },
+ "lever veeva": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "47fef7c0-a70f-42d4-af60-2c6af1e588b3",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva QMS - AI",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/veeva/47fef7c0-a70f-42d4-af60-2c6af1e588b3",
+    "fit": "Review",
+    "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c0f4972b-95e3-4f90-96be-ba8e033b4c03",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva QualityDocs & Training (AI)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/veeva/c0f4972b-95e3-4f90-96be-ba8e033b4c03",
+    "fit": "Review",
+    "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "ea970c9f-0c11-4039-be8c-bee3e11aaaa0",
+    "company": "Veeva Systems",
+    "title": "Product Manager - Veeva RIM",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/veeva/ea970c9f-0c11-4039-be8c-bee3e11aaaa0",
+    "fit": "Review",
+    "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6b17d7d7-9751-42b2-abb7-7784b3bfc735",
+    "company": "Veeva Systems",
+    "title": "Senior Consultant - Life Sciences Events Management Software Implementation",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/veeva/6b17d7d7-9751-42b2-abb7-7784b3bfc735",
+    "fit": "Review",
+    "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 869,
+  "channel": "ats"
+ },
+ "lever jamcity": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "ats"
+ },
+ "lever caseware": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 30,
+  "channel": "ats"
+ },
+ "lever ciandt": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 65,
+  "channel": "ats"
+ },
+ "lever eqbank": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7e80d59c-b671-4383-8b37-356ee907f666",
+    "company": "EQ Bank",
+    "title": "Bilingual Reverse Mortgage Fulfillment Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/eqbank/7e80d59c-b671-4383-8b37-356ee907f666",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "eb043e3f-bf05-44ad-836d-94e2ec3ba96d",
+    "company": "EQ Bank",
+    "title": "Manager, Risk Data & Model Implementation",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/eqbank/eb043e3f-bf05-44ad-836d-94e2ec3ba96d",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "62912703-403b-417f-988d-bc7a3ad80daa",
+    "company": "EQ Bank",
+    "title": "Senior Application Analyst (12 Months contract)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/eqbank/62912703-403b-417f-988d-bc7a3ad80daa",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b7e99e1a-30f4-4f1c-be00-0cc6296220d2",
+    "company": "EQ Bank",
+    "title": "Senior Business System Analyst (12 Months contract)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.lever.co/eqbank/b7e99e1a-30f4-4f1c-be00-0cc6296220d2",
+    "fit": "Review",
+    "notes": "Lever • Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 56,
+  "channel": "ats"
+ },
+ "lever alloy": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "ats"
+ },
+ "greenhouse capintel": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "5331419007",
+    "company": "CapIntel",
+    "title": "Bilingual Product Support Representative",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/capintel/jobs/5331419007",
+    "fit": "High",
+    "notes": "Greenhouse • Toronto, ON (Hybrid). Verify requirements and permit support at source."
+   }
+  ],
+  "total": 8,
+  "channel": "ats"
+ },
+ "greenhouse geotab": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "5507755008",
+    "company": "Geotab",
+    "title": "Senior IT Application Specialist",
+    "city": "Oakville",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/geotab/jobs/5507755008",
+    "fit": "Review",
+    "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "5514027008",
+    "company": "Geotab",
+    "title": "Technical Support Specialist - Bilingual French",
+    "city": "Oakville",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/geotab/jobs/5514027008",
+    "fit": "High",
+    "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 65,
+  "channel": "ats"
+ },
+ "greenhouse affirm": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8232058003",
+    "company": "Affirm",
+    "title": "Staff Technical Account Manager",
+    "city": "Remote Canada",
+    "salary": "$153,000 - $213,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8232058003",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8227155003",
+    "company": "Affirm",
+    "title": "Technical Account Manager I",
+    "city": "Remote Canada",
+    "salary": "$77,000 - $127,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8206243003",
+    "company": "Affirm",
+    "title": "Technical Account Manager I",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8206243003",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 202,
+  "channel": "ats"
+ },
+ "greenhouse stripe": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8237533",
+    "company": "Stripe",
+    "title": "Implementation Consultant",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://stripe.com/jobs/search?gh_jid=8237533",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8203977",
+    "company": "Stripe",
+    "title": "Implementation Consultant, Professional Services",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://stripe.com/jobs/search?gh_jid=8203977",
+    "fit": "Review",
+    "notes": "Greenhouse • Chicago, Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8281536",
+    "company": "Stripe",
+    "title": "Implementation Consultant Professional Services (AI Companies)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://stripe.com/jobs/search?gh_jid=8281536",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8203975",
+    "company": "Stripe",
+    "title": "Integration Engineer, Professional Services",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://stripe.com/jobs/search?gh_jid=8203975",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto or Chicago. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8154304",
+    "company": "Stripe",
+    "title": "Manager, Technical Account Management",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://stripe.com/jobs/search?gh_jid=8154304",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 721,
+  "channel": "ats"
+ },
+ "greenhouse coinbase": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 214,
+  "channel": "ats"
+ },
+ "greenhouse robinhood": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 218,
+  "channel": "ats"
+ },
+ "greenhouse twilio": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 111,
+  "channel": "ats"
+ },
+ "greenhouse block": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 174,
+  "channel": "ats"
+ },
+ "greenhouse okta": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 314,
+  "channel": "ats"
+ },
+ "greenhouse hootsuite": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 21,
+  "channel": "ats"
+ },
+ "greenhouse airbnb": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7230257",
+    "company": "Airbnb",
+    "title": "Spécialiste au Support Premium",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257",
+    "fit": "Review",
+    "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8417975",
+    "company": "Airbnb",
+    "title": "Spécialiste au Support Premium (Italien)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.airbnb.com/positions/8417975?gh_jid=8417975",
+    "fit": "Review",
+    "notes": "Greenhouse • Montréal, Canada / Toronto, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6852954",
+    "company": "Airbnb",
+    "title": "Support Specialist, Premium",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.airbnb.com/positions/6852954?gh_jid=6852954",
+    "fit": "Review",
+    "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8417974",
+    "company": "Airbnb",
+    "title": "Support Specialist, Premium (Italian)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.airbnb.com/positions/8417974?gh_jid=8417974",
+    "fit": "Review",
+    "notes": "Greenhouse • Montreal, Canada / Toronto, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8510957",
+    "company": "Airbnb",
+    "title": "Support Specialist, Regulatory Response",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.airbnb.com/positions/8510957?gh_jid=8510957",
+    "fit": "Review",
+    "notes": "Greenhouse • Montreal, Quebec, Canada / Toronto, Ontario, Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 198,
+  "channel": "ats"
+ },
+ "greenhouse pagerduty": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 47,
+  "channel": "ats"
+ },
+ "greenhouse lyft": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 154,
+  "channel": "ats"
+ },
+ "greenhouse datadog": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 375,
+  "channel": "ats"
+ },
+ "greenhouse elastic": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 316,
+  "channel": "ats"
+ },
+ "greenhouse mongodb": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8263092",
+    "company": "Mongodb",
+    "title": "Lead, Technical Services",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 441,
+  "channel": "ats"
+ },
+ "greenhouse pinterest": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 136,
+  "channel": "ats"
+ },
+ "greenhouse brex": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 283,
+  "channel": "ats"
+ },
+ "greenhouse reddit": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 170,
+  "channel": "ats"
+ },
+ "greenhouse instacart": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 67,
+  "channel": "ats"
+ },
+ "greenhouse databricks": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 719,
+  "channel": "ats"
+ },
+ "greenhouse d2l": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7696196",
+    "company": "D2L",
+    "title": "Bilingual Product Support Analyst (Portuguese)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.d2l.com/careers/jobs/?job_id=7696196&gh_jid=7696196",
+    "fit": "High",
+    "notes": "Greenhouse • Kitchener Ontario, Toronto, Ontario, Ontario (Remote). Verify requirements and permit support at source."
+   }
+  ],
+  "total": 27,
+  "channel": "ats"
+ },
+ "greenhouse flexport": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 231,
+  "channel": "ats"
+ },
+ "greenhouse opentable": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8973423002",
+    "company": "OpenTable",
+    "title": "Remote Bilingual Customer Support Representative (French Canadian)",
+    "city": "Remote Canada",
+    "salary": "$38,600 - $41,600",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/opentable/jobs/8973423002",
+    "fit": "Review",
+    "notes": "Greenhouse • Canada (Remote). Verify requirements and permit support at source."
+   },
+   {
+    "id": "8702798002",
+    "company": "OpenTable",
+    "title": "Senior Business Systems Analyst",
+    "city": "Toronto",
+    "salary": "$102,000-$133,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/opentable/jobs/8702798002",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 70,
+  "channel": "ats"
+ },
+ "greenhouse stackadapt": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 68,
+  "channel": "ats"
+ },
+ "greenhouse toast": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8473230",
+    "company": "Toast",
+    "title": "Sr. Customer Success Manager II, ENT",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8473230",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote, Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 307,
+  "channel": "ats"
+ },
+ "greenhouse grafanalabs": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 97,
+  "channel": "ats"
+ },
+ "greenhouse zoominfo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 76,
+  "channel": "ats"
+ },
+ "greenhouse gitlab": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8709925002",
+    "company": "GitLab",
+    "title": "Senior Assigned Support Engineer (AMER)",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
+    "fit": "High",
+    "notes": "Greenhouse • Remote, Canada; Remote, United States. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 246,
+  "channel": "ats"
+ },
+ "greenhouse circleci": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 17,
+  "channel": "ats"
+ },
+ "greenhouse samsara": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8068523",
+    "company": "Samsara",
+    "title": "Manager, Implementation Services, Canada",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.samsara.com/company/careers/roles/8068523?gh_jid=8068523",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote - Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8498922",
+    "company": "Samsara",
+    "title": "Scaled Implementation Consultant, Canada",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote - Toronto. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8282635",
+    "company": "Samsara",
+    "title": "Technical Account Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.samsara.com/company/careers/roles/8282635?gh_jid=8282635",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 312,
+  "channel": "ats"
+ },
+ "greenhouse zscaler": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 320,
+  "channel": "ats"
+ },
+ "greenhouse cockroachlabs": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "ats"
+ },
+ "greenhouse fivetran": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 170,
+  "channel": "ats"
+ },
+ "greenhouse dropbox": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8411604",
+    "company": "Dropbox",
+    "title": "Customer Success Business Operations Manager",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8430026",
+    "company": "Dropbox",
+    "title": "Senior Developer Support Engineer, Object Storage",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
+    "fit": "High",
+    "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8411611",
+    "company": "Dropbox",
+    "title": "Technical Account Manager, Dropbox Agent Cloud",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 82,
+  "channel": "ats"
+ },
+ "greenhouse ripple": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 97,
+  "channel": "ats"
+ },
+ "greenhouse braze": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 386,
+  "channel": "ats"
+ },
+ "greenhouse faire": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 69,
+  "channel": "ats"
+ },
+ "greenhouse leagueinc": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "ats"
+ },
+ "greenhouse appdirect": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 25,
+  "channel": "ats"
+ },
+ "greenhouse questrade": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "4485722009",
+    "company": "Questrade",
+    "title": "Bilingual Client Services Specialist - Questbank (English & French)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/questrade/jobs/4485722009",
+    "fit": "Review",
+    "notes": "Greenhouse • Canada; Toronto, Ontario, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "4488754009",
+    "company": "Questrade",
+    "title": "Client Support Specialist - Digital Asset & Derivatives (Crypto)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/questrade/jobs/4488754009",
+    "fit": "Review",
+    "notes": "Greenhouse • Toronto, Ontario, Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "4487127009",
+    "company": "Questrade",
+    "title": "Overnight Client Support Specialist (Equity, Option, Crypto)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/questrade/jobs/4487127009",
+    "fit": "Review",
+    "notes": "Greenhouse • Canada; Toronto, Ontario, Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 76,
+  "channel": "ats"
+ },
+ "greenhouse unbounce": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "5494752008",
+    "company": "Unbounce",
+    "title": "Support Coach, Tier I (CRM)",
+    "city": "Remote Canada",
+    "salary": "$44,900 - $55,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/unbounce/jobs/5494752008",
+    "fit": "Review",
+    "notes": "Greenhouse • Remote, Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 4,
+  "channel": "ats"
+ },
+ "greenhouse axon": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8200521003",
+    "company": "Axon",
+    "title": "Technical Account Manager",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
+    "fit": "Review",
+    "notes": "Greenhouse • Canada, Ontario - Remote. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8042296003",
+    "company": "Axon",
+    "title": "Technical Account Manager",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/8042296003",
+    "fit": "Review",
+    "notes": "Greenhouse • Canada; Canada, Ontario - Remote. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 447,
+  "channel": "ats"
+ },
+ "greenhouse epicgames": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 105,
+  "channel": "ats"
+ },
+ "greenhouse rockstargames": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 18,
+  "channel": "ats"
+ },
+ "greenhouse roblox": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 255,
+  "channel": "ats"
+ },
+ "greenhouse digitalextremes": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "ats"
+ },
+ "greenhouse applovin": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 34,
+  "channel": "ats"
+ },
+ "greenhouse rocketlab": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 583,
+  "channel": "ats"
+ },
+ "greenhouse tenstorrent": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 140,
+  "channel": "ats"
+ },
+ "greenhouse recursionpharmaceuticals": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 26,
+  "channel": "ats"
+ },
+ "greenhouse scaleai": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 145,
+  "channel": "ats"
+ },
+ "greenhouse accesso": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "ats"
+ },
+ "greenhouse greenhouse": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 23,
+  "channel": "ats"
+ },
+ "greenhouse sproutSocial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 21,
+  "channel": "ats"
+ },
+ "greenhouse qualtrics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 207,
+  "channel": "ats"
+ },
+ "greenhouse cloudbeds": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 59,
+  "channel": "ats"
+ },
+ "greenhouse brainstation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "ats"
+ },
+ "greenhouse konradgroup": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 111,
+  "channel": "ats"
+ },
+ "greenhouse tanium": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 70,
+  "channel": "ats"
+ },
+ "greenhouse triplelift": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "ats"
+ },
+ "ashby wealthsimple": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 26,
+  "channel": "ats"
+ },
+ "Job Bank Ontario": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank bilingual": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank analyst": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank technical": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank software": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank support": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Beyond Bilingual": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8284dc2f1365682eeb63",
+    "company": "Beyond Bilingual",
+    "title": "Customer Service Supervisor",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/customer-service-supervisor/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Customer Service Supervisor Full-time Beyond Bilingual Inc. Canada - Remote, Canada Nov, 26. Verify requirements and permit support at source."
+   },
+   {
+    "id": "30e3f767558551e476e2",
+    "company": "Beyond Bilingual",
+    "title": "Senior Bilingual Customer Service Representative",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/senior-bilingual-customer-service-representative-2/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Senior Bilingual Customer Service Representative Full-time Beyond Bilingual Inc. Greater Toronto Area, Canada Nov, 25. Verify requirements and permit support at source."
+   },
+   {
+    "id": "cae930cef9c07050d1a5",
+    "company": "Beyond Bilingual",
+    "title": "Bilingual Customer Service and Order Management",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/bilingual-customer-service-and-order-management-2/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Bilingual Customer Service and Order Management Full-time Beyond Bilingual Inc. Toronto, Canada Nov, 25. Verify requirements and permit support at source."
+   },
+   {
+    "id": "fdf27512f3daefc04046",
+    "company": "Beyond Bilingual",
+    "title": "Bilingual Customer Service Support Representative",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/bilingual-consultant-support/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Bilingual Customer Service Support Representative Full-time Beyond Bilingual Inc. Remote - Ontario, Canada Nov, 25. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f9d734b1f035651eb7a6",
+    "company": "Beyond Bilingual",
+    "title": "Bilingual Senior Customer Service",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/bilingual-senior-customer-service/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Bilingual Senior Customer Service Full-time Beyond Bilingual Inc. Greater Toronto Area, Canada Nov, 25. Verify requirements and permit support at source."
+   },
+   {
+    "id": "0e716fb93e8ca2f661be",
+    "company": "Beyond Bilingual",
+    "title": "Bilingual Customer Service Representative and Order Management",
+    "city": "GTA",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/bilingual-customer-service-representative-5/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Bilingual Customer Service Representative and Order Management Full-time Beyond Bilingual Inc. West GTA, Canada Nov, 25. Verify requirements and permit support at source."
+   },
+   {
+    "id": "70af95d269bf6e9a9fb1",
+    "company": "Beyond Bilingual",
+    "title": "Senior Bilingual Customer Service Representative",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://beyondbilingual.net/job/senior-bilingual-customer-service-representative/",
+    "fit": "Review",
+    "notes": "Beyond Bilingual • Senior Bilingual Customer Service Representative Full-time Beyond Bilingual Inc. Toronto, Canada Nov, 24. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "bilingual"
+ },
+ "Bilingual Source": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "096ca241dfcea694cba0",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service Representative (Out-Bound)",
+    "city": "Mississauga",
+    "salary": "$50,000 - $52,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-out-bound-16272/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service Representative (Out-Bound) Location: Mississauga, Ontario Type: Permanent Job #16272 Salary: . Verify requirements and permit support at source."
+   },
+   {
+    "id": "62ce05b7035664a4df7c",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service Representative (In-bound)",
+    "city": "Mississauga",
+    "salary": "$50,000 - $52,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-in-bound-16270/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service Representative (In-bound) Location: Mississauga, Ontario Type: Permanent Job #16270 Salary: $. Verify requirements and permit support at source."
+   },
+   {
+    "id": "bc7e6e2ddbaa09969396",
+    "company": "Bilingual Source",
+    "title": "Bilingual Help Desk Analyst",
+    "city": "Toronto",
+    "salary": "$50,000 - $55,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-help-desk-analyst-16256/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Help Desk Analyst Location: Toronto, Ontario Type: Permanent Job #16256 Salary: $50,000 - $55,000. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e0568304ab0d64688964",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service Representative",
+    "city": "Richmond Hill",
+    "salary": "$55,000 - $60,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-16236/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service Representative Location: Richmond Hill, Ontario Type: Permanent Job #16236 Salary: $55,000 - . Verify requirements and permit support at source."
+   },
+   {
+    "id": "b1895180c3883f089b70",
+    "company": "Bilingual Source",
+    "title": "Bilingual Member Services Specialist",
+    "city": "Toronto",
+    "salary": "$60,000 - $70,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-member-services-specialist-16232/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Member Services Specialist Location: Toronto, Ontario Type: Permanent Job #16232 Salary: $60,000 - $70,000. Verify requirements and permit support at source."
+   },
+   {
+    "id": "01caf857d16fcc42bc0e",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Operations Coordinator",
+    "city": "Vaughan",
+    "salary": "$50,000 - $60,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-operations-coordinator-16221/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Operations Coordinator Location: Vaughan, Ontario Type: Permanent Job #16221 Salary: $50,000 - $60,00. Verify requirements and permit support at source."
+   },
+   {
+    "id": "a6d2bdded8bc0b8882a8",
+    "company": "Bilingual Source",
+    "title": "Bilingual Service Advisor",
+    "city": "Mississauga",
+    "salary": "$65,000 - $80,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-service-advisor-16212/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Service Advisor Location: Mississauga, Ontario Type: Permanent Job #16212 Salary: $65,000 - $80,000. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b2cea9c502008b3699a3",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service Representative",
+    "city": "Milton",
+    "salary": "$72,800 - $83,200",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-16197/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service Representative Location: Milton, Ontario Type: Permanent Job #16197 Salary: $72,800 - $83,200. Verify requirements and permit support at source."
+   },
+   {
+    "id": "52c53cee44bc4052c3b2",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service Representative (French and English Required)",
+    "city": "North York",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-french-and-english-required-16141/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service Representative (French and English Required) Location: North York, On Type: Permanent Job #16. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8e1c71a90dfac631a559",
+    "company": "Bilingual Source",
+    "title": "Bilingual Customer Service and Order Coordinator",
+    "city": "Toronto",
+    "salary": "$45,000 - $60,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-customer-service-and-order-coordinator-16121/",
+    "fit": "Review",
+    "notes": "Bilingual Source • Bilingual Customer Service and Order Coordinator Location: Toronto, ON Type: Permanent Job #16121 Salary: $45,000 - $60,. Verify requirements and permit support at source."
+   },
+   {
+    "id": "958461a297ed264d7530",
+    "company": "Bilingual Source",
+    "title": "Bilingual Product Support Specialist",
+    "city": "Concord",
+    "salary": "$70,000 - $80,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://bilingualsource.com/jobs/bilingual-product-support-specialist-16033/",
+    "fit": "High",
+    "notes": "Bilingual Source • Bilingual Product Support Specialist Location: Concord, On Type: Permanent Job #16033 Salary: $70,000 - $80,000. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 65,
+  "channel": "bilingual"
+ },
+ "Built In PagerDuty": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Expedia Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Toast": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Legora": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In Capital One": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Supernova Technology": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Movable Ink": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 16,
+  "channel": "builtin"
+ },
+ "Built In Snap Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In EliseAI": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "1f275b047cf73574d94a",
+    "company": "EliseAI",
+    "title": "Implementation Specialist | Housing",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-specialist-housing/7416334",
+    "fit": "Review",
+    "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e29e709454ce709e8f1c",
+    "company": "EliseAI",
+    "title": "Customer Success Specialist | Housing",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-specialist-housing/12156891",
+    "fit": "Review",
+    "notes": "Built In Toronto • 21 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In Square": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Capco": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "948788524da0e73e7989",
+    "company": "Capco",
+    "title": "Software Engineer, Implementation & Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/software-engineer-implementation-support/12382733",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6c454c3dad4dccbdc209",
+    "company": "Capco",
+    "title": "Senior Software Engineer, Implementation & Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-software-engineer-implementation-support/12382725",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Fluent, Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Morningstar": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "46a217dc4c94ff3b97f8",
+    "company": "Morningstar",
+    "title": "Bilingual Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-customer-success-manager/11990296",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In Qualtrics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Zynga": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In ServiceNow": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Cash App": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Airwallex": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In BuildOps": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "ba47b3eca438da4a20d6",
+    "company": "BuildOps",
+    "title": "Customer Success Manager, Commercial Scaled",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-commercial-scaled/12343834",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Raleigh, NC, USA One Month Ago Saved Easy Apply Hybrid 2 Locations Easy Apply. Verify requirements and permit support at source."
+   },
+   {
+    "id": "87bc41fc17a2bb40d186",
+    "company": "BuildOps",
+    "title": "IT Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/it-support-specialist/11624259",
+    "fit": "Review",
+    "notes": "Built In Toronto • 2 Months Ago Saved Easy Apply Hybrid Toronto, ON, CAN Easy Apply. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In TransUnion": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 17,
+  "channel": "builtin"
+ },
+ "Built In CDW": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "builtin"
+ },
+ "Built In Justworks": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Mastercard": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Magnite": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Block": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Magna International": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Rokt": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Box": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Identity Digital": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In iManage": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "49d6e75c6ac60d1b7a42",
+    "company": "iManage",
+    "title": "Customer Success Manager, Closing Folders",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-closing-folders/13849671",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Days Ago Saved Remote or Hybrid Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In 8am (Formerly AffiniPay)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Collectors": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Grow Therapy": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Affirm": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Light & Wonder": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Teragonia": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Vivid Seats": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In VelocityEHS": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In SharkNinja": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In McCain Foods": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Citadel Securities": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Clear Street": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In PIMCO": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In KUBRA (now part of REPAY)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Kepler Communications": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Infrastructure Ontario": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Munchkin, Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Fragomen": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In IXL Learning": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Jonas Software": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "54ead024e49cdf64349a",
+    "company": "Jonas Software",
+    "title": "Product Support Technician",
+    "city": "Markham",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-support-technician/13829782",
+    "fit": "High",
+    "notes": "Built In Toronto • 3 Days Ago Saved In-Office Markham, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c2b76581eb2b2ac2a8b7",
+    "company": "Jonas Software",
+    "title": "Product Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-specialist/12590311",
+    "fit": "Review",
+    "notes": "Built In Toronto • 27 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "11326f55ad9ea9fa3b57",
+    "company": "Jonas Software",
+    "title": "Payments Implementation Specialist - Canada",
+    "city": "Markham",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/payments-implementation-specialist-canada/12019081",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Markham, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c9e8a4da3ea1fb968e74",
+    "company": "Jonas Software",
+    "title": "Product Support Technical Specialist",
+    "city": "Markham",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-support-technical-specialist/11990489",
+    "fit": "High",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Markham, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In WalterFedy": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In Moneris": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "0b1d288c3ca54125d0a3",
+    "company": "Moneris",
+    "title": "Bilingual (Cantonese/Mandarin) Customer Service Representative - Technical",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-cantonese-mandarin-customer-service-representative-technical/13740927",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Sackville, NB, CAN 7 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6d1a8467621600f47be6",
+    "company": "Moneris",
+    "title": "Bilingual (English/French) Customer Service Representative - Technical",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-service-representative-ii-technical/13740908",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Office, Machaze, Manica, MOZ Sackville, NB, CAN New Brunswick, NJ, USA 7 Days Ago Saved Remote or Hybri. Verify requirements and permit support at source."
+   },
+   {
+    "id": "aacbc8731516e0fd35d9",
+    "company": "Moneris",
+    "title": "Bilingual HR Service Centre Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-hr-service-centre-specialist/13290344",
+    "fit": "Review",
+    "notes": "Built In Toronto • 11 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "d80667515d2977df5a8b",
+    "company": "Moneris",
+    "title": "Manager, Strategic Decision Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/manager-strategic-decision-support/13207440",
+    "fit": "Review",
+    "notes": "Built In Toronto • 13 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In ZS": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In OpenTable": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In OTT Financial Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In ZoomInfo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In HiBob": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Xero": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Faire": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Xpera Risk Mitigation & Investigation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Adyen": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In ServiceRocket": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "1ec98711cef740b9bc65",
+    "company": "ServiceRocket",
+    "title": "Associate Technical Consultant",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/associate-technical-consultant/12458733",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In NVIDIA": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In Prometric": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Arrive Logistics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Parallelz": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Mitch Insurance Brokers": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In ERM": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "01c4e91f19faf3f1a2a0",
+    "company": "ERM",
+    "title": "Principal Technical Consultant, Surface Water Modeler",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/principal-technical-consultant-surface-water-modeler/13902329",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ottawa, ON, CAN Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 2 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "d6f3f2d7dfb6b2600a7f",
+    "company": "ERM",
+    "title": "Managing Technical Consultant, Geochemistry",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/managing-technical-consultant-geochemistry/13752610",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Whitehorse, YT, CAN Vancouver, BC, CAN 7 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In CMC Markets": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Vivid Machines": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Bevertec": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 11,
+  "channel": "builtin"
+ },
+ "Built In APEX Public Relations Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Loopio": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "814f7b8d380fd97b66cd",
+    "company": "Loopio",
+    "title": "Customer Support Specialist I",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-support-specialist-i/13629481",
+    "fit": "Review",
+    "notes": "Built In Toronto • 9 Days Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "44dc135587cbd6bb56bc",
+    "company": "Loopio",
+    "title": "Senior Customer Success Manager, Enterprise",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-customer-success-manager-enterprise/12824752",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Vancouver, BC, CAN 21 Days Ago Saved In-Office or Remote 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Mundipharma": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In EVERSANA": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In General Motors": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "687af0dd7eff49f0f993",
+    "company": "General Motors",
+    "title": "HIL Simulation Integration Engineer",
+    "city": "Oshawa",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/hil-simulation-integration-engineer/12196600",
+    "fit": "Review",
+    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 8 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1d231fc20c58e2ad5c40",
+    "company": "General Motors",
+    "title": "Senior HIL Simulation Integration Engineer",
+    "city": "Oshawa",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-hil-simulation-integration-engineer/12196601",
+    "fit": "Review",
+    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 8 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Revera Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Teneo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Indigo Books & Music Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In Key Media": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In TAO Solutions Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Mountain Warehouse": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Groupe Média TFO": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In DV Trading": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Fulfillment IQ": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "2aaa215a3e2a0fd8f1d7",
+    "company": "Fulfillment IQ",
+    "title": "MAWM Implementation Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/mawm-implementation-manager/9016652",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Optimus SBR": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Promise Robotics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In dentsu": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In ProResp Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Thorens Solutions": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Harry Rosen Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "04c3e25b92c3b907dd85",
+    "company": "Harry Rosen Inc.",
+    "title": "Service Desk Analyst - End User Support (Contract)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/service-desk-analyst-end-user-support-contract/13263531",
+    "fit": "Review",
+    "notes": "Built In Toronto • 11 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In CI Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Forum Ventures": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In CSC Generation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Chubb": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Torex Gold Resources Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Canderel": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Minutes Solutions Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Beneva Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "67e983480fb07665eed2",
+    "company": "Beneva Inc.",
+    "title": "Bilingual (English & French ) Customer Service Agent",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-english-french-customer-service-agent/13839423",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Blue Ant Media": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "builtin"
+ },
+ "Built In Agentis Capital": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In Caravel Law LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Greenlight Consulting": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Harrison Street": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Jobber": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8acd3589f9f4f8a994ca",
+    "company": "Jobber",
+    "title": "Manager, Product Support (Customer Support)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/manager-product-support-customer-support/13866374",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 2 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "55c49be814be8f9bbcf6",
+    "company": "Jobber",
+    "title": "Manager, Customer Success Technology",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/manager-customer-success-technology/13012396",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 16 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In ShyftLabs": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 16,
+  "channel": "builtin"
+ },
+ "Built In G Adventures": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "967a7a06399e2ff0f248",
+    "company": "G Adventures",
+    "title": "Global Air Support Coordinator",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/global-air-support-coordinator/10564053",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Element Fleet Management": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7b7fed84e6b4723c62f4",
+    "company": "Element Fleet Management",
+    "title": "Bilingual Client Success Specialist, Telematics",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-client-success-specialist-telematics/13027903",
+    "fit": "Review",
+    "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In TransPerfect": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Segal GCSE LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In Wolseley Canada": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Mitacs": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In DULCEDO Management": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Konrad Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In A.K.A. New Media Inc": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "bcac8e18bccb969fbde5",
+    "company": "A.K.A. New Media Inc",
+    "title": "Manager, Client Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/manager-client-support/2504482",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Canadian Tire Corporation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Turo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In BMW Toronto": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Validus Risk Management": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Definity": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7070e8978044efc7dd24",
+    "company": "Definity",
+    "title": "Bilingual Customer Care Associate, Sharing Economy",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-customer-care-associate-sharing-economy/13706387",
+    "fit": "Review",
+    "notes": "Built In Toronto • Canada Montréal, QC, CAN Mississauga, ON, CAN 8 Days Ago Saved Remote or Hybrid 3 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "98510a9917819faa05d7",
+    "company": "Definity",
+    "title": "Technical Account Manager, Specialty Insurance",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/technical-account-manager-specialty-insurance/13203101",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 13 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Accord (inaccord.com)": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "d1b854e07d9bd0089525",
+    "company": "Accord (inaccord.com)",
+    "title": "Senior Enterprise Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-enterprise-customer-success-manager/10088419",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Citylitics": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "4cb99eb98e21cc80db04",
+    "company": "Citylitics",
+    "title": "Implementation Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-specialist/12239361",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Zulu Alpha Kilo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Invision AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Fundserv Inc": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "cbc0746367552d512765",
+    "company": "Fundserv Inc",
+    "title": "Bilingual Technical Support Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-technical-support-analyst/13742513",
+    "fit": "High",
+    "notes": "Built In Toronto • 7 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Affinity.co": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Stewart Title": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In ISA Cybersecurity": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Sapsol Technologies Inc": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Hextom Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "20d5445c4dad9f08966f",
+    "company": "Hextom Inc.",
+    "title": "Technical Support Engineer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/technical-support-engineer/10657459",
+    "fit": "High",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Sofina Foods Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Stream": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In CBC/Radio-Canada": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Ontario Teachers' Pension Plan": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Exiger": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Abacum": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6f2ce9e4d56214976f31",
+    "company": "Abacum",
+    "title": "Customer Success Manager (NA)",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-na/13070109",
+    "fit": "Review",
+    "notes": "Built In Toronto • Canada USA New York City, NY, USA 15 Days Ago Saved Remote or Hybrid 3 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In SAP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 16,
+  "channel": "builtin"
+ },
+ "Built In Vault Credit Corporation": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "8ed0af6fea4fd4bcfd81",
+    "company": "Vault Credit Corporation",
+    "title": "Credit Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/credit-support-specialist/11971301",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Knix": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 11,
+  "channel": "builtin"
+ },
+ "Built In RMSI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Sunwing Vacations": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Reliance Home Comfort": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "d971e032b56641369c7a",
+    "company": "Reliance Home Comfort",
+    "title": "Application Analyst (14-month contract)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/application-analyst/12326801",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Loop Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In BDC": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Mentimeter AB": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Real Food for Real Kids": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Law Society of Ontario": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Open Farm Pet": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Achievers": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3222c2b8f746aa04ba4f",
+    "company": "Achievers",
+    "title": "Senior Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-customer-success-manager/13934383",
+    "fit": "Review",
+    "notes": "Built In Toronto • Yesterday Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "4b310a8da98210c1cbfb",
+    "company": "Achievers",
+    "title": "Implementation Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-manager/13845577",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In Dexterra Group": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3033cd743f37225095d7",
+    "company": "Dexterra Group",
+    "title": "Account Manager – Technical Services & Projects, Canada",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/account-manager-technical-services-projects-canada/13624518",
+    "fit": "Review",
+    "notes": "Built In Toronto • 9 Days Ago Saved In-Office Mississauga, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In The Trade Desk": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Guidewire Software": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In EF Education First": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Red Nucleus": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Takeda": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In 7shifts": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "12fb7d46fbcff3b99911",
+    "company": "7shifts",
+    "title": "Director, Customer Success",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/director-customer-success/13043802",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Saskatoon, SK, CAN 16 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f15d667262573c7ce03d",
+    "company": "7shifts",
+    "title": "Customer Support Representative",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-support-representative/12736475",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Saskatoon, SK, CAN Vancouver, BC, CAN 23 Days Ago Saved Hybrid 3 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Zip": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6c94a67b88d147b8c70c",
+    "company": "Zip",
+    "title": "Senior Customer Success Manager - Technical Account Management",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-customer-success-manager-technical-account-management/13919343",
+    "fit": "Review",
+    "notes": "Built In Toronto • 2 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In League": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In Zero to One Strategic": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Uken Games": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In WoodGreen Community Services": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In SOCAN": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In d1g1t": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In The Brand Power Company": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Globeducate Canada Inc. - Blyth Academy": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Futurpreneur Canada": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "7a8e2456f48bc6b646ab",
+    "company": "Futurpreneur Canada",
+    "title": "Bilingual Client Relationship Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-client-relationship-manager/12094719",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Montréal, QC, CAN Vancouver, BC, CAN One Month Ago Saved Hybrid 3 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In STAN AI": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "abf7f9ad378346b2044d",
+    "company": "STAN AI",
+    "title": "Senior Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-customer-success-manager/11949191",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In SGGG Fund Services Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Ataccama": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Ontario Transit Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In RepRisk": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Integrity Express Logistics LLC": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Edelman": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Entuitive": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In TripStack": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In billups": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In PayPal": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In CLS Catering Services Ltd.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In WestJet": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Extendicare": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Sunwing Vacations Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Savanta": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Canada Pooch Ltd.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Fanatics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Metis Nation of Ontario": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Money Mart Financial Services": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 16,
+  "channel": "builtin"
+ },
+ "Built In Fractal": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Royal College of Dental Surgeons of Ontario": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Iress": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "14a0fd108713d9c56fbf",
+    "company": "Iress",
+    "title": "Senior Business Analyst / Implementation Consultant",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-business-analyst-implementation-consultant/12601606",
+    "fit": "Review",
+    "notes": "Built In Toronto • 25 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Yorkville University": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Switch Growth": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Quartermaster Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Objectway": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Reactiv": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Friendlier": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Leap Tools": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6806c9fc2200299d76ff",
+    "company": "Leap Tools",
+    "title": "Customer Success Manager - SMB (North America)",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-smb-north-america/13797298",
+    "fit": "Review",
+    "notes": "Built In Toronto • 6 Days Ago Saved Remote Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "3ee82f233dc0679749a1",
+    "company": "Leap Tools",
+    "title": "Vice President of Customer Success",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/vice-president-customer-success/12608430",
+    "fit": "Review",
+    "notes": "Built In Toronto • 25 Days Ago Saved Remote Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "3e5150f38d4b54244584",
+    "company": "Leap Tools",
+    "title": "Manager, Enterprise Customer Success Team",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/manager-enterprise-customer-success-team/12592665",
+    "fit": "Review",
+    "notes": "Built In Toronto • 27 Days Ago Saved Remote Canada. Verify requirements and permit support at source."
+   },
+   {
+    "id": "26c9b07faa26486e3223",
+    "company": "Leap Tools",
+    "title": "Enterprise Customer Success Manager",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/enterprise-customer-success-manager/12460942",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Remote Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In Granite REIT Holdings LP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Kameleoon": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "933d12f184c86f209efb",
+    "company": "Kameleoon",
+    "title": "Customer Success Manager, North America - Permanent Position",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-north-america-permanent-position/13526394",
+    "fit": "Review",
+    "notes": "Built In Toronto • 10 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In SingleKey": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "b0583d3238bc392a25f5",
+    "company": "SingleKey",
+    "title": "Enterprise Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/enterprise-customer-success-manager/10980545",
+    "fit": "Review",
+    "notes": "Built In Toronto • 22 Days Ago Saved Remote or Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In OpsLevel": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Casalova": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Company 3": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Catalyste+": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Fuller Landau LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Mackenzie Investments": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Bio-Techne": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Synechron": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "de58b0adc2564a70d615",
+    "company": "Synechron",
+    "title": "Data Integration Engineer",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/data-integration-engineer/13855527",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Days Ago Saved In-Office Mississauga, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Rimkus Consulting Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Okta": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Microchip Technology Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Torys LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In GHD": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Backbase": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In FNZ Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Klue": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Connor, Clark & Lunn Financial Group Ltd.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "496a2076689b404c6e70",
+    "company": "Connor, Clark & Lunn Financial Group Ltd.",
+    "title": "Trade Support Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/trade-support-analyst/12451726",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c20a2dff10f9c0a44777",
+    "company": "Connor, Clark & Lunn Financial Group Ltd.",
+    "title": "Trade Support Analyst - Equities",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/trade-support-analyst-equities/12451722",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Dimensional Fund Advisors": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In StackAdapt": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Snowflake": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Saranghae (Korean Beauty)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In SCOR": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Rakuten Kobo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "builtin"
+ },
+ "Built In Spin Master": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Factset": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "faf0be11b15ba109818c",
+    "company": "Factset",
+    "title": "Principal Implementation Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/principal-implementation-specialist/10798050",
+    "fit": "Review",
+    "notes": "Built In Toronto • Chicago, IL, USA Toronto, ON, CAN Boston, MA, USA New York, NY, USA Norwalk, CT, USA San Francisco, CA, USA One Month Ag. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In OPTrust": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In LMC Healthcare": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In TMX group": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "e768495b3a74a26891de",
+    "company": "TMX group",
+    "title": "Analyst, Application Support & Maintenance",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/analyst-application-support-maintenance/12928957",
+    "fit": "High",
+    "notes": "Built In Toronto • 19 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "663af80e4d465a92dc92",
+    "company": "TMX group",
+    "title": "Bilingual Administrator - Investor Services",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-administrator-investor-services/12865639",
+    "fit": "Review",
+    "notes": "Built In Toronto • 21 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In PureFacts Financial Solutions": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "129619223dbfb6728405",
+    "company": "PureFacts Financial Solutions",
+    "title": "Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager/12269420",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Forma.ai": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6d6e3625938bbdaba1e5",
+    "company": "Forma.ai",
+    "title": "Implementation Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-analyst/9233559",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6a98c61e3565773f3ff9",
+    "company": "Forma.ai",
+    "title": "Implementation Associate",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/associate-customer-operations/6996197",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Environics Analytics": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Arctiq": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In 1VALET": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "50010af8d8c5e075505b",
+    "company": "1VALET",
+    "title": "Systems Analyst - Technical Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/systems-analyst-technical-support/10392923",
+    "fit": "High",
+    "notes": "Built In Toronto • Toronto, ON, CAN Van Horne, Chatham-Kent, ON, CAN 4 Months Ago Saved In-Office or Remote 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Thinkingbox": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Xello": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Cavell Risk": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Proofpoint": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "b2dc897f68e3d2095c96",
+    "company": "Proofpoint",
+    "title": "Product Support Engineer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-support-engineer/13667922",
+    "fit": "High",
+    "notes": "Built In Toronto • 8 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Banyan Software": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In Brookfield Asset Management Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In 1Password": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "04680cc44cf0385dd171",
+    "company": "1Password",
+    "title": "IT Support Engineer",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/it-support-engineer/13689730",
+    "fit": "High",
+    "notes": "Built In Toronto • 8 Days Ago Saved Remote Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In theturnlab": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In TOOLBX Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "5a8f5c6aa71d16f21abd",
+    "company": "TOOLBX Inc.",
+    "title": "Implementation Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-manager/10415805",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Borden Ladner Gervais LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Tali AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Meltwater": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "846848be9bc2f2d9ad0f",
+    "company": "Meltwater",
+    "title": "Customer Success Manager II",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager-ii/13766643",
+    "fit": "Review",
+    "notes": "Built In Toronto • 7 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Long View Systems": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "88302028bf89dbbff61b",
+    "company": "Long View Systems",
+    "title": "Service Desk Team Lead",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/service-desk-team-lead/13301317",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Vancouver, BC, CAN 11 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "d7d1cff56150ebf4aa45",
+    "company": "Long View Systems",
+    "title": "Technical Consultant, D365 Customer Engagement",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/technical-consultant-d365-customer-engagement/12340419",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Vancouver, BC, CAN One Month Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "d34e332a9abcb5003980",
+    "company": "Long View Systems",
+    "title": "Technical Consultant, D365 Finance & Operations",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/functional-consultant-dynamics-365-finance-operations/12728812",
+    "fit": "Review",
+    "notes": "Built In Toronto • 23 Days Ago Saved Remote Canada. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In DIALOG": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Enercare": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Cerebras Systems": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Jerry": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 16,
+  "channel": "builtin"
+ },
+ "Built In Juniper Creates": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In CLEAResult Consulting, Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Bettermode": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Clutch": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In illumin": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In William Thomas Digital": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In MCAN Financial Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Numeris": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In CapIntel": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Limelight Software": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Jackman": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In The Adaptavist Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Lindt & Sprüngli": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Northbridge Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Bantrel Co.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Peak Power": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Baselane": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Postmedia Network Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 17,
+  "channel": "builtin"
+ },
+ "Built In StickerYou": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Nexim Healthcare": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Smile Digital Health": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In ASP Incorporated": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In ValGenesis": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In SALT XC": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In TripArc": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Engine Digital": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Centre for Social Innovation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Pine": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In MinuteBox": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Hallcon Corporation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In IonQ": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In HUB International": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Lucky Logic": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Shore Consulting Group Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "716c4cf5a35f79e642fd",
+    "company": "Shore Consulting Group Inc.",
+    "title": "Customer Success Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-specialist/12355049",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In TELUS": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "ee2e1fe721238f98cda0",
+    "company": "TELUS",
+    "title": "Business Analyst, Pension & Benefits Implementation (Remote)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/business-analyst-pension-benefits-implementation-remote/13206247",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ottawa, ON, CAN Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 13 Days Ago Saved In-Office or Re. Verify requirements and permit support at source."
+   },
+   {
+    "id": "67510245799acb173ae1",
+    "company": "TELUS",
+    "title": "Customer Success Executive",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-executive/13165428",
+    "fit": "Review",
+    "notes": "Built In Toronto • 14 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "3b3c22e5ea527c572f22",
+    "company": "TELUS",
+    "title": "Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-manager/12617737",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 24 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "fe5744439249294bd3f2",
+    "company": "TELUS",
+    "title": "Senior Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-customer-success-manager/12617694",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Winnipeg, MB, CAN Halifax, NS, CAN 24 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "41a9e491412d562369b8",
+    "company": "TELUS",
+    "title": "Senior Project Manager – Software Implementation (Defined Benefit, Defined Contribution & Benefits)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-project-manager-software-implementation-remote/11137717",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ottawa, ON, CAN Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Burnaby, BC, CAN Vancouver, BC, CAN 3 Months Ago Sav. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1c220ed42bc3f2b62b10",
+    "company": "TELUS",
+    "title": "Customer Implementation Manager, Payroll Functional Lead",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-implementation-manager-payroll-functional-lead/11196686",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "56a17b04005557b97c69",
+    "company": "TELUS",
+    "title": "Implementation Lead, Defined Benefits",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-lead-defined-benefits/10941035",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Montréal, QC, CAN 3 Months Ago Saved In-Office 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In SHI International Corp.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Statflo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Merchandising Consultants Associates": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Kids & Company": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In EcoVadis": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In NORR": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Murex": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Aviva plc": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In DAC": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Clio": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "806aae56c9d1babf0986",
+    "company": "Clio",
+    "title": "Customer Support Workforce Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-support-workforce-analyst/13079164",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN Yesterday Saved In-Office 3 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "304b00015c245f93b5eb",
+    "company": "Clio",
+    "title": "Customer Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-support-specialist/13865647",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 2 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c9af6a9c9f67bd387700",
+    "company": "Clio",
+    "title": "Senior Technical Consultant - Senior C# Developer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-technical-consultant-c-developer/10571749",
+    "fit": "Review",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In University Health Network": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In Terminal": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "13b24568dc6c859b0c5f",
+    "company": "Terminal",
+    "title": "Founding Customer Success Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/founding-customer-success-manager/10429478",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Bridgenext": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Procore Technologies": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Private AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In QA Consultants": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In iA Financial Group": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "4ca9ac0b30e0ac1ebb6a",
+    "company": "iA Financial Group",
+    "title": "Application Support Technician",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/application-support-technician/13718242",
+    "fit": "High",
+    "notes": "Built In Toronto • Québec, QC, CAN Toronto, ON, CAN Montréal, QC, CAN Vancouver, BC, CAN 8 Days Ago Saved In-Office or Remote 4 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8199e63b3c08edc3b43b",
+    "company": "iA Financial Group",
+    "title": "Corporate Branch Manager - Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/corporate-branch-manager-support/13694654",
+    "fit": "Review",
+    "notes": "Built In Toronto • Québec, QC, CAN Toronto, ON, CAN Halifax, NS, CAN Montréal, QC, CAN 8 Days Ago Saved In-Office or Remote 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Rocket Lab": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In GFL Environmental Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "2a0339c5cb34e4b905c4",
+    "company": "GFL Environmental Inc.",
+    "title": "Customer Support Specialist - National Accounts, Canada",
+    "city": "Vaughan",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-support-specialist-national-accounts-canada/12822095",
+    "fit": "Review",
+    "notes": "Built In Toronto • 21 Days Ago Saved In-Office Vaughan, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Turner Fleischer": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In AppLovin": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Inertia Product Development": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Trindent Consulting": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Canada Goose": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Fairstone Bank": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 18,
+  "channel": "builtin"
+ },
+ "Built In AfterShip": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In ACCES Employment": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In OneTrust": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In OntarioMD": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Corus Orthodontists": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Morgan Stanley": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Quantiphi": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Cyclic Materials": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Mizuho": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Paddle": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Momentum Financial Services Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Impact Kitchen": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Relay Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In Paralucent": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In ODAIA Intelligence Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "3944db6377614ec145de",
+    "company": "ODAIA Intelligence Inc.",
+    "title": "Data Implementation Engineer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/data-implementation-engineer/11610967",
+    "fit": "Review",
+    "notes": "Built In Toronto • 2 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Pigment": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "bf57a201f41269b8af61",
+    "company": "Pigment",
+    "title": "Product Support Specialist Team Lead",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-support-specialist-team-lead/12467927",
+    "fit": "High",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "de15c9d3fdf9910a232d",
+    "company": "Pigment",
+    "title": "Product Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/product-support-specialist/11955342",
+    "fit": "High",
+    "notes": "Built In Toronto • One Month Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 11,
+  "channel": "builtin"
+ },
+ "Built In Hootsuite": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In The HIDI Group Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Farrow": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Headstart AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Mejuri": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Teads": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Sanofi": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "builtin"
+ },
+ "Built In EllisDon Corporation": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In OneVest": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Cineplex": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Wilson": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Too Good To Go": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Intel": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Benevity": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "bf4b96fcafcc39043c46",
+    "company": "Benevity",
+    "title": "Implementation Consultant",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/implementation-consultant/13048917",
+    "fit": "Review",
+    "notes": "Built In Toronto • 16 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 11,
+  "channel": "builtin"
+ },
+ "Built In Creyos": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Emburse": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In PolicyMe": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In J.D. Irving, Limited": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In RLDatix": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In EZRA (helloezra.com)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Blanc Labs": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Caseware": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 18,
+  "channel": "builtin"
+ },
+ "Built In Shakudo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Intact (intactfc.com)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In NKPR": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Manulife": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "baed8190cf9af74f0f45",
+    "company": "Manulife",
+    "title": "Onboarding Eligibility Implementation Specialist – Admin Advantage",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/onboarding-eligibility-implementation-specialist-admin-advantage/13864611",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Waterloo, ON, CAN Halifax, NS, CAN Montréal, QC, CAN 2 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In OceanMD, a WELL Health Company": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Directive Consulting": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In Gore Mutual Insurance": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 13,
+  "channel": "builtin"
+ },
+ "Built In Hopper": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "71b072bc3f92bff39ae1",
+    "company": "Hopper",
+    "title": "Technical Account Manager, Partner Operations",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/technical-account-manager-partner-operations/13901883",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ontario, ON, CAN Toronto, ON, CAN 2 Days Ago Saved In-Office or Remote 2 Locations. Verify requirements and permit support at source."
+   },
+   {
+    "id": "14e2991b27f212476db5",
+    "company": "Hopper",
+    "title": "Senior Technical Account Manager - Travel Supply",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-technical-account-manager-travel-supply/12827005",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ontario, ON, CAN Alberta, AB, CAN Toronto, ON, CAN British Columbia, BC, CAN 21 Days Ago Saved In-Office or Remote 4 Loc. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In Huron": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "c56d9a464096091a1254",
+    "company": "Huron",
+    "title": "Microsoft Dynamics 365 Technical Consultant / Developer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/microsoft-dynamics-365-technical-consultant-developer/11746843",
+    "fit": "Review",
+    "notes": "Built In Toronto • Chicago, IL, USA Toronto, ON, CAN 2 Months Ago Saved In-Office 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 14,
+  "channel": "builtin"
+ },
+ "Built In GoodLife Fitness Centres Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Financeit Canada Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In BIMM": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In First National Financial LP": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "d6ea20eace5d38005f91",
+    "company": "First National Financial LP",
+    "title": "Administrator II--Bilingual, Customer Administration",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/administrator-ii-bilingual-customer-administration/13700306",
+    "fit": "Review",
+    "notes": "Built In Toronto • 8 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 18,
+  "channel": "builtin"
+ },
+ "Built In OLG": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "c7edb93e0378d1fcd090",
+    "company": "OLG",
+    "title": "Sr Manager Service Desk",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/sr-manager-service-desk/13305857",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Sault Ste. Marie, ON, CAN 11 Days Ago Saved In-Office 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Steer Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Resolver, a Kroll Business": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "2ae1ecb3700f7183ecd2",
+    "company": "Resolver, a Kroll Business",
+    "title": "Senior Manager, Consulting and Implementation - S&I",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-manager-consulting-and-implementation-s-i/12779382",
+    "fit": "Review",
+    "notes": "Built In Toronto • 22 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In CSI Consulting": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Foresters Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In CookUnity": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In The Globe and Mail": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In ET Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Spectacle": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Synpulse": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Travel Edge": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Sodales Solutions": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Axis Therapy & Performance": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In International Business University": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Wavestone": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Rentsync": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Give & Go Prepared Foods Corp.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Passage (passage.com)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In World Education Services": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "builtin"
+ },
+ "Built In Equifax Inc.": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "47af903c323eea8ffd8c",
+    "company": "Equifax Inc.",
+    "title": "Bilingual Customer Escalations Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-customer-escalations-specialist/13211504",
+    "fit": "Review",
+    "notes": "Built In Toronto • 13 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e0f11cee1866eabcda1c",
+    "company": "Equifax Inc.",
+    "title": "Gestionnaire de la réussite client / Customer Success Manager",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/gestionnaire-de-la-r-ussite-client-customer-success-manager/10921613",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ontario, ON, CAN Québec, QC, CAN 2 Months Ago Saved Remote 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In Planful": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6bc3de1bb7eba3ac0d09",
+    "company": "Planful",
+    "title": "Customer Success Advocate",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-advocate/12574589",
+    "fit": "Review",
+    "notes": "Built In Toronto • Canada USA 28 Days Ago Saved Remote 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In EnsembleIQ": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "595e417235df16bfa525",
+    "company": "EnsembleIQ",
+    "title": "Customer Success Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/customer-success-specialist/13014081",
+    "fit": "Review",
+    "notes": "Built In Toronto • 16 Days Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Carly Rian Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Four Seasons Hotels and Resorts": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Uber": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In Valence": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Toronto Humane Society": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In RAVL": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "9eb925bc3a11751e93d7",
+    "company": "RAVL",
+    "title": "Senior Business Systems Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-business-systems-analyst/8926387",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Zensurance": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Aviso": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "d14cc78749580e4a30ba",
+    "company": "Aviso",
+    "title": "Bilingual Trade Services Administrator",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/bilingual-trade-services-administrator/13400993",
+    "fit": "Review",
+    "notes": "Built In Toronto • Toronto, ON, CAN Vancouver, BC, CAN 10 Days Ago Saved In-Office 2 Locations. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Jam City": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In CYPFER": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Northland Power Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Ecolab": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In SGS": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Sync.com": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Guidepoint": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In Raising The Village": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Vanderlande": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Omni Hotels & Resorts": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Carbon60": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Vena Solutions": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In CoStar Group": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Future Immersive": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Wonolo": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In CMLS Financial": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Boson AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Trajectory Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Kumaran Systems": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "80b4fb8b47de99c3cf11",
+    "company": "Kumaran Systems",
+    "title": "Business Systems Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/business-systems-analyst/11150680",
+    "fit": "Review",
+    "notes": "Built In Toronto • 3 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b418028f55d8af4b0052",
+    "company": "Kumaran Systems",
+    "title": "Business System Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/business-system-analyst/10910411",
+    "fit": "Review",
+    "notes": "Built In Toronto • 4 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In CEM Benchmarking Inc.": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Tailscale": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Payments Canada": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Bally's Interactive": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Gorgias": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Decoda Health": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Altera (altera.com)": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In Cisco": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Dialogue": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In BioRender": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 9,
+  "channel": "builtin"
+ },
+ "Built In Broadridge": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Women’s College Hospital": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In PointClickCare": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Tipalti": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In Lightmatter": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Scribd": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Varicent": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Guru Studio": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In MaRS Discovery District": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 11,
+  "channel": "builtin"
+ },
+ "Built In HarperCollins Publishers": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Fenergo": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "ba5de4b82c665d3ed0e3",
+    "company": "Fenergo",
+    "title": "Technical Account Manager",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/senior-technical-account-manager/11697093",
+    "fit": "Review",
+    "notes": "Built In Toronto • 2 Months Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Sopra Steria": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 2,
+  "channel": "builtin"
+ },
+ "Built In iGaming Ontario": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Genesys": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "de57e8fa33e4cd8ed9ce",
+    "company": "Genesys",
+    "title": "Principal AI Solutions Architect, Customer Success",
+    "city": "Remote Canada",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/principal-agentic-ai-solutions-architect/9616226",
+    "fit": "Review",
+    "notes": "Built In Toronto • Ontario, ON, CAN Alberta, AB, CAN Nova Scotia, NS, CAN New Brunswick, NB, CAN British Columbia, BC, CAN 2 Days Ago Saved. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In Ehvert Mission Critical": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 4,
+  "channel": "builtin"
+ },
+ "Built In Cohere AI": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Entertainment Partners": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Ripley's Believe It or Not! World Entertainment": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Enable": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Miller Thomson LLP": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Eluta Technical-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "a67fc7b50515610015da",
+    "company": "Wipro Technologies",
+    "title": "Technical Field Engineer - Desktop Support",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-field-engineer-desktop-support-80db4eae24e8d5f3b32b1db6d37ff3b7",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c98358f4a402e6cad116",
+    "company": "ALMAG Aluminum Inc.",
+    "title": "Senior Technical IT Support",
+    "city": "Brampton",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-technical-it-support-7dbb57d2e88cea12be0036b044981282",
+    "fit": "Review",
+    "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "34cfda484611ebd79961",
+    "company": "Siemens Canada Limited",
+    "title": "Technical Support Specialist",
+    "city": "Oakville",
+    "salary": "$75,000 - $90,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-support-specialist-7471d5730a37d675403c985d0041f7ec",
+    "fit": "High",
+    "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "aaa4132054bc372943e7",
+    "company": "Yamaha Motor Canada Ltd.",
+    "title": "Senior Manager, Field Service and Technical Support",
+    "city": "North York",
+    "salary": "$125,000 - $135,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-manager-field-service-and-technical-support-7204a8051f18949281857cec2baf6028",
+    "fit": "Review",
+    "notes": "Eluta • North York, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1eee531bce1265df64d5",
+    "company": "Runnymede Healthcare Centre",
+    "title": "Technical Support Specialist – Permanent Full-Time",
+    "city": "Toronto",
+    "salary": "$100,591 - $117,679",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-support-specialist-%E2%80%93-permanent-full-time-e235390dfb32462898e15411d2f14f3a",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "d8459330a431171bc27e",
+    "company": "Canada Life Assurance Company, The",
+    "title": "Senior Technical Support Specialist",
+    "city": "Toronto",
+    "salary": "$85,200 - $135,200",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-technical-support-specialist-7b04c2dd034fd8e3631baf85e4d1a22b",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "5ea1b9ee5910b462d6a7",
+    "company": "SWTCH Energy Inc.",
+    "title": "Team Manager, Technical Customer Support",
+    "city": "Etobicoke",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/team-manager-technical-customer-support-8cc0ad7b24d5d1c698a5c2a5e6ea9d29",
+    "fit": "Review",
+    "notes": "Eluta • Etobicoke, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Application-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "e153c515b2e252518561",
+    "company": "CAA Club Group of Companies",
+    "title": "Director, Application Delivery Support",
+    "city": "Thornhill",
+    "salary": "$124,600 - $160,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/director-application-delivery-support-0e9f58cdf94f202df69c3e84efd6ea34",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b8443a7dc6a374058aad",
+    "company": "CAA Club Group of Companies",
+    "title": "Manager, Application Support",
+    "city": "Thornhill",
+    "salary": "$76,400 - $117,400",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/manager-application-support-1b571e632c09c10d27c5e4caa0f2b20f",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "4cf559ec6fdabc036385",
+    "company": "CAA Club Group of Companies",
+    "title": "Manager, Application Support DevOps",
+    "city": "Thornhill",
+    "salary": "$76,400 - $117,400",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/manager-application-support-devops-cc16db418d0b8607a5b6bd0449a3fe08",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "50ea8893ca7bb5ac865e",
+    "company": "Citi Canada",
+    "title": "Applications Support Analyst - Global Regulatory - C12",
+    "city": "Mississauga",
+    "salary": "$94,300 - $141,500",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/applications-support-analyst-global-regulatory-c12-e549e57ab66977340cdfcab36268c133",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f7eaea3fab9c20f6feea",
+    "company": "Citi Canada",
+    "title": "Application Support Analyst",
+    "city": "Mississauga",
+    "salary": "$79,320 - $110,680",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/application-support-analyst-83177b049501d0265802b23598d951d5",
+    "fit": "High",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f388c88b62745671fa44",
+    "company": "Citi Canada",
+    "title": "Application Support Intermediate Analyst",
+    "city": "Mississauga",
+    "salary": "$79,320 - $110,680",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/application-support-intermediate-analyst-121fdb35e56a045c3f2d3b4fcd347bf8",
+    "fit": "High",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "a542502ac1e69c946002",
+    "company": "VINCI Construction / VINCI",
+    "title": "VIE - Application Support Engineer F/M",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/vie-application-support-engineer-f-m-745789dbe3e3f67fe5261ab6f8734dfe",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "9bc4c34d60ebceaf6bca",
+    "company": "Spark Power Corp.",
+    "title": "Application Support Analyst",
+    "city": "Mississauga",
+    "salary": "$40,000 - $60,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/application-support-analyst-dfc900853e97cc632e4722aaf1c1bd7b",
+    "fit": "High",
+    "notes": "Eluta • Mississauga, ON - Work Remotely. Verify requirements and permit support at source."
+   },
+   {
+    "id": "09949c21e34db28d4a4f",
+    "company": "Richardson Wealth Limited",
+    "title": "Manager, Application Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/manager-application-support-0d8c13d4dc86b7d96b3f76b83e5bc70e",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Bilingual-Technical-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "6af3b94046609ec661dd",
+    "company": "Equitable Bank",
+    "title": "Bilingual Reverse Mortgage Fulfillment Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-reverse-mortgage-fulfillment-support-1c08b878871c8f929703968372412595",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f55de5cad72ab4a6849f",
+    "company": "YuJa Inc.",
+    "title": "Support Engineer in Test (Bilingual – French\\/English)",
+    "city": "North York",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/support-engineer-in-test-bilingual-%E2%80%93-french-english-45d247c0d242af60ecfc9ab01d370501",
+    "fit": "High",
+    "notes": "Eluta • North York, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "45f0991c4a4e60ff94ae",
+    "company": "Float Financial Solutions Inc.",
+    "title": "Bilingual Product Support Associate",
+    "city": "Toronto",
+    "salary": "$50,000 - $70,000",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-product-support-associate-ee7b2e2578a0b0f32e692527f0c6abd7",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6205229a5dd7ca29e836",
+    "company": "YM Inc.",
+    "title": "Bilingual (French/English) POS Technical Support",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-french-english-pos-technical-support-6fb94f1f68fc6ce4b5d11d5136d92c07",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Product-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "52d075d9999a93178c6e",
+    "company": "Stripe, Inc.",
+    "title": "Product Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-specialist-e4d51c270555e6d85d4077abc29cf09e",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "dc67dfd2bab8a4d717ed",
+    "company": "Toromont CAT",
+    "title": "Product Support Sales Representative (PSSR) - Crushing",
+    "city": "Concord",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-sales-representative-pssr-crushing-747aaca7c1765abc1b8931a3e51216ec",
+    "fit": "High",
+    "notes": "Eluta • Concord, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "f89b76b4155c96076574",
+    "company": "Toromont CAT",
+    "title": "Product Support Sales Representative (PSSR)",
+    "city": "Concord",
+    "salary": "$90,000 - $110,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-sales-representative-pssr-75a63623b403d631c79c878d9f2e72c6",
+    "fit": "High",
+    "notes": "Eluta • Concord, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6288768283a1ea1c9930",
+    "company": "Toromont CAT",
+    "title": "Product Support Account Manager - Energy Power Systems",
+    "city": "Brampton",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-account-manager-energy-power-systems-15898517e77b0f288752cdbf9fedad4c",
+    "fit": "Review",
+    "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "bc0a437ec6008f54cbb9",
+    "company": "Toromont CAT",
+    "title": "Product Support Manager",
+    "city": "Whitby",
+    "salary": "$91,820 - $114,775",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-manager-32b8cbb7e13818a74daa8b06a28a0a79",
+    "fit": "Review",
+    "notes": "Eluta • Whitby, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Veeva": {
+  "date": "2026-12-25",
+  "rows": [],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Bilingual-IT-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "c852e2bffc2d7f55796f",
+    "company": "Staples Canada ULC",
+    "title": "Service Ontario - Bilingual Customer Support Specialist - French and English (Part-time)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/service-ontario-bilingual-customer-support-specialist-french-and-english-part-time-8b8dc986dc8feafe361f2d5250a28ac2",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Bilingual-Customer-Service": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "d7348f0358e64bf1e1f2",
+    "company": "CAA Club Group of Companies",
+    "title": "Customer Service Advisor (Bilingual)",
+    "city": "Thornhill",
+    "salary": "$40,800 - $62,700",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-service-advisor-bilingual-2cd2bc13fd2484d851bf96922eab874f",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "9756b8658d017d557329",
+    "company": "International Financial Data Services Canada Ltd. / IFDS",
+    "title": "Bilingual Customer Service Agent",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-customer-service-agent-977360380b1ef6b5518ed70ef9b781c6",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e07081588b94853a6c0a",
+    "company": "Nissan Canada Inc.",
+    "title": "Bilingual Senior Customer Service Representative",
+    "city": "Mississauga",
+    "salary": "$59,550 - $73,162",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-senior-customer-service-representative-35ccde56683f7018dcd3e868b1d43cb7",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1e35dac83d1f987aef1e",
+    "company": "Cintas Canada Limited",
+    "title": "Customer Service Representative - Bilingual in French",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-service-representative-bilingual-in-french-83972ce0acd55cb883d0ed8c213f8c12",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "3173f9b9f890c3fd9d44",
+    "company": "SinglePoint Group International Inc.",
+    "title": "Bilingual French Financial Services Representative",
+    "city": "North York",
+    "salary": "$19.15 /hr",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-french-financial-services-representative-7d6664a9b8fa97b60aeab526c5bbf7a9",
+    "fit": "Review",
+    "notes": "Eluta • North York, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "628adb24284cf4fb1181",
+    "company": "Scotiabank",
+    "title": "Bilingual Senior Service Analyst, Garnishments - Tangerine Job Details | Scotiabank",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-senior-service-analyst-garnishments-tangerine-job-details-scotiabank-037d1e39b425ff8245d92b065d9e37d5",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Software-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "87e9f84dceccd086def2",
+    "company": "LEAP Legal Software",
+    "title": "Support Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/support-specialist-ebf671099b0c0a567bff49bfb3a87d48",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6315babed093f4fb22ae",
+    "company": "ProMach Inc.",
+    "title": "Product Specialist",
+    "city": "Oakville",
+    "salary": "$75,000 - $90,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-specialist-580aa8cfc7f8e283b57305b297915df3",
+    "fit": "Review",
+    "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "e5b05c66a6fb9bff7435",
+    "company": "AtkinsRéalis Canada Inc.",
+    "title": "Smart 3D Administration and Support Specialist",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/smart-3d-administration-and-support-specialist-d0eeeb2043ccd9939ba4189e2b78b20e",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b01970ab800cd2461f4e",
+    "company": "AtkinsRéalis Canada Inc.",
+    "title": "Hexagon SmartPlant Instrumentation Support Specialist",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/hexagon-smartplant-instrumentation-support-specialist-f0240c9519a4324fe770bdb644519c53",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "89d1f67679a4771e5765",
+    "company": "Dye & Durham Corporation",
+    "title": "Implementation Consultant",
+    "city": "Toronto",
+    "salary": "$80,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/implementation-consultant-e747013e4bd90b088337d2f45ad971ea",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta IT-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "acab917d4cd17143e909",
+    "company": "GEI Consultants, Inc.",
+    "title": "IT Support Technician I",
+    "city": "Markham",
+    "salary": "$25 - $35 /hr",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-support-technician-i-b29b05d50aa54b3668d046f041b17f03",
+    "fit": "Review",
+    "notes": "Eluta • Markham, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1ff81dbadcf089e8b5a3",
+    "company": "Xerox Canada Ltd.",
+    "title": "On-Site IT Print Support Specialist - FTC",
+    "city": "Toronto",
+    "salary": "$57,000 - $75,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/on-site-it-print-support-specialist-ftc-a638d33d08b94e825947a24208c7976d",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "a8c6eaabbe703483a00f",
+    "company": "Keilhauer Ltd.",
+    "title": "IT Support Specialist (Help Desk)",
+    "city": "Scarborough",
+    "salary": "$53,500 - $58,500",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-support-specialist-help-desk-98dfc21218956e9be51c4276ff2da8d3",
+    "fit": "Review",
+    "notes": "Eluta • Scarborough, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6956903ca7af686a6219",
+    "company": "Jones Healthcare Group",
+    "title": "IT Support Analyst",
+    "city": "Brampton",
+    "salary": "$65,000 - $75,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-support-analyst-99ad8e34d99f60de084fab2817cda6f0",
+    "fit": "Review",
+    "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "141cd896dbb9e3f60824",
+    "company": "Azrieli Foundation, The",
+    "title": "IT Support Technician, Level 1",
+    "city": "Toronto",
+    "salary": "$50,000 - $65,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-support-technician-level-1-cbed11a6a99f0855c7005055a0b1091c",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "feaab5a5c0c085a80b0a",
+    "company": "Vretta",
+    "title": "IT Support Analyst",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-support-analyst-1336b223cfb6d84cb5f929d310b1bbdd",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "8f13169b6394eef8b84e",
+    "company": "Simnet Inc.",
+    "title": "Sr. IT Support Analyst",
+    "city": "Whitby",
+    "salary": "$65,000 - $75,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/sr-it-support-analyst-b13e665c60218bff675b404ff20183e8",
+    "fit": "Review",
+    "notes": "Eluta • Whitby, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "21d7002eed2dd77d7829",
+    "company": "Simnet Inc.",
+    "title": "Onsite IT Support Specialist",
+    "city": "Whitby",
+    "salary": "$50,000 - $65,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/onsite-it-support-specialist-b8a45ee4118799cdf5f2777807dd933d",
+    "fit": "Review",
+    "notes": "Eluta • Whitby, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "5708b5ceec6c8d7ee28e",
+    "company": "University of Toronto",
+    "title": "Senior IT Support Specialist (UTemp)",
+    "city": "Toronto",
+    "salary": "$45.39 /hr",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-it-support-specialist-utemp-9f013d26f7d6424be3f96bb7b42386fc",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Support-Engineer": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "9b9467f9f94ca19d7cb3",
+    "company": "UST",
+    "title": "Platform Support Engineer I Cyber Security – Privileged Access Management (PAM)",
+    "city": "Toronto",
+    "salary": "$95,000 - $119,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/platform-support-engineer-i-cyber-security-%E2%80%93-privileged-access-management-pam-a07ffc4b232ebab3a8e3fa2731404126",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "aba2b720bff9de1b6b96",
+    "company": "S&C Electric Canada Ltd.",
+    "title": "Electrical Engineering Design Support (Co-op)",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/electrical-engineering-design-support-co-op-adfe06b62a1b528666fed3f407c3ad50",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "2e0279b87966e2dc9ec9",
+    "company": "Scotiabank",
+    "title": "PAM Solution Support Engineer Job Details | Scotiabank",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/pam-solution-support-engineer-job-details-scotiabank-8c9c6eb7f454d8b71c4c1c6490d4ebde",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c0f3fbf7cc982e37c792",
+    "company": "Sun Life Assurance Company of Canada Inc.",
+    "title": "Support Engineer, Cloud",
+    "city": "North York",
+    "salary": "$39 /hr",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/support-engineer-cloud-b53ed0aacf8df1b424c55cd6e7deac23",
+    "fit": "High",
+    "notes": "Eluta • North York, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Customer-Success": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "9608135ba0b882834012",
+    "company": "Salesforce",
+    "title": "Customer Success Manager, MuleSoft - Global Public Sector",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-manager-mulesoft-global-public-sector-90e55001c015c27b056e341be79e252a",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "0a99f86b67f52e9b08ed",
+    "company": "BoomerangFX",
+    "title": "Customer Success Manager - eLearn",
+    "city": "Mississauga",
+    "salary": "$60,000 - $75,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-manager-elearn-407ea3c0199c202dca369b3f93995f4e",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "5c9021051956fa1f0927",
+    "company": "MaintainX, Inc.",
+    "title": "Customer Success Manager - Asset Intelligence",
+    "city": "Toronto",
+    "salary": "$60,000 - $90,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-manager-asset-intelligence-6568f8587fd661ec717bf91b7941726c",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "61ac9ea92a77af351b2b",
+    "company": "Achievers Solutions Incorporated",
+    "title": "Senior Customer Success Manager",
+    "city": "Toronto",
+    "salary": "$112,000 - $134,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-customer-success-manager-d1747024bc4774e4daddce8b209583d0",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "c869290b6fcc2d432106",
+    "company": "Calian Group Ltd.",
+    "title": "Customer Success Manager (Cybersecurity)",
+    "city": "Toronto",
+    "salary": "$100,000 - $123,800",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-manager-cybersecurity-dbae1208dc7ade6f0752d8921a5d6e42",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "dc9c29522eac78388d8c",
+    "company": "IMAX Corporation",
+    "title": "Senior Manager, Customer Success and Live Operations, Streaming and Consumer Technology",
+    "city": "Mississauga",
+    "salary": "$113,453 - $132,362",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-manager-customer-success-and-live-operations-streaming-and-consumer-technology-a0cd2886ef01b4d03b21f491789c7f6c",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "9ac719fe9eb47bdde442",
+    "company": "Equinix, Inc.",
+    "title": "Director, Customer Success",
+    "city": "Toronto",
+    "salary": "$232,000 - $348,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/director-customer-success-4c8822d7c7afffe0bea649ca3b74c1ce",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "1abf75e3b131e4f085e3",
+    "company": "Clean Harbors Canada Inc.",
+    "title": "Customer Success Agent CAN",
+    "city": "Brampton",
+    "salary": "$25 /hr",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-agent-can-a2f03efeef6b39e0d2f9436d1ca0a1e9",
+    "fit": "Review",
+    "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "6847ed30a9a102910010",
+    "company": "Invoice Simple",
+    "title": "EverPro - Customer Success Manager (Hybrid, Toronto)",
+    "city": "Toronto",
+    "salary": "$100,000 - $120,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/everpro-customer-success-manager-hybrid-toronto-a0561f2b93334afbf1b239ad4078e810",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "50e90f6e0d8703e39a00",
+    "company": "iTMethods Inc.",
+    "title": "Customer Success Manager",
+    "city": "Toronto",
+    "salary": "$80,000 - $110,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-success-manager-bafa95e4b0c60e2aed30c18ac1a6d5d9",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON - Work Remotely. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Implementation-Specialist": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "70a29b5a6274b9834006",
+    "company": "Deloitte LLP",
+    "title": "Visier Developer Implementation Specialist, Deloitte Global Technology",
+    "city": "Toronto",
+    "salary": "$85,000 - $156,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/visier-developer-implementation-specialist-deloitte-global-technology-32b48ce18d4020f2a448d6e2e600026c",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "a234e1c29c46c05834f6",
+    "company": "Accenture Inc.",
+    "title": "ServiceNow Senior Implementation Specialist",
+    "city": "Toronto",
+    "salary": "$69,450 - $119,450",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/servicenow-senior-implementation-specialist-1ba237e1d4eafe87a17d29b4244a6125",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "ffd64432cf973d779827",
+    "company": "Accenture Inc.",
+    "title": "Digital Transformation Strategy Implementation Specialist",
+    "city": "Toronto",
+    "salary": "$36.25 - $60.29 /hr",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/digital-transformation-strategy-implementation-specialist-d9c1f9e535780c2d0802d1902146e46d",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "5f726330ceeb2e9f4cb4",
+    "company": "Paymentus",
+    "title": "Client Implementation Specialist",
+    "city": "Richmond Hill",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/client-implementation-specialist-fe1f5a8654b811ff257514f4e344e806",
+    "fit": "Review",
+    "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "94a85a420c794df3b587",
+    "company": "Able Innovations Inc.",
+    "title": "Clinical Implementation Specialist",
+    "city": "Toronto",
+    "salary": "$60,000 - $80,000",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/clinical-implementation-specialist-8435ccdb56fc346fc947229d1c2c558d",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "b8de566f3f4e44d190ee",
+    "company": "InnoVyne Technologies Inc.",
+    "title": "Implementation Specialist",
+    "city": "Markham",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/implementation-specialist-2badbec529494cedd6d00e966ecfbd57",
+    "fit": "Review",
+    "notes": "Eluta • Markham, ON. Verify requirements and permit support at source."
+   },
+   {
+    "id": "53beb2761843775da3d8",
+    "company": "Wipro Technologies",
+    "title": "ServiceNow Implementation Architect",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Review",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/servicenow-implementation-architect-633bb7cf248196f667e1e438295533c7",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ },
+ "Eluta Bilingual-Support": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "id": "80556979e299d8b20449",
+    "company": "Fidelity Canada",
+    "title": "Client Service and Support Representative Unilingual/Bilingual - Contract- 100% REMOTE",
+    "city": "Toronto",
+    "salary": "$26.40 - $33.80 /hr",
+    "lang": "Check French",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/client-service-and-support-representative-unilingual-bilingual-contract-100-remote-22e089d85e681710c458263958dcd6a5",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source."
+   }
+  ],
+  "total": 10,
+  "channel": "eluta"
+ }
 }
