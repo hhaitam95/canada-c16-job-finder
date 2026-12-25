@@ -1,1 +1,116 @@
-{}
+{
+  "Air-tek": {
+    "date": "2026-12-25",
+    "rows": [
+      {
+        "id": "a9121d2e-9514-4eee-8dd4-45359f90c3ec",
+        "company": "Air-tek",
+        "title": "Application Support Analyst",
+        "city": "Toronto",
+        "salary": "Unlisted",
+        "lang": "Review",
+        "url": "https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      }
+    ],
+    "total": 12
+  },
+  "Numeris": {
+    "date": "2026-12-25",
+    "rows": [
+      {
+        "id": "b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
+        "company": "Numeris",
+        "title": "Service Desk Analyst",
+        "city": "Toronto",
+        "salary": "Unlisted",
+        "lang": "Review",
+        "url": "https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      }
+    ],
+    "total": 2
+  },
+  "ChargeLab Inc.": {
+    "date": "2026-12-25",
+    "rows": [
+      {
+        "id": "685e401f-52a0-44dc-b5b1-9315862ca330",
+        "company": "ChargeLab Inc.",
+        "title": "Bilingual Technical Support Specialist, EV Charging (French/ English)",
+        "city": "Etobicoke",
+        "salary": "Unlisted",
+        "lang": "Check French",
+        "url": "https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      },
+      {
+        "id": "db9169b4-2292-4d9f-9a5c-592321d4c747",
+        "company": "ChargeLab Inc.",
+        "title": "Technical Support Specialist, EV Charging",
+        "city": "Etobicoke",
+        "salary": "Unlisted",
+        "lang": "Review",
+        "url": "https://jobs.lever.co/chargelab-inc/db9169b4-2292-4d9f-9a5c-592321d4c747",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      }
+    ],
+    "total": 5
+  },
+  "Tali AI": {
+    "date": "2026-12-25",
+    "rows": [
+      {
+        "id": "bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
+        "company": "Tali AI",
+        "title": "Bilingual Customer Support Specialist",
+        "city": "Toronto",
+        "salary": "Unlisted",
+        "lang": "Check French",
+        "url": "https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      },
+      {
+        "id": "8617a0a7-f7a4-489a-81a2-918f9a4d880f",
+        "company": "Tali AI",
+        "title": "Customer Success Manager, Scaled Accounts",
+        "city": "Toronto",
+        "salary": "Unlisted",
+        "lang": "Review",
+        "url": "https://jobs.lever.co/tali-ai/8617a0a7-f7a4-489a-81a2-918f9a4d880f",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      }
+    ],
+    "total": 4
+  },
+  "CapIntel": {
+    "date": "2026-12-25",
+    "rows": [
+      {
+        "id": "5331419007",
+        "company": "CapIntel",
+        "title": "Bilingual Product Support Representative",
+        "city": "Toronto",
+        "salary": "Unlisted",
+        "lang": "Check French",
+        "url": "https://job-boards.greenhouse.io/capintel/jobs/5331419007",
+        "permit": "Unknown",
+        "notes": "Found on the company job board. Verify requirements before applying.",
+        "fit": "Review"
+      }
+    ],
+    "total": 8
+  }
+}
