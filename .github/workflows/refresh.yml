@@ -2,22 +2,24 @@ name: Refresh Toronto vacancies
 on:
   push:
     branches: [main]
-    paths: [collect.py, .github/workflows/refresh.yml]
+    paths: [collect.py, employers.json, boards.json, .github/workflows/refresh.yml]
   workflow_dispatch:
   schedule:
     - cron: '23 */6 * * *'
+concurrency: refresh-toronto
 permissions:
   contents: write
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install requests==2.32.5 beautifulsoup4==4.14.3
       - run: python3 collect.py
       - name: Publish changed listings
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feed.json
-          git diff --cached --quiet || (git commit -m "Refresh Toronto vacancies" && git push)
+          git diff --cached --quiet || (git commit -m "Refresh Toronto vacancies" && git pull --rebase origin main && git push)

@@ -1,36 +1,161 @@
-"""Public vacancy feeds only. Preserve the last snapshot for a failed board."""
-import os,json,re,datetime,urllib.request
+"""Public GTA job discovery. No applicant data or tokens in the output."""
+import os, json, re, time, datetime as dt, html, hashlib
 from pathlib import Path
-boards={'air-tek':'Air-tek','numeris':'Numeris','chargelab-inc':'ChargeLab Inc.','tali-ai':'Tali AI','capintel':'CapIntel'}
-path=Path('feed.json')
-feed=json.loads(path.read_text()) if path.exists() else {}
-cities='Toronto|Mississauga|Oakville|Brampton|Burlington|Markham|Vaughan|North York|Etobicoke|Richmond Hill|Scarborough'
-def read(key,name):
-    gh=key=='capintel'
-    url=('https://boards-api.greenhouse.io/v1/boards/'+key+'/jobs?content=true' if gh else 'https://api.lever.co/v0/postings/'+key+'?mode=json')
-    with urllib.request.urlopen(url,timeout=18) as res:
-        data=json.load(res)
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin, urlsplit
+import xml.etree.ElementTree as ET
+import requests
+from bs4 import BeautifulSoup as Soup
+
+today = dt.datetime.now(dt.timezone.utc).date()
+date = today.isoformat()
+city = re.compile(r'\b(Toronto|Mississauga|Oakville|Brampton|Burlington|Markham|Vaughan|North York|Etobicoke|Richmond Hill|Scarborough|Ajax|Pickering|Whitby|Oshawa|Milton|Newmarket|Aurora|Concord|Thornhill|GTA)\b(?!,? (?:MA|VT|WA|CO|IL|California|Massachusetts|Vermont|Colorado|Minnesota|US)\b)', re.I)
+target = re.compile(r'\b(?:support|service desk|help ?desk|application[s]? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|soutien|assistance technique|veeva|regulatory systems|vault rim|product specialist|client solutions engineer)\b',re.I)
+biling = re.compile(r'biling|french|fran[cç](?:ais|ophone)',re.I)
+exclude = re.compile(r'personal support|family support|sales support|administrative support|community support|support worker|residential support|child support|legal support|disability support|clinical support|home support|caregiver|office support|litigation support|education support|developmental support|learning support|dental support|peer support|support aide|behavio[u]?ral support|nursing|support staff|supportive housing|kitchen|warehouse|operation[s]? support|investment support|executive support|retail support|field service technician|bilingual (?:spanish|german|japanese|mandarin|portuguese)|(?:spanish|mandarin|japanese|korean|german) speaking',re.I)
+def clean(t):
+    return ' '.join(html.unescape(re.sub('<[^>]*>',' ',html.unescape(t or ''))).split())
+def get(url):
+    r=requests.get(url,timeout=(13,28),headers={'User-Agent':'C16JobFinder/2.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+    r.raise_for_status()
+    return r
+def text(node,sel):
+    a=node.select_one(sel)
+    return a.get_text(' ',strip=True) if a else ''
+def row(company,title,location,url,body='',salary='',jid='',source='',agency=False):
+    title=clean(title)
+    location=clean(location)
+    if not title or not company or not url.startswith('https://') or exclude.search(title):return
+    french=biling.search(title) or agency
+    if not target.search(title) and not (french and re.search('customer|client|service|expérience|technicien|technician',title,re.I)):return
+    match=city.search(location)
+    if match: loc=match[0]
+    elif re.search(r'Canada|Ontario',location,re.I) and re.search('remote|télétravail',location,re.I) and not re.search('qu[eé]bec only',location,re.I):loc='Remote Canada'
+    else:return
+    body=clean(body)
+    language='Review'
+    for sentence in re.split(r'[.!?\n]',body):
+        if re.search(r'French|français',sentence,re.I):
+            language='Preferred' if re.search('asset|preferred|bonus|nice.to.have|plus|un atout',sentence,re.I) else 'Check French'
+            break
+    if french: language='Check French'
+    permit='Unknown'
+    if re.search(r'no (?:visa )?sponsorship|(?:unable|not able) to (?:provide )?sponsor|without (?:visa )?sponsorship|cannot sponsor|do not (?:offer|provide) (?:visa )?sponsorship',body,re.I):permit='Restricted'
+    elif re.search(r'(?:authorized|authorised|eligible) to work in Canada',body,re.I):permit='Screening'
+    if not salary:
+        found=re.search(r'\$[\d,]{5,8}(?:\.\d+)?\s*(?:-|–|to)\s*\$[\d,]{5,8}',body)
+        if found:salary=found[0]
+    fit='High' if re.search('technical support|product support|application support|software support|support engineer|veeva|vault rim|soutien technique',title,re.I) else 'Review'
+    if re.search('manager|director|principal|head of|vp,',title,re.I):fit='Review'
+    return dict(id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
+def builtin(path,name):
+    base='https://builtintoronto.com'
+    time.sleep(.65)
+    s=Soup(get(base+path+'/jobs').content,'html.parser')
+    if not s.title or 'Built In' not in s.title.text:raise ValueError('Unexpected directory page')
+    cards=s.select('a[data-id="job-card-title"]')
     rows=[]
-    for job in data['jobs'] if gh else data:
-        title=job['title' if gh else 'text']
-        location=job['location']['name'] if gh else job['categories'].get('location','')
-        match=re.search(cities,location or '',re.I)
-        if not match or not re.search('support|service desk|implementation|application analyst|customer success|soutien|assistance|veeva',title,re.I): continue
-        rows.append(dict(id=str(job['id']),company=name,title=title,city=match[0],salary='Unlisted',lang='Check French' if re.search('biling|french|français',title,re.I) else 'Review',url=job['absolute_url' if gh else 'hostedUrl'],permit='Unknown',notes='Found on the company job board. Verify requirements before applying.',fit='Review'))
-    return rows, len(data["jobs"] if gh else data)
-summary=["| Employer | Published | GTA matches |","|---|---:|---:|"]
-success=0
-for key,name in boards.items():
+    for a in cards:
+        card=a.find_parent(class_='job-bounded-responsive')
+        if not card: continue
+        head=card.select_one('.row') or card
+        loc=' '.join(t.get('data-bs-title','') for t in head.select('[data-bs-title]'))+' '+head.get_text(' ',strip=True).replace(name,'',1).replace(a.get_text(strip=True),'',1)
+        rows.append(row(name,a.get_text(strip=True),loc,urljoin(base,a['href']),card.get_text(' ',strip=True),source='Built In Toronto'))
+    return rows,len(cards)
+def bilingual(n,url):
+    s=Soup(get(url).content,'html.parser')
+    cards=s.select('.matador-job-title a, a.wpjb-job_title')
+    if not cards:raise ValueError('No job cards')
+    rows=[]
+    for a in cards:
+        head=a.find_parent('header') or a.parent.parent
+        loc=head.get_text(' ',strip=True)
+        rows.append(row(n,a.get_text(strip=True),loc,urljoin(url,a['href']),loc,source=n,agency=True))
+    return rows,len(cards)
+def eluta(query):
+    base='https://www.eluta.ca/'
+    s=Soup(get(base+query+'-jobs-in-Toronto-ON').content,'html.parser')
+    cards=s.select('.organic-job[data-url]')
+    if not cards:raise ValueError('No job cards')
+    return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
+def bank(query):
+    url='https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fprov=ON'+('&searchstring='+query if query else '')
+    entries=ET.fromstring(get(url).content).findall('{*}entry')
+    rows=[]
+    for e in entries:
+        fields=[clean(x).split(': ',1)[-1] for x in re.split('<br[^>]*>',e.findtext('{*}summary') or '')]
+        if len(fields)<3:continue
+        rows.append(row(fields[2],e.findtext('{*}title'),fields[1],e.find('{*}link').get('href'),salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank #'+fields[0]))
+    return rows,len(entries)
+def ats(k,b,name):
+    urls={'lever':f'https://api.lever.co/v0/postings/{b}?mode=json','greenhouse':f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true','ashby':f'https://api.ashbyhq.com/posting-api/job-board/{b}'}
+    data=get(urls[k]).json()
+    jobs=data if k=='lever' else data['jobs']
+    rows=[]
+    for j in jobs:
+        if k=='lever':
+            t=j['text'];l=j['categories'].get('location','') or '';u=j['hostedUrl'];desc=(j.get('descriptionPlain') or '')+' '+(j.get('additionalPlain') or '')
+        elif k=='greenhouse':
+            t=j['title'];l=j['location']['name'];u=j['absolute_url'];desc=j.get('content','')
+        else:
+            t=j['title'];l=j.get('location') or '';u=j['jobUrl'];desc=j.get('descriptionPlain','')
+        if j.get('isRemote') or j.get('workplaceType')=='remote': l='Remote '+(l or '')
+        rows.append(row(name,t,l,u,desc,jid=j['id'],source=k.title()))
+    return rows,len(jobs)
+def task(args):
+    func,*args=args
     try:
-        rows,total=read(key,name)
-        summary.append(f"| {name} | {total} | {len(rows)} |")
-        feed[name]=dict(date=datetime.date.today().isoformat(),rows=rows,total=total)
-        print(name,len(feed[name]['rows']))
-        success+=1
+        rows,n=func(*args)
+        return {'date':date,'rows':[x for x in rows if x], 'total':n,'channel':func.__name__}
     except Exception as exc:
-        print('::warning::',name,exc)
-        summary.append(f"| {name} | Failed | — |")
-if os.getenv("GITHUB_STEP_SUMMARY"):
-    Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text("\n".join(summary)+"\n")
-if not success: raise RuntimeError('No boards responded')
-path.write_text(json.dumps(feed,indent=2,ensure_ascii=False)+'\n')
+        print('::warning::',args[0],str(exc)[:155],flush=True)
+        return {'error':type(exc).__name__,'channel':func.__name__}
+def batch(tasks,n):
+    with ThreadPoolExecutor(n) as pool:return dict(zip(tasks,pool.map(task,tasks.values())))
+def jobs():
+    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support']}
+    sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Customer-Success Implementation-Specialist Bilingual-Support'.split()})
+    sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
+    dirs={'Built In '+name:(builtin,p,name) for p,name in json.loads(Path('employers.json').read_text()).items()}
+    atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
+    return [(sources,3),(dirs,4),(atslist,7)]
+
+def norm(s):
+    return re.sub('[^a-z0-9]','',re.sub(r'\b(inc|corp|ltd|canada|limited|technologies|corporation)\b','',s.lower()))
+def publish(results):
+    path=Path('feed.json')
+    old=json.loads(path.read_text()) if path.exists() else {}
+    output={}
+    stats={}
+    seen=set()
+    # Board IDs precede marketplace matches. Preserve multiple direct requisitions.
+    for source,res in sorted(results.items(),key=lambda x: ['ats','bank','bilingual','builtin','eluta'].index(x[1]['channel'])):
+        channel=res['channel']
+        prior=old.get(source,{})
+        counts=stats.setdefault(channel,[0,0,0,0])
+        counts[0]+=1
+        if 'error' in res:
+            res={**prior,**res,'rows':[x for x in prior.get('rows',[]) if (today-dt.date.fromisoformat(prior['date'])).days<=3]}
+        else:
+            counts[1]+=1
+            counts[2]+=res['total']
+            if channel=='bank':
+                # Atom only includes recent posts. Keep previous unverified hits briefly.
+                for x in res['rows']:x['seen']=date
+                res['rows'] += [x for x in prior.get('rows',[]) if x.get('seen') and (today-dt.date.fromisoformat(x['seen'])).days<=10]
+        rows=[]
+        for j in res['rows']:
+            ident=(norm(j['company']),norm(j['title']))
+            if j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
+            seen.update([j['id'],j['url'],ident])
+            rows.append(j)
+            if 'error' not in res and j.get('seen',date)==date:counts[3]+=1
+        output[source]={**res,'rows':rows}
+    lines=['| Source | Requested | OK | Scanned | Unique fresh |','|---|---:|---:|---:|---:|']+['| '+k+' | '+' | '.join(map(str,v))+' |' for k,v in stats.items()]
+    print('\n'.join(lines))
+    if os.getenv('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('\n'.join(lines)+'\n')
+    if not sum(v[1] for v in stats.values()):raise RuntimeError('No boards responded')
+    path.write_text(json.dumps(output,ensure_ascii=False,indent=1)+'\n')
+if __name__=='__main__':
+    with ThreadPoolExecutor(3) as pool:
+        publish({k:v for group in pool.map(lambda p:batch(*p),jobs()) for k,v in group.items()})
