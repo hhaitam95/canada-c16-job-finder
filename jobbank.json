@@ -10,7 +10,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-25",
+  "seen": "2026-12-26",
   "notes": "Job Bank #3694671 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -24,7 +24,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-25",
+  "seen": "2026-12-26",
   "notes": "Job Bank #3710172 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -38,7 +38,77 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-25",
+  "seen": "2026-12-26",
   "notes": "Job Bank #3679518 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
+ },
+ {
+  "id": "3663125",
+  "company": "Canamex-Carbra Transportation Services Inc.",
+  "title": "User Support Technician",
+  "city": "Mississauga",
+  "salary": "$37/hr",
+  "until": "2026-12-30",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "International",
+  "seen": "2026-12-26",
+  "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
+ },
+ {
+  "id": "3736204",
+  "company": "Daisy Intelligence Inc",
+  "title": "Business Systems Manager",
+  "city": "Mississauga",
+  "salary": "$70/hr",
+  "until": "2027-01-01",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "International",
+  "seen": "2026-12-26",
+  "notes": "Job Bank #3736204 • On-site management role requiring 3 to under 5 years. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
+ },
+ {
+  "id": "3733452",
+  "company": "Atlas-Apex Roofing Inc.",
+  "title": "Desktop Support Analyst",
+  "city": "Etobicoke",
+  "salary": "$37/hr",
+  "until": "2027-01-06",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Restricted",
+  "seen": "2026-12-26",
+  "notes": "Job Bank #3733452 • Current Canadian work authorization required."
+ },
+ {
+  "id": "3735490",
+  "company": "LED GIANT",
+  "title": "Business Systems Analyst",
+  "city": "Brampton",
+  "salary": "$50/hr",
+  "until": "2027-01-01",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Restricted",
+  "seen": "2026-12-26",
+  "notes": "Job Bank #3735490 • Current Canadian work authorization required."
+ },
+ {
+  "id": "3682110",
+  "company": "Connex Telecommunications Inc.",
+  "title": "User Support Technician",
+  "city": "Richmond Hill",
+  "salary": "$37/hr",
+  "until": "2027-01-01",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Restricted",
+  "seen": "2026-12-26",
+  "notes": "Job Bank #3682110 • Current Canadian work authorization required."
  }
 ]
