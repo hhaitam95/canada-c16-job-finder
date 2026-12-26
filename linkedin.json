@@ -9,8 +9,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "Bilingual Source",
@@ -22,8 +22,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "Codan (Canada) Inc",
@@ -35,8 +35,8 @@
   "permit": "Unknown",
   "salary": "$85–105k",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "Bull Information Technology and Services",
@@ -48,8 +48,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "OpenAI",
@@ -61,8 +61,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "AceStack",
@@ -74,8 +74,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "BULL INFORMATION SYSTEMS LIMITED",
@@ -87,8 +87,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "Moneris",
@@ -100,8 +100,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "TD",
@@ -113,8 +113,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "Interac Corp.",
@@ -126,8 +126,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "DAT Freight & Analytics",
@@ -139,8 +139,8 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
   "company": "RAPS Consulting Inc",
@@ -152,7 +152,111 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-25",
-  "notes": "Public LinkedIn result • Check listing availability, experience, location and work authorization directly."
+  "seen": "2026-12-26",
+  "notes": "Public LinkedIn result • Verify availability and work authorization."
+ },
+ {
+  "company": "Proofpoint",
+  "title": "Product Support Engineer",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/product-support-engineer-at-proofpoint-4503236280",
+  "id": "li-4503236280",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-26",
+  "notes": "Enterprise email archiving, root cause analysis and defect reproduction. Requires 3+ years. Verify availability and work authorization."
+ },
+ {
+  "company": "CapIntel",
+  "title": "Bilingual Product Support Representative",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-product-support-representative-at-capintel-4504167116",
+  "id": "li-4504167116",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-26",
+  "notes": "English/French product support for a wealth management platform. B2B SaaS experience preferred. Verify availability and work authorization."
+ },
+ {
+  "company": "OX Security",
+  "title": "Support Engineer",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/support-engineer-at-ox-security-4499244754",
+  "id": "li-4499244754",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-26",
+  "notes": "SaaS and on-premises troubleshooting with Engineering and DevOps. Requests 4+ years. Verify availability and work authorization."
+ },
+ {
+  "company": "Dimensional Tech Inc",
+  "title": "Bilingual Application Support Specialist - Intermediate",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-application-support-specialist-intermediate-at-dimensional-tech-inc-4503224454",
+  "id": "li-4503224454",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-26",
+  "notes": "On-site English/French help desk and application troubleshooting. Verify availability and work authorization."
+ },
+ {
+  "company": "CDW",
+  "title": "Bilingual Service Desk Support Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-service-desk-support-analyst-at-cdw-4495235080",
+  "id": "li-4495235080",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "$56,000–$79,400",
+  "fit": "Review",
+  "seen": "2026-12-26",
+  "notes": "English and Canadian French service desk support. Verify availability and work authorization."
+ },
+ {
+  "company": "Frontline Managed Services",
+  "title": "Bilingual French/English Help Desk Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-french-english-help-desk-analyst-at-frontline-managed-services-4504620091",
+  "id": "li-4504620091",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "$42,000/year",
+  "fit": "Review",
+  "seen": "2026-12-26",
+  "notes": "Downtown Toronto help desk in English and French. Verify availability and work authorization."
+ },
+ {
+  "company": "AGAT Laboratories",
+  "title": "IT Support Technician",
+  "city": "Mississauga",
+  "url": "https://ca.linkedin.com/jobs/view/it-support-technician-at-agat-laboratories-4494571788",
+  "id": "li-4494571788",
+  "lang": "Preferred",
+  "permit": "Unknown",
+  "salary": "$55,000–$65,000",
+  "fit": "Review",
+  "seen": "2026-12-26",
+  "notes": "Microsoft 365 and end-user support. French is an asset. Verify availability and work authorization."
+ },
+ {
+  "company": "Stantec",
+  "title": "Oracle Technical Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/oracle-technical-analyst-at-stantec-4495552384",
+  "id": "li-4495552384",
+  "lang": "Preferred",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-26",
+  "notes": "Oracle HR and finance application support and integration. French is an asset. Verify availability and work authorization."
  }
 ]
