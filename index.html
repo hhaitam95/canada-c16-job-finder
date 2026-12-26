@@ -31,12 +31,13 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 .queue[hidden]{display:none}.queue span{display:flex;gap:16px;flex-wrap:wrap}.tabs{gap:10px}
 @media(min-width:691px){.tabs button{padding-inline:6px}.tabs{white-space:nowrap}}
 @media(max-width:690px){.queue{font-size:12px;padding:12px}.queue span{gap:10px}.tabs{gap:4px}.tabs button{padding:7px 3px}}
+.tabs button[hidden]{display:none}.queue button{padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px}.queue span{align-items:center}.tabs{height:auto;min-height:50px;flex-wrap:wrap;padding-block:6px}.tabs button{padding-block:8px}.advice{line-height:1.55;overflow-wrap:anywhere}.tabs button.active{border-bottom-color:#da3948}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
 <section class="card"><div class="tabs"></div><div class="queue" hidden></div><div class="tools"></div><div class="scroll"><table><thead></thead><tbody></tbody></table><p class="empty" hidden>No results. Try a different filter.</p></div><div class="end"></div></section>
 <footer></footer></main><dialog></dialog>
-<script>
+<script src="priority.js"></script><script>
 const seed=[{"company":"Air-tek","title":"Application Support Analyst","city":"Toronto","salary":"$60–90k","lang":"Unspecified","fit":"High","permit":"Unknown","url":"https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply","notes":"Toronto • on-site • No French specified. Enterprise incidents, configuration, logs and database queries. Current location and LinkedIn required. No permit question visible.","id":"a9121d2e-9514-4eee-8dd4-45359f90c3ec"},{"company":"CapIntel","title":"Bilingual Product Support Representative","city":"Toronto","salary":"$60–75k","lang":"Required","fit":"High","permit":"Screening","url":"https://job-boards.greenhouse.io/capintel/jobs/5331419007","notes":"Toronto • hybrid • Required • chat, email, phone and video. B2B SaaS integrations, data and reporting errors, engineering escalation. Current authorization and sponsorship questions.","id":"5331419007"},{"company":"ITECH Consulting Group","title":"Business Systems Specialist","city":"Richmond Hill","salary":"$45/hr","lang":"Unspecified","fit":"High","permit":"International","url":"https://www.jobbank.gc.ca/jobsearch/jobposting/50348610","notes":"Job Bank #3679518 • Verify closing date. International applicants accepted. Requirements gathering, SQL, testing and client support.","id":"3679518"},{"company":"Tali AI","title":"Bilingual Customer Support Specialist","city":"Toronto / GTA","salary":"$60–65k","lang":"Required","fit":"High","permit":"Screening","url":"https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply","notes":"Toronto / GTA • hybrid • Required • professional spoken and written French. Clinician onboarding and troubleshooting. Asks current right to work via citizenship, PR or permit.","id":"bdd4c6b1-2669-482d-a755-1a3c09a12ea5"},{"company":"Numeris","title":"Service Desk Analyst","city":"Toronto","salary":"$60–65k","lang":"Required","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply","notes":"Toronto • hybrid • Required • front-line bilingual support. Jira and incident triage transfer well. Current authorization and sponsorship questions.","id":"b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3"},{"company":"ChargeLab Inc.","title":"Bilingual Technical Support Specialist, EV Charging (French/ English)","city":"Etobicoke","salary":"$55–68k","lang":"Fluent","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply","notes":"Etobicoke • primarily on-site • Fluent spoken and written • phone-heavy. Driver issues, payment troubleshooting and chat. Asks eligibility without sponsorship.","id":"685e401f-52a0-44dc-b5b1-9315862ca330"},{"company":"Volanté Systems","title":"Bilingual Technical Support Specialist","city":"North York","salary":"Undisclosed","lang":"Fluent","fit":"High","permit":"Unknown","url":"https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Volante/job/Bilingual-Technical-Support-Specialist_R53084","notes":"Opening unconfirmed. North York • hybrid • Fluent • phone, chat, email, translation. POS SaaS, Linux, SQL, APIs, logs and ticket escalation. Unknown. Workday form unverified.","id":"Bilingual-Technical-Support-Specialist_R53084"}]
 const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const paths={Jobs:'M3 7H21V20H3Z M9 7V4H15V7 M3 11Q12 16 21 11 M12 12V14',Agencies:'M3 20V4H15V20M15 9H21V20H2 M7 8H8M11 8H12M7 12H8M11 12H12M8 20V16H11V20',Employers:'M12 3L22 8H2Z M5 11V18M10 11V18M15 11V18M20 11V18M2 21H22',Applications:'M8 5H4V22H20V5H16M8 3H16V7H8Z M8 14L11 17 16 11',pin:'M12 22S4 14 4 9A8 8 0 0 1 20 9Q20 14 12 22 M15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9',add:'M12 4V20M4 12H20',search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15L21 21',save:'M5 3H19V21L12 16L5 21Z',open:'M5 19L19 5M6 5H19V18',data:'M4 16V21H20V16M12 3V16M7 11L12 16L17 11',lock:'M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10',close:'M5 5L19 19M19 5L5 19'}
@@ -330,7 +331,7 @@ $('#theme').textContent=value==='dark'?'☀ Light':'☾ Dark'
 try{theme(localStorage.getItem('c16-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))}catch{theme('light')}
 $('#theme').onclick=()=>{theme(document.documentElement.dataset.theme==='dark'?'light':'dark');try{localStorage.setItem('c16-theme',document.documentElement.dataset.theme)}catch{}}
 
-let packets={}
+let packets=db.packets||{}
 const driveId=v=>typeof v==='string'&&/^[\w-]{15,100}$/.test(v)
 function driveLink(id,label,cls=''){
  if(!driveId(id))return ''
@@ -339,20 +340,20 @@ function driveLink(id,label,cls=''){
 function packetState(x){
  const r=packets.jobs?.[x.packetKey||x.id]
  if(!driveId(r?.folder))return 'Pending'
- if(life(x)!=='Active'||(info(x).permit||x.permit)==='Restricted'||r.review)return 'Review'
+ if(x.blocked||life(x)!=='Active'||(info(x).permit||x.permit)==='Restricted'||r.review)return 'Review'
  return 'Ready'
 }
 function packetLink(x){
  if(x.kind==='Agencies')return driveId(packets.templates)?'<a class="packet" href="https://docs.google.com/document/d/'+packets.templates+'/edit" target="_blank" rel="noopener noreferrer">Email drafts · EN / FR ↗</a>':''
  if(x.kind)return ''
  const r=packets.jobs?.[x.packetKey||x.id],state=packetState(x)
- if(state==='Pending')return '<div class="sub">Documents pending</div>'
- return driveLink(r.folder,state==='Ready'?'Résumé + letter':r.restricted?'Check work rights':'Review drafts','packet'+(state==='Review'?' hold':''))
+ if(!packets.root)return '';if(state==='Pending')return '<div class="sub">Documents pending</div>'
+ return driveLink(r.folder,state==='Ready'?'Documents':r.restricted?'Check work rights':'Review drafts','packet'+(state==='Review'?' hold':''))+(driveId(r.answer)?' <a class="packet" rel="noreferrer" target="_blank" href="https://docs.google.com/document/d/'+r.answer+'/edit">Answers ↗</a>':'')
 }
 function life(x){
  if(x.archived)return 'Archived'
  if(x.until&&x.until<localDay()||x.state==='Closed'||status(x)==='Closed')return 'Closed'
- if(x.state==='Active'&&age(x.checkedAt||x.checked)<(x.checkedAt?0.55:1.5))return 'Active'
+ if(x.state==='Active'&&age(x.checkedAt||x.checked)>=-0.01&&age(x.checkedAt||x.checked)<(x.checkedAt?0.55:1.5))return 'Active'
  return 'Verify'
 }
 function sourceName(x){
@@ -396,45 +397,54 @@ if(age(checked)>14||/product support sales|VIE -|(?:Portuguese|Mandarin|Cantones
 merge(x)
 }}
 for(let x of linkedin)if(age(x.seen)<=14)merge({...x,source:'LinkedIn • '+x.seen+' • Verify opening',checked:x.seen,channel:'LinkedIn'})
-for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&(d.saved||d.status||d.notes))list.push({...d.snapshot,channel:'Archive',source:'Archived • verify listing',archived:true})
-let score=x=>(x.archived?-100:0)+(x.permit==='Restricted'?-30:0)+(x.fit==='High'?10:0)+(/RIM|veeva/i.test(x.title)?5:0)+(['Required','Preferred','Check French'].includes(x.lang)?3:0)+(x.channel==='Direct'?1:0)
-return [...db.custom.filter(x=>!x.kind),...list.sort((a,b)=>score(b)-score(a)||String(b.checked||'').localeCompare(a.checked||''))]
+for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&(d.saved||d.status||d.notes))list.push({...d.snapshot,channel:d.snapshot.channel||'Archive',source:'Archived • verify listing',archived:true})
+return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
 }
 function update(x,values){db.records[x.id]={...info(x),...values};if(!x.kind&&!x.local)db.records[x.id].snapshot=x;persist()}
-function show(next=page,idx=0){
+function show(next=page,idx=next==='Jobs'?8:0){
 page=next;tab=idx;filters={};query=''
 let j=jobs(),org=page==='Agencies'||page==='Employers',ag=page==='Agencies'
-let emp=[...new Set(j.filter(x=>life(x)==='Active').map(x=>x.company))].map(company=>{let group=j.filter(x=>x.company===company&&life(x)==='Active');return {company,id:'org-'+company,title:group.length+' tracked role'+(group.length===1?'':'s'),url:group[0].url,permit:group[0].permit,kind:'Employers',notes:'Link opens a tracked vacancy. Outreach and C16 participation are unconfirmed.'}})
+let emp=[...new Set(j.filter(x=>life(x)==='Active').map(x=>x.company))].map(company=>{let group=j.filter(x=>x.company===company&&life(x)==='Active');return {company,id:'org-'+company,title:group.length+' tracked role'+(group.length===1?'':'s'),url:group[0].url,permit:'Unknown',kind:'Employers',notes:'Link opens a tracked vacancy. Outreach and C16 participation are unconfirmed.'}})
 if(page==='Employers'){
+for(const x of j)if(!emp.some(o=>o.company===x.company))emp.push({company:x.company,id:'org-'+x.company,kind:'Employers',title:'Previous or unverified posting',url:x.url,permit:'Unknown',notes:'Verify current openings.'})
+for(const [id,d] of Object.entries(db.records))if(id.startsWith('org-')&&!emp.some(o=>o.id===id))emp.push({id,company:id.slice(4),kind:'Employers',title:'Saved employer',url:d.website||'#',permit:'Unknown'})
 let labels=new Set(emp.map(x=>norm(x.company)))
 for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)))emp.push({company,title:'Monitored • Built In Toronto',url:'https://builtintoronto.com'+path+'/jobs',permit:'Unknown',kind:'Employers',id:'org-'+company,notes:'Monitored for GTA openings. No matching role in the current shortlist.'})
 }
 let rows=org?[...db.custom.filter(x=>x.kind===page),...(ag?agencies:emp)]:page==='Jobs'?j:j.filter(applied)
-let tabs=org?['All '+page.toLowerCase(),...(ag?['C16 leads']:[]),'Contacted','Due now']:page==='Jobs'?['Active jobs','Saved','Strong matches','French leads','Closing soon','Verify','Ready to apply','Pending']:['All applications','Applied','Interview','Due now']
+let tabs=org?['All '+page.toLowerCase(),...(ag?['C16 leads']:[]),'Contacted','Due now']:page==='Jobs'?['Active jobs','Saved','Strong matches','French leads','Closing soon','Verify','Prepared','Pending','Today','Review first']:['All applications','Applied','Interview','Due now']
 let groups=tabs.map(name=>rows.filter(x=>{
  if(page==='Jobs'){
    if(name==='Saved')return !!info(x).saved
    if(status(x)==='Ignored')return false
+   if(name==='Today')return eligible(x)&&x.fit!=='Review'
+   if(name==='Review first')return x.blocked&&life(x)==='Active'&&!applied(x)
    if(name==='Pending')return !x.archived&&life(x)!=='Closed'&&!applied(x)&&packetState(x)==='Pending'
-   if(name==='Ready to apply')return !applied(x)&&packetState(x)==='Ready'
+   if(name==='Prepared')return !applied(x)&&packetState(x)==='Ready'
    if(name==='Verify')return life(x)==='Verify'
    if(life(x)!=='Active')return false
-   if(name==='Strong matches')return x.fit==='High'&&x.permit!=='Restricted'
-   if(name==='French leads')return ['Required','Preferred','Fluent','Check French'].includes(x.lang)
+   if(name==='Strong matches')return eligible(x)&&x.fit==='High'
+   if(name==='French leads')return ['Required','Preferred','Asset'].includes(x.lang)
    if(name==='Closing soon')return Date.parse(x.until)-Date.parse(localDay())<=7*86400000
    return true
  }
  if(name==='C16 leads')return ['Explicit pathway','C16 signal','Other roles','Confirmed'].includes(info(x).permit||x.permit)
  return name.startsWith('All ')||(name==='Due now'?due(x):status(x)===name)
 }))
-if(['Closing soon','Ready to apply'].includes(tabs[tab]))groups[tab].sort((a,b)=>(a.until||'9999').localeCompare(b.until||'9999'))
+if(page==='Jobs'){
+ groups[8]=groups[8].slice(0,10)
+ if(!packets.root)groups[7]=[]
+}
+if(['Closing soon','Prepared'].includes(tabs[tab]))groups[tab].sort((a,b)=>(a.until||'9999').localeCompare(b.until||'9999'))
 
 all=groups[tab]
 const bar=$('.queue')
-bar.hidden=page==='Employers'||!packets.root
-const formLink=driveId(packets.tracker)?'<a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/'+packets.tracker+'/edit">Tracker & answers ↗</a>':''
-const hint=ag?'Start with an inquiry. Check fees and licensing before sharing a résumé.':tab===6?'Review before applying. Work permit support is unconfirmed.':tab===7?'Awaiting preparation in Drive.':'Private documents · Sign in to Drive to open'
-bar.innerHTML='<b>'+hint+'</b><span>'+driveLink(packets.root,'Workspace')+(ag?driveLink(packets.agency,'Agency outreach'):formLink)+'</span>'
+bar.hidden=false
+const formLink=driveId(packets.tracker)?'<a target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/'+packets.tracker+'/edit#gid=3">Quick apply ↗</a>':''
+const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':tab===8?'Up to 10 active matches · ranked by fit, hiring evidence and deadline':tab===9?'Check eligibility, requirements and location before applying.':'Open a row for score details and hiring evidence.'
+bar.innerHTML='<b>'+hint+'</b><span>'+formLink+(ag?driveLink(packets.agency,'Agency outreach'):'')+'<button id="connect">'+(packets.root?'Manage links':'Connect Drive links')+'</button></span>'
+$('#connect').onclick=connect
+if(page==='Applications'){let b=document.createElement('button');b.textContent='View results';b.onclick=()=>metrics(rows);bar.querySelector('span').prepend(b)}
 $('nav').innerHTML=pages.map(v=>'<button class="'+(v===page?'active':'')+'">'+icon(v)+v+'</button>').join('')
 $('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(pages[i]))
 $('#place').innerHTML=icon('pin',15)+(ag?' ONTARIO & BC':' GREATER TORONTO AREA')
@@ -445,8 +455,9 @@ $('.tabs').innerHTML=tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'">
 $('.tabs').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(page,i))
 if(page==='Jobs'){
  const buttons=$('.tabs').querySelectorAll('button')
- $('.tabs').prepend(buttons[6])
- $('.tabs').insertBefore(buttons[7],buttons[5])
+ $('.tabs').prepend(buttons[8])
+ if(!packets.root){buttons[6].hidden=true;buttons[7].hidden=true}
+ if(tab===8&&!groups[8].length)$('#desc').textContent='No qualifying fresh matches. Check Verify and Review first for other opportunities.'
 }
 if(ag){let b=document.createElement('button');b.textContent='Import contacts';b.className='right';b.onclick=importContacts;$('.tabs').append(b)}
 if(page==='Jobs'&&bar.querySelector('span')){
@@ -475,8 +486,8 @@ let main='<div class="item">'+companyIcon(x)+'<div><b>'+esc(org?x.company:x.titl
 main=main.replace('</div></div></div>',()=>'</div>'+packetLink(x)+'</div></div>')
 let action=x.kind==='Agencies'?'<b>'+esc(route(x).step)+'</b><div class="sub">'+esc(d.contact||route(x).ask)+'</div>':''
 let source=org?'':'<div class="source">'+esc(sourceName(x))+(x.linkedin?'<br><a href="'+safe(x.linkedin)+'" target="_blank" rel="noreferrer">LinkedIn ↗</a>':'')+'</div><div class="sub">'+esc(life(x))+'</div>'
-let evidence=badge(p,p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':p==='Screening'?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
-let cells=org?[main,...(page==='Agencies'?[action]:[]),page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,source,dates(x),esc(x.city)+'<div class="sub">'+esc(x.salary)+'</div>','<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.fit)+'</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
+let evidence=badge(p,p==='C16 confirmed'||p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':['Restricted','Screening'].includes(p)?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
+let cells=org?[main,...(page==='Agencies'?[action]:[]),page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,source,dates(x),esc(x.city)+'<div class="sub">'+esc(x.salary)+'</div>','<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.score)+' / 100</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
 cells.push((org?'':'<button title="Save job" aria-pressed="'+!!d.saved+'" class="icon '+(d.saved?'saved':'')+'">'+icon('save',18,d.saved)+'</button>')+'<a class="icon" aria-label="Open website" target="_blank" rel="noopener noreferrer" href="'+safe(x.url)+'">'+icon('open',18)+'</a>')
 return '<tr tabindex="0">'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>'
 }).join('')
@@ -496,21 +507,26 @@ modal.querySelector('button').onclick=()=>modal.close()
 modal.querySelector('form').onsubmit=e=>{e.preventDefault();save(Object.fromEntries(new FormData(e.target)));modal.close();refresh()}
 modal.showModal()
 }
-const permit=['Other roles','C16 signal','Unknown','International','Screening','Explicit pathway','Asked','Confirmed','Declined','Restricted']
+const permit=['Potential','Open to C16','C16 confirmed','Other roles','C16 signal','Unknown','International','Screening','Explicit pathway','Asked','Confirmed','Declined','Restricted']
 function edit(x){
 let d=info(x)
-panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','C16 evidence',d.permit||x.permit,permit)+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">Save changes</button></div>',v=>{if(!v.date&&['Applied','Contacted'].includes(v.status))v.date=today();update(x,v)})
+panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Employers'?history(x.company):x.kind?'':details(x))+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','Private assessment',d.permit||'Use source',['Use source',...permit])+(x.kind?'':field('reason','Rejection reason',d.reason||'Unspecified',['Unspecified','Work authorization','Experience','Language','Location','Other'])+field('response','Furthest conversation',d.interviewed?'Interview':d.replied?'Recruiter response':'None',['None','Recruiter response','Interview']))+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">Save changes</button></div>',v=>{if(v.permit==='Use source')v.permit=''
+if(v.permit!==d.permit)v.assessed=localDay()
+if(x.kind)v.website=x.url
+else {v.interviewed=['Interview','Offer'].includes(v.status)||v.response==='Interview'||['Interview','Offer'].includes(d.status);v.replied=v.interviewed||v.response==='Recruiter response'}
+if(!v.date&&['Applied','Contacted'].includes(v.status))v.date=today();update(x,v)})
 }
 $('#backup').onclick=()=>{
 panel('Local backup','<p>Notes, saved jobs and outreach are stored in this browser on this site. Keep your backup private. Import replaces local tracking data.</p><br><button class="box" id="export" type="button">Export JSON</button>'+field('import','Restore your own backup','','file'),()=>{})
 $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'}));a.download='c16-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
-$('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;persist();modal.close();show()}}catch{alert('Invalid backup')}}
+$('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;packets=db.packets||{};persist();modal.close();show()}}catch{alert('Invalid backup')}}
 }
 show()
+document.addEventListener('visibilitychange',()=>{if(!modal.open&&!document.hidden)refresh()})
 setInterval(()=>{if(!modal.open&&document.visibilityState==='visible')loadBoards()},30*60*1000)
 async function loadBoards(){
 errors=[]
-const files=['feed.json','linkedin.json','agencies.json','employers.json','jobbank.json','documents.json']
+const files=['feed.json','linkedin.json','agencies.json','employers.json','jobbank.json','evidence.json']
 let remote='https://raw.githubusercontent.com/hhaitam95/canada-c16-job-finder/main/'
 async function load(file){
 if(file==='feed.json'&&location.hostname.endsWith('.github.io')){
@@ -527,8 +543,7 @@ try{let r=await fetch(base+file+(base?'?refresh='+Math.floor(Date.now()/300000):
 }
 errors.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
 }
-;[feed,linkedin,agencies,directory,official,packets]=await Promise.all(files.map(load))
-if(!ready&&page==='Jobs'&&tab===0&&!query&&!Object.values(filters).some(Boolean)&&jobs().some(x=>packetState(x)==='Ready'&&!applied(x)&&status(x)!=='Ignored'))tab=6
+;[feed,linkedin,agencies,directory,official,research]=await Promise.all(files.map(load))
 ready=true;if(!modal.open)refresh()
 }
 loadBoards()

@@ -6,11 +6,12 @@ from urllib.parse import urljoin, urlsplit
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 import requests
+from signals import signals
 from bs4 import BeautifulSoup as Soup
 
 today = dt.datetime.now(ZoneInfo('America/Toronto')).date()
 date = today.isoformat()
-city = re.compile(r'\b(Toronto|Mississauga|Oakville|Brampton|Burlington|Markham|Vaughan|North York|Etobicoke|Richmond Hill|Scarborough|Ajax|Pickering|Whitby|Oshawa|Milton|Newmarket|Aurora|Concord|Thornhill|GTA)\b(?!,? (?:MA|VT|WA|CO|IL|California|Massachusetts|Vermont|Colorado|Minnesota|US)\b)', re.I)
+city = re.compile(r'\b(Toronto|Mississauga|Oakville|Brampton|Burlington|Markham|Vaughan|North York|Etobicoke|Richmond Hill|Scarborough|Ajax|Pickering|Whitby|Oshawa|Milton|Newmarket|Aurora|Concord|Thornhill|GTA)\b(?!,? (?:MA|VT|WA|CO|IL|OH|Ohio|California|Massachusetts|Vermont|Colorado|Minnesota|US)\b)', re.I)
 target = re.compile(r'\b(?:support|service desk|help ?desk|application[s]? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|soutien|assistance technique|veeva|regulatory systems|vault rim|product specialist|client solutions engineer)\b',re.I)
 biling = re.compile(r'biling|french|fran[cç](?:ais|ophone)',re.I)
 exclude = re.compile(r'personal support|family support|sales support|administrative support|community support|support worker|residential support|child support|legal support|disability support|clinical support|home support|caregiver|office support|litigation support|education support|developmental support|learning support|dental support|peer support|support aide|behavio[u]?ral support|nursing|support staff|supportive housing|kitchen|warehouse|operation[s]? support|investment support|executive support|retail support|field service technician|bilingual (?:spanish|german|japanese|mandarin|portuguese)|(?:spanish|mandarin|japanese|korean|german) speaking',re.I)
@@ -33,24 +34,18 @@ def row(company,title,location,url,body='',salary='',jid='',source='',agency=Fal
     if not target.search(title) and not (french and re.search('customer|client|service|expérience|technicien|technician',title,re.I)):return
     match=city.search(location)
     if match: loc=match[0]
-    elif re.search(r'Canada|Ontario',location,re.I) and re.search('remote|télétravail',location,re.I) and not re.search('qu[eé]bec only',location,re.I):loc='Remote Canada'
+    elif re.search(r'Canada|Ontario',location,re.I) and re.search('remote|télétravail',location,re.I) and not re.search(r'qu[eé]bec only|(?:british columbia|alberta|qu[eé]bec|BC) (?:residents|only)',location,re.I):loc='Remote Canada'
     else:return
     body=clean(body)
-    language='Review'
-    for sentence in re.split(r'[.!?\n]',body):
-        if re.search(r'French|français',sentence,re.I):
-            language='Preferred' if re.search('asset|preferred|bonus|nice.to.have|plus|un atout',sentence,re.I) else 'Check French'
-            break
-    if french: language='Check French'
-    permit='Unknown'
-    if re.search(r'no (?:visa )?sponsorship|(?:unable|not able) to (?:provide )?sponsor|without (?:visa )?sponsorship|cannot sponsor|do not (?:offer|provide) (?:visa )?sponsorship',body,re.I):permit='Restricted'
-    elif re.search(r'(?:authorized|authorised|eligible) to work in Canada',body,re.I):permit='Screening'
+    public=signals(title,body)
+    language=public['language']
+    permit=public.pop('permit','Unknown')
     if not salary:
         found=re.search(r'\$[\d,]{5,8}(?:\.\d+)?\s*(?:-|–|to)\s*\$[\d,]{5,8}',body)
         if found:salary=found[0]
     fit='High' if re.search('technical support|product support|application support|software support|support engineer|veeva|vault rim|soutien technique',title,re.I) else 'Review'
     if re.search('manager|director|principal|head of|vp,',title,re.I):fit='Review'
-    return dict(id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
+    return dict(**public,id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
 def builtin(path,name):
     base='https://builtintoronto.com'
     time.sleep(.65)
@@ -102,7 +97,7 @@ def ats(k,b,name):
     rows=[]
     for j in jobs:
         if k=='lever':
-            t=j['text'];l=j['categories'].get('location','') or '';u=j['hostedUrl'];desc=(j.get('descriptionPlain') or '')+' '+(j.get('additionalPlain') or '')
+            t=j['text'];l=j['categories'].get('location','') or '';u=j['hostedUrl'];desc=' '.join(x.get('content','') for x in j.get('lists',[]))+' '+(j.get('descriptionPlain') or '')+' '+(j.get('additionalPlain') or '')
         elif k=='greenhouse':
             t=j['title'];l=j['location']['name'];u=j['absolute_url'];desc=j.get('content','')
         else:
@@ -159,14 +154,14 @@ def detail(job):
         if re.search(r'(?:this (?:job|position|posting|job posting|vacancy) (?:has (?:expired|closed|been filled)|is (?:closed|no longer (?:available|active|accepting applications)))|job posting expired|no longer accepting applications|job not found)',content,re.I):
             return {'state':'Closed'}
         if bank and re.search(r'Job Bank\s*#\s*'+re.escape(job['id'])+r'\b',content):
-            out={'state':'Verify'}
+            out={'state':'Verify',**signals(job['title'],content)}
             m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
             if m and day(m[1]):out.update(until=m[1],state='Active')
             m=re.search(r'Posted on (\w+ \d+, \d{4})',content)
             if m:
                 try:out['posted']=dt.datetime.strptime(m[1],'%B %d, %Y').date().isoformat()
                 except ValueError:pass
-            if 'with or without a valid Canadian work permit' in content:out['permit']='International'
+            if 'with or without a valid Canadian work permit' in content and out.get('permit')!='Restricted':out['permit']='International'
             elif 'Do not apply if you are not authorized' in content:out['permit']='Restricted'
             return out
         for tag in s.select('script[type="application/ld+json"]'):
@@ -176,7 +171,7 @@ def detail(job):
             for entry in entries:
                 if not isinstance(entry,dict) or entry.get('@type')!='JobPosting':continue
                 if norm(clean(entry.get('title'))) != norm(job['title']):continue
-                out={'state':'Active'}
+                out={'state':'Active',**signals(job['title'],clean(entry.get('description')) or content)}
                 for field,prop in [('posted','datePosted'),('until','validThrough')]:
                     if day(entry.get(prop)):out[field]=day(entry[prop])
                 logo=(entry.get('hiringOrganization') or {}).get('logo')
@@ -185,7 +180,7 @@ def detail(job):
                 return out
         heading=text(s,'h1')
         if not bank and norm(job['title']) in norm(heading) and re.search(r'\bapply (?:now|for this (?:job|position)|on|to)\b',content,re.I):
-            return {'state':'Active'}
+            return {'state':'Active',**signals(job['title'],content)}
     except (requests.RequestException,ValueError,TypeError,AttributeError):
         pass
     return {'state':'Verify'}
@@ -247,7 +242,7 @@ def publish(results):
         for j in res['rows']:
             if channel=='bank' and (today-dt.date.fromisoformat(j.get('seen',date))).days>10: continue
             ident=(norm(j['company']),norm(j['title']))
-            if j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
+            if j.get('until','9999')<date or j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
             seen.update([j['id'],j['url'],ident])
             rows.append(j)
             if 'error' not in res and j.get('seen',date)==date:counts[3]+=1

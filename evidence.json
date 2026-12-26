@@ -1,0 +1,2125 @@
+{
+ "li-4501853129": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/regulatory-information-management-veeva-rim-at-acestack-4501853129",
+  "signals": [
+   "Vault"
+  ],
+  "language": "Unknown"
+ },
+ "bdd4c6b1-2669-482d-a755-1a3c09a12ea5": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Required",
+  "reason": "Form asks about work authorization.",
+  "permit": "Screening"
+ },
+ "db9169b4-2292-4d9f-9a5c-592321d4c747": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/chargelab-inc/db9169b4-2292-4d9f-9a5c-592321d4c747/apply",
+  "signals": [
+   "API",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Preferred",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "5331419007": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/capintel/jobs/5331419007",
+  "signals": [
+   "SaaS",
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "check": "Employer requests original applicant wording."
+ },
+ "5514027008": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/geotab/jobs/5514027008",
+  "signals": [
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "958461a297ed264d7530": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-product-support-specialist-16033/",
+  "signals": [
+   "Diagnosis",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "cbc0746367552d512765": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/bilingual-technical-support-analyst/13742513",
+  "signals": [
+   "API",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "45f0991c4a4e60ff94ae": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-product-support-associate-ee7b2e2578a0b0f32e692527f0c6abd7",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "6205229a5dd7ca29e836": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-french-english-pos-technical-support-6fb94f1f68fc6ce4b5d11d5136d92c07",
+  "signals": [
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "li-4498939205": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-technical-help-analyst-french-and-english-at-bilingual-source-4498939205",
+  "signals": [],
+  "language": "Required"
+ },
+ "li-4501378528": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-application-support-specialist-french-and-english-at-raps-consulting-inc-4501378528",
+  "signals": [
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "li-4503224454": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-application-support-specialist-intermediate-at-dimensional-tech-inc-4503224454",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "685e401f-52a0-44dc-b5b1-9315862ca330": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply",
+  "signals": [
+   "API",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Required",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "a9121d2e-9514-4eee-8dd4-45359f90c3ec": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "8709925002": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002",
+  "signals": [
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8430026": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
+  "signals": [
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Review nine years of experience and object storage."
+ },
+ "54ead024e49cdf64349a": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/product-support-technician/13829782",
+  "signals": [
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "e768495b3a74a26891de": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/analyst-application-support-maintenance/12928957",
+  "signals": [
+   "Data",
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "b2dc897f68e3d2095c96": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/product-support-engineer/13667922",
+  "signals": [
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "04680cc44cf0385dd171": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/it-support-engineer/13689730",
+  "signals": [
+   "SaaS",
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "4ca9ac0b30e0ac1ebb6a": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/application-support-technician/13718242",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unclear"
+ },
+ "34cfda484611ebd79961": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/technical-support-specialist-7471d5730a37d675403c985d0041f7ec",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "1eee531bce1265df64d5": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/technical-support-specialist-%E2%80%93-permanent-full-time-e235390dfb32462898e15411d2f14f3a",
+  "signals": [
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "d8459330a431171bc27e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-technical-support-specialist-7b04c2dd034fd8e3631baf85e4d1a22b",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "f7eaea3fab9c20f6feea": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/application-support-analyst-83177b049501d0265802b23598d951d5",
+  "signals": [
+   "API",
+   "Data",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "f388c88b62745671fa44": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/application-support-intermediate-analyst-121fdb35e56a045c3f2d3b4fcd347bf8",
+  "signals": [
+   "Data",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "9bc4c34d60ebceaf6bca": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/application-support-analyst-dfc900853e97cc632e4722aaf1c1bd7b",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "52d075d9999a93178c6e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/product-support-specialist-e4d51c270555e6d85d4077abc29cf09e",
+  "signals": [
+   "API",
+   "Data",
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown",
+  "check": "Confirm the Canadian requisition and location."
+ },
+ "9b9467f9f94ca19d7cb3": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/platform-support-engineer-i-cyber-security-%E2%80%93-privileged-access-management-pam-a07ffc4b232ebab3a8e3fa2731404126",
+  "signals": [
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "2e0279b87966e2dc9ec9": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/pam-solution-support-engineer-job-details-scotiabank-8c9c6eb7f454d8b71c4c1c6490d4ebde",
+  "signals": [
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "c0f3fbf7cc982e37c792": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/support-engineer-cloud-b53ed0aacf8df1b424c55cd6e7deac23",
+  "signals": [
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "li-4483650269": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/application-support-analyst-at-codan-canada-inc-4483650269",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "li-4476830435": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/dedicated-support-engineer-toronto-at-openai-4476830435",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "li-4499244754": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/support-engineer-at-ox-security-4499244754",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "47fef7c0-a70f-42d4-af60-2c6af1e588b3": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/veeva/47fef7c0-a70f-42d4-af60-2c6af1e588b3/apply",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Regulated",
+   "Vault"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "c0f4972b-95e3-4f90-96be-ba8e033b4c03": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/veeva/c0f4972b-95e3-4f90-96be-ba8e033b4c03/apply",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Regulated",
+   "Vault"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "ea970c9f-0c11-4039-be8c-bee3e11aaaa0": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/veeva/ea970c9f-0c11-4039-be8c-bee3e11aaaa0/apply",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Regulated",
+   "Vault"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "li-4498689842": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/regulatory-operations-veeva-vault-at-bull-information-technology-and-services-4498689842",
+  "signals": [
+   "Vault"
+  ],
+  "language": "Unknown"
+ },
+ "li-4498496719": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/regulatory-affairs-specialist-veeva-rim-at-bull-information-systems-limited-4498496719",
+  "signals": [
+   "Regulated",
+   "Vault"
+  ],
+  "language": "Unknown"
+ },
+ "b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unclear",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8973423002": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/opentable/jobs/8973423002",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "check": "Check Canadian location and French fluency."
+ },
+ "4485722009": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/questrade/jobs/4485722009",
+  "signals": [
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Required",
+  "permit": "Screening",
+  "reason": "Form asks about work authorization."
+ },
+ "8284dc2f1365682eeb63": {
+  "date": "2026-12-26",
+  "url": "https://beyondbilingual.net/job/customer-service-supervisor/",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "30e3f767558551e476e2": {
+  "date": "2026-12-26",
+  "url": "https://beyondbilingual.net/job/senior-bilingual-customer-service-representative-2/",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "fdf27512f3daefc04046": {
+  "date": "2026-12-26",
+  "url": "https://beyondbilingual.net/job/bilingual-consultant-support/",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "f9d734b1f035651eb7a6": {
+  "date": "2026-12-26",
+  "url": "https://beyondbilingual.net/job/bilingual-senior-customer-service/",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "70af95d269bf6e9a9fb1": {
+  "date": "2026-12-26",
+  "url": "https://beyondbilingual.net/job/senior-bilingual-customer-service-representative/",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "096ca241dfcea694cba0": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-out-bound-16272/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "62ce05b7035664a4df7c": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-in-bound-16270/",
+  "signals": [],
+  "language": "Asset",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "bc7e6e2ddbaa09969396": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-help-desk-analyst-16256/",
+  "signals": [
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "e0568304ab0d64688964": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-16236/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "b1895180c3883f089b70": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-member-services-specialist-16232/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "01caf857d16fcc42bc0e": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-operations-coordinator-16221/",
+  "signals": [
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "a6d2bdded8bc0b8882a8": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-service-advisor-16212/",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "b2cea9c502008b3699a3": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-16197/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "52c53cee44bc4052c3b2": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-representative-french-and-english-required-16141/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "8e1c71a90dfac631a559": {
+  "date": "2026-12-26",
+  "url": "https://bilingualsource.com/jobs/bilingual-customer-service-and-order-coordinator-16121/",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "6d1a8467621600f47be6": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-service-representative-ii-technical/13740908",
+  "signals": [
+   "Data",
+   "Diagnosis",
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "67e983480fb07665eed2": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/bilingual-english-french-customer-service-agent/13839423",
+  "signals": [],
+  "language": "Required"
+ },
+ "7b7fed84e6b4723c62f4": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/bilingual-client-success-specialist-telematics/13027903",
+  "signals": [
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ },
+ "7070e8978044efc7dd24": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/bilingual-customer-care-associate-sharing-economy/13706387",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Asset"
+ },
+ "47af903c323eea8ffd8c": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/bilingual-customer-escalations-specialist/13211504",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Required"
+ },
+ "bc7e90d48043707916be": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-salesforce-technical-architect-financial-services-cloud-manager-854b36caaf8739b438285c2349098bb5",
+  "signals": [
+   "API",
+   "Integration",
+   "Incidents"
+  ],
+  "language": "Required"
+ },
+ "717d47ee943672b2d9ef": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-support-representative-ii-bilingual-oci-job-details-olympus-corporation-of-0955ddca9e590bd519932050da0949e3",
+  "signals": [
+   "Data",
+   "Integration",
+   "Diagnosis"
+  ],
+  "language": "Required"
+ },
+ "c852e2bffc2d7f55796f": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/service-ontario-bilingual-customer-support-specialist-french-and-english-part-time-8b8dc986dc8feafe361f2d5250a28ac2",
+  "signals": [
+   "Data",
+   "Incidents"
+  ],
+  "language": "Required"
+ },
+ "9db794a282deb99c3006": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-customer-service-administrator-40e2e4cb661458741a4af58e0ef08e18",
+  "signals": [
+   "Support"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ },
+ "d7348f0358e64bf1e1f2": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-service-advisor-bilingual-2cd2bc13fd2484d851bf96922eab874f",
+  "signals": [
+   "Incidents",
+   "Support"
+  ],
+  "language": "Asset"
+ },
+ "9756b8658d017d557329": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-customer-service-agent-977360380b1ef6b5518ed70ef9b781c6",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Required"
+ },
+ "e07081588b94853a6c0a": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-senior-customer-service-representative-35ccde56683f7018dcd3e868b1d43cb7",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting excludes sponsorship. Check exceptions directly."
+ },
+ "1e35dac83d1f987aef1e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-service-representative-bilingual-in-french-83972ce0acd55cb883d0ed8c213f8c12",
+  "signals": [],
+  "language": "Required"
+ },
+ "3173f9b9f890c3fd9d44": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/bilingual-french-financial-services-representative-7d6664a9b8fa97b60aeab526c5bbf7a9",
+  "signals": [
+   "Support"
+  ],
+  "language": "Required"
+ },
+ "80556979e299d8b20449": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/client-service-and-support-representative-unilingual-bilingual-contract-100-remote-22e089d85e681710c458263958dcd6a5",
+  "signals": [],
+  "language": "Required",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ },
+ "li-4500074956": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-customer-support-specialist-at-dat-freight-analytics-4500074956",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "li-4495235080": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-service-desk-support-analyst-at-cdw-4495235080",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "li-4504620091": {
+  "date": "2026-12-26",
+  "url": "https://frontlinems.hire.trakstar.com/jobs/fk0zg31/",
+  "signals": [],
+  "language": "Required",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "li-4494571788": {
+  "date": "2026-12-26",
+  "url": "https://agatlaboratories.applytojob.com/apply/e3FRRWl0It",
+  "signals": [],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "li-4495552384": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/oracle-technical-analyst-at-stantec-4495552384",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "4b421804-280c-4913-9a0b-1be28ee3ff57": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/4b421804-280c-4913-9a0b-1be28ee3ff57/apply",
+  "signals": [
+   "SaaS",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "83ca2463-47c9-4efe-82fe-6e9dd288a48b": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/83ca2463-47c9-4efe-82fe-6e9dd288a48b/apply",
+  "signals": [
+   "Data",
+   "Diagnosis",
+   "Regulated",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Check clinical EHR requirements."
+ },
+ "f1d4ca63-b465-499c-9a9c-a2ac603977df": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/f1d4ca63-b465-499c-9a9c-a2ac603977df/apply",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/cc3639a0-b7b4-470f-ac3f-e0b0ef4e856e/apply",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "a7bbd56c-c85d-46d7-81b5-f07ca76ecedc": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/a7bbd56c-c85d-46d7-81b5-f07ca76ecedc/apply",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "US location in job title."
+ },
+ "56e13d29-7f5e-4c80-b9cf-8f12a17db1a0": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/56e13d29-7f5e-4c80-b9cf-8f12a17db1a0/apply",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration"
+  ],
+  "language": "Unknown"
+ },
+ "c9e32e34-1a83-435a-9b10-e588cc82f402": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/pointclickcare/c9e32e34-1a83-435a-9b10-e588cc82f402/apply",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "8617a0a7-f7a4-489a-81a2-918f9a4d880f": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/tali-ai/8617a0a7-f7a4-489a-81a2-918f9a4d880f/apply",
+  "signals": [
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about work authorization.",
+  "permit": "Screening"
+ },
+ "e667ae89-b1ab-42ea-b0f0-a16cd3bb3f7d": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/air-tek/e667ae89-b1ab-42ea-b0f0-a16cd3bb3f7d/apply",
+  "signals": [
+   "SaaS",
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "6b17d7d7-9751-42b2-abb7-7784b3bfc735": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/veeva/6b17d7d7-9751-42b2-abb7-7784b3bfc735/apply",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Regulated",
+   "Vault",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "eb043e3f-bf05-44ad-836d-94e2ec3ba96d": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/eqbank/eb043e3f-bf05-44ad-836d-94e2ec3ba96d/apply",
+  "signals": [
+   "API",
+   "Data",
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "62912703-403b-417f-988d-bc7a3ad80daa": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/eqbank/62912703-403b-417f-988d-bc7a3ad80daa/apply",
+  "signals": [
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "b7e99e1a-30f4-4f1c-be00-0cc6296220d2": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/eqbank/b7e99e1a-30f4-4f1c-be00-0cc6296220d2/apply",
+  "signals": [
+   "API"
+  ],
+  "language": "Unknown"
+ },
+ "5507755008": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/geotab/jobs/5507755008",
+  "signals": [
+   "SaaS",
+   "Systems",
+   "Incidents",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8232058003": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8232058003",
+  "signals": [
+   "Integration"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8227155003": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
+  "signals": [
+   "API",
+   "Integration",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8206243003": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8206243003",
+  "signals": [
+   "API",
+   "Integration",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8237533": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8237533",
+  "signals": [
+   "API",
+   "Data",
+   "Integration"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8203977": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8203977",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8281536": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8281536",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8203975": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8203975",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8154304": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8154304",
+  "signals": [
+   "SaaS",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "7230257": {
+  "date": "2026-12-26",
+  "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257",
+  "signals": [],
+  "language": "Preferred",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "6852954": {
+  "date": "2026-12-26",
+  "url": "https://careers.airbnb.com/positions/6852954?gh_jid=6852954",
+  "signals": [
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Preferred",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8263092": {
+  "date": "2026-12-26",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "8702798002": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/opentable/jobs/8702798002",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about sponsorship or work authorization."
+ },
+ "8473230": {
+  "date": "2026-12-26",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8473230",
+  "signals": [
+   "SaaS",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8068523": {
+  "date": "2026-12-26",
+  "url": "https://www.samsara.com/company/careers/roles/8068523?gh_jid=8068523",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Asset",
+  "reason": "Form requires confirmation of current Canadian residence.",
+  "permit": "Restricted"
+ },
+ "8498922": {
+  "date": "2026-12-26",
+  "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Asset",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8411604": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604",
+  "signals": [],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8411611": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
+  "signals": [],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "4488754009": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/questrade/jobs/4488754009",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about work authorization."
+ },
+ "4487127009": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/questrade/jobs/4487127009",
+  "signals": [
+   "SaaS",
+   "API",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about work authorization."
+ },
+ "5494752008": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/unbounce/jobs/5494752008",
+  "signals": [
+   "Integration",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about current residence in Canada.",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "8200521003": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/axon/jobs/8200521003",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about citizenship and work eligibility.",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "8042296003": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/axon/jobs/8042296003",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Form asks about citizenship and work eligibility.",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "3694671": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
+ },
+ "3710172": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
+ },
+ "3679518": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
+ },
+ "3663125": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
+ },
+ "3736204": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
+ },
+ "3751095": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "651924524906124305": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991520",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "651559851910695426": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990885",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "651817208528311313": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988070",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "1f275b047cf73574d94a": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-specialist-housing/7416334",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "e29e709454ce709e8f1c": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-specialist-housing/12156891",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "49d6e75c6ac60d1b7a42": {
+  "date": "2026-12-26",
+  "url": "https://job-boards.greenhouse.io/imanage/jobs/4564988009?gh_src=navad",
+  "signals": [
+   "SaaS"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Check eligibility, location and time-zone requirements."
+ },
+ "c2b76581eb2b2ac2a8b7": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/product-specialist/12590311",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "01c4e91f19faf3f1a2a0": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/principal-technical-consultant-surface-water-modeler/13902329",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "d6f3f2d7dfb6b2600a7f": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/managing-technical-consultant-geochemistry/13752610",
+  "signals": [
+   "Data",
+   "Stretch"
+  ],
+  "language": "Unknown"
+ },
+ "814f7b8d380fd97b66cd": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-support-specialist-i/13629481",
+  "signals": [
+   "SaaS",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "44dc135587cbd6bb56bc": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-customer-success-manager-enterprise/12824752",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "687af0dd7eff49f0f993": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/hil-simulation-integration-engineer/12196600",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting excludes sponsorship. Check exceptions directly."
+ },
+ "1d231fc20c58e2ad5c40": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-hil-simulation-integration-engineer/12196601",
+  "signals": [
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting excludes sponsorship. Check exceptions directly."
+ },
+ "04c3e25b92c3b907dd85": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/service-desk-analyst-end-user-support-contract/13263531",
+  "signals": [
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "8acd3589f9f4f8a994ca": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/manager-product-support-customer-support/13866374",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "55c49be814be8f9bbcf6": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/manager-customer-success-technology/13012396",
+  "signals": [
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "98510a9917819faa05d7": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/technical-account-manager-specialty-insurance/13203101",
+  "signals": [
+   "Support"
+  ],
+  "language": "Asset"
+ },
+ "6f2ce9e4d56214976f31": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-manager-na/13070109",
+  "signals": [
+   "SaaS"
+  ],
+  "language": "Unknown"
+ },
+ "3222c2b8f746aa04ba4f": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-customer-success-manager/13934383",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "4b310a8da98210c1cbfb": {
+  "date": "2026-12-26",
+  "url": "https://jobs.lever.co/achievers/530d6c2d-4d3a-4cf6-8352-530f1fa1eef2/apply",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "3033cd743f37225095d7": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/account-manager-technical-services-projects-canada/13624518",
+  "signals": [
+   "Incidents",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "12fb7d46fbcff3b99911": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/director-customer-success/13043802",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Stretch"
+  ],
+  "language": "Unknown"
+ },
+ "f15d667262573c7ce03d": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-support-representative/12736475",
+  "signals": [
+   "SaaS",
+   "Diagnosis"
+  ],
+  "language": "Required"
+ },
+ "6c94a67b88d147b8c70c": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-customer-success-manager-technical-account-management/13919343",
+  "signals": [
+   "SaaS"
+  ],
+  "language": "Unknown"
+ },
+ "14a0fd108713d9c56fbf": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-business-analyst-implementation-consultant/12601606",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "6806c9fc2200299d76ff": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-manager-smb-north-america/13797298",
+  "signals": [
+   "SaaS"
+  ],
+  "language": "Asset"
+ },
+ "3ee82f233dc0679749a1": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/vice-president-customer-success/12608430",
+  "signals": [
+   "SaaS"
+  ],
+  "language": "Unknown"
+ },
+ "3e5150f38d4b54244584": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/manager-enterprise-customer-success-team/12592665",
+  "signals": [
+   "SaaS",
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "933d12f184c86f209efb": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-manager-north-america-permanent-position/13526394",
+  "signals": [
+   "SaaS",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing eligibility or residence."
+ },
+ "b0583d3238bc392a25f5": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/enterprise-customer-success-manager/10980545",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "de58b0adc2564a70d615": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/data-integration-engineer/13855527",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Stretch"
+  ],
+  "language": "Unknown"
+ },
+ "846848be9bc2f2d9ad0f": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-manager-ii/13766643",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "88302028bf89dbbff61b": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/service-desk-team-lead/13301317",
+  "signals": [
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "d34e332a9abcb5003980": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/functional-consultant-dynamics-365-finance-operations/12728812",
+  "signals": [
+   "API",
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "ee2e1fe721238f98cda0": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/business-analyst-pension-benefits-implementation-remote/13206247",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "67510245799acb173ae1": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-executive/13165428",
+  "signals": [
+   "Incidents",
+   "Stretch"
+  ],
+  "language": "Asset"
+ },
+ "3b3c22e5ea527c572f22": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-manager/12617737",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Asset"
+ },
+ "fe5744439249294bd3f2": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-customer-success-manager/12617694",
+  "signals": [
+   "Incidents",
+   "Stretch"
+  ],
+  "language": "Asset"
+ },
+ "806aae56c9d1babf0986": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-support-workforce-analyst/13079164",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "304b00015c245f93b5eb": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-support-specialist/13865647",
+  "signals": [
+   "API",
+   "Data",
+   "Integration",
+   "Diagnosis"
+  ],
+  "language": "Unknown"
+ },
+ "2a0339c5cb34e4b905c4": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-support-specialist-national-accounts-canada/12822095",
+  "signals": [
+   "Data"
+  ],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting excludes sponsorship. Check exceptions directly."
+ },
+ "bf4b96fcafcc39043c46": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/implementation-consultant/13048917",
+  "signals": [
+   "Data",
+   "Integration",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "baed8190cf9af74f0f45": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/onboarding-eligibility-implementation-specialist-admin-advantage/13864611",
+  "signals": [
+   "Data"
+  ],
+  "language": "Unknown"
+ },
+ "71b072bc3f92bff39ae1": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/technical-account-manager-partner-operations/13901883",
+  "signals": [
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "14e2991b27f212476db5": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-technical-account-manager-travel-supply/12827005",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "c7edb93e0378d1fcd090": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/sr-manager-service-desk/13305857",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "2ae1ecb3700f7183ecd2": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/senior-manager-consulting-and-implementation-s-i/12779382",
+  "signals": [
+   "SaaS",
+   "Incidents"
+  ],
+  "language": "Unknown"
+ },
+ "6bc3de1bb7eba3ac0d09": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-advocate/12574589",
+  "signals": [
+   "SaaS",
+   "Systems"
+  ],
+  "language": "Unknown"
+ },
+ "595e417235df16bfa525": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/customer-success-specialist/13014081",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "de57e8fa33e4cd8ed9ce": {
+  "date": "2026-12-26",
+  "url": "https://builtintoronto.com/job/principal-agentic-ai-solutions-architect/9616226",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration"
+  ],
+  "language": "Unknown"
+ },
+ "a67fc7b50515610015da": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/technical-field-engineer-desktop-support-80db4eae24e8d5f3b32b1db6d37ff3b7",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "c98358f4a402e6cad116": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-technical-it-support-7dbb57d2e88cea12be0036b044981282",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "aaa4132054bc372943e7": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-manager-field-service-and-technical-support-7204a8051f18949281857cec2baf6028",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "5ea1b9ee5910b462d6a7": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/team-manager-technical-customer-support-8cc0ad7b24d5d1c698a5c2a5e6ea9d29",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "e153c515b2e252518561": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/director-application-delivery-support-0e9f58cdf94f202df69c3e84efd6ea34",
+  "signals": [
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "b8443a7dc6a374058aad": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/manager-application-support-1b571e632c09c10d27c5e4caa0f2b20f",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "4cf559ec6fdabc036385": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/manager-application-support-devops-cc16db418d0b8607a5b6bd0449a3fe08",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Integration",
+   "Incidents",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "50ea8893ca7bb5ac865e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/applications-support-analyst-global-regulatory-c12-e549e57ab66977340cdfcab36268c133",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "09949c21e34db28d4a4f": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/manager-application-support-0d8c13d4dc86b7d96b3f76b83e5bc70e",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "6288768283a1ea1c9930": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/product-support-account-manager-energy-power-systems-15898517e77b0f288752cdbf9fedad4c",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "bc0a437ec6008f54cbb9": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/product-support-manager-32b8cbb7e13818a74daa8b06a28a0a79",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "6315babed093f4fb22ae": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/product-specialist-580aa8cfc7f8e283b57305b297915df3",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "87e9f84dceccd086def2": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/support-specialist-ebf671099b0c0a567bff49bfb3a87d48",
+  "signals": [
+   "Diagnosis",
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "Screening",
+  "reason": "Posting mentions work authorization or sponsorship."
+ },
+ "e5b05c66a6fb9bff7435": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/smart-3d-administration-and-support-specialist-d0eeeb2043ccd9939ba4189e2b78b20e",
+  "signals": [
+   "Integration",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "b01970ab800cd2461f4e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/hexagon-smartplant-instrumentation-support-specialist-f0240c9519a4324fe770bdb644519c53",
+  "signals": [
+   "Integration",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "89d1f67679a4771e5765": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/implementation-consultant-e747013e4bd90b088337d2f45ad971ea",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "acab917d4cd17143e909": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/it-support-technician-i-b29b05d50aa54b3668d046f041b17f03",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "1ff81dbadcf089e8b5a3": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/on-site-it-print-support-specialist-ftc-a638d33d08b94e825947a24208c7976d",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "a8c6eaabbe703483a00f": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/it-support-specialist-help-desk-98dfc21218956e9be51c4276ff2da8d3",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "6956903ca7af686a6219": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/it-support-analyst-99ad8e34d99f60de084fab2817cda6f0",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "141cd896dbb9e3f60824": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/it-support-technician-level-1-cbed11a6a99f0855c7005055a0b1091c",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Asset"
+ },
+ "feaab5a5c0c085a80b0a": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/it-support-analyst-1336b223cfb6d84cb5f929d310b1bbdd",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ],
+  "language": "Unknown"
+ },
+ "8f13169b6394eef8b84e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/sr-it-support-analyst-b13e665c60218bff675b404ff20183e8",
+  "signals": [
+   "SaaS",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "21d7002eed2dd77d7829": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/onsite-it-support-specialist-b8a45ee4118799cdf5f2777807dd933d",
+  "signals": [
+   "SaaS",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Unknown"
+ },
+ "5708b5ceec6c8d7ee28e": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-it-support-specialist-utemp-9f013d26f7d6424be3f96bb7b42386fc",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "aba2b720bff9de1b6b96": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/electrical-engineering-design-support-co-op-adfe06b62a1b528666fed3f407c3ad50",
+  "signals": [],
+  "language": "Unknown",
+  "check": "Verify student eligibility."
+ },
+ "9608135ba0b882834012": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-manager-mulesoft-global-public-sector-90e55001c015c27b056e341be79e252a",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "0a99f86b67f52e9b08ed": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-manager-elearn-407ea3c0199c202dca369b3f93995f4e",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "5c9021051956fa1f0927": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-manager-asset-intelligence-6568f8587fd661ec717bf91b7941726c",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "61ac9ea92a77af351b2b": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-customer-success-manager-d1747024bc4774e4daddce8b209583d0",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "c869290b6fcc2d432106": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-manager-cybersecurity-dbae1208dc7ade6f0752d8921a5d6e42",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "dc9c29522eac78388d8c": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/senior-manager-customer-success-and-live-operations-streaming-and-consumer-technology-a0cd2886ef01b4d03b21f491789c7f6c",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "9ac719fe9eb47bdde442": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/director-customer-success-4c8822d7c7afffe0bea649ca3b74c1ce",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "1abf75e3b131e4f085e3": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-agent-can-a2f03efeef6b39e0d2f9436d1ca0a1e9",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "6847ed30a9a102910010": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/everpro-customer-success-manager-hybrid-toronto-a0561f2b93334afbf1b239ad4078e810",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "50e90f6e0d8703e39a00": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/customer-success-manager-bafa95e4b0c60e2aed30c18ac1a6d5d9",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "70a29b5a6274b9834006": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/visier-developer-implementation-specialist-deloitte-global-technology-32b48ce18d4020f2a448d6e2e600026c",
+  "signals": [],
+  "language": "Unknown",
+  "check": "Check Visier experience."
+ },
+ "a234e1c29c46c05834f6": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/servicenow-senior-implementation-specialist-1ba237e1d4eafe87a17d29b4244a6125",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "ffd64432cf973d779827": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/digital-transformation-strategy-implementation-specialist-d9c1f9e535780c2d0802d1902146e46d",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "5f726330ceeb2e9f4cb4": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/client-implementation-specialist-fe1f5a8654b811ff257514f4e344e806",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "94a85a420c794df3b587": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/clinical-implementation-specialist-8435ccdb56fc346fc947229d1c2c558d",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "b8de566f3f4e44d190ee": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/implementation-specialist-2badbec529494cedd6d00e966ecfbd57",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "53beb2761843775da3d8": {
+  "date": "2026-12-26",
+  "url": "https://www.eluta.ca/spl/servicenow-implementation-architect-633bb7cf248196f667e1e438295533c7",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "li-4490185829": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/it-support-analyst-iii-at-td-4490185829",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "li-4495342705": {
+  "date": "2026-12-26",
+  "url": "https://ca.linkedin.com/jobs/view/it-service-desk-coordinator-at-interac-corp-4495342705",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "3733452": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ },
+ "3735490": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ },
+ "3682110": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Posting requires existing work authorization."
+ }
+}

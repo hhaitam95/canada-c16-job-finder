@@ -12,3 +12,13 @@ Toronto and remote-Canada technical support discovery. [Open the dashboard](http
 ## Local testing
 Install requests and beautifulsoup4 as pinned in the workflow. Run python3 collect.py and python3 -m http.server, then open the local site. Applications, saved roles, contacts and notes use localStorage within one browser origin. Export backups privately. Never commit them or alert emails.
 The daily research pass also checks Job Bank postings directly and supplements the Atom feed via jobbank.json. These links expire at the advertised deadline or 14 days after the last check, whichever comes first.
+
+## Daily queue and privacy
+
+Today shows up to ten active, unsubmitted matches. A restriction, a flagged requirement, a stale check or a failed source keeps a job out. Open a row for the score components, evidence, link and date. Verify and Review first remain separate. The score estimates relevance, not the likelihood of an offer. The maximum weights are support 20, technical skills 20, regulated systems 15, seniority 15, French 15, incident ownership 10 and location 5. The queue also prioritizes specific domain matches, deadlines and positive hiring evidence.
+
+The collector extracts public signals from posting text. evidence.json supplements them with dated, role-specific public research keyed by listing ID. Screening means a question or mention, not a refusal. International is not confirmation of C16. Never infer a company policy from a vacancy. Private assessments are recorded separately. Public permit research expires from classification after 14 days. Recheck the source before applying.
+
+Use Connect Drive links to import the private dashboard JSON on your own browser. Reimport after package updates. Disconnect removes that local mapping. Never commit the mapping, backup, personal details, application responses or correspondence. Applications → View results uses only this browser's records, not an automatic Google Sheets sync. Record replies, interview progress and rejection reasons in the job dialog. Employers shows local history across roles.
+
+Run python3 -m unittest test_collector before collector changes.
