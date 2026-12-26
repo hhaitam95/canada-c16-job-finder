@@ -43,11 +43,11 @@
   "company": "VanHack",
   "id": "https://vanhack.com/",
   "title": "vanhack.com",
-  "url": "https://vanhack.com/",
+  "url": "https://vanhack.com/get-hired",
   "permit": "International",
   "kind": "Agencies",
-  "license": "BC record",
-  "notes": "IS-0056676 • Separate BC record in prior research. Ontario licence not established. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "license": "ON active",
+  "notes": "REC-0000003291 • expires 2028-04-08 • VANHACK TECHNOLOGIES INC. • Ontario snapshot 2026-12-21. Median hourly wage condition for foreign nationals. Verify the role and current status. BC record IS-0056676 retained separately. International tech hiring only, C16 unconfirmed. https://blog.vanhack.com/how-to-get-a-software-engineer-job-in-canada-the-us-or-europe-with-vanhack/"
  },
  {
   "company": "Brunel Canada",
@@ -538,5 +538,25 @@
   "kind": "Agencies",
   "license": "ON unverified",
   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Employer recruitment and C16 services. Verify legal agency, worker fees, Toronto IT remit and any separate immigration contract."
+ },
+ {
+  "company": "Workvantage",
+  "id": "https://workvantage.ca/career-site/",
+  "title": "International recruitment • verify role",
+  "url": "https://workvantage.ca/career-site/",
+  "permit": "C16 signal",
+  "kind": "Agencies",
+  "license": "ON active",
+  "notes": "REC-0000003389 • expires 2027-01-07 • WORKVANTAGE INTERNATIONAL WORKFORCE SOLUTIONS INC. • Ontario snapshot 2026-12-21. Use the candidate portal. No worker recruitment fee stated. C16 discussed as a hiring route, no specific IT mandate confirmed. Recheck licence before submitting. https://workvantage.ca/ https://workvantage.ca/lmia-consultant/"
+ },
+ {
+  "company": "SYMY Immigration Consultants & Recruitment",
+  "id": "https://symyimmigration.com/job-seekers/",
+  "title": "Historical C16 • hold",
+  "url": "https://symyimmigration.com/job-seekers/",
+  "permit": "C16 signal",
+  "kind": "Agencies",
+  "license": "ON active",
+  "notes": "REC-0000001757 • expires 2027-01-15 • SYMY MANPOWER INC. • Ontario snapshot 2026-12-21. Hold. Historical recruitment brochure mentions Morocco and C16. Current overseas career search is paired with PR representation. Confirm independent no-fee recruitment, Ontario scope and current licensing. https://symyimmigration.com/job-seekers/ https://symyimmigration.com/wp-content/uploads/2019/06/FMP-Brochures-SYMY-Immigration-min.pdf#page=2"
  }
 ]
