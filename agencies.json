@@ -7,7 +7,7 @@
   "permit": "Explicit pathway",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000016327 • expires 2028-07-14 • BILINGUAL TALENT INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000016327 • expires 2028-07-14 • BILINGUAL TALENT INC. • Ontario snapshot 2026-12-21. Check current status before contact. Strong technical and French fit. Invites overseas CVs. Confirm worker fees first. Prefer the CV form after verification. https://bilingualtalent.agency/en/"
  },
  {
   "company": "JIK & Partners",
@@ -17,7 +17,7 @@
   "permit": "Explicit pathway",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask whether Toronto SaaS support is in scope before making a profile or video. Current focus includes hospitality and trades. https://jikpartners.ca/candidates/"
  },
  {
   "company": "Placement Pros",
@@ -87,7 +87,7 @@
   "permit": "Unknown",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000004596 • expires 2027-03-20 • 962556 ONTARIO LIMITED • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000004596 • expires 2027-03-20 • 962556 ONTARIO LIMITED • Ontario snapshot 2026-12-21. Check current status before contact. Client policy reported for interviews in Canada. Review work eligibility on each posting. Defer. https://bilingualsource.com/bilingual-pulse-newsletter/"
  },
  {
   "company": "Aplin / Impact Recruitment",
@@ -147,7 +147,7 @@
   "permit": "Unknown",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000003959 • expires 2027-01-13 • MT TALENT SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000003959 • expires 2027-01-13 • MT TALENT SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact. FAQ excludes applicants without current work rights. Defer. https://www.mttalent.ca/faqs"
  },
  {
   "company": "Groom & Associates",
@@ -187,7 +187,7 @@
   "permit": "Unknown",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000007562 • expires 2027-04-22 • STACK IT RECRUITMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000007562 • expires 2027-04-22 • STACK IT RECRUITMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask about overseas SaaS support hiring first. Use the talent network for CVs if invited. https://stackitrecruitment.com/find-it-jobs/"
  },
  {
   "company": "Bevertec",
@@ -337,7 +337,7 @@
   "permit": "Explicit pathway",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services"
  },
  {
   "company": "Bilingual Staffing Solutions",
@@ -447,7 +447,7 @@
   "permit": "C16 signal",
   "kind": "Agencies",
   "license": "ON unverified",
-  "notes": "No verified Ontario recruiter match. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact."
+  "notes": "No verified Ontario recruiter match for the consulting brand. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact. Shared phone with Global Link Recruitment. A separate operating-name match REC-0000004809 does not verify Consulting. Confirm entity, licence and fee terms. One contact only. https://globallinkrecruitment.com/service/francophone-mobility-work-permit/"
  },
  {
   "company": "VIP Recrutements Services",
@@ -458,5 +458,85 @@
   "kind": "Agencies",
   "license": "ON unverified",
   "notes": "Agency site states no applicant fees and Francophone Mobility recruitment outside Quebec. Ontario snapshot 2026-12-21 (Oshawa operating name) • renewal under review, permitted to recruit foreign nationals only for positions at or above the median hourly wage. Hold pending current licence and conditions check."
+ },
+ {
+  "company": "FrancophoneMobility.ca / FrancoCana",
+  "id": "https://francophonemobility.ca/workers/",
+  "title": "Platform",
+  "url": "https://francophonemobility.ca/workers/",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 matching · no job-finding fee stated. Worker form on app.francocana.com. Confirm the operator, Ontario coverage and whether paid permit help is optional. Mostly smaller markets. https://francophonemobility.ca/contact/"
+ },
+ {
+  "company": "Switchly",
+  "id": "https://switchly.ca/work-in-canada",
+  "title": "Job board",
+  "url": "https://switchly.ca/work-in-canada",
+  "permit": "C16 signal",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Job board only. No recruiter status inferred. Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Free direct applications. Filter for Ontario and C16 then confirm each employer’s claim. This is a board, not a recruiter."
+ },
+ {
+  "company": "DF Booking • Technology",
+  "id": "https://www.dfbooking.com/recruitment/technology",
+  "title": "IT recruiter",
+  "url": "https://www.dfbooking.com/recruitment/technology",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 and Canadian IT recruitment are described together. No placement fee stated. Verify the legal recruiter, Ontario authority, GTA mandate and any additional costs."
+ },
+ {
+  "company": "IMMIG Consulting",
+  "id": "https://www.immigconsulting.com/",
+  "title": "Recruiter",
+  "url": "https://www.immigconsulting.com/",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Morocco to Ontario sourcing. Free for employers does not establish worker terms. Verify operator and intake before sharing a CV."
+ },
+ {
+  "company": "CSEPR • Attraction de talents internationaux",
+  "id": "https://csepr.ca/not-classified/preselection-ati/",
+  "title": "Regional program",
+  "url": "https://csepr.ca/not-classified/preselection-ati/",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Eastern Ontario outside GTA. Free matching for qualified candidates abroad. Use the current ATI pre-screen. Ask for a secure document route before sharing identity records. https://csepr.ca/employeur-employer/paif/"
+ },
+ {
+  "company": "SÉO • Recrute Nord",
+  "id": "https://www.seo-ont.ca/recrutenord",
+  "title": "Regional program",
+  "url": "https://www.seo-ont.ca/recrutenord",
+  "permit": "C16 signal",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Northern Ontario talent pool for future needs. Separate from Toronto. Confirm candidate fees and whether a role uses C16. https://www.seo-ont.ca/article/destination-canada-la-soci%C3%A9t%C3%A9-%C3%A9conomique-de-l-ontario-%C3%A0-paris-et-rabat-pour-recruter-des-talents"
+ },
+ {
+  "company": "MRSInc International Placement",
+  "id": "https://mrsinc.ca/",
+  "title": "Recruiter",
+  "url": "https://mrsinc.ca/",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 and Ontario recruitment. Focus on trades, healthcare and hospitality. Check for application support mandates and worker fees."
+ },
+ {
+  "company": "Career Canada Immigration",
+  "id": "https://careercanadaimmigration.com/",
+  "title": "Recruitment and immigration",
+  "url": "https://careercanadaimmigration.com/",
+  "permit": "Explicit pathway",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Employer recruitment and C16 services. Verify legal agency, worker fees, Toronto IT remit and any separate immigration contract."
  }
 ]
