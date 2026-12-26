@@ -4,10 +4,11 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlsplit
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup as Soup
 
-today = dt.datetime.now(dt.timezone.utc).date()
+today = dt.datetime.now(ZoneInfo('America/Toronto')).date()
 date = today.isoformat()
 city = re.compile(r'\b(Toronto|Mississauga|Oakville|Brampton|Burlington|Markham|Vaughan|North York|Etobicoke|Richmond Hill|Scarborough|Ajax|Pickering|Whitby|Oshawa|Milton|Newmarket|Aurora|Concord|Thornhill|GTA)\b(?!,? (?:MA|VT|WA|CO|IL|California|Massachusetts|Vermont|Colorado|Minnesota|US)\b)', re.I)
 target = re.compile(r'\b(?:support|service desk|help ?desk|application[s]? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|soutien|assistance technique|veeva|regulatory systems|vault rim|product specialist|client solutions engineer)\b',re.I)
@@ -88,6 +89,11 @@ def bank(query):
         fields=[clean(x).split(': ',1)[-1] for x in re.split('<br[^>]*>',e.findtext('{*}summary') or '')]
         if len(fields)<3:continue
         rows.append(row(fields[2],e.findtext('{*}title'),fields[1],e.find('{*}link').get('href'),salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank #'+fields[0]))
+        if rows[-1]:
+            link=re.match(r'https://(?:[a-z.]+\.)?jobbank\.gc\.ca/jobsearch/jobposting/(\d+)',rows[-1]['url'])
+            if link:rows[-1]['url']='https://www.jobbank.gc.ca/jobsearch/jobposting/'+link[1]
+            posted=day(e.findtext('{*}published'))
+            if posted:rows[-1]['posted']=posted
     return rows,len(entries)
 def ats(k,b,name):
     urls={'lever':f'https://api.lever.co/v0/postings/{b}?mode=json','greenhouse':f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true','ashby':f'https://api.ashbyhq.com/posting-api/job-board/{b}'}
@@ -102,7 +108,12 @@ def ats(k,b,name):
         else:
             t=j['title'];l=j.get('location') or '';u=j['jobUrl'];desc=j.get('descriptionPlain','')
         if j.get('isRemote') or j.get('workplaceType')=='remote': l='Remote '+(l or '')
-        rows.append(row(name,t,l,u,desc,jid=j['id'],source=k.title()))
+        item=row(name,t,l,u,desc,jid=j['id'],source=k.title())
+        if item:
+            posted=day(j.get('first_published') or j.get('publishedAt') or j.get('datePosted'))
+            if posted:item['posted']=posted
+            if day(j.get('validThrough')):item['until']=day(j['validThrough'])
+            rows.append(item)
     return rows,len(jobs)
 def task(args):
     func,*args=args
@@ -124,6 +135,91 @@ def jobs():
 
 def norm(s):
     return re.sub('[^a-z0-9]','',re.sub(r'\b(inc|corp|ltd|canada|limited|technologies|corporation)\b','',s.lower()))
+def day(value):
+    try:
+        return dt.date.fromisoformat(str(value)[:10]).isoformat()
+    except ValueError:
+        return ''
+
+def detail(job):
+    """Check only known public job sites. Never follow links to social sites."""
+    url = job['url']
+    host = urlsplit(url).hostname
+    bank = host in ('www.jobbank.gc.ca', 'jobbank.gc.ca')
+    if not bank and host not in ('builtintoronto.com','www.builtintoronto.com','www.eluta.ca',
+                                'beyondbilingual.net','www.beyondbilingual.net','bilingualsource.com','www.bilingualsource.com'):
+        return {'state':'Verify'}
+    try:
+        time.sleep(.45)
+        r=requests.get(url,timeout=(4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+        if r.status_code in (404,410):return {'state':'Closed'}
+        if r.status_code!=200:return {'state':'Verify'}
+        s=Soup(r.content,'html.parser')
+        content=(s.select_one('main') or s).get_text(' ',strip=True)
+        if re.search(r'(?:this (?:job|position|posting|job posting|vacancy) (?:has (?:expired|closed|been filled)|is (?:closed|no longer (?:available|active|accepting applications)))|job posting expired|no longer accepting applications|job not found)',content,re.I):
+            return {'state':'Closed'}
+        if bank and re.search(r'Job Bank\s*#\s*'+re.escape(job['id'])+r'\b',content):
+            out={'state':'Verify'}
+            m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
+            if m and day(m[1]):out.update(until=m[1],state='Active')
+            m=re.search(r'Posted on (\w+ \d+, \d{4})',content)
+            if m:
+                try:out['posted']=dt.datetime.strptime(m[1],'%B %d, %Y').date().isoformat()
+                except ValueError:pass
+            if 'with or without a valid Canadian work permit' in content:out['permit']='International'
+            elif 'Do not apply if you are not authorized' in content:out['permit']='Restricted'
+            return out
+        for tag in s.select('script[type="application/ld+json"]'):
+            try:data=json.loads(tag.get_text())
+            except ValueError:continue
+            entries=data if isinstance(data,list) else data.get('@graph',[data]) if isinstance(data,dict) else []
+            for entry in entries:
+                if not isinstance(entry,dict) or entry.get('@type')!='JobPosting':continue
+                if norm(clean(entry.get('title'))) != norm(job['title']):continue
+                out={'state':'Active'}
+                for field,prop in [('posted','datePosted'),('until','validThrough')]:
+                    if day(entry.get(prop)):out[field]=day(entry[prop])
+                logo=(entry.get('hiringOrganization') or {}).get('logo')
+                if isinstance(logo,dict):logo=logo.get('url')
+                if isinstance(logo,str) and logo.startswith('https://') and '?' not in logo:out['logo']=logo
+                return out
+        heading=text(s,'h1')
+        if not bank and norm(job['title']) in norm(heading) and re.search(r'\bapply (?:now|for this (?:job|position)|on|to)\b',content,re.I):
+            return {'state':'Active'}
+    except (requests.RequestException,ValueError,TypeError,AttributeError):
+        pass
+    return {'state':'Verify'}
+
+def verify(output):
+    now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    supplemental=json.loads(Path('jobbank.json').read_text())
+    queue={j['url']:j for j in supplemental}
+    for group in output.values():
+        for j in group['rows']:
+            if group.get('error'):
+                j['state']='Verify'
+            elif group['channel']=='ats':
+                j.update(state='Active',checkedAt=now)
+            else:queue[j['url']]=j
+    with ThreadPoolExecutor(5) as pool:
+        checks=dict(zip(queue,pool.map(detail,queue.values())))
+    for url,v in checks.items():
+        v['checkedAt']=now
+        if v.get('until','9999')<date:v['state']='Closed'
+    for group in output.values():
+        kept=[]
+        for j in group['rows']:
+            result=checks.get(j['url'])
+            if result:
+                j.update(result)
+                if result['state']=='Active':j['seen']=date
+            if j.get('state')!='Closed' and j.get('until','9999')>=date:kept.append(j)
+        group['rows']=kept
+    # Keep negative checks so the separate curated list cannot reintroduce a closed role.
+    output['Job Bank checks']={'channel':'bank','date':date,'rows':[],
+        'checks':{j['url']:checks[j['url']] for j in supplemental}}
+    print('Detail checks:',{k:sum(v['state']==k for v in checks.values()) for k in ('Active','Closed','Verify')})
+
 def publish(results):
     path=Path('feed.json')
     old=json.loads(path.read_text()) if path.exists() else {}
@@ -160,6 +256,7 @@ def publish(results):
     print('\n'.join(lines))
     if os.getenv('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('\n'.join(lines)+'\n')
     if not sum(v[1] for v in stats.values()):raise RuntimeError('No boards responded')
+    verify(output)
     path.write_text(json.dumps(output,ensure_ascii=False,indent=1)+'\n')
 if __name__=='__main__':
     with ThreadPoolExecutor(4) as pool:
