@@ -1,4 +1,247 @@
 {
+ "3663125": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3679518": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3682110": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
+ },
+ "3694671": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
+  "signals": [
+   "Support"
+  ],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3710172": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3733452": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
+ },
+ "3735490": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "Restricted",
+  "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
+ },
+ "3736204": {
+  "date": "2026-12-27",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
+  "signals": [],
+  "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3751095": {
+  "date": "2026-12-26",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "6852954": {
+  "date": "2026-12-26",
+  "url": "https://careers.airbnb.com/positions/6852954?gh_jid=6852954",
+  "signals": [
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Preferred",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "7230257": {
+  "date": "2026-12-26",
+  "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257",
+  "signals": [],
+  "language": "Preferred",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8068523": {
+  "date": "2026-12-26",
+  "url": "https://www.samsara.com/company/careers/roles/8068523?gh_jid=8068523",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Asset",
+  "reason": "Form requires confirmation of current Canadian residence.",
+  "permit": "Restricted"
+ },
+ "8154304": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8154304",
+  "signals": [
+   "SaaS",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8203975": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8203975",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8203977": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8203977",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8237533": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8237533",
+  "signals": [
+   "API",
+   "Data",
+   "Integration"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8263092": {
+  "date": "2026-12-26",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092",
+  "signals": [],
+  "language": "Unknown"
+ },
+ "8281536": {
+  "date": "2026-12-26",
+  "url": "https://stripe.com/jobs/search?gh_jid=8281536",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Integration",
+   "Stretch"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8282635": {
+  "date": "2026-12-27",
+  "url": "https://www.samsara.com/company/careers/roles/8282635?gh_jid=8282635",
+  "permit": "Restricted",
+  "reason": "The remote role is explicitly open to candidates based in Canada."
+ },
+ "8411604": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604",
+  "signals": [],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8411611": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
+  "signals": [],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8430026": {
+  "date": "2026-12-26",
+  "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
+  "signals": [
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Stretch",
+   "Support"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening",
+  "check": "Review nine years of experience and object storage."
+ },
+ "8473230": {
+  "date": "2026-12-26",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8473230",
+  "signals": [
+   "SaaS",
+   "Incidents"
+  ],
+  "language": "Unknown",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
+ "8498922": {
+  "date": "2026-12-26",
+  "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
+  "signals": [
+   "SaaS",
+   "API",
+   "Integration",
+   "Incidents",
+   "Ownership"
+  ],
+  "language": "Asset",
+  "reason": "Form asks about sponsorship or work authorization.",
+  "permit": "Screening"
+ },
  "li-4501853129": {
   "date": "2026-12-26",
   "url": "https://ca.linkedin.com/jobs/view/regulatory-information-management-veeva-rim-at-acestack-4501853129",
@@ -176,23 +419,6 @@
   "language": "Unknown",
   "permit": "Screening",
   "reason": "Form asks about sponsorship or work authorization."
- },
- "8430026": {
-  "date": "2026-12-26",
-  "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026",
-  "signals": [
-   "API",
-   "Systems",
-   "Integration",
-   "Diagnosis",
-   "Incidents",
-   "Stretch",
-   "Support"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening",
-  "check": "Review nine years of experience and object storage."
  },
  "54ead024e49cdf64349a": {
   "date": "2026-12-26",
@@ -987,99 +1213,6 @@
   "permit": "Screening",
   "reason": "Form asks about sponsorship or work authorization."
  },
- "8237533": {
-  "date": "2026-12-26",
-  "url": "https://stripe.com/jobs/search?gh_jid=8237533",
-  "signals": [
-   "API",
-   "Data",
-   "Integration"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8203977": {
-  "date": "2026-12-26",
-  "url": "https://stripe.com/jobs/search?gh_jid=8203977",
-  "signals": [
-   "SaaS",
-   "API",
-   "Data",
-   "Integration",
-   "Stretch"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8281536": {
-  "date": "2026-12-26",
-  "url": "https://stripe.com/jobs/search?gh_jid=8281536",
-  "signals": [
-   "SaaS",
-   "API",
-   "Data",
-   "Integration",
-   "Stretch"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8203975": {
-  "date": "2026-12-26",
-  "url": "https://stripe.com/jobs/search?gh_jid=8203975",
-  "signals": [
-   "SaaS",
-   "API",
-   "Data",
-   "Systems",
-   "Integration",
-   "Diagnosis",
-   "Stretch"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8154304": {
-  "date": "2026-12-26",
-  "url": "https://stripe.com/jobs/search?gh_jid=8154304",
-  "signals": [
-   "SaaS",
-   "Stretch",
-   "Support"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "7230257": {
-  "date": "2026-12-26",
-  "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257",
-  "signals": [],
-  "language": "Preferred",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "6852954": {
-  "date": "2026-12-26",
-  "url": "https://careers.airbnb.com/positions/6852954?gh_jid=6852954",
-  "signals": [
-   "Incidents",
-   "Ownership"
-  ],
-  "language": "Preferred",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8263092": {
-  "date": "2026-12-26",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8263092",
-  "signals": [],
-  "language": "Unknown"
- },
  "8702798002": {
   "date": "2026-12-26",
   "url": "https://job-boards.greenhouse.io/opentable/jobs/8702798002",
@@ -1091,61 +1224,6 @@
   "language": "Unknown",
   "permit": "Screening",
   "reason": "Form asks about sponsorship or work authorization."
- },
- "8473230": {
-  "date": "2026-12-26",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8473230",
-  "signals": [
-   "SaaS",
-   "Incidents"
-  ],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8068523": {
-  "date": "2026-12-26",
-  "url": "https://www.samsara.com/company/careers/roles/8068523?gh_jid=8068523",
-  "signals": [
-   "SaaS",
-   "API",
-   "Integration",
-   "Incidents",
-   "Ownership"
-  ],
-  "language": "Asset",
-  "reason": "Form requires confirmation of current Canadian residence.",
-  "permit": "Restricted"
- },
- "8498922": {
-  "date": "2026-12-26",
-  "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
-  "signals": [
-   "SaaS",
-   "API",
-   "Integration",
-   "Incidents",
-   "Ownership"
-  ],
-  "language": "Asset",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8411604": {
-  "date": "2026-12-26",
-  "url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604",
-  "signals": [],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
- },
- "8411611": {
-  "date": "2026-12-26",
-  "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611",
-  "signals": [],
-  "language": "Unknown",
-  "reason": "Form asks about sponsorship or work authorization.",
-  "permit": "Screening"
  },
  "4488754009": {
   "date": "2026-12-26",
@@ -1222,54 +1300,6 @@
   "permit": "Screening",
   "reason": "Form asks about citizenship and work eligibility.",
   "check": "Check eligibility, location and time-zone requirements."
- },
- "3694671": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
-  "signals": [
-   "Support"
-  ],
-  "language": "Unknown",
-  "permit": "International",
-  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
- },
- "3710172": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "International",
-  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
- },
- "3679518": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "International",
-  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
- },
- "3663125": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "International",
-  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
- },
- "3736204": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "International",
-  "reason": "Job Bank welcomes candidates with or without a valid Canadian work permit."
- },
- "3751095": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
-  "signals": [],
-  "language": "Unknown"
  },
  "651924524906124305": {
   "date": "2026-12-26",
@@ -2098,28 +2128,10 @@
   "signals": [],
   "language": "Unknown"
  },
- "3733452": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "Restricted",
-  "reason": "Posting requires existing work authorization."
- },
- "3735490": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "Restricted",
-  "reason": "Posting requires existing work authorization."
- },
- "3682110": {
-  "date": "2026-12-26",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933",
-  "signals": [],
-  "language": "Unknown",
-  "permit": "Restricted",
-  "reason": "Posting requires existing work authorization."
+ "li-4500135522": {
+  "date": "2026-12-27",
+  "url": "https://careers.patsnap.com/o/technical-product-support-specialist-1/c/new",
+  "permit": "Screening",
+  "reason": "The application asks about current Canadian work rights and present or future sponsorship."
  }
 }
