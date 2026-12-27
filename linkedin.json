@@ -9,7 +9,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -22,7 +22,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -48,7 +48,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -74,7 +74,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -87,7 +87,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -100,7 +100,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -152,7 +152,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -204,7 +204,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "On-site English/French help desk and application troubleshooting. Verify availability and work authorization."
  },
  {
@@ -217,7 +217,7 @@
   "permit": "Unknown",
   "salary": "$56,000–$79,400",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-27",
   "notes": "English and Canadian French service desk support. Verify availability and work authorization."
  },
  {
@@ -258,5 +258,96 @@
   "fit": "Review",
   "seen": "2026-12-26",
   "notes": "Oracle HR and finance application support and integration. French is an asset. Verify availability and work authorization."
+ },
+ {
+  "company": "Patsnap",
+  "title": "Technical Product Support Specialist",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/technical-product-support-specialist-at-patsnap-4500135522",
+  "id": "li-4500135522",
+  "lang": "Review",
+  "permit": "Screening",
+  "salary": "$60,000–$72,000",
+  "fit": "High",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. REST APIs, SSO, integrations and AI workflows. Wednesday in Toronto. Form asks about work rights and sponsorship."
+ },
+ {
+  "company": "GHD",
+  "title": "Technical Application Support Specialist",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/technical-application-support-specialist-at-ghd-4495048086",
+  "id": "li-4495048086",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "$70,000–$85,000",
+  "fit": "High",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. Tier 2 SaaS support, SQL diagnostics and technical escalations. Hybrid."
+ },
+ {
+  "company": "CAAT Pension Plan",
+  "title": "Application Support Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/application-support-analyst-at-caat-pension-plan-4501285421",
+  "id": "li-4501285421",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "$73,200–$86,100",
+  "fit": "High",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. Production application stability and major incident escalation."
+ },
+ {
+  "company": "YouPotential",
+  "title": "Application Support",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/application-support-at-youpotential-4496674412",
+  "id": "li-4496674412",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. Q Wealth application support, production SQL and incident ownership. Confirm hiring entity."
+ },
+ {
+  "company": "Jonas Software",
+  "title": "Bilingual Technical Support Specialist",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-technical-support-specialist-at-jonas-software-4462732235",
+  "id": "li-4462732235",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "High",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. French and English Tier 1 SaaS support. Check language requirements."
+ },
+ {
+  "company": "CI Financial",
+  "title": "Service Desk Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/service-desk-analyst-at-ci-financial-4492496155",
+  "id": "li-4492496155",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. In-office end-user support, connectivity and Microsoft 365."
+ },
+ {
+  "company": "Systematix",
+  "title": "Service Desk Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/service-desk-analyst-at-systematix-4494702010",
+  "id": "li-4494702010",
+  "lang": "Review",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-27",
+  "notes": "Verify opening. On-site service desk in Liberty Village, supporting internal and external users."
  }
 ]
