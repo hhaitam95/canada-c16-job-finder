@@ -568,5 +568,15 @@
   "kind": "Agencies",
   "license": "ON active",
   "notes": "Hold. Ontario snapshot 2026-12-21 shows recruiter REC-0000020830 active, expiry 2028-12-09. Recheck current status. Toronto recruitment page confirms Ontario service. Public company profile lists Francophone Mobility. No candidate-fee policy or current C16 vacancy verified. https://ca.linkedin.com/company/allo-canada-rh"
+ },
+ {
+  "company": "RCI International",
+  "id": "https://rcinternational.net/employeurs.html",
+  "title": "Francophone Mobility • hold",
+  "url": "https://rcinternational.net/employeurs.html",
+  "permit": "C16 signal",
+  "kind": "Agencies",
+  "license": "ON unverified",
+  "notes": "Hold. Employer page describes Ontario recruitment and Francophone Mobility outside Quebec. No verified Canadian candidate-fee policy or matching recruiter licence under the advertised name in the 2026-12-21 Ontario snapshot. Confirm legal entity, fees and current licence. https://rcinternational.net/employeurs.html"
  }
 ]
