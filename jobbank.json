@@ -10,7 +10,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3694671 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -24,7 +24,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3710172 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -38,7 +38,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3679518 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -52,7 +52,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
  },
  {
@@ -66,7 +66,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3736204 • On-site management role requiring 3 to under 5 years. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
  },
  {
@@ -80,7 +80,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3733452 • Current Canadian work authorization required."
  },
  {
@@ -94,7 +94,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3735490 • Current Canadian work authorization required."
  },
  {
@@ -108,7 +108,49 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Job Bank #3682110 • Current Canadian work authorization required."
+ },
+ {
+  "id": "3749533",
+  "company": "F J Construction specialties ltd",
+  "title": "Information Systems Analyst – Computer Systems",
+  "city": "Mississauga",
+  "salary": "$48.10/hr",
+  "until": "2027-01-05",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "International",
+  "seen": "2026-12-28",
+  "notes": "Job Bank #3749533 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed."
+ },
+ {
+  "id": "3677552",
+  "company": "Dhatt Transfreight Service Inc.",
+  "title": "Network Support Technician",
+  "city": "Mississauga",
+  "salary": "$37.75/hr",
+  "until": "2027-01-04",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "International",
+  "seen": "2026-12-28",
+  "notes": "Job Bank #3677552 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed."
+ },
+ {
+  "id": "3655904",
+  "company": "LATENTBRIDGE LTD.",
+  "title": "Business Systems Analyst",
+  "city": "Mississauga",
+  "salary": "$101,000/year",
+  "until": "2027-01-01",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50214413",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Restricted",
+  "seen": "2026-12-28",
+  "notes": "Job Bank #3655904 • Current Canadian work authorization required."
  }
 ]
