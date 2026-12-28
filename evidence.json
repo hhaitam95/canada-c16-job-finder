@@ -1,14 +1,26 @@
 {
+ "3655904": {
+  "date": "2026-12-28",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50214413",
+  "permit": "Restricted",
+  "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
+ },
  "3663125": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
   "signals": [],
   "language": "Unknown",
   "permit": "International",
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
+ "3677552": {
+  "date": "2026-12-28",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
  "3679518": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
   "signals": [],
   "language": "Unknown",
@@ -16,7 +28,7 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3682110": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933",
   "signals": [],
   "language": "Unknown",
@@ -24,7 +36,7 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3694671": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
   "signals": [
    "Support"
@@ -34,7 +46,7 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3710172": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
   "signals": [],
   "language": "Unknown",
@@ -42,7 +54,7 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3733452": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
   "signals": [],
   "language": "Unknown",
@@ -50,7 +62,7 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3735490": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
   "signals": [],
   "language": "Unknown",
@@ -58,10 +70,16 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3736204": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
   "signals": [],
   "language": "Unknown",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
+ "3749533": {
+  "date": "2026-12-28",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
   "permit": "International",
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
@@ -2133,5 +2151,23 @@
   "url": "https://careers.patsnap.com/o/technical-product-support-specialist-1/c/new",
   "permit": "Screening",
   "reason": "The application asks about current Canadian work rights and present or future sponsorship."
+ },
+ "li-4499600408": {
+  "date": "2026-12-28",
+  "url": "https://interac.wd3.myworkdayjobs.com/Interac/job/Toronto/End-User-Services--Analyst_REQ-2430",
+  "permit": "Restricted",
+  "reason": "Full-time eligibility to work in Canada required."
+ },
+ "li-4461071462": {
+  "date": "2026-12-28",
+  "url": "https://otppb.wd3.myworkdayjobs.com/en-US/OntarioTeachers_Careers/job/Associate-Systems-Analyst--12-month-contract-_7215",
+  "permit": "Restricted",
+  "reason": "Candidates must be legally entitled to work in the country of the role."
+ },
+ "li-4498583928": {
+  "date": "2026-12-28",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-help-desk-at-planit-search-4498583928",
+  "permit": "Restricted",
+  "reason": "Only applicants eligible to work in Canada without visa sponsorship will be contacted."
  }
 }
