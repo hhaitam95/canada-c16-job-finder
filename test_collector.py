@@ -43,6 +43,18 @@ class CollectorTests(unittest.TestCase):
                 Path('feed.json').write_text(json.dumps({'failed':old}))
                 self.assertEqual([x['state'] for x in run()['failed']['rows']],['Verify'] if days==2 else [])
 
+    @patch.object(c.time, 'sleep')
+    @patch.object(c.requests, 'get')
+    def test_bank_feed_id_and_public_number(self,get,sleep):
+        get.return_value.status_code=200
+        get.return_value.content=b'<main>Source Job Bank #1234567 <p>Advertised until 2030-01-02</p>with or without a valid Canadian work permit</main>'
+        job=dict(id='652213024125293585',title='User support technician',url='https://www.jobbank.gc.ca/jobsearch/jobposting/50999612')
+        result=c.detail(job)
+        self.assertEqual((result['state'],result['bankRef'],result['permit']),('Active','1234567','International'))
+        self.assertEqual(c.detail(dict(job,id='1234568'))['state'],'Verify')
+        get.return_value.content=b'<main>Advertised until 2030-01-02</main>'
+        self.assertEqual(c.detail(job)['state'],'Verify')
+
     def test_social_links_never_fetched(self):
         with patch.object(c.requests,'get') as get:
             self.assertEqual(c.detail({'url':'https://www.linkedin.com/jobs/view/123'})['state'],'Verify')
