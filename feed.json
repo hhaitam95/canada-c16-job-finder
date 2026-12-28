@@ -1,6 +1,6 @@
 {
  "lever numeris": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -21,14 +21,14 @@
     "fit": "Review",
     "notes": "Lever • Toronto, Ontario. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 2,
   "channel": "ats"
  },
  "lever pointclickcare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -48,7 +48,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -69,7 +69,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -87,7 +87,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -105,7 +105,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -123,7 +123,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Remote or Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -144,7 +144,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -166,14 +166,14 @@
     "fit": "Review",
     "notes": "Lever • Remote or Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 73,
   "channel": "ats"
  },
  "lever tali-ai": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -194,7 +194,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -213,14 +213,14 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 4,
   "channel": "ats"
  },
  "lever chargelab-inc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -243,7 +243,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -266,14 +266,14 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 5,
   "channel": "ats"
  },
  "lever air-tek": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -296,7 +296,7 @@
     "fit": "High",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -315,14 +315,14 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 12,
   "channel": "ats"
  },
  "lever veeva": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -344,7 +344,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -366,7 +366,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -387,7 +387,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -409,32 +409,32 @@
     "fit": "Review",
     "notes": "Lever • Remote Canada - Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 869,
   "channel": "ats"
  },
  "lever jamcity": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "ats"
  },
  "lever caseware": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 30,
   "channel": "ats"
  },
  "lever ciandt": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 65,
   "channel": "ats"
  },
  "lever eqbank": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -454,7 +454,7 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -477,7 +477,7 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -495,20 +495,20 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 56,
   "channel": "ats"
  },
  "lever alloy": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "ats"
  },
  "greenhouse capintel": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -534,14 +534,14 @@
     "notes": "Greenhouse • Toronto, ON (Hybrid). Verify requirements and permit support at source.",
     "posted": "2026-12-18",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 8,
   "channel": "ats"
  },
  "greenhouse geotab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -563,7 +563,7 @@
     "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-22",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -586,14 +586,14 @@
     "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-24",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 65,
   "channel": "ats"
  },
  "greenhouse affirm": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -612,7 +612,7 @@
     "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-17",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -634,7 +634,7 @@
     "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-11",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -656,14 +656,14 @@
     "notes": "Greenhouse • Remote Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-23",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 202,
   "channel": "ats"
  },
  "greenhouse stripe": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -684,7 +684,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-05",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -707,7 +707,7 @@
     "notes": "Greenhouse • Chicago, Toronto. Verify requirements and permit support at source.",
     "posted": "2026-09-22",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -730,7 +730,7 @@
     "notes": "Greenhouse • Toronto. Verify requirements and permit support at source.",
     "posted": "2026-11-12",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -755,7 +755,7 @@
     "notes": "Greenhouse • Toronto or Chicago. Verify requirements and permit support at source.",
     "posted": "2026-10-07",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -776,50 +776,50 @@
     "notes": "Greenhouse • Toronto. Verify requirements and permit support at source.",
     "posted": "2026-09-04",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
-  "total": 722,
+  "total": 721,
   "channel": "ats"
  },
  "greenhouse coinbase": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 214,
   "channel": "ats"
  },
  "greenhouse robinhood": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 218,
   "channel": "ats"
  },
  "greenhouse twilio": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 111,
   "channel": "ats"
  },
  "greenhouse block": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 174,
   "channel": "ats"
  },
  "greenhouse okta": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 313,
+  "total": 312,
   "channel": "ats"
  },
  "greenhouse hootsuite": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 21,
   "channel": "ats"
  },
  "greenhouse airbnb": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -836,7 +836,7 @@
     "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source.",
     "posted": "2025-09-04",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -856,38 +856,38 @@
     "notes": "Greenhouse • Montreal, Canada, Toronto, Canada, Vancouver, Canada. Verify requirements and permit support at source.",
     "posted": "2025-04-30",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 198,
   "channel": "ats"
  },
  "greenhouse pagerduty": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 47,
   "channel": "ats"
  },
  "greenhouse lyft": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 153,
+  "total": 152,
   "channel": "ats"
  },
  "greenhouse datadog": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 375,
+  "total": 374,
   "channel": "ats"
  },
  "greenhouse elastic": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 315,
   "channel": "ats"
  },
  "greenhouse mongodb": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -911,56 +911,56 @@
     "notes": "Greenhouse • Toronto. Verify requirements and permit support at source.",
     "posted": "2026-10-08",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 441,
   "channel": "ats"
  },
  "greenhouse pinterest": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 135,
   "channel": "ats"
  },
  "greenhouse brex": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 283,
   "channel": "ats"
  },
  "greenhouse reddit": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 170,
   "channel": "ats"
  },
  "greenhouse instacart": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 67,
   "channel": "ats"
  },
  "greenhouse databricks": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 716,
+  "total": 715,
   "channel": "ats"
  },
  "greenhouse d2l": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 27,
   "channel": "ats"
  },
  "greenhouse flexport": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 232,
+  "total": 233,
   "channel": "ats"
  },
  "greenhouse opentable": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -982,7 +982,7 @@
     "notes": "Greenhouse • Canada (Remote). Verify requirements and permit support at source.",
     "posted": "2026-12-04",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1003,20 +1003,20 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-10-05",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 70,
   "channel": "ats"
  },
  "greenhouse stackadapt": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 68,
   "channel": "ats"
  },
  "greenhouse toast": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1036,26 +1036,26 @@
     "notes": "Greenhouse • Remote, Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-18",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
-  "total": 307,
+  "total": 305,
   "channel": "ats"
  },
  "greenhouse grafanalabs": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 97,
   "channel": "ats"
  },
  "greenhouse zoominfo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 76,
   "channel": "ats"
  },
  "greenhouse gitlab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1079,20 +1079,20 @@
     "notes": "Greenhouse • Remote, Canada; Remote, United States. Verify requirements and permit support at source.",
     "posted": "2026-08-20",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
-  "total": 246,
+  "total": 245,
   "channel": "ats"
  },
  "greenhouse circleci": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 17,
   "channel": "ats"
  },
  "greenhouse samsara": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1111,7 +1111,7 @@
     "notes": "Greenhouse • Remote - Canada. Verify requirements and permit support at source.",
     "posted": "2026-08-10",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1130,7 +1130,7 @@
     "notes": "Greenhouse • Remote - Toronto. Verify requirements and permit support at source.",
     "posted": "2026-12-17",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1155,32 +1155,32 @@
     "notes": "Greenhouse • Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver. Verify requirements and permit support at source.",
     "posted": "2026-10-27",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
-  "total": 319,
+  "total": 321,
   "channel": "ats"
  },
  "greenhouse zscaler": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 319,
+  "total": 315,
   "channel": "ats"
  },
  "greenhouse cockroachlabs": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "ats"
  },
  "greenhouse fivetran": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 170,
   "channel": "ats"
  },
  "greenhouse dropbox": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1203,7 +1203,7 @@
     "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source.",
     "posted": "2026-12-02",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1228,7 +1228,7 @@
     "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source.",
     "posted": "2026-12-04",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1252,44 +1252,44 @@
     "notes": "Greenhouse • Remote - Canada: Select locations. Verify requirements and permit support at source.",
     "posted": "2026-12-03",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 82,
   "channel": "ats"
  },
  "greenhouse ripple": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 97,
   "channel": "ats"
  },
  "greenhouse braze": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 386,
   "channel": "ats"
  },
  "greenhouse faire": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 69,
   "channel": "ats"
  },
  "greenhouse leagueinc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "ats"
  },
  "greenhouse appdirect": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 25,
   "channel": "ats"
  },
  "greenhouse questrade": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1309,7 +1309,7 @@
     "notes": "Greenhouse • Canada; Toronto, Ontario, Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-01",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1331,7 +1331,7 @@
     "notes": "Greenhouse • Toronto, Ontario, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-13",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1355,14 +1355,14 @@
     "notes": "Greenhouse • Canada; Toronto, Ontario, Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-09",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 76,
   "channel": "ats"
  },
  "greenhouse unbounce": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1383,14 +1383,14 @@
     "notes": "Greenhouse • Remote, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-25",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 4,
   "channel": "ats"
  },
  "greenhouse axon": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -1416,7 +1416,7 @@
     "notes": "Greenhouse • Canada, Ontario - Remote. Verify requirements and permit support at source.",
     "posted": "2026-11-23",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -1441,122 +1441,122 @@
     "notes": "Greenhouse • Canada; Canada, Ontario - Remote. Verify requirements and permit support at source.",
     "posted": "2026-10-30",
     "state": "Active",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 447,
   "channel": "ats"
  },
  "greenhouse epicgames": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 105,
   "channel": "ats"
  },
  "greenhouse rockstargames": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 18,
   "channel": "ats"
  },
  "greenhouse roblox": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 254,
   "channel": "ats"
  },
  "greenhouse digitalextremes": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "ats"
  },
  "greenhouse applovin": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 34,
   "channel": "ats"
  },
  "greenhouse rocketlab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 583,
   "channel": "ats"
  },
  "greenhouse tenstorrent": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 140,
   "channel": "ats"
  },
  "greenhouse recursionpharmaceuticals": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 26,
   "channel": "ats"
  },
  "greenhouse scaleai": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 150,
+  "total": 151,
   "channel": "ats"
  },
  "greenhouse accesso": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "ats"
  },
  "greenhouse greenhouse": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 23,
   "channel": "ats"
  },
  "greenhouse sproutSocial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 21,
   "channel": "ats"
  },
  "greenhouse qualtrics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 207,
   "channel": "ats"
  },
  "greenhouse cloudbeds": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 59,
   "channel": "ats"
  },
  "greenhouse brainstation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "ats"
  },
  "greenhouse konradgroup": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 111,
   "channel": "ats"
  },
  "greenhouse tanium": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 70,
   "channel": "ats"
  },
  "greenhouse triplelift": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 13,
   "channel": "ats"
  },
  "ashby wealthsimple": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 26,
   "channel": "ats"
@@ -2125,42 +2125,43 @@
    }
   ],
   "total": 100,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank bilingual": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "bank"
  },
  "Job Bank analyst": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank technical": {
   "date": "2026-12-27",
   "rows": [],
   "total": 3,
-  "channel": "bank"
- },
- "Job Bank software": {
-  "date": "2026-12-26",
-  "rows": [],
-  "total": 5,
   "channel": "bank",
   "error": "ReadTimeout"
+ },
+ "Job Bank software": {
+  "date": "2026-12-28",
+  "rows": [],
+  "total": 3,
+  "channel": "bank"
  },
  "Job Bank support": {
   "date": "2026-12-27",
   "rows": [],
   "total": 0,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Beyond Bilingual": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -2178,8 +2179,8 @@
     "state": "Active",
     "posted": "2026-11-27",
     "until": "2027-01-26",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2197,8 +2198,8 @@
     "state": "Active",
     "posted": "2026-11-26",
     "until": "2027-01-25",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2216,8 +2217,8 @@
     "state": "Active",
     "posted": "2026-11-26",
     "until": "2027-01-25",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2237,8 +2238,8 @@
     "state": "Active",
     "posted": "2026-11-26",
     "until": "2027-01-25",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2256,15 +2257,15 @@
     "state": "Active",
     "posted": "2026-11-25",
     "until": "2027-01-24",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "bilingual"
  },
  "Bilingual Source": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -2283,8 +2284,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-12-23",
     "until": "2027-02-06",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2303,8 +2304,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-12-14",
     "until": "2027-01-28",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2327,8 +2328,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-12-02",
     "until": "2027-01-16",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2347,8 +2348,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-11-17",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2367,8 +2368,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-11-12",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2390,8 +2391,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-11-02",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2412,8 +2413,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-10-27",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2432,8 +2433,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-10-13",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2452,8 +2453,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-08-25",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -2472,8 +2473,8 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-08-10",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2495,63 +2496,63 @@
     "reason": "Posting requires existing eligibility or residence.",
     "posted": "2026-04-12",
     "until": "2027-01-08",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 65,
   "channel": "bilingual"
  },
  "Built In PagerDuty": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Expedia Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Toast": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Legora": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "builtin"
  },
  "Built In Capital One": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Supernova Technology": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Movable Ink": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In Snap Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In EliseAI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -2569,13 +2570,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-success-specialist-housing/7416334",
     "fit": "Review",
-    "notes": "Built In Toronto • 18 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 19 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2593,140 +2594,140 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-success-specialist-housing/12156891",
     "fit": "Review",
-    "notes": "Built In Toronto • 23 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 24 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 19,
   "channel": "builtin"
  },
  "Built In Square": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Capco": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Fluent, Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Morningstar": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 15,
   "channel": "builtin"
  },
  "Built In Qualtrics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Zynga": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In ServiceNow": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Cash App": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Airwallex": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In BuildOps": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In TransUnion": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 17,
   "channel": "builtin"
  },
  "Built In CDW": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 13,
   "channel": "builtin"
  },
  "Built In Justworks": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Mastercard": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Magnite": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Block": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Magna International": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Rokt": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Box": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Identity Digital": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In iManage": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -2747,129 +2748,129 @@
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-05/iManage logo_0.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 1,
   "channel": "builtin"
  },
  "Built In 8am (Formerly AffiniPay)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Collectors": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Grow Therapy": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Affirm": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Light & Wonder": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Teragonia": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Vivid Seats": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In VelocityEHS": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In SharkNinja": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In McCain Foods": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Citadel Securities": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Clear Street": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In PIMCO": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In KUBRA (now part of REPAY)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Kepler Communications": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Infrastructure Ontario": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Munchkin, Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Fragomen": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In IXL Learning": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Jonas Software": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -2891,13 +2892,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/product-support-technician/13829782",
     "fit": "High",
-    "notes": "Built In Toronto • 5 Days Ago Saved In-Office Markham, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 6 Days Ago Saved In-Office Markham, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -2916,26 +2917,26 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/product-specialist/12590311",
     "fit": "Review",
-    "notes": "Built In Toronto • 29 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • One Month Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-11-28",
     "until": "2026-12-28",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In WalterFedy": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In Moneris": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -2953,110 +2954,110 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-service-representative-ii-technical/13740908",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Office, Machaze, Manica, MOZ Sackville, NB, CAN New Brunswick, NJ, USA 9 Days Ago Saved Remote or Hybri. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Office, Machaze, Manica, MOZ Sackville, NB, CAN New Brunswick, NJ, USA 10 Days Ago Saved Remote or Hybr. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/moneris_solutions_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In ZS": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In OpenTable": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In OTT Financial Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 14,
   "channel": "builtin"
  },
  "Built In ZoomInfo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In HiBob": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Xero": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Faire": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Xpera Risk Mitigation & Investigation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Adyen": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In ServiceRocket": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In NVIDIA": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 14,
   "channel": "builtin"
  },
  "Built In Prometric": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Arrive Logistics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Parallelz": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Mitch Insurance Brokers": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In ERM": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -3075,8 +3076,8 @@
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/erm_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -3093,44 +3094,44 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/managing-technical-consultant-geochemistry/13752610",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Whitehorse, YT, CAN Vancouver, BC, CAN 9 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Whitehorse, YT, CAN Vancouver, BC, CAN 10 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/erm_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 9,
   "channel": "builtin"
  },
  "Built In CMC Markets": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Vivid Machines": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Bevertec": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 11,
   "channel": "builtin"
  },
  "Built In APEX Public Relations Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Loopio": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3155,8 +3156,8 @@
     "posted": "2026-12-16",
     "until": "2027-01-15",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-05/Loopio .jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [],
@@ -3170,32 +3171,32 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/senior-customer-success-manager-enterprise/12824752",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Vancouver, BC, CAN 23 Days Ago Saved In-Office or Remote 2 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Vancouver, BC, CAN 24 Days Ago Saved In-Office or Remote 2 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-05/Loopio .jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Mundipharma": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In EVERSANA": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In General Motors": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3213,14 +3214,14 @@
     "permit": "Restricted",
     "url": "https://builtintoronto.com/job/hil-simulation-integration-engineer/12196600",
     "fit": "Review",
-    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 10 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 11 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "reason": "Posting excludes sponsorship. Check any exception directly.",
     "posted": "2026-12-17",
     "until": "2027-01-16",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2025-06/gm_avatar_white_blue 1.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -3239,105 +3240,105 @@
     "permit": "Restricted",
     "url": "https://builtintoronto.com/job/senior-hil-simulation-integration-engineer/12196601",
     "fit": "Review",
-    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 10 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Oshawa, ON, CAN Markham, ON, CAN 11 Days Ago Saved Hybrid 2 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "reason": "Posting excludes sponsorship. Check any exception directly.",
     "posted": "2026-12-17",
     "until": "2027-01-16",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2025-06/gm_avatar_white_blue 1.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Revera Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Teneo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Indigo Books & Music Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "builtin"
  },
  "Built In Key Media": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In TAO Solutions Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Mountain Warehouse": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Groupe Média TFO": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In DV Trading": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Fulfillment IQ": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Optimus SBR": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Promise Robotics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In dentsu": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In ProResp Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Thorens Solutions": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Harry Rosen Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3360,57 +3361,57 @@
     "posted": "2026-12-13",
     "until": "2027-01-12",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 6,
   "channel": "builtin"
  },
  "Built In CI Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Forum Ventures": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In CSC Generation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Chubb": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Torex Gold Resources Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Canderel": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Minutes Solutions Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Beneva Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -3424,50 +3425,50 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/bilingual-english-french-customer-service-agent/13839423",
     "fit": "Review",
-    "notes": "Built In Toronto • 5 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 6 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://static.builtin.com/companies-assets/250269/logo/2e848d8d-9785-4b14-a285-b7a53b660053/company-logo-250269.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Blue Ant Media": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 13,
   "channel": "builtin"
  },
  "Built In Agentis Capital": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 15,
   "channel": "builtin"
  },
  "Built In Caravel Law LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Greenlight Consulting": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Harrison Street": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Jobber": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3485,13 +3486,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/manager-product-support-customer-support/13866374",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 4 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 5 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-01/jobber_software_logo.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -3509,104 +3510,104 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/manager-customer-success-technology/13012396",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 18 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Edmonton, AB, CAN Kitchener, ON, CAN Vancouver, BC, CAN 19 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-01/jobber_software_logo.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In ShyftLabs": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In G Adventures": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Element Fleet Management": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In TransPerfect": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Segal GCSE LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In Wolseley Canada": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Mitacs": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In DULCEDO Management": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Konrad Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In A.K.A. New Media Inc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Canadian Tire Corporation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Turo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In BMW Toronto": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Validus Risk Management": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Definity": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3627,8 +3628,8 @@
     "posted": "2026-12-17",
     "until": "2027-01-16",
     "logo": "https://static.builtin.com/companies-assets/241937/logo/629ba5c8-30ec-4113-87cb-d269fa94ec2d/Definity.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -3644,44 +3645,44 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/technical-account-manager-specialty-insurance/13203101",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 15 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 16 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-11",
     "until": "2027-01-10",
     "logo": "https://static.builtin.com/companies-assets/241937/logo/629ba5c8-30ec-4113-87cb-d269fa94ec2d/Definity.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Accord (inaccord.com)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Citylitics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Zulu Alpha Kilo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Invision AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Fundserv Inc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3702,80 +3703,80 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/bilingual-technical-support-analyst/13742513",
     "fit": "High",
-    "notes": "Built In Toronto • 9 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 10 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://static.builtin.com/companies-assets/287090/logo/a9de306d-f7a0-432b-9ff6-154ed0f4d0af/company-logo-287090.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Affinity.co": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Stewart Title": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In ISA Cybersecurity": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Sapsol Technologies Inc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Hextom Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Sofina Foods Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Stream": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In CBC/Radio-Canada": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Ontario Teachers' Pension Plan": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Exiger": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Abacum": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3796,87 +3797,87 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-05/Abacum.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 3,
   "channel": "builtin"
  },
  "Built In SAP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In Vault Credit Corporation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Knix": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 11,
   "channel": "builtin"
  },
  "Built In RMSI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Sunwing Vacations": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Reliance Home Comfort": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Loop Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In BDC": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Mentimeter AB": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Real Food for Real Kids": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Law Society of Ontario": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Open Farm Pet": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Achievers": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3899,8 +3900,8 @@
     "posted": "2026-12-24",
     "until": "2027-01-23",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-05/Achievers.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -3923,15 +3924,15 @@
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-05/Achievers.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 14,
   "channel": "builtin"
  },
  "Built In Dexterra Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -3954,45 +3955,45 @@
     "posted": "2026-12-16",
     "until": "2027-01-15",
     "logo": "https://static.builtin.com/companies-assets/244383/logo/13c8fb1f-7820-412c-bdbd-98920decfa06/company-logo-244383.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 10,
   "channel": "builtin"
  },
  "Built In The Trade Desk": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Guidewire Software": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In EF Education First": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Red Nucleus": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Takeda": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In 7shifts": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4015,8 +4016,8 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2023-03/7shifts.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -4038,15 +4039,15 @@
     "posted": "2026-12-02",
     "until": "2027-01-01",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2023-03/7shifts.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Zip": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4062,206 +4063,206 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/senior-customer-success-manager-technical-account-management/13919343",
     "fit": "Review",
-    "notes": "Built In Toronto • 3 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 4 Days Ago Saved Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2025-04/Zip_Glyph_Blue_400px_0.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In League": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "builtin"
  },
  "Built In Zero to One Strategic": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Uken Games": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In WoodGreen Community Services": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In SOCAN": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In d1g1t": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In The Brand Power Company": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Globeducate Canada Inc. - Blyth Academy": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Futurpreneur Canada": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In STAN AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In SGGG Fund Services Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Ataccama": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Ontario Transit Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In RepRisk": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Integrity Express Logistics LLC": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Edelman": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Entuitive": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In TripStack": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In billups": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In PayPal": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In CLS Catering Services Ltd.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In WestJet": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Extendicare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Sunwing Vacations Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Savanta": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Canada Pooch Ltd.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Fanatics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Metis Nation of Ontario": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Money Mart Financial Services": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In Fractal": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Royal College of Dental Surgeons of Ontario": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Iress": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4282,51 +4283,51 @@
     "posted": "2026-11-30",
     "until": "2026-12-30",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2023-12/iress_logo.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Yorkville University": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Switch Growth": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Quartermaster Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Objectway": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Reactiv": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Friendlier": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Leap Tools": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4347,8 +4348,8 @@
     "posted": "2026-12-19",
     "until": "2027-01-18",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-05/leap_tools_logo_0.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -4369,8 +4370,8 @@
     "posted": "2026-11-30",
     "until": "2026-12-30",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-05/leap_tools_logo_0.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -4387,26 +4388,26 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/manager-enterprise-customer-success-team/12592665",
     "fit": "Review",
-    "notes": "Built In Toronto • 29 Days Ago Saved Remote Canada. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • One Month Ago Saved Remote Canada. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-11-28",
     "until": "2026-12-28",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-05/leap_tools_logo_0.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 14,
   "channel": "builtin"
  },
  "Built In Granite REIT Holdings LP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Kameleoon": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4431,15 +4432,15 @@
     "posted": "2026-12-15",
     "until": "2027-01-14",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 1,
   "channel": "builtin"
  },
  "Built In SingleKey": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4455,62 +4456,62 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/enterprise-customer-success-manager/10980545",
     "fit": "Review",
-    "notes": "Built In Toronto • 24 Days Ago Saved Remote or Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 6 Hours Ago Saved Remote or Hybrid Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
-    "posted": "2026-12-03",
-    "until": "2027-01-02",
+    "posted": "2026-12-28",
+    "until": "2027-01-27",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 1,
   "channel": "builtin"
  },
  "Built In OpsLevel": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Casalova": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Company 3": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Catalyste+": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Fuller Landau LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Mackenzie Investments": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Bio-Techne": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Synechron": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4535,129 +4536,129 @@
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-05/synechron_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Rimkus Consulting Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Okta": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Microchip Technology Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Torys LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In GHD": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Backbase": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In FNZ Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Klue": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Connor, Clark & Lunn Financial Group Ltd.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Dimensional Fund Advisors": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In StackAdapt": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Snowflake": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Saranghae (Korean Beauty)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In SCOR": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Rakuten Kobo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Spin Master": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Factset": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In OPTrust": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In LMC Healthcare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In TMX group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4681,63 +4682,63 @@
     "posted": "2026-12-06",
     "until": "2027-01-05",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/TMX group.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In PureFacts Financial Solutions": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Forma.ai": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Environics Analytics": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Arctiq": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In 1VALET": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Thinkingbox": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Xello": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Cavell Risk": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Proofpoint": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4764,27 +4765,27 @@
     "posted": "2026-12-16",
     "until": "2027-01-15",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-09/Proofpoint .jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Banyan Software": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In Brookfield Asset Management Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In 1Password": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4807,44 +4808,44 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/it-support-engineer/13689730",
     "fit": "High",
-    "notes": "Built In Toronto • 10 Days Ago Saved Remote Canada. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 11 Days Ago Saved Remote Canada. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-17",
     "until": "2027-01-16",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-05/1Password.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In theturnlab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In TOOLBX Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Borden Ladner Gervais LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Tali AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Meltwater": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -4863,15 +4864,15 @@
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-06/Meltwater.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Long View Systems": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -4887,13 +4888,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/service-desk-team-lead/13301317",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Vancouver, BC, CAN 13 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Edmonton, AB, CAN Vancouver, BC, CAN 14 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-14",
     "until": "2027-01-13",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-09/1lon.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -4915,248 +4916,248 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/functional-consultant-dynamics-365-finance-operations/12728812",
     "fit": "Review",
-    "notes": "Built In Toronto • 25 Days Ago Saved Remote Canada. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 26 Days Ago Saved Remote Canada. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-02",
     "until": "2027-01-01",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-09/1lon.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 19,
   "channel": "builtin"
  },
  "Built In DIALOG": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Enercare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Cerebras Systems": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Jerry": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In Juniper Creates": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In CLEAResult Consulting, Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Bettermode": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Clutch": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In illumin": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In William Thomas Digital": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In MCAN Financial Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Numeris": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In CapIntel": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Limelight Software": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Jackman": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In The Adaptavist Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Lindt & Sprüngli": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Northbridge Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Bantrel Co.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Peak Power": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Baselane": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Postmedia Network Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 17,
+  "total": 18,
   "channel": "builtin"
  },
  "Built In StickerYou": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Nexim Healthcare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Smile Digital Health": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In ASP Incorporated": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In ValGenesis": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In SALT XC": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 15,
   "channel": "builtin"
  },
  "Built In TripArc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Engine Digital": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Centre for Social Innovation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Pine": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In MinuteBox": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Hallcon Corporation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In IonQ": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In HUB International": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Lucky Logic": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Shore Consulting Group Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In TELUS": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -5170,13 +5171,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/business-analyst-pension-benefits-implementation-remote/13206247",
     "fit": "Review",
-    "notes": "Built In Toronto • Ottawa, ON, CAN Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 15 Days Ago Saved In-Office or Re. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Ottawa, ON, CAN Toronto, ON, CAN Calgary, AB, CAN Montréal, QC, CAN Vancouver, BC, CAN 16 Days Ago Saved In-Office or Re. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-12",
     "until": "2027-01-11",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1721847234435.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -5193,13 +5194,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-success-executive/13165428",
     "fit": "Review",
-    "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 17 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-11",
     "until": "2027-01-10",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1721847234435.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -5215,13 +5216,13 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-success-manager/12617737",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 26 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 27 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-01",
     "until": "2026-12-31",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1721847234435.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -5238,74 +5239,74 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/senior-customer-success-manager/12617694",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Winnipeg, MB, CAN Halifax, NS, CAN 26 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Winnipeg, MB, CAN Halifax, NS, CAN 27 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-01",
     "until": "2026-12-31",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1721847234435.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 19,
   "channel": "builtin"
  },
  "Built In SHI International Corp.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Statflo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Merchandising Consultants Associates": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Kids & Company": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In EcoVadis": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In NORR": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Murex": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Aviva plc": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In DAC": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Clio": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5326,8 +5327,8 @@
     "posted": "2026-12-24",
     "until": "2027-01-23",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-10/Clio.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -5346,56 +5347,56 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-support-specialist/13865647",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 4 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 5 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-10/Clio.jpg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In University Health Network": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 15,
   "channel": "builtin"
  },
  "Built In Terminal": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Bridgenext": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Procore Technologies": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Private AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In QA Consultants": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In iA Financial Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5419,21 +5420,21 @@
     "posted": "2026-12-17",
     "until": "2027-01-16",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1631307570237.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Rocket Lab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In GFL Environmental Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5449,231 +5450,231 @@
     "permit": "Restricted",
     "url": "https://builtintoronto.com/job/customer-support-specialist-national-accounts-canada/12822095",
     "fit": "Review",
-    "notes": "Built In Toronto • 23 Days Ago Saved In-Office Vaughan, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 24 Days Ago Saved In-Office Vaughan, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "reason": "Posting excludes sponsorship. Check any exception directly.",
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://static.builtin.com/companies-assets/269004/logo/36594cbf-2883-4717-9b40-94d2831941fa/company-logo-269004.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Turner Fleischer": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In AppLovin": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Inertia Product Development": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Trindent Consulting": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Canada Goose": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Fairstone Bank": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 18,
   "channel": "builtin"
  },
  "Built In AfterShip": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In ACCES Employment": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In OneTrust": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In OntarioMD": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Corus Orthodontists": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Morgan Stanley": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Quantiphi": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Cyclic Materials": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Mizuho": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Paddle": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Momentum Financial Services Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Impact Kitchen": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Relay Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 19,
   "channel": "builtin"
  },
  "Built In Paralucent": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In ODAIA Intelligence Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Pigment": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 11,
   "channel": "builtin"
  },
  "Built In Hootsuite": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In The HIDI Group Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Farrow": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Headstart AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Mejuri": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Teads": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Sanofi": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 13,
   "channel": "builtin"
  },
  "Built In EllisDon Corporation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In OneVest": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Cineplex": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Wilson": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Too Good To Go": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Intel": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Benevity": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5697,81 +5698,81 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-03/benevity_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 11,
   "channel": "builtin"
  },
  "Built In Creyos": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Emburse": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In PolicyMe": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In J.D. Irving, Limited": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In RLDatix": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In EZRA (helloezra.com)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Blanc Labs": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Caseware": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 18,
   "channel": "builtin"
  },
  "Built In Shakudo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Intact (intactfc.com)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In NKPR": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Manulife": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5787,38 +5788,38 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/onboarding-eligibility-implementation-specialist-admin-advantage/13864611",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Waterloo, ON, CAN Halifax, NS, CAN Montréal, QC, CAN 4 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Waterloo, ON, CAN Halifax, NS, CAN Montréal, QC, CAN 5 Days Ago Saved Hybrid 4 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/manulife_financial_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 20,
   "channel": "builtin"
  },
  "Built In OceanMD, a WELL Health Company": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Directive Consulting": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 15,
   "channel": "builtin"
  },
  "Built In Gore Mutual Insurance": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 13,
   "channel": "builtin"
  },
  "Built In Hopper": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5839,8 +5840,8 @@
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-06/Hopper Logo.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
@@ -5863,50 +5864,50 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/senior-technical-account-manager-travel-supply/12827005",
     "fit": "Review",
-    "notes": "Built In Toronto • Ontario, ON, CAN Alberta, AB, CAN Toronto, ON, CAN British Columbia, BC, CAN 23 Days Ago Saved In-Office or Remote 4 Loc. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Ontario, ON, CAN Alberta, AB, CAN Toronto, ON, CAN British Columbia, BC, CAN 24 Days Ago Saved In-Office or Remote 4 Loc. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-06/Hopper Logo.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 14,
   "channel": "builtin"
  },
  "Built In Huron": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 14,
   "channel": "builtin"
  },
  "Built In GoodLife Fitness Centres Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Financeit Canada Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In BIMM": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In First National Financial LP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 16,
   "channel": "builtin"
  },
  "Built In OLG": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5925,26 +5926,26 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/sr-manager-service-desk/13305857",
     "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Sault Ste. Marie, ON, CAN 13 Days Ago Saved In-Office 2 Locations. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • Toronto, ON, CAN Sault Ste. Marie, ON, CAN 14 Days Ago Saved In-Office 2 Locations. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-14",
     "until": "2027-01-13",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/olg_logo.JPEG",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Steer Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Resolver, a Kroll Business": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -5966,111 +5967,111 @@
     "posted": "2026-12-03",
     "until": "2027-01-02",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-10/Resolver, a Kroll Business.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 9,
   "channel": "builtin"
  },
  "Built In CSI Consulting": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Foresters Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In CookUnity": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In The Globe and Mail": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In ET Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Spectacle": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Synpulse": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Travel Edge": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Sodales Solutions": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Axis Therapy & Performance": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In International Business University": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Wavestone": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Rentsync": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Give & Go Prepared Foods Corp.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Passage (passage.com)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In World Education Services": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "builtin"
  },
  "Built In Equifax Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -6088,50 +6089,26 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/bilingual-customer-escalations-specialist/13211504",
     "fit": "Review",
-    "notes": "Built In Toronto • 15 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-12",
     "until": "2027-01-11",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2021-08/image (48).png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 19,
   "channel": "builtin"
  },
  "Built In Planful": {
-  "date": "2026-12-27",
-  "rows": [
-   {
-    "signals": [
-     "SaaS",
-     "Systems"
-    ],
-    "language": "Unknown",
-    "id": "6bc3de1bb7eba3ac0d09",
-    "company": "Planful",
-    "title": "Customer Success Advocate",
-    "city": "Remote Canada",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/customer-success-advocate/12574589",
-    "fit": "Review",
-    "notes": "Built In Toronto • Canada USA One Month Ago Saved Remote 2 Locations. Verify requirements and permit support at source.",
-    "state": "Active",
-    "posted": "2026-11-27",
-    "until": "2026-12-27",
-    "logo": "https://builtin.com/sites/www.builtin.com/files/2023-03/Planful.jpeg",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
-   }
-  ],
+  "date": "2026-12-28",
+  "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In EnsembleIQ": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -6145,320 +6122,320 @@
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/customer-success-specialist/13014081",
     "fit": "Review",
-    "notes": "Built In Toronto • 18 Days Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "notes": "Built In Toronto • 19 Days Ago Saved In-Office or Remote Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-03/824949_logo_ensembleiq.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Carly Rian Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Four Seasons Hotels and Resorts": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Uber": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 19,
   "channel": "builtin"
  },
  "Built In Valence": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Toronto Humane Society": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In RAVL": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Zensurance": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Aviso": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Jam City": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In CYPFER": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Northland Power Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Ecolab": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In SGS": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Sync.com": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Guidepoint": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In Raising The Village": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Vanderlande": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Omni Hotels & Resorts": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Carbon60": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Vena Solutions": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In CoStar Group": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Future Immersive": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Wonolo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In CMLS Financial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Boson AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Trajectory Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Kumaran Systems": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
-  "total": 19,
+  "total": 18,
   "channel": "builtin"
  },
  "Built In CEM Benchmarking Inc.": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Tailscale": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Payments Canada": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Bally's Interactive": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 5,
   "channel": "builtin"
  },
  "Built In Gorgias": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Decoda Health": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Altera (altera.com)": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "builtin"
  },
  "Built In Cisco": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 6,
   "channel": "builtin"
  },
  "Built In Dialogue": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In BioRender": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 9,
   "channel": "builtin"
  },
  "Built In Broadridge": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Women’s College Hospital": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In PointClickCare": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Tipalti": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 2,
   "channel": "builtin"
  },
  "Built In Lightmatter": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Built In Scribd": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Varicent": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Guru Studio": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 8,
   "channel": "builtin"
  },
  "Built In MaRS Discovery District": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 11,
   "channel": "builtin"
  },
  "Built In HarperCollins Publishers": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Fenergo": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 3,
   "channel": "builtin"
  },
  "Built In Sopra Steria": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In iGaming Ontario": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Genesys": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -6481,51 +6458,51 @@
     "posted": "2026-12-23",
     "until": "2027-01-22",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2025-07/Glassdoor Log.png",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 7,
   "channel": "builtin"
  },
  "Built In Ehvert Mission Critical": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 4,
   "channel": "builtin"
  },
  "Built In Cohere AI": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 20,
   "channel": "builtin"
  },
  "Built In Entertainment Partners": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Ripley's Believe It or Not! World Entertainment": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 0,
   "channel": "builtin"
  },
  "Built In Enable": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 1,
   "channel": "builtin"
  },
  "Built In Miller Thomson LLP": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 12,
   "channel": "builtin"
  },
  "Eluta Technical-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -6541,7 +6518,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6559,7 +6536,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6577,7 +6554,7 @@
     "fit": "High",
     "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6596,7 +6573,7 @@
     "fit": "Review",
     "notes": "Eluta • North York, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6615,7 +6592,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6633,7 +6610,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6651,15 +6628,73 @@
     "fit": "Review",
     "notes": "Eluta • Etobicoke, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Application-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
+   {
+    "signals": [
+     "Incidents"
+    ],
+    "language": "Unknown",
+    "id": "e153c515b2e252518561",
+    "company": "CAA Club Group of Companies",
+    "title": "Director, Application Delivery Support",
+    "city": "Thornhill",
+    "salary": "$124,600 - $160,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/director-application-delivery-support-0e9f58cdf94f202df69c3e84efd6ea34",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
+   {
+    "signals": [
+     "API",
+     "Integration",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "id": "b8443a7dc6a374058aad",
+    "company": "CAA Club Group of Companies",
+    "title": "Manager, Application Support",
+    "city": "Thornhill",
+    "salary": "$76,400 - $117,400",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/manager-application-support-1b571e632c09c10d27c5e4caa0f2b20f",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
+   {
+    "signals": [
+     "Integration",
+     "Support"
+    ],
+    "language": "Unknown",
+    "id": "4cf559ec6fdabc036385",
+    "company": "CAA Club Group of Companies",
+    "title": "Manager, Application Support DevOps",
+    "city": "Thornhill",
+    "salary": "$76,400 - $117,400",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/manager-application-support-devops-cc16db418d0b8607a5b6bd0449a3fe08",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
    {
     "signals": [
      "Support"
@@ -6676,7 +6711,7 @@
     "fit": "High",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6694,7 +6729,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6712,7 +6747,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -6728,7 +6763,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6746,7 +6781,7 @@
     "fit": "High",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6765,72 +6800,14 @@
     "fit": "High",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
-   },
-   {
-    "signals": [
-     "Diagnosis",
-     "Incidents",
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "a542502ac1e69c946002",
-    "company": "VINCI Construction / VINCI",
-    "title": "VIE - Application Support Engineer F/M",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/vie-application-support-engineer-f-m-745789dbe3e3f67fe5261ab6f8734dfe",
-    "fit": "High",
-    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
-   },
-   {
-    "signals": [
-     "Integration",
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "9bc4c34d60ebceaf6bca",
-    "company": "Spark Power Corp.",
-    "title": "Application Support Analyst",
-    "city": "Mississauga",
-    "salary": "$40,000 - $60,000",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/application-support-analyst-dfc900853e97cc632e4722aaf1c1bd7b",
-    "fit": "High",
-    "notes": "Eluta • Mississauga, ON - Work Remotely. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
-   },
-   {
-    "signals": [
-     "Incidents",
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "09949c21e34db28d4a4f",
-    "company": "Richardson Wealth Limited",
-    "title": "Manager, Application Support",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/manager-application-support-0d8c13d4dc86b7d96b3f76b83e5bc70e",
-    "fit": "Review",
-    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Bilingual-Technical-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -6846,7 +6823,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6866,14 +6843,14 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Product-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -6894,43 +6871,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
-   },
-   {
-    "signals": [
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "dc67dfd2bab8a4d717ed",
-    "company": "Toromont CAT",
-    "title": "Product Support Sales Representative (PSSR) - Crushing",
-    "city": "Concord",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/product-support-sales-representative-pssr-crushing-747aaca7c1765abc1b8931a3e51216ec",
-    "fit": "High",
-    "notes": "Eluta • Concord, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
-   },
-   {
-    "signals": [
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "f89b76b4155c96076574",
-    "company": "Toromont CAT",
-    "title": "Product Support Sales Representative (PSSR)",
-    "city": "Concord",
-    "salary": "$90,000 - $110,000",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/product-support-sales-representative-pssr-75a63623b403d631c79c878d9f2e72c6",
-    "fit": "High",
-    "notes": "Eluta • Concord, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -6948,38 +6889,75 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
+   {
+    "signals": [
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "id": "aca8ebba032839017fe9",
+    "company": "Apex Time Solutions",
+    "title": "Technical Support Product Specialist",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-support-product-specialist-6e768387ad9306155ffe6dd76715addd",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
      "Support"
     ],
     "language": "Unknown",
-    "id": "bc0a437ec6008f54cbb9",
-    "company": "Toromont CAT",
-    "title": "Product Support Manager",
-    "city": "Whitby",
-    "salary": "$91,820 - $114,775",
+    "id": "468c358875d7fe5ba770",
+    "company": "Float Financial Solutions Inc.",
+    "title": "Manager, Product Support",
+    "city": "Toronto",
+    "salary": "$100,000 - $125,000",
     "lang": "Unknown",
     "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/product-support-manager-32b8cbb7e13818a74daa8b06a28a0a79",
+    "url": "https://www.eluta.ca/spl/manager-product-support-3f2ae6c66b077c3194b92e25ddb63da5",
     "fit": "Review",
-    "notes": "Eluta • Whitby, ON. Verify requirements and permit support at source.",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
+   {
+    "signals": [
+     "Support"
+    ],
+    "language": "Unknown",
+    "id": "f488453d9111331b8fb5",
+    "company": "Toromont CAT",
+    "title": "Product Support Sales Manager",
+    "city": "Concord",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/product-support-sales-manager-0eea2aac5872d1d9729e21da319bce3c",
+    "fit": "Review",
+    "notes": "Eluta • Concord, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Veeva": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Bilingual-IT-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -6995,7 +6973,7 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7011,15 +6989,31 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Bilingual-Customer-Service": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
+   {
+    "signals": [],
+    "language": "Unknown",
+    "id": "d7348f0358e64bf1e1f2",
+    "company": "CAA Club Group of Companies",
+    "title": "Customer Service Advisor (Bilingual)",
+    "city": "Thornhill",
+    "salary": "$40,800 - $62,700",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/customer-service-advisor-bilingual-2cd2bc13fd2484d851bf96922eab874f",
+    "fit": "Review",
+    "notes": "Eluta • Thornhill, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
    {
     "signals": [],
     "language": "Unknown",
@@ -7034,7 +7028,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7050,7 +7044,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7066,7 +7060,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7082,7 +7076,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7098,14 +7092,14 @@
     "fit": "Review",
     "notes": "Eluta • North York, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Software-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -7121,7 +7115,7 @@
     "fit": "Review",
     "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7137,7 +7131,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7153,7 +7147,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7169,7 +7163,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7185,14 +7179,14 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta IT-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [
@@ -7210,7 +7204,7 @@
     "fit": "Review",
     "notes": "Eluta • Markham, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7226,7 +7220,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7244,7 +7238,7 @@
     "fit": "Review",
     "notes": "Eluta • Scarborough, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7262,7 +7256,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7280,7 +7274,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7298,14 +7292,14 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Support-Engineer": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -7321,7 +7315,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7339,7 +7333,27 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
+   },
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "id": "a542502ac1e69c946002",
+    "company": "VINCI Construction / VINCI",
+    "title": "VIE - Application Support Engineer F/M",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/vie-application-support-engineer-f-m-745789dbe3e3f67fe5261ab6f8734dfe",
+    "fit": "High",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Verify",
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7355,7 +7369,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7373,14 +7387,14 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Customer-Success": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -7396,7 +7410,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7412,7 +7426,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7428,7 +7442,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7444,7 +7458,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7460,7 +7474,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7476,7 +7490,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7492,7 +7506,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7508,7 +7522,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7524,7 +7538,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7540,14 +7554,14 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Implementation-Specialist": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -7563,7 +7577,7 @@
     "fit": "Review",
     "notes": "Eluta • Markham, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7579,7 +7593,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [
@@ -7597,7 +7611,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7613,7 +7627,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
     "signals": [],
@@ -7629,10 +7643,12 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    {
-    "signals": [],
+    "signals": [
+     "Diagnosis"
+    ],
     "language": "Unknown",
     "id": "94a85a420c794df3b587",
     "company": "Able Innovations Inc.",
@@ -7644,12 +7660,16 @@
     "url": "https://www.eluta.ca/spl/clinical-implementation-specialist-8435ccdb56fc346fc947229d1c2c558d",
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    },
    {
     "signals": [
-     "Diagnosis"
+     "Integration",
+     "Diagnosis",
+     "Incidents",
+     "Ownership"
     ],
     "language": "Unknown",
     "id": "53beb2761843775da3d8",
@@ -7662,15 +7682,16 @@
     "url": "https://www.eluta.ca/spl/servicenow-implementation-architect-633bb7cf248196f667e1e438295533c7",
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Bilingual-Support": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [
    {
     "signals": [],
@@ -7687,8 +7708,8 @@
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Active",
     "reason": "Posting requires existing eligibility or residence.",
-    "checkedAt": "2026-12-27T22:31:11+00:00",
-    "seen": "2026-12-27"
+    "checkedAt": "2026-12-28T07:02:55+00:00",
+    "seen": "2026-12-28"
    }
   ],
   "total": 10,
@@ -7696,40 +7717,40 @@
  },
  "Job Bank checks": {
   "channel": "bank",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "rows": [],
   "checks": {
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50367933": {
     "state": "Verify",
-    "checkedAt": "2026-12-27T22:31:11+00:00"
+    "checkedAt": "2026-12-28T07:02:55+00:00"
    }
   }
  }
