@@ -39,7 +39,9 @@
   "lang": "Review",
   "permit": "International",
   "seen": "2026-12-28",
-  "notes": "Job Bank #3679518 • Two permanent on-site vacancies. SQL, requirements gathering, application testing and client support. Accepts candidates without a current work permit. C16 unconfirmed. Direct Apply or phone."
+  "notes": "Job Bank #3679518 • Two permanent on-site vacancies. SQL, requirements gathering, application testing and client support. Accepts candidates without a current work permit. C16 unconfirmed. Direct Apply or phone.",
+  "applyRoute": "Direct Apply or phone",
+  "verifiedOn": "2026-12-28"
  },
  {
   "id": "3663125",
@@ -53,7 +55,9 @@
   "lang": "Review",
   "permit": "International",
   "seen": "2026-12-28",
-  "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
+  "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed. Cover letter required. No application email listed on Job Bank.",
+  "applyRoute": "Direct Apply, phone or post",
+  "verifiedOn": "2026-12-28"
  },
  {
   "id": "3736204",
