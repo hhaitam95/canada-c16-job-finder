@@ -9,7 +9,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -22,7 +22,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -48,7 +48,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -61,7 +61,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -74,7 +74,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -152,7 +152,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -165,7 +165,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-28",
   "notes": "Enterprise email archiving, root cause analysis and defect reproduction. Requires 3+ years. Verify availability and work authorization."
  },
  {
@@ -217,7 +217,7 @@
   "permit": "Unknown",
   "salary": "$56,000–$79,400",
   "fit": "Review",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "English and Canadian French service desk support. Verify availability and work authorization."
  },
  {
@@ -230,7 +230,7 @@
   "permit": "Unknown",
   "salary": "$42,000/year",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-28",
   "notes": "Downtown Toronto help desk in English and French. Verify availability and work authorization."
  },
  {
@@ -308,7 +308,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Verify opening. Q Wealth application support, production SQL and incident ownership. Confirm hiring entity."
  },
  {
@@ -321,7 +321,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Verify opening. French and English Tier 1 SaaS support. Check language requirements."
  },
  {
@@ -347,7 +347,46 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "notes": "Verify opening. On-site service desk in Liberty Village, supporting internal and external users."
+ },
+ {
+  "company": "Interac Corp.",
+  "title": "End User Services, Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/end-user-services-analyst-at-interac-corp-4499600408",
+  "id": "li-4499600408",
+  "lang": "Review",
+  "permit": "Restricted",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-28",
+  "notes": "Verify opening. Full-time eligibility to work in Canada required."
+ },
+ {
+  "company": "Ontario Teachers' Pension Plan",
+  "title": "Associate Systems Analyst (12 month contract)",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/associate-systems-analyst-12-month-contract-at-ontario-teachers-%E2%80%8B-pension-plan-4461071462",
+  "id": "li-4461071462",
+  "lang": "Review",
+  "permit": "Restricted",
+  "salary": "$89,800 starting",
+  "fit": "Review",
+  "seen": "2026-12-28",
+  "notes": "Verify opening. Candidates must be legally entitled to work in the country of the role."
+ },
+ {
+  "company": "PlanIT Search",
+  "title": "Bilingual Help desk",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-help-desk-at-planit-search-4498583928",
+  "id": "li-4498583928",
+  "lang": "Required",
+  "permit": "Restricted",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-28",
+  "notes": "Verify opening. Only applicants eligible to work in Canada without visa sponsorship will be contacted."
  }
 ]
