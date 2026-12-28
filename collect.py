@@ -2,7 +2,7 @@
 import os, json, re, time, datetime as dt, html, hashlib
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, quote_plus
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 import requests
@@ -77,13 +77,13 @@ def eluta(query):
     if not cards:raise ValueError('No job cards')
     return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
 def bank(query):
-    url='https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fprov=ON'+('&searchstring='+query if query else '')
+    url='https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fprov=ON'+('&searchstring='+quote_plus(query) if query else '')
     entries=ET.fromstring(get(url).content).findall('{*}entry')
     rows=[]
     for e in entries:
         fields=[clean(x).split(': ',1)[-1] for x in re.split('<br[^>]*>',e.findtext('{*}summary') or '')]
         if len(fields)<3:continue
-        rows.append(row(fields[2],e.findtext('{*}title'),fields[1],e.find('{*}link').get('href'),salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank #'+fields[0]))
+        rows.append(row(fields[2],e.findtext('{*}title'),fields[1],e.find('{*}link').get('href'),salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank feed'))
         if rows[-1]:
             link=re.match(r'https://(?:[a-z.]+\.)?jobbank\.gc\.ca/jobsearch/jobposting/(\d+)',rows[-1]['url'])
             if link:rows[-1]['url']='https://www.jobbank.gc.ca/jobsearch/jobposting/'+link[1]
@@ -121,7 +121,7 @@ def task(args):
 def batch(tasks,n):
     with ThreadPoolExecutor(n) as pool:return dict(zip(tasks,pool.map(task,tasks.values())))
 def jobs():
-    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support']}
+    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support','user support','business systems','service desk','application support','information systems','integration','Veeva']}
     sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Customer-Success Implementation-Specialist Bilingual-Support'.split()})
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
     dirs={'Built In '+name:(builtin,p,name) for p,name in json.loads(Path('employers.json').read_text()).items()}
@@ -146,15 +146,21 @@ def detail(job):
         return {'state':'Verify'}
     try:
         time.sleep(.45)
-        r=requests.get(url,timeout=(4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+        r=requests.get(url,timeout=(8,22) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
         if r.status_code in (404,410):return {'state':'Closed'}
         if r.status_code!=200:return {'state':'Verify'}
         s=Soup(r.content,'html.parser')
         content=(s.select_one('main') or s).get_text(' ',strip=True)
         if re.search(r'(?:this (?:job|position|posting|job posting|vacancy) (?:has (?:expired|closed|been filled)|is (?:closed|no longer (?:available|active|accepting applications)))|job posting expired|no longer accepting applications|job not found)',content,re.I):
             return {'state':'Closed'}
-        if bank and re.search(r'Job Bank\s*#\s*'+re.escape(job['id'])+r'\b',content):
-            out={'state':'Verify',**signals(job['title'],content)}
+        if bank:
+            # Atom's long ID is not the public number printed on the posting.
+            ref=re.search(r'Job Bank\s*#\s*(\d+)\b',content,re.I)
+            if not ref or not re.fullmatch(r'/jobsearch/jobposting/\d+',urlsplit(url).path):
+                return {'state':'Verify'}
+            if ref[1]!=job['id'] and not re.fullmatch(r'\d{12,}',job['id']):
+                return {'state':'Verify'}
+            out={'state':'Verify','bankRef':ref[1],**signals(job['title'],content)}
             m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
             if m and day(m[1]):out.update(until=m[1],state='Active')
             m=re.search(r'Posted on (\w+ \d+, \d{4})',content)
@@ -193,9 +199,10 @@ def verify(output):
         for j in group['rows']:
             if group.get('error'):
                 j['state']='Verify'
+                if group['channel']=='bank':queue.setdefault(j['url'],j)
             elif group['channel']=='ats':
                 j.update(state='Active',checkedAt=now)
-            else:queue[j['url']]=j
+            else:queue.setdefault(j['url'],j)
     with ThreadPoolExecutor(5) as pool:
         checks=dict(zip(queue,pool.map(detail,queue.values())))
     for url,v in checks.items():
