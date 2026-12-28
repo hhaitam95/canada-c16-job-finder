@@ -364,10 +364,15 @@ let list=[],seen=new Set(),matches=new Map()
 function merge(x){
 if(x.until&&x.until<localDay()||x.state==='Closed')return
 if(packets.jobs?.[x.id]?.restricted)x.permit='Restricted'
-if(!x.posted&&x.channel==='Job Bank')x.posted=bankDates[x.id]
+if(x.channel==='Job Bank'){
+ if(!x.posted)x.posted=bankDates[x.id]
+ if(x.bankRef)x.source='Job Bank #'+x.bankRef
+ if(x.id.length>=12)x.notes=(x.notes||'').replace('Job Bank #'+x.id,'Job Bank feed')
+}
 x.availability=life(x)
 let key=norm(x.company)+'/'+norm(x.title)
-if(seen.has(x.id))return
+if(seen.has(x.id)||seen.has(x.url))return
+seen.add(x.url)
 if(matches.has(key)&&['Eluta','Built In','LinkedIn'].includes(x.channel)){
 let old=matches.get(key)
 if(x.channel==='LinkedIn'&&!old.linkedin){
@@ -384,13 +389,16 @@ const checks=feed['Job Bank checks']?.checks||{}
 for(let j of official){
 const check=checks[j.url]||{}
 if(age(j.seen)<=14||check.state==='Active'&&age(check.checkedAt)<.55)
-merge({...j,...check,channel:'Job Bank',checked:check.checkedAt?.slice(0,10)||j.seen,source:'Job Bank #'+j.id})
+{
+ const verified=j.verifiedOn===localDay()&&check.state!=='Closed'&&check.state!=='Active'
+ merge({...j,...check,...(verified?{state:'Active',checkedAt:null,until:j.until}:{}),channel:'Job Bank',checked:verified?j.verifiedOn:check.checkedAt?.slice(0,10)||j.seen,source:'Job Bank #'+j.id})
+}
 }
 for(let [board,data] of Object.entries(feed)){
 for(let j of data.rows||[]){
 let checked=j.checkedAt?.slice(0,10)||j.seen||data.date,channel=labels[data.channel]||'Direct'
 let old=seed.find(x=>x.id===j.id)
-let x={...j,state:data.error?'Verify':j.state||(data.channel==='ats'?'Active':'Verify'),channel,checked,source:channel+' • '+checked+(data.error?' • Last refresh failed':j.seen&&j.seen!==data.date?' • Earlier feed entry':'')}
+let x={...j,state:data.error&&!(data.channel==='bank'&&j.state==='Active')?'Verify':j.state||(data.channel==='ats'?'Active':'Verify'),channel,checked,source:channel+' • '+checked+(data.error?' • Last refresh failed':j.seen&&j.seen!==data.date?' • Earlier feed entry':'')}
 if(j.id==='5514027008'){x.permit='Screening';x.lang='Required';x.notes+=' Form asks about existing authorization and sponsorship.'}
 if(old){for(let k of ['lang','fit','permit','salary'])if(['Unknown','Review','Unlisted','Check French'].includes(x[k])&&old[k]!=='Unspecified')x[k]=old[k];x.notes+=' '+old.notes}
 if(age(checked)>14||/product support sales|VIE -|(?:Portuguese|Mandarin|Cantonese|Spanish|Italian|German|Korean|Italien)(?!.*French)/i.test(j.title)&&!/French|français/i.test(j.title))continue
@@ -401,7 +409,7 @@ for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&
 return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
 }
 function update(x,values){db.records[x.id]={...info(x),...values};if(!x.kind&&!x.local)db.records[x.id].snapshot=x;persist()}
-function show(next=page,idx=next==='Jobs'?8:0){
+function show(next=page,idx=next==='Jobs'?10:0){
 page=next;tab=idx;filters={};query=''
 let j=jobs(),org=page==='Agencies'||page==='Employers',ag=page==='Agencies'
 let emp=[...new Set(j.filter(x=>life(x)==='Active').map(x=>x.company))].map(company=>{let group=j.filter(x=>x.company===company&&life(x)==='Active');return {company,id:'org-'+company,title:group.length+' tracked role'+(group.length===1?'':'s'),url:group[0].url,permit:'Unknown',kind:'Employers',notes:'Link opens a tracked vacancy. Outreach and C16 participation are unconfirmed.'}})
@@ -412,11 +420,13 @@ let labels=new Set(emp.map(x=>norm(x.company)))
 for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)))emp.push({company,title:'Monitored • Built In Toronto',url:'https://builtintoronto.com'+path+'/jobs',permit:'Unknown',kind:'Employers',id:'org-'+company,notes:'Monitored for GTA openings. No matching role in the current shortlist.'})
 }
 let rows=org?[...db.custom.filter(x=>x.kind===page),...(ag?agencies:emp)]:page==='Jobs'?j:j.filter(applied)
-let tabs=org?['All '+page.toLowerCase(),...(ag?['C16 leads']:[]),'Contacted','Due now']:page==='Jobs'?['Active jobs','Saved','Strong matches','French leads','Closing soon','Verify','Prepared','Pending','Today','Review first']:['All applications','Applied','Interview','Due now']
+let tabs=org?['All '+page.toLowerCase(),...(ag?['C16 leads']:[]),'Contacted','Due now']:page==='Jobs'?['Active jobs','Saved','Strong matches','French leads','Closing soon','Verify','Prepared','Pending','Today','Review first','All jobs','International']:['All applications','Applied','Interview','Due now']
 let groups=tabs.map(name=>rows.filter(x=>{
  if(page==='Jobs'){
    if(name==='Saved')return !!info(x).saved
    if(status(x)==='Ignored')return false
+   if(name==='All jobs')return ['Active','Verify'].includes(life(x))
+   if(name==='International')return ['Active','Verify'].includes(life(x))&&(info(x).permit||x.permit)==='International'&&x.permit!=='Restricted'
    if(name==='Today')return eligible(x)&&x.fit!=='Review'
    if(name==='Review first')return x.blocked&&life(x)==='Active'&&!applied(x)
    if(name==='Pending')return !x.archived&&life(x)!=='Closed'&&!applied(x)&&packetState(x)==='Pending'
@@ -435,13 +445,13 @@ if(page==='Jobs'){
  groups[8]=groups[8].slice(0,10)
  if(!packets.root)groups[7]=[]
 }
-if(['Closing soon','Prepared'].includes(tabs[tab]))groups[tab].sort((a,b)=>(a.until||'9999').localeCompare(b.until||'9999'))
+if(['Closing soon','Prepared','International'].includes(tabs[tab]))groups[tab].sort((a,b)=>(a.until||'9999').localeCompare(b.until||'9999'))
 
 all=groups[tab]
 const bar=$('.queue')
 bar.hidden=false
 const formLink=driveId(packets.tracker)?'<a target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/'+packets.tracker+'/edit#gid=3">Quick apply ↗</a>':''
-const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':tab===8?'Up to 10 active matches · ranked by fit, hiring evidence and deadline':tab===9?'Check eligibility, requirements and location before applying.':'Open a row for score details and hiring evidence.'
+const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':tabs[tab]==='All jobs'?'All sources · Verify means the opening still needs confirmation.':tabs[tab]==='International'?'Open to international applicants · Confirm work permit support with each employer.':tab===8?'Up to 10 active matches · ranked by fit, hiring evidence and deadline':tab===9?'Check eligibility, requirements and location before applying.':'Open a row for score details and hiring evidence.'
 bar.innerHTML='<b>'+hint+'</b><span>'+formLink+(ag?driveLink(packets.agency,'Agency outreach'):'')+'<button id="connect">'+(packets.root?'Manage links':'Connect Drive links')+'</button></span>'
 $('#connect').onclick=connect
 if(page==='Applications'){let b=document.createElement('button');b.textContent='View results';b.onclick=()=>metrics(rows);bar.querySelector('span').prepend(b)}
@@ -455,7 +465,7 @@ $('.tabs').innerHTML=tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'">
 $('.tabs').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(page,i))
 if(page==='Jobs'){
  const buttons=$('.tabs').querySelectorAll('button')
- $('.tabs').prepend(buttons[8])
+ $('.tabs').prepend(buttons[10],buttons[8],buttons[11])
  if(!packets.root){buttons[6].hidden=true;buttons[7].hidden=true}
  if(tab===8&&!groups[8].length)$('#desc').textContent='No qualifying fresh matches. Check Verify and Review first for other opportunities.'
 }
@@ -477,7 +487,7 @@ draw()
 function badge(v,color=''){return '<span class="badge '+color+'">'+esc(v)+'</span>'}
 function draw(){
 let org=['Agencies','Employers'].includes(page),app=page==='Applications'
-visible=all.filter(x=>[x.title,x.city,x.company,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
+visible=all.filter(x=>[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
 let heads=org?['Organization',...(page==='Agencies'?['Next step / contact']:[]),page==='Agencies'?'Registry · Dec 21':'Contact','C16 evidence','Status','Follow-up','']:app?['Job / company','Location','Applied','Status','Follow-up','']:['Job / company','Source','Dates','Location / pay','Match','French','C16 evidence','']
 $('thead').innerHTML='<tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr>'
 $('tbody').innerHTML=visible.map((x,i)=>{
@@ -486,6 +496,7 @@ let main='<div class="item">'+companyIcon(x)+'<div><b>'+esc(org?x.company:x.titl
 main=main.replace('</div></div></div>',()=>'</div>'+packetLink(x)+'</div></div>')
 let action=x.kind==='Agencies'?'<b>'+esc(route(x).step)+'</b><div class="sub">'+esc(d.contact||route(x).ask)+'</div>':''
 let source=org?'':'<div class="source">'+esc(sourceName(x))+(x.linkedin?'<br><a href="'+safe(x.linkedin)+'" target="_blank" rel="noreferrer">LinkedIn ↗</a>':'')+'</div><div class="sub">'+esc(life(x))+'</div>'
+if(x.channel==='Job Bank')source+='<div class="sub">'+esc(x.applyRoute||'Check how to apply')+'</div>'
 let evidence=badge(p,p==='C16 confirmed'||p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':['Restricted','Screening'].includes(p)?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
 let cells=org?[main,...(page==='Agencies'?[action]:[]),page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,source,dates(x),esc(x.city)+'<div class="sub">'+esc(x.salary)+'</div>','<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.score)+' / 100</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
 cells.push((org?'':'<button title="Save job" aria-pressed="'+!!d.saved+'" class="icon '+(d.saved?'saved':'')+'">'+icon('save',18,d.saved)+'</button>')+'<a class="icon" aria-label="Open website" target="_blank" rel="noopener noreferrer" href="'+safe(x.url)+'">'+icon('open',18)+'</a>')
@@ -521,7 +532,9 @@ panel('Local backup','<p>Notes, saved jobs and outreach are stored in this brows
 $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'}));a.download='c16-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 $('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;packets=db.packets||{};persist();modal.close();show()}}catch{alert('Invalid backup')}}
 }
-show()
+const start=new URLSearchParams(location.search)
+show('Jobs',start.get('view')==='international'?11:10)
+if(start.get('job'))query=start.get('job').toLowerCase().trim()
 document.addEventListener('visibilitychange',()=>{if(!modal.open&&!document.hidden)refresh()})
 setInterval(()=>{if(!modal.open&&document.visibilityState==='visible')loadBoards()},30*60*1000)
 async function loadBoards(){
