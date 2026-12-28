@@ -32,15 +32,28 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 @media(min-width:691px){.tabs button{padding-inline:6px}.tabs{white-space:nowrap}}
 @media(max-width:690px){.queue{font-size:12px;padding:12px}.queue span{gap:10px}.tabs{gap:4px}.tabs button{padding:7px 3px}}
 .tabs button[hidden]{display:none}.queue button{padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px}.queue span{align-items:center}.tabs{height:auto;min-height:50px;flex-wrap:wrap;padding-block:6px}.tabs button{padding-block:8px}.advice{line-height:1.55;overflow-wrap:anywhere}.tabs button.active{border-bottom-color:#da3948}
-.tabs.job-tabs{flex-wrap:nowrap}
-.job-tabs .more-views{margin-left:auto;flex:0 1 auto;width:auto;min-width:0;max-width:185px;padding:8px;font-weight:600}
-@media(max-width:610px){
- .tabs.job-tabs{padding-inline:8px;gap:6px;justify-content:space-between}
- .job-tabs button{white-space:nowrap}
- .job-tabs button span,.job-tabs button svg{display:none}
- .job-tabs .more-views{font-size:12px;padding:7px 2px}
+.tabs .filter-toggle{margin-left:auto;border:1px solid #8994ab66;border-radius:8px;padding:8px 12px;height:auto}
+.tabs .filter-toggle[aria-expanded=true]{background:#8894aa1a}
+.tabs button,.queue button,.end button,dialog button{display:inline-flex;align-items:center;gap:6px}
+.tools .search{flex:1 1 190px;min-width:0}
+.tools .tags{display:flex;flex-wrap:wrap;gap:7px;flex-basis:100%}
+.tools [hidden]{display:none}
+.tags button{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;border-radius:18px;padding:6px 10px;font:600 12px Arial;color:hsl(var(--h) 65% 30%);background:hsl(var(--h) 70% 95%)}
+.tags button:hover{border-color:currentColor}
+[data-theme=dark] .tags button{color:hsl(var(--h) 85% 84%);background:hsl(var(--h) 36% 22%)}
+.tags button[aria-pressed=true]{color:white!important;background:hsl(var(--h) 62% 35%)}
+.tags small{font-size:11px;opacity:.85}
+@media(max-width:690px){
+ nav button svg{display:block;width:15px;height:15px}
+ header nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0;height:56px!important}
+ header nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding-inline:0;font-size:11px}
+ .tabs{gap:6px;padding-inline:8px}
+ .tabs button{gap:4px;white-space:nowrap}
+ .tabs button span{padding:2px 4px;font-size:11px}
+ .tabs .filter-toggle{padding:7px}
+ .tools .search{flex-basis:100%}
 }
-@media(max-width:370px){.tabs.job-tabs{gap:2px;padding-inline:4px}.job-tabs button{padding-inline:1px}}
+@media(max-width:465px){.tabs button span{display:none}.tabs button{font-size:11px;padding-inline:1px}.tabs button svg{width:14px}}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
@@ -49,8 +62,17 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 <script src="priority.js"></script><script>
 const seed=[{"company":"Air-tek","title":"Application Support Analyst","city":"Toronto","salary":"$60–90k","lang":"Unspecified","fit":"High","permit":"Unknown","url":"https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply","notes":"Toronto • on-site • No French specified. Enterprise incidents, configuration, logs and database queries. Current location and LinkedIn required. No permit question visible.","id":"a9121d2e-9514-4eee-8dd4-45359f90c3ec"},{"company":"CapIntel","title":"Bilingual Product Support Representative","city":"Toronto","salary":"$60–75k","lang":"Required","fit":"High","permit":"Screening","url":"https://job-boards.greenhouse.io/capintel/jobs/5331419007","notes":"Toronto • hybrid • Required • chat, email, phone and video. B2B SaaS integrations, data and reporting errors, engineering escalation. Current authorization and sponsorship questions.","id":"5331419007"},{"company":"ITECH Consulting Group","title":"Business Systems Specialist","city":"Richmond Hill","salary":"$45/hr","lang":"Unspecified","fit":"High","permit":"International","url":"https://www.jobbank.gc.ca/jobsearch/jobposting/50348610","notes":"Job Bank #3679518 • Verify closing date. International applicants accepted. Requirements gathering, SQL, testing and client support.","id":"3679518"},{"company":"Tali AI","title":"Bilingual Customer Support Specialist","city":"Toronto / GTA","salary":"$60–65k","lang":"Required","fit":"High","permit":"Screening","url":"https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply","notes":"Toronto / GTA • hybrid • Required • professional spoken and written French. Clinician onboarding and troubleshooting. Asks current right to work via citizenship, PR or permit.","id":"bdd4c6b1-2669-482d-a755-1a3c09a12ea5"},{"company":"Numeris","title":"Service Desk Analyst","city":"Toronto","salary":"$60–65k","lang":"Required","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply","notes":"Toronto • hybrid • Required • front-line bilingual support. Jira and incident triage transfer well. Current authorization and sponsorship questions.","id":"b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3"},{"company":"ChargeLab Inc.","title":"Bilingual Technical Support Specialist, EV Charging (French/ English)","city":"Etobicoke","salary":"$55–68k","lang":"Fluent","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply","notes":"Etobicoke • primarily on-site • Fluent spoken and written • phone-heavy. Driver issues, payment troubleshooting and chat. Asks eligibility without sponsorship.","id":"685e401f-52a0-44dc-b5b1-9315862ca330"},{"company":"Volanté Systems","title":"Bilingual Technical Support Specialist","city":"North York","salary":"Undisclosed","lang":"Fluent","fit":"High","permit":"Unknown","url":"https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Volante/job/Bilingual-Technical-Support-Specialist_R53084","notes":"Opening unconfirmed. North York • hybrid • Fluent • phone, chat, email, translation. POS SaaS, Linux, SQL, APIs, logs and ticket escalation. Unknown. Workday form unverified.","id":"Bilingual-Technical-Support-Specialist_R53084"}]
 const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
-const paths={Jobs:'M3 7H21V20H3Z M9 7V4H15V7 M3 11Q12 16 21 11 M12 12V14',Agencies:'M3 20V4H15V20M15 9H21V20H2 M7 8H8M11 8H12M7 12H8M11 12H12M8 20V16H11V20',Employers:'M12 3L22 8H2Z M5 11V18M10 11V18M15 11V18M20 11V18M2 21H22',Applications:'M8 5H4V22H20V5H16M8 3H16V7H8Z M8 14L11 17 16 11',pin:'M12 22S4 14 4 9A8 8 0 0 1 20 9Q20 14 12 22 M15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9',add:'M12 4V20M4 12H20',search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15L21 21',save:'M5 3H19V21L12 16L5 21Z',open:'M5 19L19 5M6 5H19V18',data:'M4 16V21H20V16M12 3V16M7 11L12 16L17 11',lock:'M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10',close:'M5 5L19 19M19 5L5 19'}
-const icon=(k,s=17,f=false)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="'+(f?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'
+const paths={
+ filter:'M3 7H8M12 7H21M3 17H13M17 17H21M8 5H12V9H8Z M13 15H17V19H13Z',
+ clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7V12L16 14',
+ check:'M4 12L9 17L20 6',star:'M12 2L15 9L22 9L17 14L18 21L12 17L6 21L7 14L2 9L9 9Z',
+ chat:'M3 4H21V17H11L5 21V17H3Z M7 9H17M7 12H13',
+ link:'M9 15L15 9M10 7L13 4A5 5 0 0 1 20 11L17 14M14 17L11 20A5 5 0 0 1 4 13L7 10',
+ chart:'M4 3V21H22M9 17V12M14 17V6M19 17V9',
+ upload:'M4 16V21H20V16M12 16V3L7 8M12 3L17 8',
+ reset:'M4 4V10H10M4 10A9 9 0 1 1 6 18',
+ Jobs:'M3 7H21V20H3Z M9 7V4H15V7 M3 11Q12 16 21 11 M12 12V14',Agencies:'M3 20V4H15V20M15 9H21V20H2 M7 8H8M11 8H12M7 12H8M11 12H12M8 20V16H11V20',Employers:'M12 3L22 8H2Z M5 11V18M10 11V18M15 11V18M20 11V18M2 21H22',Applications:'M8 5H4V22H20V5H16M8 3H16V7H8Z M8 14L11 17 16 11',pin:'M12 22S4 14 4 9A8 8 0 0 1 20 9Q20 14 12 22 M15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9',add:'M12 4V20M4 12H20',search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15L21 21',save:'M5 3H19V21L12 16L5 21Z',open:'M5 19L19 5M6 5H19V18',data:'M4 16V21H20V16M12 3V16M7 11L12 16L17 11',lock:'M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10',close:'M5 5L19 19M19 5L5 19'}
+const icon=(k,s=17,f=false)=>'<svg aria-hidden="true" width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="'+(f?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[k]+'"/></svg>'
 function toronto(){
 let sky='',r=25,rand=()=>((r=r*16807%2147483647)/2147483647)
 for(let layer=0;layer<2;layer++){
@@ -70,6 +92,7 @@ const key='c16-local-v1',modal=$('dialog')
 let db={records:{},custom:[]},storageOK=true
 try{db=JSON.parse(localStorage.getItem(key))||db}catch{storageOK=false}
 function persist(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false;alert('Storage unavailable. Export your backup before closing.')}}
+let tags=new Set(),filterOpen=false,tagSets=new Map()
 let page='Jobs',tab=0,all=[],visible=[],feed={},filters={},query=''
 const info=x=>db.records[x.id]||{},status=x=>info(x).status||(x.kind?'New':'Unreviewed'),applied=x=>stages.slice(2,7).includes(status(x)),today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10),due=x=>info(x).next&&info(x).next<=today()&&status(x)!=='Closed',safe=url=>/^https?:\/\//i.test(url)?esc(url):'#'
 const options=(a,current)=>a.map(v=>'<option '+(v===current?'selected':'')+'>'+esc(v)+'</option>').join('')
@@ -322,7 +345,7 @@ function parseSheet(input){
  return rows
 }
 function importContacts(){
-panel('Private agency contacts','<p>Copy columns A–H from the Tracker sheet, including the header. Paste below. Only matching agency names and contact routes are used. Existing contacts are kept. Nothing is uploaded.</p>'+field('sheet','Paste spreadsheet rows','','area')+'<button class="red">Import missing contacts</button>',v=>{
+panel('Private agency contacts','<p>Copy columns A–H from the Tracker sheet, including the header. Paste below. Only matching agency names and contact routes are used. Existing contacts are kept. Nothing is uploaded.</p>'+field('sheet','Paste spreadsheet rows','','area')+'<button class="red">'+icon('upload',15)+'Import missing contacts</button>',v=>{
 let count=0
 for(let cells of parseSheet(v.sheet)){
 const name=cells[0]?.trim(),contact=cells[7]?.trim().replace(/\r?\n/g,' · ')
@@ -418,7 +441,8 @@ for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&
 return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
 }
 function update(x,values){db.records[x.id]={...info(x),...values};if(!x.kind&&!x.local)db.records[x.id].snapshot=x;persist()}
-function show(next=page,idx=next==='Jobs'?10:0){
+function show(next=page,idx=0,keep=false){
+if(!keep){tags.clear();filterOpen=false}
 page=next;tab=idx;filters={};query=''
 let j=jobs(),org=page==='Agencies'||page==='Employers',ag=page==='Agencies'
 let emp=[...new Set(j.filter(x=>life(x)==='Active').map(x=>x.company))].map(company=>{let group=j.filter(x=>x.company===company&&life(x)==='Active');return {company,id:'org-'+company,title:group.length+' tracked role'+(group.length===1?'':'s'),url:group[0].url,permit:'Unknown',kind:'Employers',notes:'Link opens a tracked vacancy. Outreach and C16 participation are unconfirmed.'}})
@@ -429,16 +453,15 @@ let labels=new Set(emp.map(x=>norm(x.company)))
 for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)))emp.push({company,title:'Monitored • Built In Toronto',url:'https://builtintoronto.com'+path+'/jobs',permit:'Unknown',kind:'Employers',id:'org-'+company,notes:'Monitored for GTA openings. No matching role in the current shortlist.'})
 }
 let rows=org?[...db.custom.filter(x=>x.kind===page),...(ag?agencies:emp)]:page==='Jobs'?j:j.filter(applied)
-let tabs=org?['All '+page.toLowerCase(),...(ag?['C16 leads']:[]),'Contacted','Due now']:page==='Jobs'?['Active jobs','Saved','Strong matches','French leads','Closing soon','Verify','Prepared','Pending','Today','Review first','All jobs','International']:['All applications','Applied','Interview','Due now']
-const primary=page==='Jobs'?['All jobs','International','Saved']:tabs
-const more=tabs.filter(t=>!primary.includes(t)&&(packets.root||!['Prepared','Pending'].includes(t)))
-if(!primary.includes(tabs[tab])&&!more.includes(tabs[tab]))tab=tabs.indexOf(primary[0])
+const primary=['All '+page.toLowerCase(),page==='Jobs'?'Saved':'Due now']
+const choices=page==='Jobs'?['Today','Active jobs','Strong matches','French leads','Closing soon','Verify','Review first',...(packets.root?['Prepared','Pending']:[])]:ag?['C16 leads','Contacted']:org?['Contacted']:['Applied','Interview']
+const tabs=[...primary,...choices]
 let groups=tabs.map(name=>rows.filter(x=>{
  if(page==='Jobs'){
    if(name==='Saved')return !!info(x).saved
    if(status(x)==='Ignored')return false
    if(name==='All jobs')return ['Active','Verify'].includes(life(x))
-   if(name==='International')return ['Active','Verify'].includes(life(x))&&(info(x).permit||x.permit)==='International'&&x.permit!=='Restricted'
+
    if(name==='Today')return eligible(x)&&x.fit!=='Review'
    if(name==='Review first')return x.blocked&&life(x)==='Active'&&!applied(x)
    if(name==='Pending')return !x.archived&&life(x)!=='Closed'&&!applied(x)&&packetState(x)==='Pending'
@@ -453,56 +476,42 @@ let groups=tabs.map(name=>rows.filter(x=>{
  if(name==='C16 leads')return ['Explicit pathway','C16 signal','Other roles','Confirmed'].includes(info(x).permit||x.permit)
  return name.startsWith('All ')||(name==='Due now'?due(x):status(x)===name)
 }))
-if(page==='Jobs'){
- groups[8]=groups[8].slice(0,10)
- if(!packets.root)groups[7]=[]
-}
-if(['Closing soon','Prepared','International'].includes(tabs[tab]))groups[tab].sort((a,b)=>(a.until||'9999').localeCompare(b.until||'9999'))
-
 all=groups[tab]
+tagSets=new Map(choices.map(name=>{
+ const matches=groups[tabs.indexOf(name)]
+ return [name,new Set(name==='Today'?matches.slice(0,10):matches)]
+}))
+tags=new Set([...tags].filter(t=>tagSets.has(t)))
 const bar=$('.queue')
 bar.hidden=false
 const formLink=driveId(packets.tracker)?'<a target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/'+packets.tracker+'/edit#gid=3">Quick apply ↗</a>':''
-const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':tabs[tab]==='All jobs'?'All sources · Verify means the opening still needs confirmation.':tabs[tab]==='International'?'Open to international applicants · Confirm work permit support with each employer.':tab===8?'Up to 10 active matches · ranked by fit, hiring evidence and deadline':tab===9?'Check eligibility, requirements and location before applying.':'Open a row for score details and hiring evidence.'
-bar.innerHTML='<b>'+hint+'</b><span>'+formLink+(ag?driveLink(packets.agency,'Agency outreach'):'')+'<button id="connect">'+(packets.root?'Manage links':'Connect Drive links')+'</button></span>'
+const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':'Select a row to view details or update its status.'
+bar.innerHTML='<b>'+hint+'</b><span>'+formLink+(ag?driveLink(packets.agency,'Agency outreach'):'')+'<button id="connect">'+icon('link',15)+(packets.root?'Manage links':'Connect Drive links')+'</button></span>'
 $('#connect').onclick=connect
-if(page==='Applications'){let b=document.createElement('button');b.textContent='View results';b.onclick=()=>metrics(rows);bar.querySelector('span').prepend(b)}
+if(page==='Applications'){let b=document.createElement('button');b.innerHTML=icon('chart',15)+'View results';b.onclick=()=>metrics(rows);bar.querySelector('span').prepend(b)}
 $('nav').innerHTML=pages.map(v=>'<button class="'+(v===page?'active':'')+'">'+icon(v)+v+'</button>').join('')
 $('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(pages[i]))
 $('#place').innerHTML=icon('pin',15)+(ag?' ONTARIO & BC':' GREATER TORONTO AREA')
 $('h1').textContent=page==='Jobs'?'Job board':page
-$('#desc').textContent=org?'Track outreach, contacts and follow-ups.':page==='Jobs'?(tab===5?'Availability unconfirmed. Check the original listing before applying.':'Scheduled checks every six hours. Find unconfirmed openings under More views → Verify.'):'Track interviews, decisions and follow-up dates.'
+$('#desc').textContent=org?'Track outreach, contacts and follow-ups.':page==='Jobs'?'Scheduled checks every six hours. Use Filters to narrow the list.':'Track interviews, decisions and follow-up dates.'
 $('#backup').innerHTML=icon('data')+'<span class="hide">Backup</span>'
 const strip=$('.tabs')
-strip.classList.toggle('job-tabs',page==='Jobs')
+
 strip.replaceChildren()
 for(const name of primary){
  const i=tabs.indexOf(name),b=document.createElement('button')
  b.classList.toggle('active',tab===i)
  b.setAttribute('aria-pressed',String(tab===i))
- b.innerHTML=(name==='Saved'?icon('save',15):'')+esc(name)+' <span>'+groups[i].length+'</span>'
+ b.innerHTML=icon(name==='Saved'?'save':name==='Due now'?'clock':page,16)+esc(name)+' <span>'+groups[i].length+'</span>'
  b.onclick=()=>show(page,i)
  strip.append(b)
 }
-if(page==='Jobs'){
- const select=document.createElement('select')
- select.className='more-views'
- select.setAttribute('aria-label','More job views')
- select.add(new Option('More views',''))
- select.options[0].disabled=true
- for(const name of more){
-  const i=tabs.indexOf(name)
-  select.add(new Option(name+' ('+groups[i].length+')',name))
- }
- const extra=more.includes(tabs[tab])
- select.value=extra?tabs[tab]:''
- select.classList.toggle('active',extra)
- if(extra)bar.querySelector('b').prepend(tabs[tab]+' · '+groups[tab].length+' — ')
- select.onchange=()=>show(page,tabs.indexOf(select.value))
- strip.append(select)
- if(tab===8&&!groups[8].length)$('#desc').textContent='No qualifying fresh matches. Check Verify and Review first for other opportunities.'
-}
-if(ag){let b=document.createElement('button');b.textContent='Import contacts';b.className='right';b.onclick=importContacts;$('.tabs').append(b)}
+const toggle=document.createElement('button')
+toggle.className='filter-toggle'
+toggle.setAttribute('aria-controls','filter-tags')
+toggle.onclick=()=>{filterOpen=!filterOpen;paintFilters()}
+strip.append(toggle)
+if(ag){let b=document.createElement('button');b.innerHTML=icon('upload',15)+'Import contacts';b.onclick=importContacts;bar.querySelector('span').prepend(b)}
 if(page==='Jobs'&&bar.querySelector('span')){
  let sort=document.createElement('select')
  sort.setAttribute('aria-label','Order jobs')
@@ -512,15 +521,53 @@ if(page==='Jobs'&&bar.querySelector('span')){
 }
 let opts=org?{...(ag?{license:'Registry'}:{}),permit:'C16 evidence',status:'Status'}:{channel:'Source',city:'Location',lang:'French',permit:'C16 evidence',status:'Status'}
 $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search '+(org?'names or contacts':'jobs or companies')+'…" aria-label="Search"></label>'+Object.entries(opts).map(([k,v])=>'<select aria-label="'+v+'" data-key="'+k+'"><option value="">'+v+'</option>'+options([...new Set(all.flatMap(x=>k==='channel'?[x.channel,...(x.linkedin?['LinkedIn']:[])]:[k==='status'?status(x):info(x)[k]||x[k]]).filter(Boolean))].sort())+'</select>').join('')
+const chipRow=document.createElement('div')
+chipRow.id='filter-tags';chipRow.className='tags'
+$('.tools').append(chipRow)
+const styles={'Today':['clock',208],'Active jobs':['check',155],'Strong matches':['star',36],'French leads':['chat',259],'Closing soon':['clock',12],'Verify':['search',198],'Review first':['Jobs',326],Prepared:['Applications',154],Pending:['clock',32],'C16 leads':['star',259],Contacted:['chat',202],Applied:['Applications',210],Interview:['chat',154]}
+for(const [name,set] of tagSets){
+ const b=document.createElement('button')
+ const [symbol,hue]=styles[name]
+ b.style.setProperty('--h',hue)
+ b.dataset.tag=name
+ b.innerHTML=icon(symbol,14)+esc(name)+' <small>'+all.filter(x=>set.has(x)).length+'</small>'
+ b.onclick=()=>{
+  if(tags.has(name))tags.delete(name)
+  else{
+   for(const pair of [['Prepared','Pending'],['Applied','Interview'],['Active jobs','Verify'],['Review first','Strong matches'],['Verify','Strong matches'],['Verify','Closing soon'],['Verify','French leads'],['Verify','Review first'],['Verify','Today'],['Today','Review first']]){
+    if(pair.includes(name))pair.forEach(t=>tags.delete(t))
+   }
+   tags.add(name)
+  }
+  draw()
+ }
+ chipRow.append(b)
+}
 $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();draw()}
 $('.tools').querySelectorAll('select').forEach(b=>b.onchange=()=>{filters[b.dataset.key]=b.value;draw()})
 $('footer').innerHTML=icon('lock',14)+(storageOK?'Your changes stay in this browser. Use Backup to transfer them.':'Storage unavailable. Export before closing.')
 draw()
 }
 function badge(v,color=''){return '<span class="badge '+color+'">'+esc(v)+'</span>'}
+function paintFilters(){
+ const n=tags.size+Object.values(filters).filter(Boolean).length
+ const b=$('.filter-toggle')
+ b.innerHTML=icon('filter',16)+'Filters'+(n?' ('+n+')':'')
+ b.setAttribute('aria-expanded',String(filterOpen))
+ b.classList.toggle('active',n>0)
+ for(const el of document.querySelectorAll('.tools select,.tools .tags'))el.hidden=!filterOpen
+ for(const el of document.querySelectorAll('[data-tag]')){
+  const on=tags.has(el.dataset.tag)
+  el.setAttribute('aria-pressed',String(on))
+  if(on&&!el.querySelector('.tick'))el.insertAdjacentHTML('beforeend','<span class="tick">'+icon('check',13)+'</span>')
+  if(!on)el.querySelector('.tick')?.remove()
+ }
+}
 function draw(){
+paintFilters()
 let org=['Agencies','Employers'].includes(page),app=page==='Applications'
-visible=all.filter(x=>[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
+visible=all.filter(x=>[...tags].every(t=>tagSets.get(t).has(x))&&[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
+if(tags.has('Closing soon')&&!$('.queue select')?.value)visible.sort((a,b)=>a.until.localeCompare(b.until))
 let heads=org?['Organization',...(page==='Agencies'?['Next step / contact']:[]),page==='Agencies'?'Registry · Dec 21':'Contact','C16 evidence','Status','Follow-up','']:app?['Job / company','Location','Applied','Status','Follow-up','']:['Job / company','Source','Dates','Location / pay','Match','French','C16 evidence','']
 $('thead').innerHTML='<tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr>'
 $('tbody').innerHTML=visible.map((x,i)=>{
@@ -540,10 +587,10 @@ let x=visible[i];r.onclick=e=>{if(e.target.closest('a'))return;if(e.target.close
 r.onkeydown=e=>{if(e.key==='Enter'&&e.target===r)edit(x)}
 })
 $('.empty').textContent=!ready?'Loading listings…':'No results. Try a different filter.';$('.empty').hidden=!!visible.length
-$('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown · '+(!ready?'Loading…':errors.length?'Unavailable: '+esc(errors.join(', ')):page==='Agencies'?'Registry snapshot · Dec 21, 2026':('Latest feed · '+Object.values(feed).map(x=>x.date||'').sort().pop()+' · '+Object.values(feed).filter(x=>x.error).length+' source errors'))+'</span><button>Reset filters</button>'
-$('.end button').onclick=()=>show(page)
+$('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown · '+(!ready?'Loading…':errors.length?'Unavailable: '+esc(errors.join(', ')):page==='Agencies'?'Registry snapshot · Dec 21, 2026':('Latest feed · '+Object.values(feed).map(x=>x.date||'').sort().pop()+' · '+Object.values(feed).filter(x=>x.error).length+' source errors'))+'</span><button>'+icon("reset",15)+'Reset filters</button>'
+$('.end button').onclick=()=>show(page,tab)
 }
-function refresh(){let q=query,f=filters;show(page,tab);query=q;filters=f;$('.search input').value=q;$('.tools').querySelectorAll('select').forEach(s=>{let k=s.dataset.key;s.value=f[k]||'';if(!s.value)delete f[k]});draw()}
+function refresh(){let q=query,f=filters;show(page,tab,true);query=q;filters=f;$('.search input').value=q;$('.tools').querySelectorAll('select').forEach(s=>{let k=s.dataset.key;s.value=f[k]||'';if(!s.value)delete f[k]});draw()}
 const field=(name,title,v='',type='text',required=false)=>'<label class="field">'+title+(Array.isArray(type)?'<select name="'+name+'">'+options(type,v)+'</select>':type==='area'?'<textarea name="'+name+'">'+esc(v)+'</textarea>':'<input '+(required?'required ':'')+'name="'+name+'" type="'+type+'" value="'+esc(v)+'">')+'</label>'
 function panel(title,body,save){
 modal.innerHTML='<button style="float:right" aria-label="Close">'+icon('close')+'</button><h2>'+esc(title)+'</h2><form>'+body+'</form>'
@@ -554,19 +601,20 @@ modal.showModal()
 const permit=['Potential','Open to C16','C16 confirmed','Other roles','C16 signal','Unknown','International','Screening','Explicit pathway','Asked','Confirmed','Declined','Restricted']
 function edit(x){
 let d=info(x)
-panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Employers'?history(x.company):x.kind?'':details(x))+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','Private assessment',d.permit||'Use source',['Use source',...permit])+(x.kind?'':field('reason','Rejection reason',d.reason||'Unspecified',['Unspecified','Work authorization','Experience','Language','Location','Other'])+field('response','Furthest conversation',d.interviewed?'Interview':d.replied?'Recruiter response':'None',['None','Recruiter response','Interview']))+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">Save changes</button></div>',v=>{if(v.permit==='Use source')v.permit=''
+panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Employers'?history(x.company):x.kind?'':details(x))+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','Private assessment',d.permit||'Use source',['Use source',...permit])+(x.kind?'':field('reason','Rejection reason',d.reason||'Unspecified',['Unspecified','Work authorization','Experience','Language','Location','Other'])+field('response','Furthest conversation',d.interviewed?'Interview':d.replied?'Recruiter response':'None',['None','Recruiter response','Interview']))+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">'+icon('check',15)+'Save changes</button></div>',v=>{if(v.permit==='Use source')v.permit=''
 if(v.permit!==d.permit)v.assessed=localDay()
 if(x.kind)v.website=x.url
 else {v.interviewed=['Interview','Offer'].includes(v.status)||v.response==='Interview'||['Interview','Offer'].includes(d.status);v.replied=v.interviewed||v.response==='Recruiter response'}
 if(!v.date&&['Applied','Contacted'].includes(v.status))v.date=today();update(x,v)})
 }
 $('#backup').onclick=()=>{
-panel('Local backup','<p>Notes, saved jobs and outreach are stored in this browser on this site. Keep your backup private. Import replaces local tracking data.</p><br><button class="box" id="export" type="button">Export JSON</button>'+field('import','Restore your own backup','','file'),()=>{})
+panel('Local backup','<p>Notes, saved jobs and outreach are stored in this browser on this site. Keep your backup private. Import replaces local tracking data.</p><br><button class="box" id="export" type="button">'+icon('data',15)+'Export JSON</button>'+field('import','Restore your own backup','','file'),()=>{})
 $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'}));a.download='c16-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 $('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;packets=db.packets||{};persist();modal.close();show()}}catch{alert('Invalid backup')}}
 }
 const start=new URLSearchParams(location.search)
-show('Jobs',start.get('view')==='international'?11:10)
+show('Jobs')
+if(start.get('view')==='international'){filters.permit='International';filterOpen=true}
 if(start.get('job'))query=start.get('job').toLowerCase().trim()
 document.addEventListener('visibilitychange',()=>{if(!modal.open&&!document.hidden)refresh()})
 setInterval(()=>{if(!modal.open&&document.visibilityState==='visible')loadBoards()},30*60*1000)
