@@ -138,6 +138,25 @@ def day(value):
     except ValueError:
         return ''
 
+def bank_relevant(job):
+    title=job.get('title','')
+    company=job.get('company','')
+    if re.search(r'\bmercor\b',company,re.I) or re.search(r'\b(?:manager|director|principal|head of|vice president|intern|co-op)\b',title,re.I):
+        return False
+    if exclude.search(title) or re.search(r'\b(?:medical|dental|legal|retail|restaurant|food|cashier)\b.*\b(?:administrative assistant|office administrator|customer service|client service)\b',title,re.I):
+        return False
+    if any(t in job.get('signals',[]) for t in ('Stretch','Credential')):
+        return False
+    return bool(target.search(title) or re.search(r'\b(?:information systems technical specialist|customer service|customer support representative|call cent(?:re|er)|client service|administrative assistant|office administrator|operations coordinator)\b',title,re.I))
+
+def bank_eligible(job):
+    checked=day(job.get('bankEligibilityChecked'))
+    return (bank_relevant(job) and job.get('permit')=='International'
+            and job.get('bankEligibility')=='International'
+            and bool(checked) and 0 <= (today-dt.date.fromisoformat(checked)).days <= 14
+            and bool(day(job.get('until'))) and job['until']>=date
+            and job.get('state')!='Closed')
+
 def detail(job):
     """Check only known public job sites. Never follow links to social sites."""
     url = job['url']
@@ -162,7 +181,7 @@ def detail(job):
                 return {'state':'Verify'}
             if ref[1]!=job['id'] and not re.fullmatch(r'\d{12,}',job['id']):
                 return {'state':'Verify'}
-            out={'state':'Verify','bankRef':ref[1],**signals(job['title'],content)}
+            out={'state':'Verify','bankRef':ref[1],**signals(job['title'],content),'bankEligibility':'Unverified','bankEligibilityChecked':date}
             m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
             if m and day(m[1]):out.update(until=m[1],state='Active')
             m=re.search(r'Posted on (\w+ \d+, \d{4})',content)
@@ -173,18 +192,17 @@ def detail(job):
             who=re.search(r'Who can apply for this job\??\s*(.*?)(?:Show how to apply|How to apply|Advertised until|Important notice|$)',content,re.I)
             eligibility=who[1] if who else ''
             if re.search(r'do not apply if you are not authorized|only (?:apply|accepts applications) if',eligibility,re.I):
-                out.update(permit='Restricted',reason='Job Bank eligibility requires existing work authorization.')
+                out.update(permit='Restricted',bankEligibility='Restricted',reason='Job Bank eligibility requires existing work authorization.')
             elif re.search(r'other candidates,?\s*with or without a valid Canadian work permit',eligibility,re.I) and out.get('permit')!='Restricted':
-                out.update(permit='International',reason='Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.')
-            elif out.get('permit')=='International':
-                out.pop('permit',None)
-                out.pop('reason',None)
+                out.update(permit='International',bankEligibility='International',reason='Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.')
+            elif out.get('permit')!='Restricted':
+                out.update(permit='Unknown',reason='Direct Job Bank overseas eligibility was not confirmed.')
             # Ignore partner-page and generic footer contacts. Research alternative contacts separately.
             apply=re.search(r'(?:Additional ways to apply|How to apply)\s*(.*?)(?:Advertised until|Important notice|$)',content,re.I)
             if apply and re.search(r'\bBy email\b',apply[1],re.I):
                 email=re.search(r'\b[A-Z0-9._+%-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b',apply[1],re.I)
                 if email:
-                    out.update(applyRoute='Job Bank advertised email',applyEmail=email[0],applySource=url,applyChecked=date,applyNote='Application email published on this Job Bank posting; recheck before applying.')
+                    out.update(applyMethod='email',applyRoute='Job Bank advertised email',applyEmail=email[0],applySource=url,applyChecked=date,applyNote='Application email published on this Job Bank posting; recheck before applying.')
             return out
         for tag in s.select('script[type="application/ld+json"]'):
             try:data=json.loads(tag.get_text())
@@ -213,6 +231,7 @@ def verify(output):
     queue={j['url']:j for j in supplemental}
     for group in output.values():
         for j in group['rows']:
+            if group['channel']=='bank' and not bank_relevant(j):continue
             if group.get('error'):
                 j['state']='Verify'
                 if group['channel']=='bank':queue.setdefault(j['url'],j)
@@ -231,7 +250,7 @@ def verify(output):
             if result:
                 j.update(result)
                 if result['state']=='Active':j['seen']=date
-            if j.get('state')!='Closed' and j.get('until','9999')>=date:kept.append(j)
+            if j.get('state')!='Closed' and j.get('until','9999')>=date and (group['channel']!='bank' or bank_eligible(j)):kept.append(j)
         group['rows']=kept
     # Keep negative checks so the separate curated list cannot reintroduce a closed role.
     output['Job Bank checks']={'channel':'bank','date':date,'rows':[],

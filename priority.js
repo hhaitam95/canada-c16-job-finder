@@ -3,8 +3,8 @@ let research={}
 function assess(x){
  const r=research[x.packetKey||x.id]||{},d=info(x)
  const recent=age(r.date)<=14
- const source=recent&&r.permit&&(x.permit!=='Restricted'||r.permit==='Restricted')?r:x
- x.proof={reason:source.reason||'No explicit hiring policy verified. Check the original listing.',url:source.url,date:source===r?r.date:x.checked}
+ const source=x.channel==='Job Bank'&&x.bankEligibility==='International'?x:recent&&r.permit&&(x.permit!=='Restricted'||r.permit==='Restricted')?r:x
+ x.proof={reason:source.reason||'No explicit hiring policy verified. Check the original listing.',url:source.url,date:source===r?r.date:x.bankEligibilityChecked||x.checked}
  x.check=r.check||''
  x.permit=source.permit||'Unknown'
  const f=x.language&&x.language!=='Unknown'?x.language:r.language
@@ -36,7 +36,7 @@ function assess(x){
  return x
 }
 // Ranking prioritizes credible access from abroad, not predicted hiring probability.
-const jobBankAbroad=x=>x.channel==='Job Bank'&&x.permit==='International'&&!['Restricted','Declined'].includes(info(x).permit)
+const jobBankAbroad=x=>x.channel==='Job Bank'&&!x.archived&&bankEligible(x)
 function priorityTier(x){
  if(x.archived||life(x)==='Closed'||applied(x)||status(x)==='Ignored'||['Restricted','Declined'].includes(x.permit)||['Restricted','Declined'].includes(info(x).permit))return 3
  if(jobBankAbroad(x))return 0

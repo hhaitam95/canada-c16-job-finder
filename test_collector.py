@@ -70,5 +70,44 @@ class CollectorTests(unittest.TestCase):
             get.assert_not_called()
 
 
+
+class StrictBankTests(unittest.TestCase):
+    def setUp(self):
+        self.j=dict(id='1234567',title='Information Systems Technical Specialist',
+            company='Example',url='https://www.jobbank.gc.ca/jobsearch/jobposting/1234',
+            permit='International',bankEligibility='International',
+            bankEligibilityChecked=c.date,until=str(c.today+dt.timedelta(days=5)),
+            state='Verify',seen=c.date)
+    def test_strict_gate(self):
+        self.assertTrue(c.bank_eligible(self.j))
+        for change in [
+            {'permit':'Restricted'}, {'permit':'Unknown'}, {'bankEligibility':'Unverified'},
+            {'bankEligibilityChecked':str(c.today-dt.timedelta(days=15))},
+            {'until':'2000-01-01'}, {'state':'Closed'}, {'company':'Mercor'},
+            {'title':'Business Systems Manager'}, {'signals':['Credential']}, {'title':'Medical Administrative Assistant'},
+        ]:
+            with self.subTest(change=change):
+                self.assertFalse(c.bank_eligible(dict(self.j,**change)))
+    @patch.object(c.time,'sleep')
+    @patch.object(c.requests,'get')
+    def test_footer_or_syndicated_text_never_qualifies(self,get,sleep):
+        get.return_value.status_code=200
+        get.return_value.content=b'<main>Source Job Bank #1234567 <p>Advertised until 2030-01-02</p> Footer with or without a valid Canadian work permit</main>'
+        result=c.detail(self.j)
+        self.assertEqual(result['bankEligibility'],'Unverified')
+        self.assertFalse(c.bank_eligible(dict(self.j,**result)))
+        get.return_value.content=b'<main>Source Job Bank #1234567 <p>Who can apply for this job?</p> Do not apply if you are not authorized to work in Canada. <p>Advertised until 2030-01-02</p></main>'
+        self.assertEqual(c.detail(self.j)['bankEligibility'],'Restricted')
+    def test_feed_prunes_unknown_and_preserves_nonbank(self):
+        positive=dict(self.j,state='Active')
+        unknown=dict(self.j,id='1234568',url=self.j['url']+'8',permit='Unknown',bankEligibility='Unverified')
+        other=dict(unknown,id='other',url='https://example.org')
+        with tempfile.TemporaryDirectory() as tmp,chdir(tmp),patch.object(c,'detail',return_value={'state':'Verify'}):
+            Path('jobbank.json').write_text('[]')
+            output={'bank':{'channel':'bank','rows':[positive,unknown]},'nonbank':{'channel':'eluta','rows':[other]}}
+            c.verify(output)
+            self.assertEqual([x['id'] for x in output['bank']['rows']],['1234567'])
+            self.assertEqual(len(output['nonbank']['rows']),1)
+
 if __name__ == '__main__':
     unittest.main()

@@ -59,7 +59,7 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
 <section class="card"><div class="tabs"></div><div class="queue" hidden></div><div class="tools"></div><div class="scroll"><table><thead></thead><tbody></tbody></table><p class="empty" hidden>No results. Try a different filter.</p></div><div class="end"></div></section>
 <footer></footer></main><dialog></dialog>
-<script src="priority.js?v=0389b100"></script><script>
+<script src="priority.js?v=d938accd"></script><script>
 const seed=[{"company":"Air-tek","title":"Application Support Analyst","city":"Toronto","salary":"$60–90k","lang":"Unspecified","fit":"High","permit":"Unknown","url":"https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply","notes":"Toronto • on-site • No French specified. Enterprise incidents, configuration, logs and database queries. Current location and LinkedIn required. No permit question visible.","id":"a9121d2e-9514-4eee-8dd4-45359f90c3ec"},{"company":"CapIntel","title":"Bilingual Product Support Representative","city":"Toronto","salary":"$60–75k","lang":"Required","fit":"High","permit":"Screening","url":"https://job-boards.greenhouse.io/capintel/jobs/5331419007","notes":"Toronto • hybrid • Required • chat, email, phone and video. B2B SaaS integrations, data and reporting errors, engineering escalation. Current authorization and sponsorship questions.","id":"5331419007"},{"company":"ITECH Consulting Group","title":"Business Systems Specialist","city":"Richmond Hill","salary":"$45/hr","lang":"Unspecified","fit":"High","permit":"International","url":"https://www.jobbank.gc.ca/jobsearch/jobposting/50348610","notes":"Job Bank #3679518 • Verify closing date. International applicants accepted. Requirements gathering, SQL, testing and client support.","id":"3679518"},{"company":"Tali AI","title":"Bilingual Customer Support Specialist","city":"Toronto / GTA","salary":"$60–65k","lang":"Required","fit":"High","permit":"Screening","url":"https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply","notes":"Toronto / GTA • hybrid • Required • professional spoken and written French. Clinician onboarding and troubleshooting. Asks current right to work via citizenship, PR or permit.","id":"bdd4c6b1-2669-482d-a755-1a3c09a12ea5"},{"company":"Numeris","title":"Service Desk Analyst","city":"Toronto","salary":"$60–65k","lang":"Required","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply","notes":"Toronto • hybrid • Required • front-line bilingual support. Jira and incident triage transfer well. Current authorization and sponsorship questions.","id":"b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3"},{"company":"ChargeLab Inc.","title":"Bilingual Technical Support Specialist, EV Charging (French/ English)","city":"Etobicoke","salary":"$55–68k","lang":"Fluent","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply","notes":"Etobicoke • primarily on-site • Fluent spoken and written • phone-heavy. Driver issues, payment troubleshooting and chat. Asks eligibility without sponsorship.","id":"685e401f-52a0-44dc-b5b1-9315862ca330"},{"company":"Volanté Systems","title":"Bilingual Technical Support Specialist","city":"North York","salary":"Undisclosed","lang":"Fluent","fit":"High","permit":"Unknown","url":"https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Volante/job/Bilingual-Technical-Support-Specialist_R53084","notes":"Opening unconfirmed. North York • hybrid • Fluent • phone, chat, email, translation. POS SaaS, Linux, SQL, APIs, logs and ticket escalation. Unknown. Workday form unverified.","id":"Bilingual-Technical-Support-Specialist_R53084"}]
 const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const paths={
@@ -379,7 +379,7 @@ function packetLink(x){
  if(x.kind==='Agencies')return driveId(packets.templates)?'<a class="packet" href="https://docs.google.com/document/d/'+packets.templates+'/edit" target="_blank" rel="noopener noreferrer">Email drafts · EN / FR ↗</a>':''
  if(x.kind)return ''
  const r=packets.jobs?.[x.packetKey||x.id],state=packetState(x)
- if(!packets.root)return '';if(state==='Pending')return '<div class="sub">Documents pending</div>'
+ if(!packets.root||state==='Pending')return x.channel==='Job Bank'&&!x.archived?bankDocuments(x):!packets.root?'':'<div class="sub">Documents pending</div>'
  return driveLink(r.folder,state==='Ready'?'Documents':r.restricted?'Check work rights':'Review drafts','packet'+(state==='Review'?' hold':''))+(driveId(r.answer)?' <a class="packet" rel="noreferrer" target="_blank" href="https://docs.google.com/document/d/'+r.answer+'/edit">Answers ↗</a>':'')
 }
 function life(x){
@@ -391,12 +391,29 @@ function life(x){
 function sourceName(x){
  return x.channel==='Direct'?(x.notes||'Direct').split(' • ')[0]:x.channel==='Bilingual boards'?x.company:x.channel||'Local'
 }
+// Job Bank eligibility is vacancy-specific. Partner-feed labels and generic signals are insufficient.
+function bankRelevant(x){
+ return !/\bmercor\b/i.test(x.company||'')&&!/\b(?:manager|director|principal|head of|vice president|intern|co-op)\b/i.test(x.title||'')&&
+ !/personal support|family support|sales support|administrative support|community support|support worker|residential support|child support|legal support|disability support|clinical support|home support|caregiver|office support|litigation support|education support|developmental support|learning support|dental support|peer support|support aide|behavio[u]?ral support|nursing|support staff|supportive housing|kitchen|warehouse|operation[s]? support|investment support|executive support|retail support|field service technician|(?:spanish|mandarin|japanese|korean|german) speaking/i.test(x.title||'')&&
+ !/\b(?:Portuguese|Mandarin|Cantonese|Japanese|Spanish|Italian|German|Korean)\b/i.test(x.title||'')&&!x.signals?.some(t=>['Stretch','Credential'].includes(t))&&!/\b(?:medical|dental|legal|retail|restaurant|food|cashier)\b.*\b(?:administrative assistant|office administrator|customer service|client service)\b/i.test(x.title||'')&&
+ /\b(?:support|service desk|help ?desk|applications? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:technical )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|veeva|regulatory systems|vault rim|product specialist|client solutions engineer|customer service|call cent(?:re|er)|client service|administrative assistant|office administrator|operations coordinator)\b/i.test(x.title||'')
+}
+function bankEligible(x){
+ const r=research[x.packetKey||x.id]||{},d=info(x)
+ const a=age(x.bankEligibilityChecked)
+ return bankRelevant({...x,signals:[...(x.signals||[]),...(r.signals||[])]})&&x.bankEligibility==='International'&&x.permit==='International'&&
+ /^\d{4}-\d{2}-\d{2}$/.test(x.until||'')&&x.until>=localDay()&&a>=-1&&a<=14.99&&
+ !['Restricted','Declined'].includes(d.permit)&&
+ !(r.permit==='Restricted'&&r.date>=x.bankEligibilityChecked)&&
+ x.state!=='Closed'&&status(x)!=='Closed'
+}
 function jobs(){
 let list=[],seen=new Set(),matches=new Map()
 function merge(x){
 if(x.until&&x.until<localDay()||x.state==='Closed')return
 if(packets.jobs?.[x.id]?.restricted)x.permit='Restricted'
 if(x.channel==='Job Bank'){
+ if(!bankEligible(x))return
  if(!x.posted)x.posted=bankDates[x.id]
  if(x.bankRef)x.source='Job Bank #'+x.bankRef
  if(x.id.length>=12)x.notes=(x.notes||'').replace('Job Bank #'+x.id,'Job Bank feed')
@@ -600,17 +617,33 @@ modal.querySelector('form').onsubmit=e=>{e.preventDefault();save(Object.fromEntr
 modal.showModal()
 }
 const permit=['Potential','Open to C16','C16 confirmed','Other roles','C16 signal','Unknown','International','Screening','Explicit pathway','Asked','Confirmed','Declined','Restricted']
-function applicationLinks(x){
+function gmailSearch(x,scope='drafts'){
+ const ref=String(x.bankRef||x.id)
+ if(!/^\d+$/.test(ref))return ''
+ return 'https://mail.google.com/mail/u/0/#search/'+encodeURIComponent((scope==='history'?'{in:drafts in:sent}':'in:'+scope)+' subject:'+ref)
+}
+function bankAction(url,label){
+ return '<a class="packet" target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+label+' ↗</a>'
+}
+function bankDocuments(x){
+ const ref=/jobposting\/(\d+)/.exec(x.url||'')?.[1]
+ return ref?bankAction('https://drive.google.com/drive/u/0/search?q='+encodeURIComponent(ref),'Find documents'):''
+}
+function applicationLinks(x,alternatives=false){
  const email=typeof x.applyEmail==='string'&&/^[A-Za-z0-9._+%-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(x.applyEmail)?'<a class="link" href="mailto:'+esc(x.applyEmail)+'?subject='+encodeURIComponent(x.title+' – Job Bank #'+(x.bankRef||x.id))+'">Email ↗</a>':''
  const web=x.applyUrl?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safe(x.applyUrl)+'">Contact site ↗</a>':''
  const phone=typeof x.applyPhone==='string'&&/^\+?[\d\s()-]{7,25}$/.test(x.applyPhone)?'<a class="link" href="tel:'+esc(x.applyPhone.replace(/[^+\d]/g,''))+'">Call ↗</a>':''
- return [email,web,phone].filter(Boolean).join(' · ')
+ if(alternatives)return [email,web,phone].filter(Boolean).join(' · ')
+ const draft=x.applyEmail&&gmailSearch(x)?bankAction(gmailSearch(x,'history'),'Open Gmail draft / sent'):''
+ const form=x.applyMethod==='form'&&x.applyUrl?bankAction(x.applyUrl,'Apply online'):''
+ const call=x.applyMethod==='phone'&&phone?phone.replace('Call ↗','Call employer ↗'):''
+ return (applied(x)?[bankAction(gmailSearch(x,'sent'),'Find sent email')]:form?[form]:call?[call]:draft?[draft]:[email,web,phone]).filter(Boolean).join(' · ')||bankAction(x.url,'View application instructions')
 }
 function applicationPanel(x){
  if(x.channel!=='Job Bank')return ''
- return '<section class="advice"><b>Alternative application route</b><p>'+esc(x.applyRoute||'No alternative route verified yet')+'</p>'+
+ return '<section class="advice"><b>How to apply</b><p>'+esc(x.applyRoute||'No alternative route verified yet')+'</p>'+
  (x.applyEmail?'<p>'+esc(x.applyEmail)+'</p>':'')+(x.applyPhone?'<p>'+esc(x.applyPhone)+'</p>':'')+
- '<p>'+applicationLinks(x)+'</p><p>'+esc(x.applyNote||'Check the posting’s How to apply section or official employer contact. Do not assume a general inbox accepts applications.')+'</p>'+
+ '<p>'+applicationLinks(x)+'</p><p>'+(x.applyEmail?'<span class="sub">Gmail opens the matching draft or sent message by public Job Bank reference. If none exists, use this contact to draft a new inquiry.</span>':'')+'</p><p>'+applicationLinks(x,true)+'</p><p>'+bankDocuments(x)+'</p><p>'+esc(x.applyNote||'Check the posting’s How to apply section or official employer contact. Do not assume a general inbox accepts applications.')+'</p>'+
  (x.applySource?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safe(x.applySource)+'">Contact evidence ↗</a>':'')+
  (x.applyChecked?' · '+esc(x.applyChecked):'')+'</section>'
 }
