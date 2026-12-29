@@ -1,12 +1,12 @@
 {
  "3655904": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50214413",
   "permit": "Restricted",
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3663125": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
   "signals": [],
   "language": "Unknown",
@@ -19,8 +19,14 @@
   "permit": "International",
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
+ "3678619": {
+  "date": "2026-12-29",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288",
+  "permit": "International",
+  "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
+ },
  "3679518": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
   "signals": [],
   "language": "Unknown",
@@ -35,8 +41,14 @@
   "permit": "Restricted",
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
+ "3689325": {
+  "date": "2026-12-29",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50430179",
+  "permit": "Restricted",
+  "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
+ },
  "3694671": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
   "signals": [
    "Support"
@@ -46,7 +58,7 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3710172": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
   "signals": [],
   "language": "Unknown",
@@ -54,7 +66,7 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3733452": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856587",
   "signals": [],
   "language": "Unknown",
@@ -62,7 +74,7 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3735490": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
   "signals": [],
   "language": "Unknown",
@@ -70,7 +82,7 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3736204": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865316",
   "signals": [],
   "language": "Unknown",
@@ -2169,5 +2181,11 @@
   "url": "https://ca.linkedin.com/jobs/view/bilingual-help-desk-at-planit-search-4498583928",
   "permit": "Restricted",
   "reason": "Only applicants eligible to work in Canada without visa sponsorship will be contacted."
+ },
+ "li-4484979729": {
+  "date": "2026-12-29",
+  "url": "https://jobs.lever.co/pigment/c25dcd38-af0a-45af-8d98-120a18abdd30/apply",
+  "permit": "Screening",
+  "reason": "The Toronto application asks about Canadian residence, visa requirements and commuting three days a week."
  }
 }
