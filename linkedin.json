@@ -22,7 +22,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -35,7 +35,7 @@
   "permit": "Unknown",
   "salary": "$85–105k",
   "fit": "High",
-  "seen": "2026-12-26",
+  "seen": "2026-12-29",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -48,7 +48,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -217,7 +217,7 @@
   "permit": "Unknown",
   "salary": "$56,000–$79,400",
   "fit": "Review",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "English and Canadian French service desk support. Verify availability and work authorization."
  },
  {
@@ -230,7 +230,7 @@
   "permit": "Unknown",
   "salary": "$42,000/year",
   "fit": "Review",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Downtown Toronto help desk in English and French. Verify availability and work authorization."
  },
  {
@@ -269,7 +269,7 @@
   "permit": "Screening",
   "salary": "$60,000–$72,000",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-29",
   "notes": "Verify opening. REST APIs, SSO, integrations and AI workflows. Wednesday in Toronto. Form asks about work rights and sponsorship."
  },
  {
@@ -295,7 +295,7 @@
   "permit": "Unknown",
   "salary": "$73,200–$86,100",
   "fit": "High",
-  "seen": "2026-12-27",
+  "seen": "2026-12-29",
   "notes": "Verify opening. Production application stability and major incident escalation."
  },
  {
@@ -308,7 +308,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Verify opening. Q Wealth application support, production SQL and incident ownership. Confirm hiring entity."
  },
  {
@@ -388,5 +388,57 @@
   "fit": "Review",
   "seen": "2026-12-28",
   "notes": "Verify opening. Only applicants eligible to work in Canada without visa sponsorship will be contacted."
+ },
+ {
+  "company": "Pigment",
+  "title": "Product Support Specialist",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/product-support-specialist-at-pigment-4484979729",
+  "id": "li-4484979729",
+  "lang": "Review",
+  "permit": "Screening",
+  "salary": "$65,000–$72,000",
+  "fit": "High",
+  "seen": "2026-12-29",
+  "notes": "Public LinkedIn result • Verify availability. Hybrid, three days onsite. Form asks about commuting, residence and visa needs."
+ },
+ {
+  "company": "TEKsystems",
+  "title": "Bilingual/French IT Help Desk Support",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-french-it-help-desk-support-at-teksystems-4497362628",
+  "id": "li-4497362628",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "$25–$35/hr",
+  "fit": "Review",
+  "seen": "2026-12-29",
+  "notes": "Public LinkedIn result • Verify availability. January 2027 start. Digital service desk, IVR and user guidance."
+ },
+ {
+  "company": "Stefanini North America and APAC",
+  "title": "Bilingual Helpdesk Technician - French Canadian",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-helpdesk-technician-french-canadian-at-stefanini-north-america-and-apac-4485369379",
+  "id": "li-4485369379",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "Unlisted",
+  "fit": "Review",
+  "seen": "2026-12-29",
+  "notes": "Public LinkedIn result • Verify availability. Incident tracking, browser troubleshooting and French fluency."
+ },
+ {
+  "company": "YM INC.",
+  "title": "Bilingual (French/English) POS Technical Support",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/bilingual-french-english-pos-technical-support-at-ym-inc-4488338945",
+  "id": "li-4488338945",
+  "lang": "Required",
+  "permit": "Unknown",
+  "salary": "From $45,000",
+  "fit": "Review",
+  "seen": "2026-12-29",
+  "notes": "Public LinkedIn result • Verify availability. Store hardware, registers and application support. Shift work."
  }
 ]
