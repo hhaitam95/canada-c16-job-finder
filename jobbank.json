@@ -10,7 +10,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3694671 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -24,7 +24,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3710172 • Accepts applications without a current work permit. Check live deadline and confirm employer participation."
  },
  {
@@ -38,7 +38,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3679518 • Two permanent on-site vacancies. SQL, requirements gathering, application testing and client support. Accepts candidates without a current work permit. C16 unconfirmed. Direct Apply or phone.",
   "applyRoute": "Direct Apply or phone",
   "verifiedOn": "2026-12-28"
@@ -54,7 +54,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed. Cover letter required. No application email listed on Job Bank.",
   "applyRoute": "Direct Apply, phone or post",
   "verifiedOn": "2026-12-28"
@@ -70,7 +70,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3736204 • On-site management role requiring 3 to under 5 years. Applicants without a valid Canadian work permit accepted. C16 unconfirmed."
  },
  {
@@ -84,7 +84,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3733452 • Current Canadian work authorization required."
  },
  {
@@ -93,12 +93,12 @@
   "title": "Business Systems Analyst",
   "city": "Brampton",
   "salary": "$50/hr",
-  "until": "2027-01-01",
+  "until": "2027-01-05",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858805",
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3735490 • Current Canadian work authorization required."
  },
  {
@@ -112,7 +112,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3682110 • Current Canadian work authorization required."
  },
  {
@@ -126,7 +126,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3749533 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed."
  },
  {
@@ -140,7 +140,7 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "International",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3677552 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed."
  },
  {
@@ -154,7 +154,35 @@
   "fit": "Review",
   "lang": "Review",
   "permit": "Restricted",
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "notes": "Job Bank #3655904 • Current Canadian work authorization required."
+ },
+ {
+  "id": "3678619",
+  "company": "ITECH Consulting Group",
+  "title": "Information Technology (IT) Specialist",
+  "city": "Richmond Hill",
+  "salary": "$45/hr · 32–35 hrs/week",
+  "until": "2027-01-07",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "International",
+  "seen": "2026-12-29",
+  "notes": "Job Bank #3678619 • Two on-site vacancies. Accepts candidates without a current work permit. C16 unconfirmed. Verify start date and duties."
+ },
+ {
+  "id": "3689325",
+  "company": "Empire Distributions Inc.",
+  "title": "User Support Technician",
+  "city": "Mississauga",
+  "salary": "$37/hr · 30–40 hrs/week",
+  "until": "2027-01-11",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50430179",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Restricted",
+  "seen": "2026-12-29",
+  "notes": "Job Bank #3689325 • On-site shift work. Current Canadian work authorization required."
  }
 ]
