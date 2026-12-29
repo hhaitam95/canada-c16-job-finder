@@ -250,7 +250,8 @@
   "applyEmail": "bpearltransport@gmail.com",
   "applySource": "https://ayam24.com/jobs/network-support-technician/",
   "applyNote": "Mirror lists exact Job Bank reference, deadline and email; same-role email also appears on AllStarJobs. Not independently confirmed on live official posting.",
-  "applyChecked": "2026-12-29"
+  "applyChecked": "2026-12-29",
+  "reason": "Current official search lists this exact Job Bank reference; matching third-party mirror reports international eligibility. Check live source before applying."
  },
  {
   "id": "3742553",
@@ -270,7 +271,8 @@
   "applyEmail": "hr@maplesupplychain.ca",
   "applySource": "https://www.linkedin.com/posts/maple-supply-chain-management-inc_supplychain-logistics-ecommerce-activity-7217264779789225984-CAf-",
   "applyNote": "Employer's public company post designated this as its HR inquiry email. Reconfirm current recruitment route and #3742553.",
-  "applyChecked": "2026-12-29"
+  "applyChecked": "2026-12-29",
+  "reason": "Indexed official Job Bank posting explicitly welcomes applicants with or without a valid Canadian work permit. Live status needs checking."
  },
  {
   "id": "3748198",
@@ -291,6 +293,7 @@
   "applyUrl": "https://www.kbciv.com/contact-2",
   "applySource": "https://www.kbciv.com/contact-2",
   "applyNote": "Official company head office matches posting address. Phone inquiry for recruiting contact; no recruiting email verified.",
-  "applyChecked": "2026-12-29"
+  "applyChecked": "2026-12-29",
+  "reason": "Indexed official Job Bank posting explicitly welcomes applicants with or without a valid Canadian work permit. Live status needs checking."
  }
 ]
