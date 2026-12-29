@@ -438,7 +438,7 @@ merge(x)
 }}
 for(let x of linkedin)if(age(x.seen)<=14)merge({...x,source:'LinkedIn • '+x.seen+' • Verify opening',checked:x.seen,channel:'LinkedIn'})
 for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&(d.saved||d.status||d.notes))list.push({...d.snapshot,channel:d.snapshot.channel||'Archive',source:'Archived • verify listing',archived:true})
-return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
+return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>priorityTier(a)-priorityTier(b)||(priorityTier(a)===0?(a.until||'9999').localeCompare(b.until||'9999'):0)||b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
 }
 function update(x,values){db.records[x.id]={...info(x),...values};if(!x.kind&&!x.local)db.records[x.id].snapshot=x;persist()}
 function show(next=page,idx=0,keep=false){
@@ -454,7 +454,7 @@ for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)
 }
 let rows=org?[...db.custom.filter(x=>x.kind===page),...(ag?agencies:emp)]:page==='Jobs'?j:j.filter(applied)
 const primary=['All '+page.toLowerCase(),page==='Jobs'?'Saved':'Due now']
-const choices=page==='Jobs'?['Today','Active jobs','Strong matches','French leads','Closing soon','Verify','Review first',...(packets.root?['Prepared','Pending']:[])]:ag?['C16 leads','Contacted']:org?['Contacted']:['Applied','Interview']
+const choices=page==='Jobs'?['Job Bank · open abroad','Today','Active jobs','Strong matches','French leads','Closing soon','Verify','Review first',...(packets.root?['Prepared','Pending']:[])]:ag?['C16 leads','Contacted']:org?['Contacted']:['Applied','Interview']
 const tabs=[...primary,...choices]
 let groups=tabs.map(name=>rows.filter(x=>{
  if(page==='Jobs'){
@@ -462,7 +462,8 @@ let groups=tabs.map(name=>rows.filter(x=>{
    if(status(x)==='Ignored')return false
    if(name==='All jobs')return ['Active','Verify'].includes(life(x))
 
-   if(name==='Today')return eligible(x)&&x.fit!=='Review'
+   if(name==='Job Bank · open abroad')return jobBankAbroad(x)&&!applied(x)&&['Active','Verify'].includes(life(x))
+   if(name==='Today')return eligible(x)&&(x.fit!=='Review'||jobBankAbroad(x))
    if(name==='Review first')return x.blocked&&life(x)==='Active'&&!applied(x)
    if(name==='Pending')return !x.archived&&life(x)!=='Closed'&&!applied(x)&&packetState(x)==='Pending'
    if(name==='Prepared')return !applied(x)&&packetState(x)==='Ready'
@@ -485,7 +486,7 @@ tags=new Set([...tags].filter(t=>tagSets.has(t)))
 const bar=$('.queue')
 bar.hidden=false
 const formLink=driveId(packets.tracker)?'<a target="_blank" rel="noreferrer" href="https://docs.google.com/spreadsheets/d/'+packets.tracker+'/edit#gid=3">Quick apply ↗</a>':''
-const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':'Select a row to view details or update its status.'
+const hint=ag?'Check fees and licensing before sharing a résumé.':page==='Applications'?rows.length+' applications · '+rows.filter(x=>status(x)==='Interview').length+' interviewing':page==='Employers'?'Company policies are recorded separately from vacancy requirements.':'Job Bank open-abroad roles first, then French leads. Check status and contact evidence before applying.'
 bar.innerHTML='<b>'+hint+'</b><span>'+formLink+(ag?driveLink(packets.agency,'Agency outreach'):'')+'<button id="connect">'+icon('link',15)+(packets.root?'Manage links':'Connect Drive links')+'</button></span>'
 $('#connect').onclick=connect
 if(page==='Applications'){let b=document.createElement('button');b.innerHTML=icon('chart',15)+'View results';b.onclick=()=>metrics(rows);bar.querySelector('span').prepend(b)}
@@ -566,7 +567,7 @@ function paintFilters(){
 function draw(){
 paintFilters()
 let org=['Agencies','Employers'].includes(page),app=page==='Applications'
-visible=all.filter(x=>[...tags].every(t=>tagSets.get(t).has(x))&&[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
+visible=all.filter(x=>[...tags].every(t=>tagSets.get(t).has(x))&&[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.applyEmail,x.applyUrl,x.applyPhone,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
 if(tags.has('Closing soon')&&!$('.queue select')?.value)visible.sort((a,b)=>a.until.localeCompare(b.until))
 let heads=org?['Organization',...(page==='Agencies'?['Next step / contact']:[]),page==='Agencies'?'Registry · Dec 21':'Contact','C16 evidence','Status','Follow-up','']:app?['Job / company','Location','Applied','Status','Follow-up','']:['Job / company','Source','Dates','Location / pay','Match','French','C16 evidence','']
 $('thead').innerHTML='<tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr>'
@@ -576,7 +577,7 @@ let main='<div class="item">'+companyIcon(x)+'<div><b>'+esc(org?x.company:x.titl
 main=main.replace('</div></div></div>',()=>'</div>'+packetLink(x)+'</div></div>')
 let action=x.kind==='Agencies'?'<b>'+esc(route(x).step)+'</b><div class="sub">'+esc(d.contact||route(x).ask)+'</div>':''
 let source=org?'':'<div class="source">'+esc(sourceName(x))+(x.linkedin?'<br><a href="'+safe(x.linkedin)+'" target="_blank" rel="noreferrer">LinkedIn ↗</a>':'')+'</div><div class="sub">'+esc(life(x))+'</div>'
-if(x.channel==='Job Bank')source+='<div class="sub">'+esc(x.applyRoute||'Check how to apply')+'</div>'
+if(x.channel==='Job Bank')source+='<div class="sub">'+esc(x.applyRoute||'Check how to apply')+'</div>'+applicationLinks(x)
 let evidence=badge(p,p==='C16 confirmed'||p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':['Restricted','Screening'].includes(p)?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
 let cells=org?[main,...(page==='Agencies'?[action]:[]),page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,source,dates(x),esc(x.city)+'<div class="sub">'+esc(x.salary)+'</div>','<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.score)+' / 100</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
 cells.push((org?'':'<button title="Save job" aria-pressed="'+!!d.saved+'" class="icon '+(d.saved?'saved':'')+'">'+icon('save',18,d.saved)+'</button>')+'<a class="icon" aria-label="Open website" target="_blank" rel="noopener noreferrer" href="'+safe(x.url)+'">'+icon('open',18)+'</a>')
@@ -599,9 +600,23 @@ modal.querySelector('form').onsubmit=e=>{e.preventDefault();save(Object.fromEntr
 modal.showModal()
 }
 const permit=['Potential','Open to C16','C16 confirmed','Other roles','C16 signal','Unknown','International','Screening','Explicit pathway','Asked','Confirmed','Declined','Restricted']
+function applicationLinks(x){
+ const email=typeof x.applyEmail==='string'&&/^[A-Za-z0-9._+%-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(x.applyEmail)?'<a class="link" href="mailto:'+esc(x.applyEmail)+'?subject='+encodeURIComponent(x.title+' – Job Bank #'+(x.bankRef||x.id))+'">Email ↗</a>':''
+ const web=x.applyUrl?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safe(x.applyUrl)+'">Contact site ↗</a>':''
+ const phone=typeof x.applyPhone==='string'&&/^\+?[\d\s()-]{7,25}$/.test(x.applyPhone)?'<a class="link" href="tel:'+esc(x.applyPhone.replace(/[^+\d]/g,''))+'">Call ↗</a>':''
+ return [email,web,phone].filter(Boolean).join(' · ')
+}
+function applicationPanel(x){
+ if(x.channel!=='Job Bank')return ''
+ return '<section class="advice"><b>Alternative application route</b><p>'+esc(x.applyRoute||'No alternative route verified yet')+'</p>'+
+ (x.applyEmail?'<p>'+esc(x.applyEmail)+'</p>':'')+(x.applyPhone?'<p>'+esc(x.applyPhone)+'</p>':'')+
+ '<p>'+applicationLinks(x)+'</p><p>'+esc(x.applyNote||'Check the posting’s How to apply section or official employer contact. Do not assume a general inbox accepts applications.')+'</p>'+
+ (x.applySource?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safe(x.applySource)+'">Contact evidence ↗</a>':'')+
+ (x.applyChecked?' · '+esc(x.applyChecked):'')+'</section>'
+}
 function edit(x){
 let d=info(x)
-panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Employers'?history(x.company):x.kind?'':details(x))+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','Private assessment',d.permit||'Use source',['Use source',...permit])+(x.kind?'':field('reason','Rejection reason',d.reason||'Unspecified',['Unspecified','Work authorization','Experience','Language','Location','Other'])+field('response','Furthest conversation',d.interviewed?'Interview':d.replied?'Recruiter response':'None',['None','Recruiter response','Interview']))+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">'+icon('check',15)+'Save changes</button></div>',v=>{if(v.permit==='Use source')v.permit=''
+panel(x.kind?x.company:x.title,'<p>'+esc(x.kind?x.title:x.company+' • '+x.city)+'</p><p class="sub">'+esc(x.source)+'</p>'+packetLink(x)+(x.kind==='Employers'?history(x.company):x.kind?'':details(x))+applicationPanel(x)+(x.kind==='Agencies'?guidancePanel(x):x.kind?'':'<section class="advice">'+esc(sourceName(x))+' · '+esc(life(x))+'<p>'+(x.posted?'':'Posting date unavailable. ')+'Last checked '+esc(x.checkedAt?new Date(x.checkedAt).toLocaleString():x.checked||'unknown')+'</p>'+dates(x)+'</section>')+(x.linkedin?'<a target="_blank" rel="noopener noreferrer" class="link" href="'+safe(x.linkedin)+'">LinkedIn listing ↗</a>':'')+'<p style="margin-top:12px">'+esc(x.notes)+'</p><p class="sub">'+(x.kind==='Agencies'?'C16 evidence concerns the agency only. Verify Ontario licensing and no-fee recruitment before outreach.':'Screening means an authorization requirement or question. Verify C16 directly. French leads may need language checks.')+'</p>'+field('status','Status',status(x),x.kind?outreach:stages)+field('permit','Private assessment',d.permit||'Use source',['Use source',...permit])+(x.kind?'':field('reason','Rejection reason',d.reason||'Unspecified',['Unspecified','Work authorization','Experience','Language','Location','Other'])+field('response','Furthest conversation',d.interviewed?'Interview':d.replied?'Recruiter response':'None',['None','Recruiter response','Interview']))+field('contact','Private contact or route',d.contact)+field('date',x.kind?'Last contact':'Applied on',d.date,'date')+field('next','Follow-up',d.next,'date')+field('notes','Private notes',d.notes,'area')+'<div class="line"><a class="link" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Open website '+icon('open')+'</a><button class="red right">'+icon('check',15)+'Save changes</button></div>',v=>{if(v.permit==='Use source')v.permit=''
 if(v.permit!==d.permit)v.assessed=localDay()
 if(x.kind)v.website=x.url
 else {v.interviewed=['Interview','Offer'].includes(v.status)||v.response==='Interview'||['Interview','Offer'].includes(d.status);v.replied=v.interviewed||v.response==='Recruiter response'}

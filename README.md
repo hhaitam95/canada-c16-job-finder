@@ -22,3 +22,7 @@ The collector extracts public signals from posting text. evidence.json supplemen
 Use Connect Drive links to import the private dashboard JSON on your own browser. Reimport after package updates. Disconnect removes that local mapping. Never commit the mapping, backup, personal details, application responses or correspondence. Applications → View results uses only this browser's records, not an automatic Google Sheets sync. Record replies, interview progress and rejection reasons in the job dialog. Employers shows local history across roles.
 
 Run python3 -m unittest test_collector before collector changes.
+
+## Job Bank first
+
+The default sort puts unsubmitted Job Bank postings explicitly open to applicants without a Canadian work permit first, ordered by deadline, followed by French leads and other jobs. Use the `Job Bank · open abroad` filter tag; Verify means the live posting still needs checking. International does not mean C16 confirmed. The collector also searches entry-level user/network support, customer service, administrative and operations bridge roles; it does not mark unknown eligibility as International. The daily research task checks alternative application methods. Optional public jobbank.json fields are `applyRoute`, `applyEmail`, `applyUrl`, `applyPhone`, `applySource`, `applyNote`, and `applyChecked`. Keep these sourced, distinguish current ad vs earlier ad vs general inquiry, and never publish private contacts or send applications automatically.

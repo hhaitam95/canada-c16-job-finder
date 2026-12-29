@@ -24,6 +24,12 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(signals('', 'French preferred')['language'], 'Preferred')
         self.assertEqual(signals('', 'French required')['language'], 'Required')
 
+    def test_job_bank_bridge_roles(self):
+        for title in ['Customer Service Representative','Administrative Assistant','Operations Coordinator']:
+            self.assertIsNotNone(c.row('Test',title,'Toronto','https://example.org',source='Job Bank feed'))
+            self.assertIsNone(c.row('Test',title,'Toronto','https://example.org',source='Other'))
+        self.assertIsNone(c.row('Test','Medical Administrative Assistant','Toronto','https://example.org',source='Job Bank feed'))
+
     def test_locations(self):
         for place in ['Toronto, Ohio', 'Burlington, VT', 'Remote Canada - Quebec only']:
             self.assertIsNone(c.row('Test', 'Product Support', place, 'https://example.org'))
@@ -47,11 +53,14 @@ class CollectorTests(unittest.TestCase):
     @patch.object(c.requests, 'get')
     def test_bank_feed_id_and_public_number(self,get,sleep):
         get.return_value.status_code=200
-        get.return_value.content=b'<main>Source Job Bank #1234567 <p>Advertised until 2030-01-02</p>with or without a valid Canadian work permit</main>'
+        get.return_value.content=b'<main>Source Job Bank #1234567 <p>Who can apply for this job?</p> The employer accepts applications from: other candidates, with or without a valid Canadian work permit <p>How to apply</p> By email jobs@example.org <p>Advertised until 2030-01-02</p></main>'
         job=dict(id='652213024125293585',title='User support technician',url='https://www.jobbank.gc.ca/jobsearch/jobposting/50999612')
         result=c.detail(job)
         self.assertEqual((result['state'],result['bankRef'],result['permit']),('Active','1234567','International'))
+        self.assertEqual(result['applyEmail'], 'jobs@example.org')
         self.assertEqual(c.detail(dict(job,id='1234568'))['state'],'Verify')
+        get.return_value.content=b'<main>Job Bank #1234567 <p>Advertised until 2030-01-02</p> Footer with or without a valid Canadian work permit</main>'
+        self.assertNotEqual(c.detail(job).get('permit'), 'International')
         get.return_value.content=b'<main>Advertised until 2030-01-02</main>'
         self.assertEqual(c.detail(job)['state'],'Verify')
 

@@ -27,11 +27,13 @@ def text(node,sel):
 def row(company,title,location,url,body='',salary='',jid='',source='',agency=False):
     title=clean(title)
     location=clean(location)
-    if not title or not company or not url.startswith('https://') or exclude.search(title):return
+    # Broaden only Job Bank: the relocation-first search includes plausible bridge roles.
+    bridge = source == 'Job Bank feed' and re.search(r'\b(?:customer service(?: representative| agent| supervisor)?|call cent(?:re|er)|client service(?: representative| agent)?|administrative assistant|operations coordinator|office administrator)\b',title,re.I) and not re.search(r'cashier|retail|restaurant|food|medical|dental|legal',title,re.I)
+    if not title or not company or not url.startswith('https://') or (exclude.search(title) and not bridge):return
     if re.search(r'Portuguese|Mandarin|Cantonese|Japanese|Spanish|Italian|German|Korean|Italiano|Italien',title,re.I) and not re.search('French|français',title,re.I):return
     if re.search('mortgage|air support|hr service|decision support|trade services|branch manager|order management|investor services|customer administration|trading support|dealer support|regulatory response|support in test|support engineer in test',title,re.I):return
     french=biling.search(title) or agency
-    if not target.search(title) and not (french and re.search('customer|client|service|expérience|technicien|technician',title,re.I)):return
+    if not bridge and not target.search(title) and not (french and re.search('customer|client|service|expérience|technicien|technician',title,re.I)):return
     match=city.search(location)
     if match: loc=match[0]
     elif re.search(r'Canada|Ontario',location,re.I) and re.search('remote|télétravail',location,re.I) and not re.search(r'qu[eé]bec only|(?:british columbia|alberta|qu[eé]bec|BC) (?:residents|only)',location,re.I):loc='Remote Canada'
@@ -121,7 +123,7 @@ def task(args):
 def batch(tasks,n):
     with ThreadPoolExecutor(n) as pool:return dict(zip(tasks,pool.map(task,tasks.values())))
 def jobs():
-    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support','user support','business systems','service desk','application support','information systems','integration','Veeva']}
+    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support','user support','business systems','service desk','application support','information systems','integration','Veeva','network support','IT specialist','customer service representative','call centre','administrative assistant','operations coordinator','client service']}
     sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Customer-Success Implementation-Specialist Bilingual-Support'.split()})
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
     dirs={'Built In '+name:(builtin,p,name) for p,name in json.loads(Path('employers.json').read_text()).items()}
@@ -167,8 +169,22 @@ def detail(job):
             if m:
                 try:out['posted']=dt.datetime.strptime(m[1],'%B %d, %Y').date().isoformat()
                 except ValueError:pass
-            if 'with or without a valid Canadian work permit' in content and out.get('permit')!='Restricted':out['permit']='International'
-            elif 'Do not apply if you are not authorized' in content:out['permit']='Restricted'
+            # The actual eligibility section, not sitewide footer copy or a partner site's label.
+            who=re.search(r'Who can apply for this job\??\s*(.*?)(?:Show how to apply|How to apply|Advertised until|Important notice|$)',content,re.I)
+            eligibility=who[1] if who else ''
+            if re.search(r'do not apply if you are not authorized|only (?:apply|accepts applications) if',eligibility,re.I):
+                out.update(permit='Restricted',reason='Job Bank eligibility requires existing work authorization.')
+            elif re.search(r'other candidates,?\s*with or without a valid Canadian work permit',eligibility,re.I) and out.get('permit')!='Restricted':
+                out.update(permit='International',reason='Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.')
+            elif out.get('permit')=='International':
+                out.pop('permit',None)
+                out.pop('reason',None)
+            # Ignore partner-page and generic footer contacts. Research alternative contacts separately.
+            apply=re.search(r'(?:Additional ways to apply|How to apply)\s*(.*?)(?:Advertised until|Important notice|$)',content,re.I)
+            if apply and re.search(r'\bBy email\b',apply[1],re.I):
+                email=re.search(r'\b[A-Z0-9._+%-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b',apply[1],re.I)
+                if email:
+                    out.update(applyRoute='Job Bank advertised email',applyEmail=email[0],applySource=url,applyChecked=date,applyNote='Application email published on this Job Bank posting; recheck before applying.')
             return out
         for tag in s.select('script[type="application/ld+json"]'):
             try:data=json.loads(tag.get_text())

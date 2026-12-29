@@ -35,6 +35,14 @@ function assess(x){
  x.rank=x.score+(['C16 confirmed','Confirmed'].includes(rights)?25:rights==='International'?16:rights==='Potential'?5:0)+(days<=7?8:0)+(vault?8:0)
  return x
 }
+// Ranking prioritizes credible access from abroad, not predicted hiring probability.
+const jobBankAbroad=x=>x.channel==='Job Bank'&&x.permit==='International'&&!['Restricted','Declined'].includes(info(x).permit)
+function priorityTier(x){
+ if(x.archived||life(x)==='Closed'||applied(x)||status(x)==='Ignored'||['Restricted','Declined'].includes(x.permit)||['Restricted','Declined'].includes(info(x).permit))return 3
+ if(jobBankAbroad(x))return 0
+ if(['Required','Preferred','Asset'].includes(x.lang))return 1
+ return 2
+}
 const eligible=x=>life(x)==='Active'&&!applied(x)&&status(x)!=='Ignored'&&!x.blocked
 function details(x){
  const d=info(x),p=x.proof||{}
