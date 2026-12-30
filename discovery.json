@@ -1,8 +1,8 @@
 {
  "directory": "2026-12-30T04:23:03.603588-05:00",
  "next": 6,
- "agencyRun": "2026-12-30T12:18:27.963703-05:00",
- "agencyMatches": 11,
+ "agencyRun": "2026-12-30T13:58:25.158039-05:00",
+ "agencyMatches": 19,
  "agencies": [
   {
    "company": "Bilingual Talent Inc.",
@@ -11,12 +11,21 @@
    "url": "https://bilingualtalent.agency/en/cv/",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON unverified",
    "notes": "REC-0000016327 • expires 2028-07-14 • BILINGUAL TALENT INC. • Ontario snapshot 2026-12-21. Check current status before contact. Strong technical and French fit. Invites overseas CVs. Confirm worker fees first. Prefer the CV form after verification. https://bilingualtalent.agency/en/",
-   "gtaSource": "https://bilingualtalent.agency/",
+   "gtaSource": "https://bilingualtalent.agency/en/cv/",
    "recruitmentSource": "https://bilingualtalent.agency/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "East York",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "East York"
+   },
+   "regionSources": {
+    "Toronto": "https://bilingualtalent.agency/en/cv/"
+   }
   },
   {
    "company": "JIK & Partners",
@@ -25,12 +34,70 @@
    "url": "https://jikpartners.ca/employers/ontario/",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON unverified",
    "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask whether Toronto SaaS support is in scope before making a profile or video. Current focus includes hospitality and trades. https://jikpartners.ca/candidates/",
    "gtaSource": "https://jikpartners.ca/employers/ontario/",
    "recruitmentSource": "https://jikpartners.ca/employers/ontario/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto"
+   },
+   "regionSources": {
+    "Toronto": "https://jikpartners.ca/employers/ontario/"
+   }
+  },
+  {
+   "company": "Placement Pros",
+   "id": "https://placementpros.ca/international-hiring",
+   "title": "placementpros.ca",
+   "url": "https://placementpros.ca/international-hiring",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "ON/BC unverified",
+   "notes": "IS-0060860 • Separate BC record in prior research. Ontario licence not established. • Ontario snapshot 2026-12-21. Check current status before contact.",
+   "gtaSource": "https://placementpros.ca/locations",
+   "recruitmentSource": "https://placementpros.ca/international-hiring",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://placementpros.ca/locations",
+    "Vancouver": "https://placementpros.ca/locations"
+   }
+  },
+  {
+   "company": "VVS Global",
+   "id": "https://vvsglobal.com/",
+   "title": "vvsglobal.com",
+   "url": "https://vvsglobal.com/",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "BC unverified",
+   "notes": "IS-0051114 • Separate BC record in prior research. Ontario licence not established. • Ontario snapshot 2026-12-21. Check current status before contact.",
+   "gtaSource": "https://vvsglobal.com/",
+   "recruitmentSource": "https://vvsglobal.com/",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "Vancouver",
+   "regions": [
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Vancouver": "https://vvsglobal.com/"
+   }
   },
   {
    "company": "VanHack",
@@ -39,12 +106,24 @@
    "url": "https://vanhack.com/get-hired",
    "permit": "International",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON/BC unverified",
    "notes": "REC-0000003291 • expires 2028-04-08 • VANHACK TECHNOLOGIES INC. • Ontario snapshot 2026-12-21. Median hourly wage condition for foreign nationals. Verify the role and current status. BC record IS-0056676 retained separately. International tech hiring only, C16 unconfirmed. https://blog.vanhack.com/how-to-get-a-software-engineer-job-in-canada-the-us-or-europe-with-vanhack/",
    "gtaSource": "https://vanhack.com/get-hired",
    "recruitmentSource": "https://vanhack.com/get-hired",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://vanhack.com/get-hired",
+    "Vancouver": "https://vanhack.com/get-hired"
+   }
   },
   {
    "company": "Groom & Associates",
@@ -53,12 +132,73 @@
    "url": "https://groomassocies.com/",
    "permit": "International",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON/BC unverified",
    "notes": "REC-0000007852 • expires 2027-04-01 • GROOM & ASSOCIES LTEE; GROOM & ASSOCIATES LTD. • Ontario snapshot 2026-12-21. Check current status before contact.",
-   "gtaSource": "https://groomassocies.com/",
-   "recruitmentSource": "https://groomassocies.com/",
+   "gtaSource": "https://www.groomassocies.com/",
+   "recruitmentSource": "https://www.groomassocies.com/vancouver-recruitment-agency/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://www.groomassocies.com/",
+    "Vancouver": "https://www.groomassocies.com/"
+   }
+  },
+  {
+   "company": "Insight Global Canada",
+   "id": "https://insightglobal.com/",
+   "title": "insightglobal.com",
+   "url": "https://insightglobal.com/",
+   "permit": "International",
+   "kind": "Agencies",
+   "license": "ON/BC unverified",
+   "notes": "REC-0000006121 • expires 2027-05-13 • INSIGHT GLOBAL CANADA INC. • Ontario snapshot 2026-12-21. Check current status before contact.",
+   "gtaSource": "https://insightglobal.com/",
+   "recruitmentSource": "https://insightglobal.com/locations/british-columbia/staffing-agency-vancouver-bc/",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://insightglobal.com/",
+    "Vancouver": "https://insightglobal.com/"
+   }
+  },
+  {
+   "company": "Dexian Canada",
+   "id": "https://dexian.com/",
+   "title": "dexian.com",
+   "url": "https://dexian.com/",
+   "permit": "International",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "REC-0000016855 • expires 2027-08-07 • DEXIAN CANADA LTD. • Ontario snapshot 2026-12-21. Check current status before contact.",
+   "gtaSource": "https://dexian.com/about-us/locations/",
+   "recruitmentSource": "https://dexian.com/staffing-services/international-recruitment-solutions/",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto"
+   },
+   "regionSources": {
+    "Toronto": "https://dexian.com/about-us/locations/"
+   }
   },
   {
    "company": "Ann Arbour Consultants",
@@ -67,12 +207,47 @@
    "url": "https://www.annarbour.com/pages/recruitment-empoyers",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON unverified",
    "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services",
    "gtaSource": "https://www.annarbour.com/pages/recruitment-empoyers",
    "recruitmentSource": "https://www.annarbour.com/pages/recruitment-empoyers",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Whitby"
+   "gtaCity": "Whitby",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Whitby"
+   },
+   "regionSources": {
+    "Toronto": "https://www.annarbour.com/pages/recruitment-empoyers"
+   }
+  },
+  {
+   "company": "Bédard Ressources",
+   "id": "https://www.bedardressources.com/",
+   "title": "www.bedardressources.com",
+   "url": "https://www.bedardressources.com/",
+   "permit": "International",
+   "kind": "Agencies",
+   "license": "ON/BC unverified",
+   "notes": "REC-0000005270 • expires 2028-12-02 • BEDARD RESSOURCES INC. • Ontario snapshot 2026-12-21. Check current status before contact.",
+   "gtaSource": "https://www.bedardressources.com/",
+   "recruitmentSource": "https://www.bedardressources.com/contact",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "New Westminster",
+   "regions": [
+    "Vancouver",
+    "Toronto"
+   ],
+   "regionCities": {
+    "Vancouver": "New Westminster",
+    "Toronto": "Mississauga"
+   },
+   "regionSources": {
+    "Vancouver": "https://www.bedardressources.com/",
+    "Toronto": "https://www.bedardressources.com/contact"
+   }
   },
   {
    "company": "Global Link Consulting",
@@ -86,7 +261,16 @@
    "gtaSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
    "recruitmentSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto"
+   },
+   "regionSources": {
+    "Toronto": "https://www.globallinkconsulting.org/recruitment/francophone-mobility"
+   }
   },
   {
    "company": "VIP Recrutements Services",
@@ -100,7 +284,42 @@
    "gtaSource": "https://viprecrutement.com/en/",
    "recruitmentSource": "https://viprecrutement.com/en/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Oshawa"
+   "gtaCity": "Oshawa",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Oshawa"
+   },
+   "regionSources": {
+    "Toronto": "https://viprecrutement.com/en/"
+   }
+  },
+  {
+   "company": "FrancophoneMobility.ca / FrancoCana",
+   "id": "https://francophonemobility.ca/workers/",
+   "title": "Platform",
+   "url": "https://francophonemobility.ca/workers/",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "ON/BC unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 matching · no job-finding fee stated. Worker form on app.francocana.com. Confirm the operator, Ontario coverage and whether paid permit help is optional. Mostly smaller markets. https://francophonemobility.ca/contact/",
+   "gtaSource": "https://francophonemobility.ca/workers/",
+   "recruitmentSource": "https://francophonemobility.ca/workers/",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://francophonemobility.ca/workers/",
+    "Vancouver": "https://francophonemobility.ca/workers/"
+   }
   },
   {
    "company": "Career Canada Immigration",
@@ -114,7 +333,16 @@
    "gtaSource": "https://careercanadaimmigration.com/",
    "recruitmentSource": "https://careercanadaimmigration.com/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Oakville"
+   "gtaCity": "Oakville",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Oakville"
+   },
+   "regionSources": {
+    "Toronto": "https://careercanadaimmigration.com/"
+   }
   },
   {
    "company": "Workvantage",
@@ -123,12 +351,21 @@
    "url": "https://workvantage.ca/career-site/",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON unverified",
    "notes": "REC-0000003389 • expires 2027-01-07 • WORKVANTAGE INTERNATIONAL WORKFORCE SOLUTIONS INC. • Ontario snapshot 2026-12-21. Use the candidate portal. No worker recruitment fee stated. C16 discussed as a hiring route, no specific IT mandate confirmed. Recheck licence before submitting. https://workvantage.ca/ https://workvantage.ca/lmia-consultant/",
-   "gtaSource": "https://workvantage.ca/",
+   "gtaSource": "https://workvantage.ca/contact-us/",
    "recruitmentSource": "https://workvantage.ca/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "North York",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "North York"
+   },
+   "regionSources": {
+    "Toronto": "https://workvantage.ca/contact-us/"
+   }
   },
   {
    "company": "ALLO CANADA RH INC.",
@@ -137,12 +374,21 @@
    "url": "https://allo-canada.ca/portal/villes/toronto/?lang=en",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON active",
+   "license": "ON unverified",
    "notes": "Hold. Ontario snapshot 2026-12-21 shows recruiter REC-0000020830 active, expiry 2028-12-09. Recheck current status. Toronto recruitment page confirms Ontario service. Public company profile lists Francophone Mobility. No candidate-fee policy or current C16 vacancy verified. https://ca.linkedin.com/company/allo-canada-rh",
    "gtaSource": "https://allo-canada.ca/portal/villes/toronto/?lang=en",
-   "recruitmentSource": "https://allo-canada.ca/",
+   "recruitmentSource": "https://allo-canada.ca/portal/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto"
+   },
+   "regionSources": {
+    "Toronto": "https://allo-canada.ca/portal/villes/toronto/?lang=en"
+   }
   },
   {
    "company": "RCI International",
@@ -151,12 +397,24 @@
    "url": "https://rcinternational.net/employeurs.html",
    "permit": "C16 signal",
    "kind": "Agencies",
-   "license": "ON unverified",
+   "license": "ON/BC unverified",
    "notes": "Hold. Employer page describes Ontario recruitment and Francophone Mobility outside Quebec. No verified Canadian candidate-fee policy or matching recruiter licence under the advertised name in the 2026-12-21 Ontario snapshot. Confirm legal entity, fees and current licence. https://rcinternational.net/employeurs.html",
    "gtaSource": "https://rcinternational.net/",
    "recruitmentSource": "https://rcinternational.net/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto",
+    "Vancouver"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto",
+    "Vancouver": "Vancouver"
+   },
+   "regionSources": {
+    "Toronto": "https://rcinternational.net/",
+    "Vancouver": "https://rcinternational.net/"
+   }
   },
   {
    "company": "Global Link Recruitment",
@@ -170,10 +428,19 @@
    "gtaSource": "https://globallinkrecruitment.com/",
    "recruitmentSource": "https://globallinkrecruitment.com/",
    "agencyChecked": "2026-12-30",
-   "gtaCity": "Toronto"
+   "gtaCity": "Toronto",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "Toronto"
+   },
+   "regionSources": {
+    "Toronto": "https://globallinkrecruitment.com/"
+   }
   }
  ],
- "agencySuccess": "2026-12-30T12:18:27.963703-05:00",
+ "agencySuccess": "2026-12-30T13:58:25.158039-05:00",
  "profiles": {
   "EliseAI": {
    "attempt": "2026-12-30T12:55:59.156748-05:00",
@@ -1036,6 +1303,273 @@
    "industry": "Blockchain, Database, Analytics",
    "hq": "Toronto, Ontario, CAN",
    "checked": "2026-12-30"
+  },
+  "Bird Construction": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/bird-construction",
+   "website": "https://www.bird.ca",
+   "industry": "Industrial",
+   "hq": "Mississauga, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Sandbox VR": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/sandbox-vr",
+   "website": "https://sandboxvr.com",
+   "industry": "Events, Gaming, News + Entertainment",
+   "checked": "2026-12-30"
+  },
+  "iQmetrix Software Development Corp": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/iqmetrix-software-development-corp",
+   "website": "https://www.iqmetrix.com",
+   "industry": "Information Technology, Retail, Software",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-30"
+  },
+  "The Health Employers Association of BC": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/the-health-employers-association-of-bc",
+   "website": "https://www.heabc.bc.ca",
+   "industry": "Professional Services",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-30"
+  },
+  "Brex": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/brex",
+   "website": "https://brex.com",
+   "industry": "Fintech",
+   "checked": "2026-12-30"
+  },
+  "Clarius Mobile Health": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/clarius-mobile-health",
+   "website": "https://www.clarius.com",
+   "industry": "Healthtech",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-30"
+  },
+  "G Adventures": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/g-adventures",
+   "website": "https://www.gadventures.com",
+   "industry": "Travel",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Element Fleet Management": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/element-fleet-management",
+   "website": "https://www.elementfleet.com",
+   "industry": "Other, Transportation",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "TransPerfect": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/transperfect",
+   "website": "https://www.transperfect.com",
+   "industry": "Artificial Intelligence, Software",
+   "checked": "2026-12-30"
+  },
+  "Segal GCSE LLP": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/segal-gcse-llp",
+   "website": "https://segalgcse.com",
+   "industry": "Professional Services, Consulting",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Wolseley Canada": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/wolseley-canada",
+   "website": "https://www.wolseleyinc.ca",
+   "industry": "eCommerce, Retail, Sales",
+   "hq": "Burlington, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Mitacs": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/mitacs",
+   "website": "https://www.mitacs.ca",
+   "industry": "Marketing Tech",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-30"
+  },
+  "DULCEDO Management": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/dulcedo-management",
+   "website": "https://www.dulcedo.com",
+   "industry": "AdTech, Marketing Tech",
+   "hq": "Montréal, Québec, CAN",
+   "checked": "2026-12-30"
+  },
+  "Konrad Group": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/konrad-group",
+   "website": "https://www.konrad.com",
+   "industry": "Marketing Tech, Software",
+   "checked": "2026-12-30"
+  },
+  "A.K.A. New Media Inc": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/aka-new-media-inc",
+   "website": "https://www.akanewmedia.com",
+   "industry": "Agency, Events",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Canadian Tire Corporation": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/canadian-tire-corporation",
+   "website": "https://corp.canadiantire.ca",
+   "industry": "Consumer Web, Retail",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Turo": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/turo",
+   "website": "https://turo.com",
+   "industry": "Automotive",
+   "checked": "2026-12-30"
+  },
+  "BMW Toronto": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/bmw-toronto",
+   "website": "https://www.bmwtoronto.ca",
+   "industry": "Automotive, Retail",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Validus Risk Management": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/validus-risk-management",
+   "website": "https://www.validusrm.com",
+   "industry": "Financial Services",
+   "checked": "2026-12-30"
+  },
+  "Definity": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/definity",
+   "website": "https://www.definityfinancial.com",
+   "industry": "Insurance, Financial Services",
+   "hq": "Waterloo, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Accord (inaccord.com)": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/accord-inaccordcom",
+   "website": "https://inaccord.com",
+   "industry": "Information Technology, Sales, Software",
+   "checked": "2026-12-30"
+  },
+  "Citylitics": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/citylitics",
+   "website": "https://www.citylitics.com",
+   "industry": "Software",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Zulu Alpha Kilo": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/zulu-alpha-kilo",
+   "website": "https://www.zulualphakilo.com",
+   "industry": "AdTech, Marketing Tech",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Invision AI": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/invision-ai",
+   "website": "https://www.invision.ai",
+   "industry": "Cloud, Financial Services",
+   "checked": "2026-12-30"
+  },
+  "Affinity.co": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/affinityco",
+   "website": "https://affinity.co",
+   "industry": "Big Data, Software",
+   "checked": "2026-12-30"
+  },
+  "Stewart Title": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/stewart-title",
+   "website": "https://www.stewart.com",
+   "industry": "Insurance",
+   "checked": "2026-12-30"
+  },
+  "ISA Cybersecurity": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/isa-cybersecurity",
+   "website": "https://isacybersecurity.com",
+   "industry": "Artificial Intelligence, Information Technology, Cybersecurity",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Sapsol Technologies Inc": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/sapsol-technologies-inc",
+   "website": "https://www.sapsol.com",
+   "industry": "Information Technology, Software",
+   "hq": "Mississauga, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Hextom Inc.": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/hextom-inc",
+   "website": "https://hextom.com",
+   "industry": "eCommerce, Marketing Tech, Software",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-30"
+  },
+  "Sofina Foods Inc.": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/sofina-foods-inc",
+   "website": "https://www.sofinafoods.com",
+   "industry": "Food, Manufacturing",
+   "checked": "2026-12-30"
+  },
+  "Stream": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/stream",
+   "website": "https://getstream.io",
+   "industry": "Cloud, Machine Learning, Other",
+   "checked": "2026-12-30"
   }
  },
  "icons": {
@@ -1788,6 +2322,625 @@
    "attempt": "2026-12-30T12:55:59.156748-05:00",
    "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAANlBMVEXE/7EVGRZXcFBsjGNBUz2YxYq58acgJyArNiliflqDqXeu4p14mm5MYUdXb1GNt4E2RDOj05TixmHyAAABS0lEQVRYhe2VSXLEIAxFzTzaTu5/2XQKCKKFQaQqlQ1/2VgPfQ30cWxtbf219B0d59xFpX8THSWrkn41XBjWyi4hlGVYNpDjRSf8W3E53pxccFndiKV4I1RxdBUCpRCqFB5aDrklZl4HbfvZ5rwk1QB262gmcgK9iyQpBZ/u6VkN6Uh1jtA1vHuWeuGG8fo5gdIfOwSkbz4eTs2AnhVRltBN8nCPAA7NPKyHmDcS3wEr6ucLcaFOwZ6QAW0GlUAAOOQSzoWYvwq4CwwQznkXbjQHDBDSnnyOAHgSRSVQJjHvAqxTJVyDPXn7vHl4CuEkbaM2eOubR3rioP8iQcL0Wc0pPBGmCZRReFnu1WG8y1mufMxBvUA35/r5G2FGnmUqlwiwaPb9RxLBWwxYIwRnEGCNcAQvUd/WCK+RUFHw5m8g8qThRm9tbf2TvgDCZQd/D05rzgAAAABJRU5ErkJggg==",
    "checked": "2026-12-30"
+  },
+  "brex.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAWlBMVEUXFxfy6Oi7tLQpKSmEgIDg19dNS0uWkZHNxcVybm48Ojrk29vt4+M0MzMlJCQcHBxpZWWjnJyzrKzZ0NBQTk59eXkbGxvEvb2Qi4tfXFzLwsKMh4cuLS1DQUGGlhSqAAAAr0lEQVRIie3S2xKCIBhGUVBQSBA8gVq+/2tW0pSBye91rFu+PcwoCCXJgyo4cbSC7OuGCuxkOWTf4jdIoIg4FShe4d8BwSFBVxU06HhfPLmL4kHVv44KCgrEYE4FbKgRILClM2ppECQge5/3jwI5WuZ0AhCYafvw4oGZqP/njwPJgqe1H5SXVT8H+8hbmrPAWB8E11se8PZfQesf7tkEdgHsP4FoJGSPFu5o2DxJAnfr9QiOpUTGSwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "placementpros.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00"
+  },
+  "vvsglobal.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAhCAYAAAC4JqlRAAADNElEQVRYhb2XXUhTYRjHf4pls80sLW0WRSiKlJBdFWFfQuhFkRFhN112GdFlBEVFRBFBXUUQuzOCzOiDyiJMNtpYpIvlbKVwPI5NDcqziTtz60J3mJ5t50Prf/e+ez5+PM/77D1vQSqV2o9JTU7+sgKUl6+TzMYoSKVSKbPOzj4XAHv27jYbgiKzjqIYYkQYA2CLGKK6eqOpOIVmnBLTMZwuj7J2ujwkpmP/D8Dt7UeWZWUtyzJub///AXD2uXj7+o1qf0QYQxRD/xYgMR3jwcNOXvW46OnpVcOZaIUhALe3n2BwGAC/P0BnZxfTGQnNtEI3gCiG+Oj0EI/Hlb1IZILu7tcLIIy2QheAJEVxujwEAj9Uv0UiEzgcjxEEUdlzujxIUnT5AD65vciyrJR/seLxOC9e9CgQsizzye1dHoDBQJBweBxBEBeUPxtEV9dLvvu/AhAOjzMYCC4NwNnnouv6VYCs5c+mzAnx+fyarch7F7x738vJEx0AlK62YSstA8BiK9MEaWioo6WlmcrK9Rw62JzTLuddkC59Wn+iU/yJTs0tQoIClAvG7w8wMTHJ0aOHGQwEqa+r0Q8gSVF8Pj8AO2zF+KZmVDYKUEgAyAqUHlOATdUbsVpX6wNIn3ojygUUARyOx1gsJZzqOK7yUx3CxaWvXLPOEEgmkBgSCA75GB0e4sa1m1y+eFllp6pAfV3Ngn4lnj9iLLnCFERaTUmJnYxzpPWANkCmJClKeJXFXMKCGLXJGHZkiuyb2XCvm5X1240BDHwZ0JXQXiizfVZiMzL7kr/nNueHu7ixifUPn1JkKcnqmxfg21CQmH0bMKRKWJWYYWdBbC7hbHZ/a1s7ZVfu5EyeF0CSoowO/1TWC8o6Oz8heT5nrW3tVNy6n9tgXjn/CQcDQURxjPq6WgrPn2Zm4LNmsLTWnr3AmjPndNnmrEDmNBj50Kq4dhfrsQ7d9rqu45IDrdqBbKXYn3wwlFw3gJaKG5uocjzLOmZa0vUwSe7YlTd5vjHT0pIqYG1rX1JyMPA2HGmoUCXXM2ZaMvU2NHrS80l3C4obmyi0lS5rcjBQgRWbtlJ+6bapk55PfwF4XX+b/4rUZwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "insightglobal.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAllBMVEX/////1gAA1fH/AGn/AGT/AGfa+Pwk2/P///3//f7N9vz/2AD/41b//vf/9MP/AHLv/P7//O//99f/9tD/7vX/1+b/zeD/3On/8/i/8/tf4vX/5Gn/2yL/3Cz/5nb/9sz/u9X/Y53/Jn//GHn/c6f/87z/3Tr/4Ej/TZD/+ub/5GL/6PKu8Pqh7fn/8Kv/psn/r8//OIbuKh4ZAAAA/UlEQVRYhe2SW3eCMBCEwzVgIFEqVOKFiFKotrb+/z9XEAjB5KVvPT37Pc5hhtnNIgQAAAAA/5alv/CXMyVYJS/JaiaF6zR73Rj9OccYc19RYrrdkf2hCBRNHMtTec5Cgx/bHXwx/b96szrqQvGfXK+lyTS/z+0eLqd4j6yeSzxK18Z1HpyvzwEfg9/GsgIlQwBJZAHW+71Sq/ApA/JRulkjcoYvZ4AJrQHWAqpfNTDtoB4CIn0HR20HY4WpAApuu4d/T6evvlmb4Ll3bQLUvSO2sfKK7R1UNbFIRJU7CMWdOawRhjvoLjF/ukQUFzSJ59ImFanRDgAAAAB/gR9kYQ9H1JXLrwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "dexian.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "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",
+   "checked": "2026-12-30"
+  },
+  "www.bedardressources.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAPFBMVEVHcEz1GhsiAAD0Ghv0Ghv1GhsiAAAjAACrERIlAAD2Ghv0GhvCFBUhAAD0GhsiAAD0GhshAAAzAwP/GxztPZqTAAAAEHRSTlMAJVhaiaaJKhCn38YHxznksNtIUwAAAQFJREFUWIXtlssSgyAMRcGiID6A9v//tY5Ip9aQRJjuOEszORK5qEI0Go2/YB5X1jsC6SGsmusEG6pW4L2sFXjWs8AE3vAFVn0xJcHEF/SniyYpGEOAAiEm+DJfMB9LKBakJdB5ygl67j7kBLZyhPXY3VJBihfjQEACqW5EEY0y50RiAk6SUQEjh8QIlvFeQgU3trF8ikwOPhtJvtdyUZbcJeQEKczkaZCvHeBGNlaoMOrnznitjLGiKUHYAQRLrBQL5lgIRH9eMMbCUigwxwChYwrccCK1B0f1CxNQqEe44bB+coCNru7+mAHIBsisF6DbDZxve8J0P2j2L1Kj0SjlDTXeL2SFGRLtAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "francophonemobility.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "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",
+   "checked": "2026-12-30"
+  },
+  "www.bird.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAGFBMVEVHcEz2jj/1gSf2hS72j0L1iTj1hC71gCY1RwoLAAAAB3RSTlMAB+0aVorCe7bvKgAAAF1JREFUWIXt0TkOwDAIRFHMYt//xkmREksjuUgi/ddaDBjMAAD4hSHqqyOnC9bMNiDKl2JTnlOq9or256k19xrWtNdnbzd3OLvY3E/3/r3Z74DQdFd7EnYPAAC84AKOmgrKbU22IQAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "sandboxvr.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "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",
+   "checked": "2026-12-30"
+  },
+  "www.iqmetrix.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAllBMVEX///8AfNsAatsAgtsAcNsAa9sAbNsAc9sAeNsAgdsAf9sAbdsAbtsAdtsAhNsAetsAZ9sAXdjX5fgAY9mGsOsAYNix0PGFsup2qOi61fPt9fwAV9fT6Pjh7vvM3vXC1fNMkuJlm+Sjwu9koOWStutOjuNBlOEzf991r+hpp+aTu+ytyvCIuuqexO0sjd98pOdLm+IAUteE9J0SAAAEA0lEQVRYhbWXbXvqLAyALdLSUrBUrNY6OzvP3KZux/P//9yhL0Do2/ac63ryTSB3kxCSuFj8f3Jcl8+37XN5/Bfl7e4UI4T8wBdCZrh6+U+U8hxgTDhpBWPMApHxXz9l7CNGQq7EAmoJRHpa/0SdYh4qsYRWnzEWo/S1+Ea9uJAkCV2AIcRxgNJf858niedZAB8AAj97mzHiHXueBoz40AB8kU1G4sG9bwANAaXlrL7nTQGY0q8B6PA8pv8RdvomCJipw0qCGPgQ1GuHERveQwoBHPuv1+f101Hl87UKRNya0PqgCIOk2hMKATi6OcEuqyzAACBET78IqQV4PNwPLCxOGQCg7NXdvnjUEkg+GuS9DCwAHW7OXhhRQ8DbUX1lBEcWIDK4FdHI6k/cci2AINKNXd8mUaQJc/qLBUaBIRzs8ioyAPI5p78opAXYd1UmBhCeZ/XV2dQAhNSLH9QCvtFfLHJhAOZNJEsN4FMXAET4GpBV7creW2pCNDh+HLz+qzSEtF25Uw1IehG8UuEjdu7lfWoA3Yu4RBpAnM8dQ1WZ1ZPGcucAKqRzKX1pFqgCNATvC55bI65rAqrgxk3qMGa/69+FCkEHuMNzBFQV9AItyzRANi/qyVt1gATewZXAyoqcIBiA35hqACHMYsphbfYhG9uLrH+W1ACewCnmVEYG4xiaKB4sYNkDFNgF/AaAN995TwrQEeYAGwhAQedEA1i3gNoC2DGI0+FimGLEN2Wpu4XOggRWwjOHHU7CFEtNaW2CWBiAkwfHAPjA4Cs/ZgZAmgUDoE4xuNsoENKtbeqEugkDaEvz10oHgUPA4iPu9DHpntNOZopwNoVRtqF9XzaEqBcEVSpDphojQ7rK7yTGiiBNcc/aHrk390gfC1fK6+5qGulO1B1SnnzTXw5taIvE+jAzR21ENyuZJiu0y5eVMeEyoz8YFKQuy5/RymTzbUof2XlN98iDTo46EzofKB+fgHI0HHaE7a/1PXQvkq5GAad4CEjtnFKHsQP06pqRKu4D0BvYvkfWhAnC2e+NW6kzrC11FGsCHb3MnDlR9N+c3TIxBNXgyH0EsI1dE+TG2a67y9K2uH6LUe3Ldyc+5YNLuFAAUGMS+dhqT47bHAfDublP+KIWUE8aoXrFq9Pj4rG47VAjF+kQCtWhIKAd+JTmzNw8IETWBzi0TgCGhBUdEMYB2MzNf9wrfyTjJsB/HyKwPqC0P/p/cjoPCMg6F5rgD/TVlT04nQ4ClnV5y2WXjCP6SsoL9wAAmIDFa+uxItRBGNdX8vTgidePImGoMgq5ZGxav5btQyVPGCZKmm/HfuXUqlzGs/qNHdvd+bLyPLo8726Dw/nhJ39C5+Sf/pGPyl/q1lqoFuuaWwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.heabc.bc.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00"
+  },
+  "www.clarius.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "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",
+   "checked": "2026-12-30"
+  },
+  "www.gadventures.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACLElEQVQ4jV3TQYhXVRQG8N/5NwUhbtQEjaJw5i1UMoWaMtCFm4bXrMJANyoxtHGRC7cX5tEuSoqCFrUpEMSFFPMQo9QMC2oZIb2/jqMEhpUxiBk0dFrMG/vn2dzFd757v+9854b7qq6aScxIu/GoEDJvEF8LH7VduTDaHyPEVTiGGZDuYEH4B0/IXE2IcDzT4XZY/oDBCPlTaQbz0gFhfTssW9uuPIX1IqYj/ID9wum6atbAWC/gLZl7RJzF3nZYbtVVs6OeaHYLgW/xU6Zfe82TeB/7oq6andJFzAvPYFH6RNgnpZDBIJf9Xst0TtiObdLUAAciEN5ou3ILR3vyNWELxpNLkOlEOyyHMCvBwYG0K9Pd4HRvZ3M/3u/brlxqu3I1uNhjW/vzC+E37BjD48KVua780oNdn8KLddUclP5KXu6xFtqu3K4nZi+L2LwyxJUoH8J+LAlXg/dSDogOh9thOf7fAgTJmHA92FRXzVppSXgMN1GScREb8SPOQD3RPCCsxibcHOCr5GFpuh2WRZyUNgan8CaO4EMs1FUz1SdwUnpE+C7qqnke3+CKzGdFLAav4ulMi8LPeBJHpAVMCeexAW9H7/2D4LXkS7zSx/m/qqvmM0xjG17A38HnKxcsrzJ7MI9GmmuH5fce3yKdwboI1VxXrt+b5b0XJmZXiTgmc0YE/NlLDmE8eDB5p+3K66PKwn31UtVM5vKnek5Yh5BuRPg4ebftytJo/79fXNSm+EpXnQAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.elementfleet.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAWlBMVEVHcEwC2NMA1dMC19MD1tQA2NIA19IC2NM2z+FA1uEC2NMB1tQB19MG2NQE2NNB2+AV2dcw3ts93N843d0j3dkC1dEKtt8A2tENuOAAysMg0NwpxuEavuAKteCan72HAAAAG3RSTlMALyJKWDwYhvz2ZQ9wlHvqo8Ddz7EIpQTgAb2+5Xg1AAAEEElEQVRYhZWXi5arIAxFER9YEUutL9T+/2/eJDxER2tvpjNrzYxncxIQAmMXMUpZcJ7Y4EV/9dxpmFEWBci5I+R5nuaJ/FneS4mAwgNyIkAk40+jo94DEu4cECHL7hFmHHtP+OMACBn/TwAPNbCAqsq+1gKLbQmxA5dBmqGFqroyMWbzNE1Daqvgi+AduAwQUOenej59Vvj6fAY5bhaCgTwYqKomPdN/VgogTPJvDt5AhYS6yf7oi2kNgM/A+oODqAIIqMWRME7rguEI3FqIirhVAPVAOGQxWL0n1KbfA1wGldfXjUhifYb6siyJsOWwSyE20ABAROtBrlZeLo7gi1BwfCO3CobxIUQdJYByCpcEACAM/RN+Sn4cHwEqJJGg/hEIy/rJ2GjiFI0p0mo3fiMgCbdJGL2UDwyHWNdpp3Y+krpGQOP0QiiVBgMkf5ALa+AsZJQ/hVLWwlBaAw9HWMWpHgkN6YUFKKHJQg8Gng8fZbkOF3p4lBIQbnxwQEOloIfwhOWkACGK4F9RaHyzdYly/JCD5euWk1v7SlmCruBv7TMEAtQ3PWP1NrzSWsPTSdm2zwB5lMV3AFdOryk6yTIAtIHx0N/1jKFcO7nWc86aZ+sDII+zvWYX6abudNdlTLftu93i9vjhQYvxatjcvjEcZb7Tw6x5MQE0e8fR3swBhBFdFK/uALhaxVE0r+4VBXvHv72re0C9VxwA9T2gihXvPQCLehui3WXN5ldclB9qoA4AHQFghm71ZsbpfuMHqz5jUZ2W4uZVgF0lWnUA0Sybu86vTVild0vZpCWs+G31Nyyfgxrjtgiath8PKTMmu1gu1E0LUyyPsH3g2wdng3Ji0gtxsxIG3IC3LaiFP1VeLxDQiPP2w4U7AjyjxFnjOqhBD/FlIsxkAU/84P6FNTciyBEAO/d1WzusZThEELLQo7DHBHmDR0d1RRDrsgHwCLBvf69UrEfC6b5kss/qjnF3CC3ufE6VU1MCdIQmZ4DJtSF4ipLeLXzTU/X9+HCIQyOQHkppRoYGHMF2A0sYJldBXlMbgM1EykMi0Df2PRugEdwIoI8O0Vo4+0FPnWmecOhxsNWREgGOsLg+Im6SIAerr0lOAOpQ4bYCEA+wBGimsI3YdRGJ2CdgDeR03XEAUxPAEiAOXUAqIjn0pNaA1RNA9vwTCDD+dLh6GCBUdQA4A7l3EHIgAnxPfxa8yZrayeMKbADowCcLwEbw7K1PG1oB3kD6BzBK8gB3gul818jrrQJpZGAjmHSAO8mcXXVBSTSHgRBZ6LFwPbSdF3pYD3Ch2BIIDuxSIsL4pQWj4JGB5Ej4BWD65DAJWwpUhRs9Rs/9HOyqSKvxBzm6YDLJ04OD4rfRIx/h8g962V/emf8BZHtxG/mMCpAAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.transperfect.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAVFBMVEUBLWr///9rrt8ROnPAy9rw8/ZhfKIxVYZBYo/g5e211++AlrXQ2OSgscewvtEhR32Qwuft9fuQpL5xiat+uOOs0u3k8Pl0s+G/3PFRb5nR5vWjzOsSEXuZAAAA20lEQVQ4jY2SWQKDIAxEmbKoCLXavb3/PQsKyqqdL0kemZBITgcifwE3KeWlDtzhJYvAA2ArgvEZpUeQF8isd7dCH2f3BQQhLj9LbNAsYYMhYNWrJcmEC6SA0Tk6ZYBOIqDJGU0caJDkWVpSoA3sYfhhQnSLcujBfQLcvOCa9S22WbZZMhBH4dGhF9DtAmbQdBfA6iA4VM62vn0KbefTpMDZFWgWI5U17B1coq8BvnQJsGsY/Et5BeDbMQWmaJF9YejRndLUQ9fyVhA0UBw6dURb36oGY+rgp0j0A6UoBQqtcoLxAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "segalgcse.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAkFBMVEX///8ATGwWtoUAsHoAs4AASWoAQ2YANFwARWcAO2AAP2P6/fzY3+MAOF+Fm6rv8vTw+fZEv5W24tHq9/Le8uqF0bXP7OGN1LljgpWUp7RAaYK+ydA7vZHg5ekqXHiuvMXI0tjD59md2cJsyahvipyfsLtTw5xWeI0ZVHKq3soAHE94za5ixqIArHEALlgAIlKSWmsFAAAC8UlEQVRYhaVXaWOjIBREQDm8msY2iUZjUnNtj/3//27VKOCBge58k2RGeLxjBGAG/tyiOZL9x3/x3xBE77+nryGGNX7NP6KGDvFGLuXZOaq22yo6Z/lT/unBhxAl7XOwSwnjHm3BeehVmRkfwn396oiERVrwkHtOD8pYFGv5d8mH6A4O2eM64yyizBUaHok013xU+BBdBr+VV0KlBD/M8V8UPoaTi8yvodxFuJ0RWGH5+re5N5SOjIV3m0RCBgBjXR5VoVBw+ehOfclf6UvhQISCw4YKm/4A6FNLrxFwEQiXDk4hMmij4z4Qe0KBFsr6vdsAOi3zGwUZyUour+CkBnTImbxNkdhdDmCjRlDKSPI+3q+4LwATnMUeaH+Iz1YAvZgJgGuf1u6f7ibaEKBXQz4A9HEVvAi6hWYD+LLIGaANAyW7/rlNQ7Q2FwBb6rBUJtK6FsCLGThGTJha0gmy3EBdFYM8rgVsItDiqJZcfQR8tBTYqIQ6EZElHyRf6hOCticA4Ft9gPhpFU4w6FtfyDYEAOzVyj39YpzClfJw/E6sBbAad99e4AUhlbO3jsE7GsTtZH0LG4zv6oYMm5EEHF39h6WxasrHoAPrUTfBocDhx2oLTQtSjxCnjFb6v0/xVjdBJYg7UjdJEiwQRmhaGMR9Ew5uvG3RN3OBlWLEQEW6cckjU/7DS6AuamfezxlSmvETNJxjNzGwmd7BKfDHgzgQw9IsDPvHIFU6QCQOQdPn/EtnJbCylrrmCoKv5qHiOp4pCDM4HOW5NJF06gAluo+BZgMjKxlIBZdpHfmrNLNoXDq5J71wqCmLD4U/9RJxodgvOrOJI5ZeeH6SRkQ5RjGSSC6ql4fztR8U0sG57LaTXtYffQtorcDhxkQoXC90qnNWlodd6tQBUMz80hQqtyETbtaljPz8daJmKz424jfIopSHrEYY8jTK+rTo7hBjoxnk50GQx8NQtUm89DHwDE0fe27Gl3BCK/sZPIC5lbXAP9+TJeULgxfcAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "www.wolseleyinc.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAGFBMVEW7MDRHcEy8Mja8Mze+ODy/PkK9NTi8NDh58o0jAAAACHRSTlP/AN+jOhuBVx0xJvIAAAHGSURBVFiF7ZfbcsMgDAW56///uE6CJHQkZTrOS6cT8tKCspw1ENulftjKF/AvAL2cbemIHRjum6/xdX3O1rRgmIHup362eX1Mm1jhya9Gu7vUds/hNUoXIHWgdw6TA5d6z4GYei3jLYe2DR6AOw5Takv9rYPZckvSlnrLoUlPqW8c7MDhoAZPgN1zh4ONVpC8GACFZOeJHJoCi48qDgSAbslNAck6gIGSeRsLIHZAA3U4DDbArleP1uAYGOc/JZosNhCHfsYJiyk24C+ZC1KiuD022AOvxVkWAHtJQ9mBpgbTArwDr7U/D8ZAAM5h7T9shMUGhADnIOfNZGtsUBEADmNIUHTgiAiAvaTnDRxIrgUAwKFonc3WOBkCgo2367ofWBEgrQuyzQiQ17ls5z3i+J1KDIJsFANcHZu6bDUGuDoxBYeeANBBTSEbZQCo07UKjmQISO8PNttKAfn93JzVkQOMw2k6EjACjMM0ZcklxOfElk3UEzACejaRZsPnPQugdKIWg92jbjqRZIN+BPRsopGAESCuEwtbtAk8oGYT7WzuidcBemzA2ZbrRwDFl4qzOTP/wkGP5t8Orghx/x945fkCPgf8AIwuDXx556XdAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "www.mitacs.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAEW0lEQVRogc3YT4xdcxQH8M+9M21NZ1RpVFM1RrWlWhpFQ9s1QVlIhJBYSKS6IRFBLAQLCWFhIRFlwUJCgqD+tGwslGgi/oZQCaKl+ieTTv+3b57Fua99M96bd+979037TU7m5Wbu73fOuefP95zExOjBNEzHFKQ4hsPYn/2utjijq0iaPO/FQlyNKzEfM4Ux+7EdP2EzvsZuJ9mQGhKcgwfxDfYKL49mUs3+VnAEf+MNYWjPSdB3DBIsxus4KJTNIxX8hbWYMelaZ0iwDJ+K+M6rfL3swEMYmGTdwRA2OJGU7cp23KZ5bnUFU/GwSM5OlK/JtyLpJw2L8KUTSdqpHMWTomJ1HSlWYInyPnsvbsS5JZ03IVJcq/zEG8Jl2fllYArOwCycrq5k9+Lyki6px0B27oeiX7SLFAtwk2ioA9iJz/BR9tuwcmK/XkbxvvBYJ1iMD0SBqWTnHsMePI8zu2VAFb+KMGoHqSguGzUv7cO4B37okgEjuKtN5ZeJL9iqL22GV7pkwCheFn2mCIbwtsidVncchDsFaeuGEVsFOcyDBIN4U/SSvHeYj8+V18jq5QBuzqn8IkEk83h+jAFT8YCI2bINqOAlMRBNhDl4VTEWfNwAmIu3dE7mGslvWKVxU0swOzOyHeWr9QctwXs4VLIBR0VSLh1nRIqLsV6EWlvn109Ru/CVaNkXKV49miHFhYJzDQgaMA+3CBZ8PfpKugsx+64TNXaP8GBFeV9jJJOiydpQmjHQFOfjKiwXLX1QUIOZ6FceUesIrSh0Kphgv2CBc0WjWSBi+tLs2TQRcnmMOoRtYiEwC+dl50/qFJcKpWeK5L8dT2GTyKVGPaUiNh13i8rTj7NwAz7RYRUqy6g5uAPfjzNiVOyPVgkKPx4L8VqbRpSOHtwqthS1S0YEc2wWYokIy3cVLxhdwdmCx9e+wlYRaq0wJAaV3BWqW5XkgEjUmoeOZM9a4XexW9okWEErHO6WAbUZtoYZolrlwY94TDTVViHyc3HVWiPBShE29Q3sOa1JXf0ZV2CL5vxsnyChpWKKGL43+D+n34X7jP0yEyHBao3XnXvFIFbK6qYWLivxBL7T3Gs7cL/83KdHsIDHxfLtF5Ef60RIFmp+iSiDfWLKWi5m3hdE3R+ZQPF6+Qf3yh9ONUMGhKOm1yuex4JpoiwO4hJBIZaKSW72+ANz4l88I8JguOC7Y9Do4hSnCS+vxjWC81wgPNCX/U+n3GU3nhZfME+JnRC9QuHr8Cg+Fl46qDuzck12ipzo70T5qVgjOucOxTYCZcguPCLbsrWDFYIldmMeLmLEWlHRCmO98iaudmVULGzzduvjSMXm92RPV4kgcvOKvlirOKcCerQRQqnYylVLV6cYqmLE3Fb0xRQv4s+yNSqIfXhHVMHCmC5a+x8mvxJVRCd+Vv4l8BjUummvoAdrxDql0dxaNqrC4xvxhWCchTGeDiTyr0c6RVVMaqOTcNepi/8A694lqaCT4hQAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.dulcedo.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAG1BMVEVHcEzFrnnFrnnFrnnFrnnFrnnFrnnFrnnFrnml9oKHAAAACHRSTlMAfFPupc4sEqrdo4IAAAFoSURBVFiF7VfbjgMhCBUQ9f+/uKijEzOwa6XZ7EPPS1PlekBlQvji3yMhpnPtDFQEFPOZPooyx8jygyf6IOot/BxLgSP96RcPLCTRgcgk4AjwfhaNvgVvMdnoZ8CUBQmB6//9YmAVx1W8lmSXiFhl4yOousobXZXEPWoZU0He4FLYZ/H2CCC0xfirhdSCp6KEmktZu0NDpqqfCmmbXHUlu594YIm/ulHp7omBbn2I0HT1RBq7CkEduYfXktVAvTY2DRf5qeWhIHZNsPbDxQ9aMQ5u1CI1Rb4cGS07LKttckdocXjnZpE0+petSudRQV1ickfm0aeyxrpickdGFW/TqLI0V+1Wuw1oLMK+Ab1TNgzwjEAz4E7BTaK7jO5G8rey+zC5j7P/QnFfae5LdfNaN/ssfOBhcT9t/sfV/7yHa8B40Lg9YAT/iBPcQ1aFc8z7wKDpHnX9w7Z/3A9XMc4/OCp8nzxf/BVebT0OLlJvcE4AAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.konrad.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAATlBMVEUAAAD////29vZWVlaenp7Q0NDNzc3JycmVlZXx8fE6OjrU1NQjIyPCwsLGxsY1NTUqKioICAhKSkpcXFxiYmIUFBSMjIwwMDDn5+enp6fQf4DnAAABC0lEQVRYhe2W2RKCMAxFacVCEQUUt///UdmXdEtbx6kzvW+EuWeaFJIkSVRUaGpg4Ho7yNTeVYQMPBeUyJQqj0BOIFBziT9X50AxBI2/AwiEEhJ0/h5gImj9A0BP0PtHgK4OBv8EUBNM/hlAjvIsjP4FICeY/StARkD4kzNREqoHwq8lIOVPuARACKEOIRCYNyH75m2y/yVkvyc0TxCwzuJVeBIor/wIlPAahOzq0DVVWoIYsyH0XZnCLGzOMLR17lHJcS4IBPwZpsEi3MWGALcgKYBQeBcMSVhGmythnY2OWWy2OjfCdi3k8M/CEHZ7pfBVI+pA9oLfg7lXp3sJK0G+vHq3qiyiopz0AcL/CPHoFsMgAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "www.akanewmedia.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAANlBMVEVHcEzSSDrSSDrSSDrSSDrSSDrSSDrSSDr////RPSz01dLPMh777+7bcGftvLjnpZ/egnvXXFGvFfXOAAAAB3RSTlMAxJlY5R98NnL1FAAAAlhJREFUWIWtV9mi6yAIPDGLQY3L///sjQIuPWmaHu482eKMgGD05+cN1nlT06JPLJPa5vXdvDdsVag9FvVcY/vFJo3tGf2ajfgsMd/RM+Zb+jp94ms93eTi4/IfnFDP+Fqra/4D92sYQv6lwlf8C4XH8TNe8vAw/z2GvVi/52vd18OXCUBMogAyWhB/42vN/Nv+u8MmdIBd+LMD7MKb8+cJlrEGANF+dwO4sGusBS7iFAkHMo8TqdCPAs32mGwVUC0CCHuFyfwyyGuX0R5SZ0/sxtIigNgm7A6gCmiXR952AvueWgy1CqMrwAnesoA1NEi93bALc9tEsAhfZnAIGJnL88mOoR7E2n4fBLYsElEAHWkeZ3txKQBnsWtEsHmXUCCQB6gGvb246ElgamUEyXdRkgCuZrEYejsLLLURhl1gAUwYbvuwC1VAVwG0+xDCq4BHgbKyOe3uUgCKs9GOOUB3cwpwN0K2m2sPqrNDEiNvQskm7uaLACXxqP8OAjjbWYygLACDwELbCE0ABoHEaagCowcTF1Lilbh3hkrcD5StwVYBxaUM1DK4VBOgBXeglrA4qAIbNxNgCzgz1EHuGQyC0rmznQXm1s7UZ6TRBCiIwNR9yMHajsRECseLAKWd/j+rou+FpTvSznwZ50yy3nhvYjLGG+y55DOCjdkebch26kY1HqpntwOfndh7rE3/nHbQ/dG6/o9jXf5hEX/a5B9X8eddfsEQX3HklyzxNU9+0ZRfdeWXbfl1X/7gkD955I+uJ07cP/syhA/PIiF7+mYIH9+o8fD5/w/3i2H6t/hamAAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "corp.canadiantire.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACVklEQVQ4jX2RT0iTcRjHv++vd8s2CV5zm+KYzuXfl83hXnw317AhDixdh4I6dPPSpUsdvGbkyRCEDkGdJOg4ZAkyWzMoBBHCcqLESGOhbbk/aOa2d7910K1trj2nh+f5PN/vFx6gSuUyOfb7r6Oaagzzv4XX79e/X353FwCu9g14Rlyu9Uocm3cqHs4HFju9C3P357NbY+lzWRL3JQxvfL6n151DmyXuMkZiXs/OTrCxuFC8CEV3m6fTq90Rg5wBAHUonXsgFzYMqsadYk6q41ZZdj92r88XUMvj8cKCPzrCx5YMvIYmAIC4FWXc2295TqHg80ya47DicgpspkEztdva/KR9LngelAIAGgA8jOVg2vkNAHDuS2igBEDs5JoQ7FjMKelS3XP2ytCNZ0uJRCe3FxlTLa8AhAAATABM+wAoBQgLkFNrShEVBYQtZk+HwzFNdPWKY669ffKLYP6U0mmRT1EoQv71lCKl0+KrTdyo0Wone/X6JAGA0cHBbxLfPb45YE+iVnlW5PQYtUpsDtiTf9paH+XfWpC/PTwa2OO7Zrb7RVriWpTkR7+IaI/x5a1rbk9hnG8YGSN1OBzTIbNx4cDIl6agFAdGHqE+ywdVDz/FyBjpjAAA9Or1yQvdXeNBmxDOqlUnIpQiq1YhaBPCx9qmx06+52dJsPKkIy7XelTfMhGyiynUKgFCELKLqUTb5Zk7bvdiOc+WDwDAOXzz1dLhoZXbi4wBQNhi9nRarS8qsRUFdPWKY6/fP/k5lW6UyeUX8y+rxFatQHBNEwiuaaoxfwESANe4lTHszQAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "turo.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEX///8SEhQAAADt7e4cHB4XFxjy8vIVFRf39/f8/PwSEhLn5+dLS0s3Nzinp6ckJCWgoKDDw8Ph4eGOjo9zc3TMzM2tra2BgYEJCQy2trZVVVVQUFJUwgZ6AAAAsklEQVRYhe3VTQ/CMAiA4cHK0Nptftvp//+fHkw8lULCScN758lGunUYoiiK/rNRa6/Mo9a87PrAmvpxPfaBBEqMJx8ANJ99AECRN2kCGC/OJ2BcfACkfPABwLMgWAHAqxMgbJ8nMwCUm+fJDjDfnK9w971CfviWWMvkAojG9rwRoLoJ89aPSf6nmID6FOdNABdpATaAsXmCvsBK3TKjuMAPoMSvrX8zTErdSyGKouj3ewOHUAmOh0jVOgAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.bmwtoronto.ca": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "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",
+   "checked": "2026-12-30"
+  },
+  "www.validusrm.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAANlBMVEVHcEwVIDkVIDkVIDkVIDkVIDkVIDkVIDkA7QAA8gAVBDoVFDkC1wcHuRQQVC4NeCYKmR4SNDMRfUl1AAAAB3RSTlMAYuiJLc2sCQyi1QAAAp5JREFUWIWtV9diwyAMDMZ4Qezw/z9bAghODI+2esNGx2kgoderJ6OQkxqcqEmKsbutoyzVXIh6ACIqbcK4pS6HtvpXhmsIcaLuIS4M6ZBHmc6Ov1Y/JSFv6TvpeGK6qz/P8o/6TYRH+g2E2/aTFH64538mLBbjc/15RgA1682L5nvi1zbAhAbot/GyM4QNv2pdImQj3N9jXZysbzxN7/7jYja/OEqEgUXA+L2LZQQCqtd0bCpTRCLg/n/C5g/ssgHT6LBY9w4FAbtXOIZhugW3DygMNd/whVnlFjUFBTkQPZaPIb96AmFRUxghibd3MIKOobXVmY0tAUSyIJ1IxzBGjE1hQ85ibjP5ZNd5EQOCgteIG00x3DIb5uLkBLzHEHeK4YEEIh53AhQSVNIGOS8kVSQlK+SRtvMbMycCo4uTTC9sJER11zGGOYkSBcspqBeuKHSfbQ/bIYkIoKAwMABKnoVI75BEJtKzZwCJApxG7jj2VjIVACmZwOXEKjEpGPBuzOyNSURsEhV0oyr7sQYCLIm+bEydTFPZkSDmYWPOjZRomEyyakk2EcAkCmxsHUlR9aSc92EZ2Wj8BxTGqilFp7FKRLGjWwkUoKBkCgEBKxFlT7xiS9qsGn09HBqTqDiyqkyy1Vj9qSyJwO/okjl2t9IGfwyrRDnyLCixrDfeFoYnEeaeZcVR5NbGbPis1M68PpZSVmupu1YULE8ivH+s2qeHUkXhbcFjvAJsJlFI7b1+IengzMU/L3gN0kd4dDha8M7qvLB1kOZXCsE/PbJ+88wrHooPH6qNp+qNSQGlMTU8QmhOHQ8QOlPLbT80x4UHsTgZ3caLme0r6nxuuyRxPTmejh5d6zlEx5AbcyvJOFUYg3w4wYfp36uezv8/YY9igc0dmdoAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.definityfinancial.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJ1BMVEUSNFgGfbNLx+sFgLcRMlg/qMsOSXIAebA4stsSMVVNy+8WT3YxnMQ0G/4NAAAARElEQVRYhe3MtxHAQBDDQL536r9eFXDJc5QoAHKsZFRbDjk/AAAAAAAAAAAAwD2wnNoOqRudZ4ZUnEZM6WMAAAAA/wFeB1oRLFRKMb4AAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "inaccord.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEX///8AAABqamrt7e3i4uKXl5fU1NReXl64uLhISEgZGRkrKytjY2PY2Njc3Nz09PSpqakyMjLGxsYRERF0dHSJiYmBgYGPj4+wsLBXV1fAwMAJCQnOzs4gICA4ODg9PT0Rr/D3AAACRElEQVRYhc2W63KCMBCFXS5F5SqCoqK+/1s2m7ibpgmSxB9tZloZJt8BzrKH3Wz+/xo+5GuYPhMoAT7iJwA4fyIAuNJ4/iwFqmi+BbXqWIFKwEfx94jka7x6iwrbOIGDLMEVZaL47Yt8iJ88RgBe997IJwnnG771RBzEtMRAnKxmFi6gOXyfdhG3kDOHUn2EAnPYU/sgtL/i/y1zoquhCxEoj/LnQNxX4Ns0WdxFHIz+AswVxKVBwTCCzZ3EQeHJp6CDaGQOT335CRRK4BfXiYODFz8jc6Mg0px3MGDNc83ties9SzmpfWBzO79geJFXm8u8ggHL9cSDp81hgydrAmfa1BhcQDBw3RKb0w3+ZqGJ5RLnFQxYxmmBwwY/rgnoFjQ4FQzc4O51k6YV5P9kc++DYVKmpex/aXOofloSINNOVEqTWw2G0TCtwYMLXU9zuOvi5FUMSNM6eh1NbiUYVAwo07AFr/Q0jmAoHfysYkSZhi14sznd4I7hDx0vjBbszOutBMMkr7kjszPe5OBwlzX8gXzqjE0byH9HoLiCYXz5PpBpLUs5ON7FK6XKt2xaTvU2OdXgfa++nrzQPTVP5mw2cjNxCZ9yBsr84/0EMg1b8M5P02dNk52WAqUE/emk4UyNZxwMejkCpTMKeyDTaj5tCNxsgSpJKv3Nqdm0im6sFzt4FbPrIQw9Mi3sm64X11S+HTHDvhkMMcM+UDejvTHDPnaWSu87xA37d+pmXcqwNRuVjxn2L4ZCxLCfGgK+49lfrG/CURULI7EwNwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.citylitics.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAzFBMVEVHcEwWO14WPF6D4cwWO14Am+4WO14AzNIWQGUNquIWO16n59wGuNgDnO47fqIYQmSr5uYGnO4XP2E5t7sWO14WO16i5LkUld+Z2feY7OhF3NkD3byZ3fUD084A57Cf2+uv8z0Ine2w80Gl80Pe+rGv8z5F8IaV809v8mvg+rIAm+4WO14A0s+Z1/gB76Gw8zqa7uud2fkAl+3g+rGb+dlbuPARM1UIn/KDzvdyxPOW+Nk3rPGV6+wcfLgdXYoA1spo4uEv8q3P+IzK+r7gSIYHAAAAKnRSTlMA7WQpzeiK/D0XKWtLqgMMSX8XB6q3DcqdxP5z6a/6Ga1ie+qvTP7+/tk5Igk1AAAC7ElEQVRYha2V6VriMBiFS6kgIGUT2RxBcXSmFWhTaGVRceb+72mSJm2zfKkU5zwPf5q8J9+WYBigavdNhwpVX6h+TMrwXkD3AydVaoBVndROoHudC8eBDUgc0y9PF3DFAFv08vDawHG+MHipXun5joxDBjgIHd9UedDg4w5sSO8C4EGD5XIJpFEDecjgDhssJyfwKNrvN5vjcTxWecXBlnkUbV4Xvu8vPKLDMTX5WDKJWcjt279iNtaB8OQ3TgvAxFdS7B/C+CLRwUsUW2T8cn6T8lfi8ZtFxnMGnndMCoD1tFrNUgOxANzxkoHnfSb8rxXWTyiBKONvh+3ydFpuN0YJv14zh2fCr+asg8L5afhDcvFsLMM2jMYt4Xc76vC0YnpQJhgl5w+zClE1vMMOa737pOFT2VIAaMv4tjqq09F6F+s54+MQ+ArsGQ9dFtsYkQjWwZ+Mn5WlFrzqeSLs8DcIAkbPH26kGUAbXxc/k0d4GsIs6WFTCWCo5Y12EIvFTsVlQCtwK9ef1yPhfze4d5HrAWtBI4c3pkHwKGbIXwNawbwA8DjIBe7IGYxyeVVZDVkPcjMAdCEbnP4PKBs4tIb5JVClNCH3nyvXwNkuvmeA/lMK3yjieW3M/hAQHaScqwSKu4wRfUkLGnCjjOLb7OtfA1D8ZcJF8P3tIG+7eX0pfeGf1MhfbN7D0NTzrZLrlip14VvWhgi9uWGId7S0BtduLMvsZt/SKqJ3N2TrGtw23VR902Zf4yJE0dt7GGarmgK4glg5ehh33txQWLOgLCquLFqOJpJxsiQX2+haCk/24ZVLFY/TEGrdVY+PFXcMtCZ5mHVaqK7Z12xx41QvdaskRMuySvrlitDd4iqxVrbONUhn1vx6LyRuXM5Kgh95O6dQWgmj0i3uIF3aelG+Io9qQQeFxw5FsgAfnZZupk/kDejCgirVNTy+FqekAaRfJAhLfzxVN3cq1YcGsqjoEumfgtNaAB59E3oo/wFnS4G4rYjzAwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.zulualphakilo.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAFD0lEQVRoge2aTUxUVxTHf++NCYwGEsEqX2MpHQQETQSaWLHGlFhSkW5QhDTaRXFRGixdWFxqqlFcNEFI1cRGwEYSbdMFBFNhJVJEA0NCE5PRUBs+ZpQEUGQYZph3ukBJ6DAfzNg+TfitJjnn3Hf+59533r3vjcJLRCQO+BIoA8xABG8WLuAv4BfgkqIoQwsWEUkXkd9FZE7efDQR6RSRbQCKzFe+EfhEj7KGwR/A5yrzyyZf52RC4UPgqCIiA0CW3tmEyLAiIjNApN6ZhIgoIiJ6ZxEOqt4JhMuKAL1ZEaA3KwL0ZpUvg8fj4dmzZ3g8HhRF8TmAiBAREUF0dLSXze12c+vWLYaGhigsLMRkMi0rud7eXp48eUJ+fj4REUtvjn0KuHHjBpd/uoymaSj4FxC7LpZT358iLS1tke3evXtUH69mcnKSR48eUVNTg8FgCCp5q9XKse+OMT4+TvN7zWRkZCxPwPjEOE+fPg14IRHBPefG4XB42VxuF263GxHB6XQS7EPf4XBQX1+P1WqloKCApKQkn74+txIOh4OhoSHm5uZ8BquqiqIoGI1GTCYTqrr4lnI6nVy/fp3Hfz/mYMlBrxnyxdWfr3Ly5EnWr1/PxQsX2bp1q2/ncE4Wg4OD0t7eLtPT0+EMs4iBgQHZkbdDUt5PkYaGhoD+IQsYtY3KgZIDsiltk9y+fTvUYRYxNTUl5UfKJTEpUSq+rpAXL14EjAmpjc7OzlJXV0d3dzdpaWmkpKSEMowXdrudfks/ZrOZyspK1qxZEzgolEo1NTWJOdUsObk50nmnM5QhlsTlckl7R7v09vYGHeOzC/nibs9d6urrEBEqvqpgZ97OBdvExATPnz8POIaiKMTGxi5U+MGDB7TdbCNzcyZ79uwJutWCnza6FCOjI5w7dw6bzUZpaSllZWULtrGxMaq+rcJqtXp1o3+jaRoFBQWcOHGCOfccZ2vO0tHRQVxcHImJiWzZsuX1C5hxzlBbW8v9+/fJzc2l6psqjEbjgl1RFAwGA6qq+hcggAoGgwEFBRFB07QFYa9+B0vQR8orDVc4ffo0MTExnK89z/bt2718JicnmZqaCnxRRSEmJobVq1cDMPDnAC0tLWRlZbH3072sWrWMhRHMjdLV1SU5uTliTjVLY2NjSDdoMMzOzorFYpGxsbGgY4Jqoy2tLdhsNvbv309JSUnw1Vkm3d3dHP7iMGfOnsHpdAYVE9RcFRcXYzKZKC4uJjLyv3sDs+6ddRiNRlpbW9m9ezdF+4oCB/mbnpmZGXG5XD7tHo9HpqenRdO04NdJAGrP18rGdzdK0WdFYrPbAvr7XEI9PT2UHymn+ng1NpvNy+52u7lw8QKHDh+isalx2d3DF2WlZWRnZ9Pf38+1a9cCByylStM0qTxaKfEJ8WLaaJLm5mYvn4cPH0p2TrYkJCZI3s48GR0dDb/8L2m72SbpGemS+0GuWCwWv75LzoCiKGzO2Ex0dDTx8fEkJyd7+axdu5bU1FQiIyPJSM8gKioq3OIvkP9xPoWFhdjtdvr6+vz6+j0PWCwWoqKjyMrMWvLhNDw8jNVqJTMzkw0bNrye7F8yMjJC551Odn20i4SEBJ9+K+9G9WZFgN6sCNCbFQF6ozL/BfytRQUG9U4iDOwq8CvweraS/z+/qcAloEvvTEKgD6gFQES2iUiXzP+R4m2gT0R2LJIjIski8oOIDOubm1/sIvKjiGx6lfc/cxewPhG4uJwAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.invision.ai": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEVHcEwpcbRHh8UvcrM6cakucLArcbMkcLX///9YltKOwOgyebva6ve21vB5rt5ro9iYFQmbAAAAB3RSTlMAw/6gKGzoKbAowgAAAixJREFUWIXNV9mypSAMNLIKHPj/v71sAipRxJqqydNZ7C7odBaX5X8P+hXP4RsBF+ITAwjxiYGIGGQWz0QONoenosRcLnglEDN40uAHhQQOQAhj8cBMHCLKQBkjAJxjqkJ5nBPGD3i9Eqi/PBMIsflY9Y4O35o/Bwj0lmLVCR0+viLIoM0p5fbP+ihIJ6rua4GHcOcjYATseACnfibGL1PoYQJ/AGeNbOJnXXMEzJjFu86qnzyFUtYNEuhNXfH+EF6MfAkEvyw5gV18ZEjW4CgBJM/08YEhCYH3BxLT5xB8kDKmE20PNKVfYXhpVHyAIyKSbGCDEkiT/dC7BOXZQBbHS2lzWcHlEKxYGFUgqrBbmrMePtwBlzDewRVHHxhKGXkJbyRIMnaKutbxap8IXC3K0iib7qXVPYEvidoWdoam/z8SGKWap3dP03qEpytIZZsrlFxWhjciHmYFlDTa0TSe3EheGuna1ph4Y+VeU/JCDBZTrxTSNfRDOctUzhptCGQbaSgb3pEgTZTbluaTgM96ngYp4sbQVGMK0KaaPK1Xh7X13YX3BD5shyHg9zrCBksz2typJoyfS3W0DQ5XZRKHH69qbLhexrtN492ex/uLBcMWeLtgDBCUvaa74mBGaBez2yVrgADI2vS+tObVb5iTuF80ISyadOkumjQsmn7ThLG9dWLVxW80t67T4wUmosgw/cpCPgiQAu6SNhT8I963amwhGmb4+u777+MP0TM8qocd7QsAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "affinity.co": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAhFBMVEU7DTr///8oACc2ADUqACkuAC0nACU6CjklACQwAC80ADMsACsyADE4BTfp5ekiACGGcoaBa4BxWHCPfI/h3OHRydGaiZppTmj59/k7ADo/DT5eP13x7vHDucPJv8hYOFdPKk67r7upm6l3YHZCFUGyp7LZ09lkR2SekJ0aABhHH0YRAA8jxDZRAAADm0lEQVRYhe1W2dqiMAwVurGKaEFcUEBRx3n/9xu6lxbmfub7c0fbnCYnySmbzY/9h0YACqMIxsBbj+HSumtZ/B4qStv6jjLbPc4unxult88lTf7inoflNpBGS6xvS9KDWd+HZM0fnKrAMnpPxfX4uLXXW7SSR9Jdg7nVmDD/wVmm50UEcOb+tG/NfSMmeXrTn9u+53sULWRB4IuHjSGEl5dy6aNUp3Xrpj2RThv6APFh2nilPDhQ6KhH7X8o+F52Ygh7rxYEsAQ6lVxRO3kHOyy3siO/yWNwPy1Xkf6OHITSBB2yEO4uj2icVj/ILIQzhNK6EbbsaOwA4JcDsMEWQgk3DkALHYCIxVVhayX/RXX+M9J5Ci/sAPAImmdu/GG17A/uvBVcgHQUZdf+pv7lvOgF3/BSSMoZWSQz/tPRPEGKHlkej8T8K47vxcG0NfznMewe4wB5++KDWL544wCly5EjQDUAuxB8a9qw9NhkQem/MA3gElgIca38828jN/qCwJ3CzVz/KbjWQpBwjP/4o7Lpf8v7gy1cGMf8rK6aeCDJVfeP6ShN7HtR12IVH0NgZVUlCd3JGhammVeoVyeOaGqXnS41niO0bhMpI6b5JoSvVeniY/nf0lVVzTMLYXbK0od2iUAVQmj0b49mO0YfxmgVgOhKughZkhsmhzUKNo5+G4TwsAXEMHnw9Exe83CqdZQ0sv4rk02kmfT0TCQA1LuihUTMRcj64xVataDFEkCouqCM9LPA1FvMH9cazeRM+6QJoWH+EGQKoTkRNb9HFrbm4ZR7AFAGwPoXJByhaS9A+QeDSKdeCyF/ilES+gdA9RqPJwjU/E/lFy4yi23mNkMiSnCQNSYQI0A2ev6Dm+pM+ep5iiREtZ3Tq+MPbuavouDp1a6icFkPvmDF32pfoTWj20z+w2L7F1bGJOUPvCvrPILB5tbwF1BgRxayiendCFL3cTX8MdK/loZx/a7dd4FXwXreTfzcrnfjgLdLVSCnxiYxmvuzTlQxJ+9g8V1ANWdR/uLo0W3NE1fw9gUZm7XSfxcIYhvVN0IId1qYemhUrn9ihKI75W3h+U/QHW/mahj0MAaf6TdPDck0G2rvCvxZmix7N8HMrnt2EYl27nq38quaddQ+NyJZu/hsa2VQnVZ/2QGqlSo1fWfkO8eXVkVx3cHF+BWT4DFWtBr253R2DYBPuZG5HeRCJCmOQpR4Zc7FBlh/VX7sH7Y/bgw2FFNKKwEAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "www.stewart.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAPFBMVEVHcEyUIjGKIjCVIzOVIzNgICiVIzOVIzOVIzOVIzOVIzMhHh9JHiQeHh4iHh+VIzMhHh9hIClVICdOICYh27PKAAAAD3RSTlMAHTt1xw7fk63zWagWauB5SeSPAAAA/klEQVRYhe2V2Q6DIBBFcd9Qp+3//2vpxjDIpahJHxrO20kGOMVGlcpkMhlEvX6ooFwi60s7tWKhCW/QpgQQ6e8BA5SVCCdwwAjlajagMrx+tFOtK5sAouVkANG8I0DIK8AQ2mBwzxTCAbfPBoF7rBICWrJsHyWfWWKZCSZwQA3F1HCC/yj5niIBSnHCsj+gfgwudocZBBRejRDzn+If4a7v7FQfD1BqCt4jCPDliW7eaBCABdK4xwgJBIQ4G6D5mMYN0F4NpLdTnSdpAYUbIESkHQkQkhKAJRYg3t4HAsTnA9ckBmBJC8Dyi4DIxywWAN7elSeYwhKVTCbz99wBKvk/yEF3EKUAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "isacybersecurity.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00"
+  },
+  "www.sapsol.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAA6lBMVEVHcEwsIEEnGD9AP2QiFTQoGTw3M1wdDys+P2ggDiwmGDyhodUgEDRQS24lFThoZoehp90dEzCstumTmtWvtul3ebaXntagqt2zvO1bWJBzfb5jWpJdWJaanMy7xO+Nqeint+6uuu2Fpefa4/d+oeXf6PjU3/Xw8/xsl+GYr+q3wvHP2/Xl7Pm+yfKzvu/M1/NfkN/q8PpHgdj3+P2ite3F0PLI0/R3nuSSrOmdsutUitxmk+Bym+LCzfJZjd0/e9W7xfBOhtv9/v8fDjRBXJs1dNB5icWprMVZdLSQka2EhJ+NndZ1eaVTUG/lNV20AAAAH3RSTlMA/nIHisXaQf1XKCGm4uHxhRy+U2PGxuSbw+ZGgeHWKLhcNwAAA9FJREFUWIXVl9mamkAQhUFEGfdt1FkSVHBBUARRx2VEBXd9/9dJwwh0IyDmKuk7/fgP51R3FYBh//RKFnPVQqFazZWKxPM0UfotMoIkSUKT4cerQi75HF9aCUOw2m2gIDSbTUbslotP8AVmY+I3nmFaLV7sVkJLFKSNc39DAPC8KI7r5XBBcozNSw4/Ho9Gq3MYE0R/4xFAHI++e70e9/qYL/oZ+O6tut3p68M9LfvyQKDfV94fCfzyDWDw9fr0UYrKxj8A4Gs1+u2xgG8AIKAou89HETwC2AYUZTq9JIIEXn0CmAZqNWXKccEhPltDlBeRANMp9/W1ewkQyO+HgQG4L5qm0yjzEs1Dv96EdmCAL7rRcFnI4Djp/Eoc2747MDUNNBosYuHlqOE4VNjIvm0F4L0CAJ49wBsR21w1PIrBCtKdgToUgGUnc+j6xHGzAhbgJomcGFPAL8BkMYk5V0fFjWEhAqdKpPc80/IIcDOwWOhO3WPg7LaABXgnQGHSp7rIOwaQAItO52DvA3EyumevwRthrnwUaIxHXgGAwNouQnxvHP7hCa3jzQZJHbu9+wCdznyZckpgnv32yVUGy0bmUu/aAWiLHwzsKqakn96Rjp4KYEuABBwACMxhgZjVO8Ie1+5TGFWKUucaGmAACaSHVu81R1eNzHtJ5MmLggZYLm2B7NDpvdYR17xiEFhU/9nCW4DlcuYItJ3e5fnRRcvEvUy8UA3YwGxNOgIC1DpjsXvBPSXiFNtw+JmcggQgHhzd7/6JykTunx9Agb0FmM3WW7veaQnhwckF0+OcxVN3kzNyZe0Aa90+yqTg4s3W6Ss7inQnSekTi187zZQSm/c8OHlg/l9Jl4vMofMTQJYpx9jekwcnl+N2FLqpcXz5Y0BW7Rpi+VPzbvZZJ5du6CRSTZKam7ysQ1M1zfjx5vCLwQpx7bA0AsgU9G/qO4CfTHbQ8DIGuGlAhYdH/Mj784vO4oDMW003DOjIBqXdPAfx4OAcPpxrEzhuGEBcgX0YB/GDJfQsJXBNl1Ud3RwiO/Lnjc6FLYCnmKxSroMe2QfyMxl6o0jh2lZ3tzyR7QXxaxl+LSJxPYa5V/zY9ePNc4u8mZGaR7e/cf0AXoUFCMJzZmVr5uT35FEBn5W4+N5fVtXHL7gY9rFTOGjyI7yaCyEAFPz47S7ca/7HzsWbXQN4tRyKB59Z76wXv12E/2DKnc1HN8oPSqF5gkiWz+aTE+I7oSpoS2DF8nlulM/kt1uZDn9/ayVzFbYzM24vz+nqkx+MlkapWqhUCtXSX3yz/mfrD1gmVzch9joiAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "hextom.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAbFBMVEUva/////8lZv8raf8bYv8JXf8gZP9Vgf+7yv9NfP91lv/09v8QX/8AWv/i6P+pvP/Z4f/Cz/9Ed/81b//O2v+VsP+An/9rkv+Ip/92mf+et//F1P/3+v9ah//Y5P+DpP/m7f+uwv9ijP85c//86EtzAAACm0lEQVRYhaVX2dqqMAzsRgFB9kUERX7f/x1PkyLq+VprMTde6IzJZGlC6MOy/BDX5Aur40OebTCyfpZVIPk3cDAug6p8I0jC9Gv0ypGGyZOgSJkfHIylxYOgOPrDwY6FJkjSfXhCRIIEodt/ZlaIhUBQBm78HAvjF0GpCCqn/myg9CRN3/CKksztgPoZpX/GQIOM5Ebqd4I7FKoxCJmTg1tCfoGEG0NlBxJbcWzTvgYCswoxsfYP74fVOR4DQWSMwd5+8kxpQ9AHHYKZwG5iVKAefWDdHoL0qkDdDwQiexIMewjkbVOetTsIOIN5MaMHYtlDwOkWgiZY3CX7TjBtIYgICFo/gtfqS5s9ItbPf8WE+GsAIUQS5DzedntQ1kywfsT5HXmKiGlc5FAm6wtinigfDEC3B5rS6e4Hxyn0apOnBKzZkC1qaB5pVhPFCi86GWArNJ5ZjBFFh4Bx3c1X3xBwCtGYr82YmEfiBxc0wUURiBzy0XpmUftNYa7icLMM5Q8EMxLAUBQqC9Pa2R4EWkR8dkBCDGYHgfKAh6qtpsn9Br+bPCFByAnrYT7fPLNIpPYAfDmohiiuvq0kcI1LJAx18KD1jIAI7IVcQEKVBuPs7QEQJAIKsW9oVvtmUROcQTk2NFndD94hFI93hXVFUnWVJx4n8YSPvyrqq7h8tYb/70EpNEEzytAXjxr8YdxsLsbQvgjZjJ3ai+4/2S7JffDfxrcVS+Zjc/8wDZzqiGhpKmsr1R/WvAdBs7SisxHE7kVTjPlAbGWgFk3nqivGLqpthahWXeeyLZpzcgktBGrZdq77UFI3i9Sw7tPScfGwvjzZJEjLb04etSJYnNQnz+9H189n3++HJ5y+ge/pG7yevvTn4xtXkH3n/z9xCBy5DpCAhgAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "www.sofinafoods.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00"
+  },
+  "getstream.io": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEVHcEwAoOAiav0advYZaP0jbPwAqtsdaP4Ne/RCb/0WafwAk+cAjukAh+0AnOIBnuEBc/YEYf8AaPsSY/8AcPcdZv80a/0AiewAjukAlOYAg+4naP4AdvQAmuMAevIAoeAAfvAWBUbSAAAAEXRSTlMAPZ4RaEL8wSj43ZNlx67f8sOU7YMAAAIKSURBVFiF7ZXrboMwDIVZINxpl3Ar1/T9n3J2QiCBtFKptF940jp5Ph/2iUM974orrvinoF/qkyb5Sk+apiFf6GmDEZzW+4MENP5ZQDoMEnHWBlIPC+GcDbSuV8KpwyzrhTCcsyEqJWFpIv1YH5QYG+FTG3zGmEkYPrWhZAfCR3rCmCasiMhZSSueRoQEAY0NoylnbENowrbSfkwDQqIkoR4Zq4pzVVoPaaSKOOf8SEAfKYlSteAJBvH8edQIWTlgH2nlIMh/xcZyIQRS+RMRXCPwvIOqMgkagc3VxsHqe1r0JgKfgj0dCCUOENm7sdja9oiQEobIcVwJxhg1trZzdbE0figEdIFPKeZZEewmYrVcJmJdreyxIH499OTpImBrqe2Jsdz3TiHwKfABhHkjSAR6S+yTMa+XP3Xdo21z+LMHUH9sQq6cfbjWBf8RgChwmrZ1Eaj01hpq96a9iWlCEIyyEhYE196OJuJwMULxA7/Bi5WwNsFT6a1lTOm8WF7RdSZCE3C5dt7GTn0+TXsCKnBamVmQwHB/1cTTtCegAqe92V29eEFmYjoi5hlbw5SBcOvhLIU4EmK1Jibi5dsxcxAyyN/tXPZKD5VCIbq1vNi4Ote/1nu+ELsmcLLQTr79jsp3xbhcIYSRzd/p4bzM2k5OG4Ym4vZeDw3ryOFnl4Jwb+AVV1zxffwBhWNhyMtjyToAAAAASUVORK5CYII=",
+   "checked": "2026-12-30"
+  },
+  "unbounce.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAOVBMVEVHcEwwMDAwMDAwMDAwMDAwMDAwMDAwMDD///8ZGRksLCwkJCRPT0+QkJB0dHTZ2dmurq7w8PDCwsJgCw7iAAAAB3RSTlMA5ntRx6AhHkSHrAAAAqJJREFUWIWlV9m2wyAIvFlVXBLz/x97YxoVcEl6ylsbB5hBBf/+GrZO4zIP4rRhXsZpba2r27QEKAhkw/jaxzoOomrD+Aq/1NEfe3Yx9uDBpn72jeSxzR0tHsM/JNFlj62hxPwWL8TyLV5roH9UPNTwoC8D5axRDx4K/qCVNs6e5swmpdyZB6YD1x+UsJuX2AxjQWqxcrg5JDenWRC8H+j+0Xov4GUGYm4R0MZX8FvQgPqY6gSUrcCltCcDMITGUK1AAx8YgJGO1GKsJNDCBwbaMimHUoEzCEbt1rnMQG1MS5h4CUAj/XajlFa3g1M/EElMksKECeT6bUaFWOogDO5ckq1UQkRgV59UFWPwSYbIiBiog+M1ZyDpqZhJDXIC242PLo/MQEoPKAUiQVqSpAbIDGIypJSw4iJGkjnJCNJIz08+WYR8kcRwqNaIAUrBIwcL0jBJkEoddbtzVp4HCCoiDWOEzMAS1RIHV3eQNExbhTA4F8RthlQcag7yd/q7jPDgIDLQfMGTg/j9LmuSRD1RYCLGqjhWVCYiOgqsjJxBo4ztjcQZpH1CN1JnK9Nw0NjKzcPEGeSziu/FtX2cIwMdE4j5eUGOc/NCMYQB4G8ZMXeuNIsFQ/jiSmtdqj4zOJvtlj5YfC2vvLNq3hYDA8C9mlzrc9FYtKH4sBzAM4/JprK1adra6GUo662t11xDPKQfFSCPOaLlgTOgzTm1dzZgqDxgUAaejgd4SqIjDkCsJmGws2ERjTjlkGVzyT6V9TufFEVvzLu3ZGTgDysUn7HYyM0GzesC3q5d6Jw5Z04OLwduNuoqt9srKEAJFm+G5XNGruA6+N/H/d8fHL8/eX5/dL1IYug/+55cvHu7Np++87un7+VjKXx88fi+fdDnf3PdP+LrZCh2rxXGAAAAAElFTkSuQmCC",
+   "checked": "2026-12-30"
+  },
+  "axon.com": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAZlBMVEX///8AAAB7e3v7+/vl5eXw8PCqqqr29vbY2Njp6em8vLx2dnYkJCTExMTz8/PAwMA0NDTLy8ttbW1VVVVnZ2cKCgpFRUVcXFweHh6WlpaioqJAQECKiooWFhbf399KSkqzs7MrKyvYdZZyAAAC5klEQVRYhaVWWaKDIAw0bnWvWm3rVun9L/kIiCJgXV4+ukgyhDCZaFk7Fn7TPZffVkB5+xdADPC/FAaA7j/xHlC7/wPAR4DHtSqEBf2oEKAmlwAamvntiQDwCi/Ef540KnozAPAvALSjR7Pg8dCdT8FNGnqCeAKA9jRAg/wJOgEAZy/Cgy6wrHSOh+YkQA8x3bNdAPLPqfggxy29B1xNoYd3RKkkxUMenIgvEnjSE0QywJkUnB6got+vFQAcr0IwcW8dD/FhAOwgSkNXAQD3RAK1tfD4dArl5PtSAZLiUPwdO5C6hp0KAPYRQvMGot2XJhpAfSQFdvkvWkMyaABQZbvxHjt54xgzOCLxnH2E/sqeBoB9ic+ZHxPy1gCwmwKBBQAZrdmOxHujBGDdSJUMzKSLID8B/MlNeHmusKKaln5KvCsUpHe0NSebIKIDCUDuGZdrtradQpjPRzXLz51RY3vKSO03mj04O/Xzccvk69pgPePG1pRZ9X+14YS93pmV5ZPLAINS7KJt2BN2UWZ9VQSolC8is7/DkJS4c0H36Uw1DvI1gMx6QeoRhbk1V0En/mNJYR4QqBMWeupVCNR4KQVpxPX4fzTpa6kDzL0vTyisJKqlSsePHg8gFuXqMGWmhVRTMCQwM46sHo54fL9WJD59b2eQjeun1Y2V3JYJvbwLyZbwRV99joV08pXEF6Z4ILw6o7ZwZ0WLF3HLtCHGNmI5OtqEpKkhEVOp31Ldp362jvkAaEzW2kXiVRLDt2z4PWfEFM+HpFMKpkXKatdE0/ECk7Azw34MifGaKn86m1M0+nyeTWo1LpXcBruY2iTz4x/hcke7S6fkvjtNX7cfjdSSMxXdMJdpLAS30tdeNFrPncMv/qmTfup+x2vrnUhh/nzPeSWk3vsYu2rDWBmG+mGLsgfESMlNY+rc+NMLqJc2GqH2TBLeTxub3mj2rBdl7x/7ziYbCKPMeGVzbm88fB/bVy32/wB5kiMY0HhrYwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
+  },
+  "beyondbilingual.net": {
+   "attempt": "2026-12-30T13:58:25.158039-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAGFBMVEVHcEzmRS7gRzDkRS/lRS7nRS7cSDLoRCyh55m2AAAAB3RSTlMAwDWPWeMYnSVIMQAAAXpJREFUWIXtlkmWxSAIRSNd9r/jSmMUbFDzJ1V1/pslhosIErbtq/8qIWTeD3FAWDeHsGsxfmR+aQWBj9+Ahx4YzwYiV+R7oLyhSCTHqrQPhTucDuO2r31JmCSc9iytFZyKArv2kdBZe0TuNych+AAudklE4Cw3N6BcYJl/OB9HG8gBpHIk88qpJzCJUuWcbMQ/BdTfgroH2eak9gFmFRUgx0VuDJWvOgbw8iC9I9BOvXq2dAPIqWHnFC2AlL3K/Txg4wywb2cBkux10B5Aim9ja7KH5jaFqswAQyBzOcW9Tn6ZXfILCYtVEZBD8z7sIWBKQ5i9TBc/OgSVxYxF9wh0Q9F3Md9H2QcNJfesvRSa5a4gFj5WgPR20NhjW6/tD0Ms70U3CKYGIDy7GjR24YZx60B/NaGVg0VCc8QRWiDUQ9ZZ4UuE5pi3Rrgx9vEFoVD7h7eiz/egCYvza4MwmJjGhBdTuCW8BCTCqDcMCW83sN2lXs7TX/1x/QDwLxgYBECFxgAAAABJRU5ErkJggg==",
+   "checked": "2026-12-30"
   }
- }
+ },
+ "vancouver_directory": "2026-12-30T13:58:25.158039-05:00",
+ "vancouver_next": 6,
+ "agencyHistory": [
+  {
+   "company": "Brunel Canada",
+   "id": "https://brunel.net/",
+   "title": "brunel.net",
+   "url": "https://brunel.net/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000006662 • expires 2028-09-02 • BRUNEL CANADA INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Altis Technology",
+   "id": "https://altis.com/",
+   "title": "altis.com",
+   "url": "https://altis.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000005003 • expires 2028-11-17 • ALTIS RECRUITMENT & TECHNOLOGY INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Hays Canada",
+   "id": "https://hays.ca/",
+   "title": "hays.ca",
+   "url": "https://hays.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000001629 • expires 2028-09-22 • HAYS SPECIALIST RECRUITMENT (CANADA) INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Bilingual Source",
+   "id": "https://bilingualsource.com/jobs/",
+   "title": "bilingualsource.com",
+   "url": "https://bilingualsource.com/jobs/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000004596 • expires 2027-03-20 • 962556 ONTARIO LIMITED • Ontario snapshot 2026-12-21. Check current status before contact. Client policy reported for interviews in Canada. Review work eligibility on each posting. Defer. https://bilingualsource.com/bilingual-pulse-newsletter/"
+  },
+  {
+   "company": "Aplin / Impact Recruitment",
+   "id": "https://aplin.com/",
+   "title": "aplin.com",
+   "url": "https://aplin.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000006019 • expires 2028-08-04 • DAVID APLIN & ASSOCIATES INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Procom",
+   "id": "https://procomservices.com/",
+   "title": "procomservices.com",
+   "url": "https://procomservices.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000003645 • expires 2028-10-22 • PROCOM CONSULTANTS GROUP LTD. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Randstad Canada",
+   "id": "https://randstad.ca/",
+   "title": "randstad.ca",
+   "url": "https://randstad.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000000225 • expires 2027-11-08 • RANDSTAD INTERIM INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Beyond Bilingual",
+   "id": "https://beyondbilingual.net/",
+   "title": "beyondbilingual.net",
+   "url": "https://beyondbilingual.net/jobs/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000000244 • expires 2028-10-26 • BEYOND BILINGUAL INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Nevian Bilingual",
+   "id": "https://nevian.com/",
+   "title": "nevian.com",
+   "url": "https://nevian.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000001294 • expires 2028-12-13 • NEVIAN CONSULTING & PLACEMENT SERVICES INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "MT Talent Solutions",
+   "id": "https://mttalent.ca/",
+   "title": "mttalent.ca",
+   "url": "https://mttalent.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000003959 • expires 2027-01-13 • MT TALENT SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact. FAQ excludes applicants without current work rights. Defer. https://www.mttalent.ca/faqs"
+  },
+  {
+   "company": "TalentSphere",
+   "id": "https://talentsphere.ca/",
+   "title": "talentsphere.ca",
+   "url": "https://talentsphere.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000003579 • expires 2027-02-03 • TALENTSPHERE STAFFING SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Encore Technical Solutions",
+   "id": "https://encoretechnical.com/",
+   "title": "encoretechnical.com",
+   "url": "https://encoretechnical.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000004084 • expires 2028-08-25 • ENCORE TECHNICAL SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "STACK IT Recruitment",
+   "id": "https://stackitrecruitment.com/",
+   "title": "stackitrecruitment.com",
+   "url": "https://stackitrecruitment.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000007562 • expires 2027-04-22 • STACK IT RECRUITMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask about overseas SaaS support hiring first. Use the talent network for CVs if invited. https://stackitrecruitment.com/find-it-jobs/"
+  },
+  {
+   "company": "Bevertec",
+   "id": "https://staffing.bevertec.com/",
+   "title": "staffing.bevertec.com",
+   "url": "https://staffing.bevertec.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000005501 • expires 2028-09-22 • BEVERTEC CST INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "S.i. Systems",
+   "id": "https://sisystems.com/",
+   "title": "sisystems.com",
+   "url": "https://sisystems.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000003249 • expires 2028-08-03 • S.I. SYSTEMS PARTNERSHIP • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Akkodis Canada",
+   "id": "https://akkodis.com/",
+   "title": "akkodis.com",
+   "url": "https://akkodis.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000005213 • expires 2028-12-09 • AKKODIS CANADA INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Artech Canada",
+   "id": "https://artech.com/",
+   "title": "artech.com",
+   "url": "https://artech.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000004765 • expires 2027-04-01 • ARTECH TECHNOLOGY CANADA LIMITED • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Experis Canada",
+   "id": "https://experis.ca/",
+   "title": "experis.ca",
+   "url": "https://experis.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000006053 • expires 2028-11-15 • EXPERIS CANADA INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "GuruLink",
+   "id": "https://app.gurulink.ca/",
+   "title": "app.gurulink.ca",
+   "url": "https://app.gurulink.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000006291 • expires 2027-04-30 • GURU-LINK INCORPORATED • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Michael Page Canada",
+   "id": "https://michaelpage.ca/",
+   "title": "michaelpage.ca",
+   "url": "https://michaelpage.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000003681 • expires 2027-01-23 • MICHAEL PAGE INTERNATIONAL CANADA LTD./MICHAEL PAGE INTERNATIONAL CANADA LTEE. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Morgan McKinley",
+   "id": "https://morganmckinley.com/",
+   "title": "morganmckinley.com",
+   "url": "https://morganmckinley.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000007907 • expires 2027-09-02 • MORGAN MCKINLEY INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Plus10",
+   "id": "https://plus10.ca/",
+   "title": "plus10.ca",
+   "url": "https://plus10.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000000797 • expires 2028-09-28 • PLUS 10 RECRUITMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Robert Half Canada",
+   "id": "https://roberthalf.com/",
+   "title": "roberthalf.com",
+   "url": "https://roberthalf.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000002326 • expires 2028-02-17 • ROBERT HALF CANADA INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "TES • The Employment Solution",
+   "id": "https://tes.net/",
+   "title": "tes.net",
+   "url": "https://tes.net/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000004844 • expires 2027-02-03 • T.E.S. CONTRACT SERVICES INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Tundra Technical Solutions",
+   "id": "https://tundratechnical.com/",
+   "title": "tundratechnical.com",
+   "url": "https://tundratechnical.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000000918 • expires 2028-12-10 • TUNDRA TECHNICAL SOLUTIONS INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Bilingual Staffing Solutions",
+   "id": "https://bilingualstaffingsolutions.ca/",
+   "title": "bilingualstaffingsolutions.ca",
+   "url": "https://bilingualstaffingsolutions.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000006374 • expires 2027-03-03 • 2511829 ONTARIO LIMITED • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Bilingual Squad",
+   "id": "https://bilingualsquad.ca/",
+   "title": "bilingualsquad.ca",
+   "url": "https://bilingualsquad.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000005948 • expires 2027-07-13 • BILINGUAL SQUAD INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Quantum Technology Recruiting",
+   "id": "https://www.quantum-qtr.com/",
+   "title": "www.quantum-qtr.com",
+   "url": "https://www.quantum-qtr.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000009747 • expires 2028-11-05 • QUANTUM TECHNOLOGY RECRUITING INC. / RECRUTEMENT DE TECHNOLOGIE QUANTUM INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "RM International Recruitment",
+   "id": "https://rmrecrutement.ca/",
+   "title": "rmrecrutement.ca",
+   "url": "https://rmrecrutement.ca/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000002411 • expires 2027-08-11 • RM RECRUTEMENT INTERNATIONAL INC. / RM INTERNATIONAL RECRUITMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Global Talent Placement",
+   "id": "https://global-talent-placement.com/",
+   "title": "global-talent-placement.com",
+   "url": "https://global-talent-placement.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000012888 • expires 2028-11-04 • GLOBAL TALENT PLACEMENT INC. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Platinum Global Talent Solutions",
+   "id": "https://platinumgts.com/",
+   "title": "platinumgts.com",
+   "url": "https://platinumgts.com/",
+   "permit": "Unknown",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000015814 • expires 2028-07-09 • PLATINUM GLOBAL TALENT SOLUTIONS LTD. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Always Global Talent",
+   "id": "https://alwaysglobaltalent.com/francophone-how-it-works",
+   "title": "Research only • verify Ontario",
+   "url": "https://alwaysglobaltalent.com/francophone-how-it-works",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "No verified Ontario recruiter match. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Harvest Hills Recruiting",
+   "id": "https://hhicjob.ca/job-seekers/",
+   "title": "Research only • verify Ontario",
+   "url": "https://hhicjob.ca/job-seekers/",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "No verified Ontario recruiter match. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Work Global Canada",
+   "id": "https://www.workglobalcanada.com/wgci-jobs/francophone-coordinator-recruitment-human-resources/",
+   "title": "Research only • verify Ontario",
+   "url": "https://www.workglobalcanada.com/wgci-jobs/francophone-coordinator-recruitment-human-resources/",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "No verified Ontario recruiter match. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact."
+  },
+  {
+   "company": "Switchly",
+   "id": "https://switchly.ca/work-in-canada",
+   "title": "Job board",
+   "url": "https://switchly.ca/work-in-canada",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Job board only. No recruiter status inferred. Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Free direct applications. Filter for Ontario and C16 then confirm each employer’s claim. This is a board, not a recruiter."
+  },
+  {
+   "company": "DF Booking • Technology",
+   "id": "https://www.dfbooking.com/recruitment/technology",
+   "title": "IT recruiter",
+   "url": "https://www.dfbooking.com/recruitment/technology",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 and Canadian IT recruitment are described together. No placement fee stated. Verify the legal recruiter, Ontario authority, GTA mandate and any additional costs."
+  },
+  {
+   "company": "IMMIG Consulting",
+   "id": "https://www.immigconsulting.com/",
+   "title": "Recruiter",
+   "url": "https://www.immigconsulting.com/",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Morocco to Ontario sourcing. Free for employers does not establish worker terms. Verify operator and intake before sharing a CV."
+  },
+  {
+   "company": "CSEPR • Attraction de talents internationaux",
+   "id": "https://csepr.ca/not-classified/preselection-ati/",
+   "title": "Regional program",
+   "url": "https://csepr.ca/not-classified/preselection-ati/",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Eastern Ontario outside GTA. Free matching for qualified candidates abroad. Use the current ATI pre-screen. Ask for a secure document route before sharing identity records. https://csepr.ca/employeur-employer/paif/"
+  },
+  {
+   "company": "SÉO • Recrute Nord",
+   "id": "https://www.seo-ont.ca/recrutenord",
+   "title": "Regional program",
+   "url": "https://www.seo-ont.ca/recrutenord",
+   "permit": "International",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Northern Ontario talent pool for future needs. Separate from Toronto. Confirm candidate fees and whether a role uses C16. https://www.seo-ont.ca/article/destination-canada-la-soci%C3%A9t%C3%A9-%C3%A9conomique-de-l-ontario-%C3%A0-paris-et-rabat-pour-recruter-des-talents",
+   "gtaSource": "https://www.seo-ont.ca/recrutenord",
+   "recruitmentSource": "https://www.seo-ont.ca/recrutenord",
+   "agencyChecked": "2026-12-30",
+   "gtaCity": "TORONTO",
+   "regions": [
+    "Toronto"
+   ],
+   "regionCities": {
+    "Toronto": "TORONTO"
+   },
+   "regionSources": {
+    "Toronto": "https://www.seo-ont.ca/recrutenord"
+   }
+  },
+  {
+   "company": "MRSInc International Placement",
+   "id": "https://mrsinc.ca/",
+   "title": "Recruiter",
+   "url": "https://mrsinc.ca/",
+   "permit": "Explicit pathway",
+   "kind": "Agencies",
+   "license": "ON unverified",
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. C16 and Ontario recruitment. Focus on trades, healthcare and hospitality. Check for application support mandates and worker fees."
+  },
+  {
+   "company": "SYMY Immigration Consultants & Recruitment",
+   "id": "https://symyimmigration.com/job-seekers/",
+   "title": "Historical C16 • hold",
+   "url": "https://symyimmigration.com/job-seekers/",
+   "permit": "C16 signal",
+   "kind": "Agencies",
+   "license": "ON active",
+   "notes": "REC-0000001757 • expires 2027-01-15 • SYMY MANPOWER INC. • Ontario snapshot 2026-12-21. Hold. Historical recruitment brochure mentions Morocco and C16. Current overseas career search is paired with PR representation. Confirm independent no-fee recruitment, Ontario scope and current licensing. https://symyimmigration.com/job-seekers/ https://symyimmigration.com/wp-content/uploads/2019/06/FMP-Brochures-SYMY-Immigration-min.pdf#page=2"
+  }
+ ]
 }
