@@ -146,16 +146,92 @@ tr.job-jump>td:first-child{box-shadow:inset 3px 0 #d73240,inset 0 1px #e6a8ad,in
 .agencies-view .tools select[data-key="registry"]{max-width:185px;flex-basis:175px}
 .agencies-view .badge{white-space:normal;line-height:1.35}
 @media(max-width:690px){.agencies-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.agencies-view table{min-width:0}.agencies-view td:first-child{width:100%}.agencies-view .tools select[data-key="permit"],.agencies-view .tools select[data-key="registry"]{max-width:100%;flex:1 1 40%}}
-.jobs-view .app-stats{grid-template-columns:repeat(5,minmax(0,1fr))}.jobs-view table{min-width:0;width:100%;table-layout:fixed}.jobs-view th:first-child,.jobs-view td:first-child{width:23%}.jobs-view .tools{flex-wrap:wrap}@media(max-width:1100px){.jobs-view .app-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:690px){.jobs-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.jobs-view table{min-width:0}.jobs-view td:first-child{width:100%}}
-main.wrap.jobs-view{width:min(1440px,95%);margin-inline:auto}
-.jobs-view th,.jobs-view td{padding:10px 6px;font-size:12px;white-space:normal;overflow-wrap:anywhere;max-width:none}
-.jobs-view th:first-child,.jobs-view td:first-child{padding-left:12px}
-.jobs-view th:last-child,.jobs-view td:last-child{padding-right:10px;white-space:normal}
-.jobs-view th:nth-child(2){width:9%}.jobs-view th:nth-child(3){width:11%}.jobs-view th:nth-child(4){width:10%}.jobs-view th:nth-child(5){width:10%}.jobs-view th:nth-child(6){width:6%}.jobs-view th:nth-child(7){width:7%}.jobs-view th:nth-child(8){width:6%}.jobs-view th:nth-child(9){width:8%}.jobs-view th:nth-child(10){width:10%}
-.jobs-view .app-source,.jobs-view .app-pay,.jobs-view .badge{white-space:normal;overflow-wrap:anywhere}
-.jobs-view .app-source{gap:4px}.jobs-view .app-source img{flex-shrink:0}.jobs-view .app-job{gap:7px}.jobs-view .app-job-name b{font-size:13px}.jobs-view .app-actions{flex-wrap:wrap;gap:3px}.jobs-view .app-move{max-width:100%;min-width:0;padding:5px 3px;font-size:11px}.jobs-view th button{white-space:normal;gap:3px;padding:0;text-align:left}.jobs-view .sub{font-size:11px}
-@media(max-width:900px) and (min-width:691px){.jobs-view .scroll table,.jobs-view tbody{display:block}.jobs-view thead{display:none}.jobs-view tr{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;border-bottom:1px solid var(--border,#e5e8ed)}.jobs-view td,.jobs-view td:first-child,.jobs-view td:last-child{width:auto;padding:3px;border:0}.jobs-view td:first-child{width:100%}}
-@media(max-width:690px){main.wrap.jobs-view{width:95%}.jobs-view td:first-child{width:100%}.jobs-view td,.jobs-view td:first-child,.jobs-view td:last-child{padding:3px}}
+/* Shared dashboard layout: same typography, spacing and controls on every page. */
+:root{--dashboard-width:1440px;--dashboard-gutter:95%;--table-inline:8px;--table-edge:18px}
+.wrap{width:min(var(--dashboard-width),var(--dashboard-gutter));margin-inline:auto}
+header .wrap{gap:3%}
+.hero h1{font-size:36px;line-height:1.15;letter-spacing:-1.4px}
+.applications-view .tabs{gap:20px;min-height:55px;flex-wrap:wrap;padding:6px 20px}
+.applications-view .tabs button{font-size:14px;padding:9px 5px}
+.applications-view .tools{padding:15px 20px;gap:10px}
+.applications-view .tools .search{flex:1 1 190px;min-width:190px;height:40px}
+.applications-view .tools .search input{font-size:14px;min-width:0}
+.applications-view .tools select{flex:1 1 135px;min-width:125px;max-width:180px;height:40px;padding:0 12px;font-size:13px}
+.applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 0 205px;min-width:205px;max-width:235px;padding-right:12px}
+.agencies-view .tools select[data-key="permit"]{flex-basis:174px;max-width:205px}
+.agencies-view .tools select[data-key="registry"]{flex-basis:170px;max-width:190px}
+.jobs-view .app-stats{grid-template-columns:repeat(5,minmax(0,1fr))}
+.applications-view table{width:100%;min-width:0;table-layout:fixed}
+.applications-view :is(th,td){padding-inline:var(--table-inline);vertical-align:middle;white-space:normal;overflow-wrap:normal;max-width:none;text-align:left}
+.applications-view th{font-size:11px;line-height:1.3;letter-spacing:.4px;padding-block:12px}
+.applications-view td{font-size:13px;line-height:1.4;padding-block:12px;overflow-wrap:anywhere}
+.applications-view :is(th,td):first-child{padding-left:var(--table-edge)}
+.applications-view :is(th,td):last-child{padding-right:var(--table-edge);white-space:normal}
+.applications-view th .sort-header{font:inherit;letter-spacing:inherit;text-transform:inherit;font-weight:600;white-space:normal;overflow-wrap:normal;gap:3px;max-width:100%;text-align:left}
+.applications-view th .sort-header svg{flex-shrink:0;width:11px;height:11px}
+.applications-view .app-job{gap:10px;min-width:0}
+.applications-view .app-job-name b{font-size:14px;line-height:1.35}
+.applications-view .sub{font-size:12px;line-height:1.4;margin-top:3px}
+.applications-view .app-source{font-size:13px;gap:5px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.applications-view .app-source img{flex-shrink:0}
+.applications-view .badge{font-size:12px;line-height:1.3;padding:5px 8px;white-space:normal;overflow-wrap:normal;max-width:100%}
+.applications-view .app-pay,.applications-view .app-date{white-space:normal;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.applications-view .app-actions{gap:4px;flex-wrap:wrap;align-items:center}
+.applications-view .app-actions .icon{width:28px;height:32px;padding:4px;flex-shrink:0;border-radius:6px}
+.applications-view .app-move{height:32px;padding:0 5px;font-size:12px;width:94px;max-width:100%;min-width:0}
+.applications-view .app-actions .icon:hover{background:#8894aa1a}
+.applications-view tbody tr{cursor:default}
+.applications-view :is(button,a,select,input):focus-visible{outline:2px solid #d73240;outline-offset:2px}
+[data-theme=dark] .applications-view :is(button,a,select,input):focus-visible{outline-color:#ff8795}
+/* Identical colors for the same metric across dashboards. */
+:is(.jobs-view,.employers-view) .app-stat[data-tab="3"] .app-stat-icon{background:#fff3dc;color:#975711}
+.agencies-view .app-stat[data-tab="2"] .app-stat-icon{background:#fff3dc;color:#975711}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) .app-stat[data-tab="1"] .app-stat-icon{background:#f1ebfc;color:#6847ae}
+[data-theme=dark] :is(.jobs-view,.employers-view) .app-stat[data-tab="3"] .app-stat-icon,[data-theme=dark] .agencies-view .app-stat[data-tab="2"] .app-stat-icon{background:#4b3724;color:#ffd090}
+[data-theme=dark] .applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) .app-stat[data-tab="1"] .app-stat-icon{background:#392f55;color:#d6bbff}
+/* Allow the information-dense Jobs table more space in its relevant columns,
+   rather than changing the visual scale or outer page margins. */
+.jobs-view th:nth-child(1){width:21%}.jobs-view th:nth-child(2){width:8%}.jobs-view th:nth-child(3){width:10%}.jobs-view th:nth-child(4){width:9%}.jobs-view th:nth-child(5){width:10%}.jobs-view th:nth-child(6){width:5.5%}.jobs-view th:nth-child(7){width:8.5%}.jobs-view th:nth-child(8){width:7%}.jobs-view th:nth-child(9){width:9%}.jobs-view th:nth-child(10){width:12%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(1){width:27%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(2){width:10%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(3){width:11%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(4){width:13%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(5){width:10%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(6){width:8%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(7){width:9%}
+.applications-view:not(.jobs-view):not(.agencies-view):not(.employers-view) th:nth-child(8){width:12%}
+.agencies-view th:nth-child(1){width:24%}.agencies-view th:nth-child(2){width:9%}.agencies-view th:nth-child(3){width:16%}.agencies-view th:nth-child(4){width:10%}.agencies-view th:nth-child(5){width:15%}.agencies-view th:nth-child(6){width:8%}.agencies-view th:nth-child(7){width:9%}.agencies-view th:nth-child(8){width:9%}
+.employers-view th:nth-child(1){width:27%}.employers-view th:nth-child(2){width:14%}.employers-view th:nth-child(3){width:18%}.employers-view th:nth-child(4){width:14%}.employers-view th:nth-child(5){width:8%}.employers-view th:nth-child(6){width:7%}.employers-view th:nth-child(7){width:12%}
+.applications-view td:first-child{width:auto}
+.employers-view .employer-detail td{padding:0 18px 15px 67px;width:auto;max-width:none}
+@media(max-width:1100px){
+ .applications-view .app-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .applications-view .tools select{flex:1 1 145px;max-width:none}
+ .applications-view .tools .search{flex:1 1 100%}
+}
+@media(max-width:1050px){
+ .applications-view .scroll table,.applications-view tbody{display:block}
+ .applications-view thead{display:none}
+ .applications-view tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px;padding:16px 18px;border-bottom:1px solid #8894aa30;border-top:0}
+ .applications-view tbody td,.applications-view tbody td:first-child,.applications-view tbody td:last-child{width:auto;max-width:none;min-width:0;padding:0;border:0;position:static;text-align:left}
+ .applications-view tbody td:first-child{grid-column:1/-1}
+ .applications-view tbody td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:11px;font-weight:600;letter-spacing:.35px;text-transform:uppercase;color:#6b7280;margin-bottom:5px}
+ [data-theme=dark] .applications-view tbody td[data-label]::before{color:var(--muted)}
+ .employers-view tbody tr.employer-detail{display:block;padding:0 18px 15px 18px}
+ .employers-view tbody tr.employer-detail td{display:block;padding:0}
+}
+@media(max-width:690px){
+ .hero h1{font-size:29px;letter-spacing:-1px}
+ .applications-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .applications-view .tabs{gap:8px;padding:6px 12px;min-height:49px}
+ .applications-view .tabs button{font-size:12px;padding:7px 3px}
+ .applications-view .tools{padding:12px;gap:8px}
+ .applications-view .tools select,.agencies-view .tools select[data-key="permit"],.agencies-view .tools select[data-key="registry"]{flex:1 1 42%;min-width:0;max-width:100%;height:38px;font-size:12px}
+ .applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 1 205px;min-width:0;max-width:100%}
+ .applications-view tbody tr{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 12px;gap:12px}
+ .applications-view .app-job-name b{font-size:14px}
+ .applications-view .app-actions{gap:4px}
+}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
@@ -607,12 +683,7 @@ function relativeApplicationDate(raw){
  const [n,unit]=span<7?[span,'day']:span<30?[Math.floor(span/7),'week']:span<365?[Math.floor(span/30),'month']:[Math.floor(span/365),'year'];
  return new Intl.RelativeTimeFormat('en',{numeric:'always'}).format(Math.sign(days)*n,unit);
 }
-function applicationSource(x){
- const label=x.channel||'Manual';
- const hosts={'Job Bank':'jobbank.gc.ca','LinkedIn':'linkedin.com','Indeed':'indeed.com','Lever':'lever.co','Greenhouse':'greenhouse.io','Workday':'workday.com','Ashby':'ashbyhq.com'};
- const line=name=>'<span class="app-source">'+(hosts[name]?'<img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(hosts[name])+'&amp;sz=32" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+esc(name)+'</span>';
- return line(label)+(x.linkedin&&label!=='LinkedIn'?'<div class="sub">'+line('LinkedIn')+'</div>':'');
-}
+function applicationSource(x){return jobSource(x)}
 function showApplications(j){
  const rows=j.filter(x=>info(x).saved||status(x)!=='Unreviewed'||info(x).date)
  const groups=applicationTabs.map((name,i)=>i===0?rows:i===1?rows.filter(x=>info(x).saved):rows.filter(x=>applicationStage(x)===name))
@@ -719,6 +790,10 @@ function renderSortableHeader(columns,kind,redraw){
  })
 }
 
+function labelDashboardCells(){
+ const labels=[...$('thead').querySelectorAll('th')].map(th=>th.textContent.trim())
+ $('tbody').querySelectorAll('tr:not(.employer-detail)').forEach(row=>[...row.cells].forEach((cell,i)=>cell.dataset.label=labels[i]||''))
+}
 function drawApplications(){
  visible=all.filter(x=>[x.title,x.company,x.city,x.salary,x.channel,x.id,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k.startsWith('salary')||(k==='status'?applicationStage(x)===v:k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:x.city===v))&&applicationSalaryMatches(x))
  visible=sortTableRows(visible,applicationColumns,'Applications')
@@ -733,6 +808,7 @@ function drawApplications(){
   const actions='<div class="app-actions"><button type="button" class="icon app-save '+(d.saved?'saved':'')+'" aria-label="'+(d.saved?'Remove bookmark':'Save job')+'" title="'+(d.saved?'Remove bookmark':'Save job')+'" aria-pressed="'+!!d.saved+'">'+icon('save',18,d.saved)+'</button><select class="app-move" aria-label="Move application to another stage"><option value="">Move to…</option>'+['In Progress','Applied','Interview','Archived'].filter(v=>v!==stage).map(v=>'<option>'+v+'</option>').join('')+'</select></div>'
   return '<tr><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+esc(x.company)+'</div></div></div></td><td>'+source+'</td><td>'+esc(x.city||'—')+'</td><td class="app-pay" title="'+esc(x.salary||'')+'">'+esc(pay)+'</td><td class="app-date" title="'+esc(d.date||'')+'">'+esc(relativeApplicationDate(d.date))+'</td><td>'+badge(stage,color)+(detail?'<div class="sub">'+esc(detail)+'</div>':'')+'</td><td>'+folder+'</td><td>'+actions+'</td></tr>'
  }).join('')
+ labelDashboardCells()
  $('tbody').querySelectorAll('tr').forEach((row,i)=>{
   const x=visible[i]
   row.querySelector('.app-save').onclick=()=>{update(x,{saved:!info(x).saved});refresh()}
@@ -848,6 +924,7 @@ function drawEmployers(){
   const positions=x.positions.length?'<div class="employer-positions-label">Tracked positions</div>'+x.positions.map(employerPosition).join(''):'<p class="muted empty-positions">No tracked job postings.</p>'
   return '<tr class="employer-row" data-index="'+i+'"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+x.positions.length+' tracked '+(x.positions.length===1?'job':'jobs')+'</div></div></div></td><td>'+location+'</td><td>'+esc(x.industry||'—')+'</td><td>'+badge(p,employerLead(x)?'green':['Restricted','Declined','Screening'].includes(p)?'amber':'')+'</td><td>'+badge(stage,stage==='Applied'?'green':'')+'</td><td>'+employerFolder(x)+'</td><td>'+actions+'</td></tr>'+(expanded?'<tr class="employer-detail" id="employer-positions-'+i+'"><td colspan="7"><div class="employer-positions">'+positions+'</div></td></tr>':'')
  }).join('')
+ labelDashboardCells()
  $('tbody').querySelectorAll('[data-job-jump]').forEach(link=>link.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();show('Jobs',0,false,link.dataset.jobJump)})
  $('tbody').querySelectorAll('.employer-row').forEach(row=>{
   const x=visible[Number(row.dataset.index)]
@@ -948,6 +1025,7 @@ function drawAgencies(){
   const actions='<div class="app-actions"><select class="app-move" aria-label="Change agency status"><option value="">Move to…</option>'+agencyOutreach.filter(v=>v!==stage).map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></div>'
   return '<tr class="agency-row"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b></div></div></td><td>'+loc+'</td><td>'+esc(agencyType(x)||'—')+'</td><td>'+registry+'</td><td><span title="'+esc(agencyC16Hint(x))+'">'+badge(c16,c16color)+'</span></td><td>'+badge(stage,stageColor)+'</td><td>'+agencyDocuments(x)+'</td><td>'+actions+'</td></tr>'
  }).join('')
+ labelDashboardCells()
  $('tbody').querySelectorAll('.agency-row').forEach((row,i)=>{
   const x=visible[i]
   row.querySelector('.app-move').onchange=e=>{if(e.target.value){const next=e.target.value;update(x,{status:next,...(next==='Contacted'&&!info(x).date?{date:today()}:{})});refresh()}}
@@ -1011,6 +1089,7 @@ function drawJobs(){
  const cells=['<div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+esc(x.company)+'</div>'+(stage!=='Unreviewed'?'<div class="sub">'+esc(stage)+'</div>':'')+'</div></div>',jobSource(x),'<div title="'+esc(x.posted||'')+'">'+(x.posted?'Posted '+esc(relativeApplicationDate(x.posted)):'Posting date unknown')+'</div><div class="sub">'+(x.until?'Due '+esc(relativeApplicationDate(x.until)):'No deadline listed')+'</div>',esc(x.city||'—'),'<span class="app-pay" title="'+esc(x.salary||'')+'">'+esc(annualApplicationPay(x.salary))+'</span>',score===null?'—':badge(score+'%',score>=80?'green':score>=60?'amber':''),applicationFolder(x),badge(jobFrench(x),['Required','Preferred','Asset'].includes(jobFrench(x))?'purple':''),badge(p,jobC16(x)?'green':['Restricted','Screening'].includes(p)?'amber':''),actions]
  return '<tr tabindex="-1"'+(String(x.id)===jobJumpId?' class="job-jump"':'')+'>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>'
  }).join('')
+ labelDashboardCells()
  $('tbody').querySelectorAll('tr').forEach((row,i)=>{const x=visible[i];row.querySelector('.app-save').onclick=()=>{update(x,{saved:!info(x).saved});refresh()};row.querySelector('.app-move').onchange=e=>{if(e.target.value)moveApplication(x,e.target.value)}})
  $('.empty').hidden=!!visible.length;$('.empty').textContent=!ready?'Loading listings…':'No jobs match these filters.'
  $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown · '+(!ready?'Loading…':errors.length?'Unavailable: '+esc(errors.join(', ')):'Latest feed · '+esc(Object.values(feed).map(x=>x.date||'').sort().pop()||'—')+' · '+Object.values(feed).filter(x=>x.error).length+' source errors')+'</span><button>'+icon('reset',15)+'Reset filters</button>'
