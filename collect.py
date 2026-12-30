@@ -1,4 +1,4 @@
-"""Public GTA job discovery. No applicant data or tokens in the output."""
+"""Public Toronto and Vancouver job discovery. No applicant data or tokens in the output."""
 import os, json, re, time, datetime as dt, html, hashlib
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup as Soup
 
 today = dt.datetime.now(ZoneInfo('America/Toronto')).date()
 date = today.isoformat()
-from matching import classify, gta, eligible
+from matching import classify, target_city, regions, eligible
 import discovery
 import enrichment
 import threading
@@ -44,7 +44,7 @@ def text(node,sel):
 def row(company,title,location,url,body='',salary='',jid='',source='',agency=False):
     title=clean(title)
     location=clean(location)
-    loc=gta(location)
+    loc=target_city(location)
     if not loc or not company or not url.startswith('https://'):return
     body=clean(body)
     public=signals(title,body)
@@ -58,9 +58,11 @@ def row(company,title,location,url,body='',salary='',jid='',source='',agency=Fal
         found=re.search(r'\$[\d,]{5,8}(?:\.\d+)?\s*(?:-|–|to)\s*\$[\d,]{5,8}',body)
         if found and not re.search(r'USD|US\$',body[max(0,found.start()-20):found.end()+20],re.I):salary=found[0]
     fit='High' if tier=='Direct' and set(public['signals']) & {'SaaS','API','Diagnosis','Incidents','Systems','Data','Integration','Vault'} else 'Review'
-    return dict(**public,id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
+    return dict(**public,id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,regions=regions(location),salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
 def builtin(path,name):
-    base='https://builtintoronto.com'
+    west=path.startswith('https://builtinvancouver.org/company/')
+    base='https://builtinvancouver.org' if west else 'https://builtintoronto.com'
+    if west:path=urlsplit(path).path
     time.sleep(.65)
     s=Soup(get(base+path+'/jobs').content,'html.parser')
     if not s.title or 'Built In' not in s.title.text:raise ValueError('Unexpected directory page')
@@ -71,7 +73,7 @@ def builtin(path,name):
         if not card: continue
         head=card.select_one('.row') or card
         loc=' '.join(t.get('data-bs-title','') for t in head.select('[data-bs-title]'))+' '+head.get_text(' ',strip=True).replace(name,'',1).replace(a.get_text(strip=True),'',1)
-        rows.append(row(name,a.get_text(strip=True),loc,urljoin(base,a['href']),card.get_text(' ',strip=True),source='Built In Toronto'))
+        rows.append(row(name,a.get_text(strip=True),loc,urljoin(base,a['href']),card.get_text(' ',strip=True),source='Built In Vancouver' if west else 'Built In Toronto'))
     return rows,len(cards)
 def bilingual(n,url):
     s=Soup(get(url).content,'html.parser')
@@ -83,14 +85,16 @@ def bilingual(n,url):
         loc=head.get_text(' ',strip=True)
         rows.append(row(n,a.get_text(strip=True),loc,urljoin(url,a['href']),loc,source=n,agency=True))
     return rows,len(cards)
-def eluta(query):
+def eluta(query,market='Toronto-ON'):
     base='https://www.eluta.ca/'
-    s=Soup(get(base+query+'-jobs-in-Toronto-ON').content,'html.parser')
+    s=Soup(get(base+query+'-jobs-in-'+market).content,'html.parser')
     cards=s.select('.organic-job[data-url]')
     if not cards:raise ValueError('No job cards')
     return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
 def bank_params(query):
-    return 'fprov=ON&fglo=1&sort=D&'+('fn21='+query if query.isdigit() else 'searchstring='+quote_plus(query))
+    province='BC' if query.startswith('BC:') else 'ON'
+    query=query.removeprefix('BC:')
+    return 'fprov='+province+'&fglo=1&sort=D&'+('fn21='+query if query.isdigit() else 'searchstring='+quote_plus(query))
 
 def bank_search(query):
     url='https://www.jobbank.gc.ca/jobsearch/jobsearch?'+bank_params(query)
@@ -155,6 +159,8 @@ def ats(k,b,name):
             t=j['title'];l=j['location']['name'];u=j['absolute_url'];desc=j.get('content','')
         else:
             t=j['title'];l=j.get('location') or '';u=j['jobUrl'];desc=j.get('descriptionPlain','')
+        extra=(j['categories'].get('allLocations') or []) if k=='lever' else (j.get('secondaryLocations') or [])
+        l=' | '.join(dict.fromkeys(str(v) for v in [l,*[a.get('location') if isinstance(a,dict) else a for a in extra]] if v))
         if j.get('isRemote') or j.get('workplaceType')=='remote': l='Remote '+(l or '')
         item=row(name,t,l,u,desc,jid=j['id'],source=k.title())
         if item:
@@ -178,8 +184,11 @@ def jobs(directory=None):
     # Group overlapping searches by occupation. Keep targeted searches for cross-category titles.
     sources={'Job Bank '+q:(bank,q) for q in ['22221','22220','22222','21221','21222','21223','technical support','application support','Veeva','implementation specialist','bilingual support','service desk','integration specialist']}
     sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Production-Support Integration-Specialist Implementation-Consultant Application-Support-Analyst Customer-Success Implementation-Specialist Bilingual-Support'.split()})
+    for handler,q in list(sources.values()):
+        if handler==bank:sources['Job Bank BC '+q]=(bank,'BC:'+q)
+        else:sources['Eluta Vancouver '+q]=(eluta,q,'Vancouver-BC')
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
-    dirs={'Built In '+name:(builtin,p,name) for p,name in (directory or json.loads(Path('employers.json').read_text())).items()}
+    dirs={('Built In Vancouver ' if p.startswith('https://') else 'Built In ')+name:(builtin,p,name) for p,name in (directory or json.loads(Path('employers.json').read_text())).items()}
     atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
     atslist.update({'smart '+b:(smart,b,name) for b,name in discovery.load('smart.json',{}).items()})
     return [({k:v for k,v in sources.items() if v[0]==bank},2),({k:v for k,v in sources.items() if v[0]!=bank},3),(dirs,4),(atslist,7)]
@@ -195,12 +204,17 @@ def day(value):
 def bank_relevant(job):
     return bool(classify(job,True))
 
+def local_date(job):
+    if 'Vancouver' in (job.get('regions') or regions(job.get('city'))):
+        return now.astimezone(ZoneInfo('America/Vancouver')).date().isoformat()
+    return date
+
 def bank_eligible(job):
     checked=day(job.get('bankEligibilityChecked'))
     return (bank_relevant(job) and job.get('permit')=='International'
             and job.get('bankEligibility')=='International'
             and bool(checked) and 0 <= (today-dt.date.fromisoformat(checked)).days <= 14
-            and bool(day(job.get('until'))) and job['until']>=date
+            and bool(day(job.get('until'))) and job['until']>=local_date(job)
             and job.get('state')!='Closed')
 
 def detail(job):
@@ -208,7 +222,7 @@ def detail(job):
     url = job['url']
     host = urlsplit(url).hostname
     bank = host in ('www.jobbank.gc.ca', 'jobbank.gc.ca')
-    if not bank and host not in ('builtintoronto.com','www.builtintoronto.com','www.eluta.ca',
+    if not bank and host not in ('builtintoronto.com','www.builtintoronto.com','builtinvancouver.org','www.builtinvancouver.org','www.eluta.ca',
                                 'beyondbilingual.net','www.beyondbilingual.net','bilingualsource.com','www.bilingualsource.com'):
         return {'state':'Verify'}
     try:
@@ -321,7 +335,7 @@ def verify(output):
         if url in failed:
             if url in selected:v['attemptedAt']=now
         else:v['checkedAt']=now
-        if v.get('until','9999')<date:v['state']='Closed'
+        if v.get('until','9999')<local_date(queue[url]):v['state']='Closed'
     for group in output.values():
         kept=[]
         for j in group['rows']:
@@ -333,7 +347,7 @@ def verify(output):
                 if result.get('language'):j['lang']=result['language']
                 if 'bankRef' in j:j['id']=j['bankRef']
                 if result['state']=='Active':j['seen']=date
-            if j.get('state')!='Closed' and j.get('until','9999')>=date and (group['channel']!='bank' or bank_eligible(j)):kept.append(j)
+            if j.get('state')!='Closed' and j.get('until','9999')>=local_date(j) and (group['channel']!='bank' or bank_eligible(j)):kept.append(j)
         group['rows']=kept
     # Keep negative checks so the separate curated list cannot reintroduce a closed role.
     output['Job Bank checks']={'channel':'bank','date':date,'rows':[],
@@ -369,10 +383,10 @@ def publish(results):
                 res['rows'] += [x for x in prior.get('rows',[]) if x.get('seen') and (today-dt.date.fromisoformat(x['seen'])).days<=10]
         rows=[]
         for j in res['rows']:
-            if not gta(j.get('city')) or not classify(j,channel=='bank',pre=True):continue
+            if not target_city(j.get('city')) or not classify(j,channel=='bank',pre=True):continue
             if channel=='bank' and (today-dt.date.fromisoformat(j.get('seen',date))).days>10: continue
             ident=(norm(j['company']),norm(j['title']),norm(j['city']))
-            if (channel!='bank' and j.get('until','9999')<date) or j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
+            if (channel!='bank' and j.get('until','9999')<local_date(j)) or j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
             seen.update([j['id'],j['url'],ident])
             rows.append(j)
             if 'error' not in res and j.get('seen',date)==date:counts[3]+=1
@@ -415,10 +429,11 @@ def compile_feed(output,stamp,live=False):
     state=discovery.load('discovery.json',{})
     company_data=discovery.agencies(get,stamp,state,live)
     def allowed(j,bank=False):
+        j.setdefault('regions',regions(j.get('city')))
         prior=evidence.get(j['id'],{})
         if prior.get('permit')=='Restricted' and (not bank or prior.get('date','')>=j.get('bankEligibilityChecked','')):return False
         j['signals']=sorted(set(j.get('signals',[])+(prior.get('signals',[]) if day(prior.get('date')) and 0<=(today-dt.date.fromisoformat(prior['date'])).days<=14 else [])))
-        return eligible(j,bank) and j.get('until','9999')>=date and j.get('state')!='Closed'
+        return eligible(j,bank) and j.get('until','9999')>=local_date(j) and j.get('state')!='Closed'
     checks=output.get('Job Bank checks',{}).get('checks',{})
     official=[]
     known=set()
@@ -446,14 +461,16 @@ def compile_feed(output,stamp,live=False):
     if os.getenv('GITHUB_STEP_SUMMARY') and live:
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
             print('Qualified rows:',sum(len(g['rows']) for g in output.values()),'Curated Job Bank:',len(official),'Indexed:',len(indexed),'Recruiters:',len(company_data),file=summary)
-    output['GTA intake']={'channel':'intake','date':date,'rows':[],'official':official,'indexed':indexed,'agencies':company_data,'generated':stamp.isoformat()}
+    output['GTA intake']={'channel':'intake','date':date,'rows':[],'official':official,'indexed':indexed,'agencies':company_data,'agencyHistory':state.get('agencyHistory',[]),'generated':stamp.isoformat()}
     if live:
         enrichment.enrich(output,state,get,stamp)
         write_feed(Path('discovery.json'),state)
     return output
 
 if __name__=='__main__':
+    import vanboards
     directory,state=discovery.companies(get,now)
+    vanboards.discover(get,now,directory,state)
     write_feed(Path('discovery.json'),state)
     with ThreadPoolExecutor(4) as pool:
         publish({k:v for group in pool.map(lambda p:batch(*p),jobs(directory)) for k,v in group.items()})

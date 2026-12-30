@@ -23,10 +23,10 @@ class GtaTests(unittest.TestCase):
     def test_indexed(self):
         with tempfile.TemporaryDirectory() as path,chdir(path):
             j=dict(title='Product Support Engineer',company='Example',url='https://example.org',city='North York',id='one',seen=c.date,signals=['API','Diagnosis'])
-            Path('linkedin.json').write_text(json.dumps([j,dict(j,id='two',city='Vancouver'),dict(j,id='three',seen='2000-01-01')]))
-            self.assertEqual(len(c.compile_feed({},c.now)['GTA intake']['indexed']),1)
+            Path('linkedin.json').write_text(json.dumps([j,dict(j,id='two',city='Vancouver',url='https://example.net'),dict(j,id='three',seen='2000-01-01')]))
+            self.assertEqual(len(c.compile_feed({},c.now)['GTA intake']['indexed']),2)
             Path('evidence.json').write_text(json.dumps({'one':{'permit':'Restricted'}}))
-            self.assertFalse(c.compile_feed({},c.now)['GTA intake']['indexed'])
+            self.assertEqual([x['id'] for x in c.compile_feed({},c.now)['GTA intake']['indexed']],['two'])
     def test_agencies(self):
         self.assertFalse(agency_signals('Toronto recruiter. English and French'))
         self.assertFalse(gta_evidence('outside the GTA'))
@@ -46,7 +46,7 @@ class GtaTests(unittest.TestCase):
             return Mock(json=lambda:dict(jobAd={'sections':{'details':{'text':'Troubleshoot SQL and API integrations'}}}))
         with patch.object(c,'get',get):
             rows,total=c.smart('Example','Example')
-            self.assertEqual((len(rows),total),(1,2))
+            self.assertEqual((len(rows),total),(2,2))
     def test_outage_and_expiry(self):
         with tempfile.TemporaryDirectory() as path,chdir(path):
             Path('feed.json').write_text('{}')

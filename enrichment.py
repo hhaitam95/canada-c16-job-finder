@@ -9,7 +9,7 @@ def origin(url):
     try:
         u=urlsplit(str(url))
         host=u.hostname or ''
-        if u.scheme in ('http','https') and re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}',host) and not re.search(r'(?:^|\.)(?:jobbank\.gc\.ca|linkedin\.com|facebook\.com|indeed\.com|lever\.co|greenhouse\.io|ashbyhq\.com|myworkdayjobs\.com|builtintoronto\.com|google\.com)$',host):
+        if u.scheme in ('http','https') and re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}',host) and not re.search(r'(?:^|\.)(?:jobbank\.gc\.ca|linkedin\.com|facebook\.com|indeed\.com|lever\.co|greenhouse\.io|ashbyhq\.com|myworkdayjobs\.com|builtintoronto\.com|builtinvancouver\.org|google\.com)$',host):
             return 'https://'+host
     except ValueError:pass
     return ''
@@ -52,8 +52,10 @@ def structured_fields(entry):
     return out
 
 def profile(path,get):
+    west=path.startswith('https://builtinvancouver.org/company/')
+    if west:path=urlsplit(path).path
     if not re.fullmatch('/company/[a-zA-Z0-9_-]+',path):return {}
-    url='https://builtintoronto.com'+path
+    url=('https://builtinvancouver.org' if west else 'https://builtintoronto.com')+path
     doc=BeautifulSoup(get(url).content,'html.parser')
     canonical=doc.select_one('link[rel=canonical]')
     if not canonical or urlsplit(canonical.get('href','')).path.rstrip('/')!=path:return {}

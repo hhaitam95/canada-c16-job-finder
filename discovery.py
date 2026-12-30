@@ -49,7 +49,7 @@ def smart(board,name,get,row,day):
         for j in cards:
             loc=j.get('location') or {}
             if loc.get('country','ca').lower()!='ca':continue
-            city=loc.get('city','')+', '+(loc.get('region') or 'ON')
+            city=', '.join(filter(None,[loc.get('city'),loc.get('region'),'Canada']))
             uid=quote(str(j['id']),safe='')
             url='https://jobs.smartrecruiters.com/'+board+'/'+uid
             if not row(name,j['name'],city,url,source='SmartRecruiters'):continue
@@ -71,56 +71,84 @@ def agency_signals(body):
     recruiter=re.search(r'recruit(?:ment|ing|ers?)|staffing|placement agency|recrutement|recruter',body,re.I)
     if recruiter and (route or international):return 'C16 signal' if route else 'International'
 
+# Public office or service evidence. Do not infer either market from a
+# province, a licence, or a national recruiting claim alone.
+_AGENCY_CITIES={
+    'Toronto':r'Greater Toronto Area|Toronto|GTA|Mississauga|Brampton|Markham|Vaughan|North York|Oakville|Richmond Hill|Scarborough|Etobicoke|Oshawa|Pickering|Ajax|Milton|Whitby|Burlington|Caledon|Halton Hills|Clarington|Newmarket|Thornhill|East York|York Region|Stouffville|Aurora|Woodbridge|Bolton|Georgetown|King City|Concord|East Gwillimbury|Georgina|Uxbridge|Scugog|Brock Township',
+    'Vancouver':r'(?:Greater |Metro |North |West |City of )?Vancouver|Burnaby|Coquitlam|Port Coquitlam|New Westminster|Port Moody|Pitt Meadows|Maple Ridge|White Rock|Surrey|Richmond(?! Hill)|Langley|Delta|Tsawwassen|Bowen Island|Anmore|Belcarra|Lions Bay'
+}
+_AGENCY_PATTERNS={k:re.compile(r'\b('+v+r')\b',re.I) for k,v in _AGENCY_CITIES.items()}
+
+def agency_places(body):
+    places={}
+    for line in re.split(r'[\n|•]|(?<=\.) ',body):
+        for region,pattern in _AGENCY_PATTERNS.items():
+            if region in places:continue
+            for match in pattern.finditer(line):
+                city=match[0]
+                before,after=line[:match.start()],line[match.end():]
+                if re.search(r'(?:outside|except|excluding|separate from|not(?: (?:in|serving|covering))?|do not serve) (?:of )?(?:the )?$',before,re.I):continue
+                if re.match(r'\s*,?\s*(?:Island|Washington|WA|USA?|Ohio|OH|Virginia|VA|California|CA USA|United Kingdom|UK|England|Vermont|VT|Massachusetts|MA|New Jersey|NJ|Texas|TX)\b',after,re.I):continue
+                if region=='Vancouver':
+                    if re.match(r'\s*,?\s*(?:ON|Ontario)\b',after,re.I):continue
+                    if city.lower() in ('surrey','richmond','langley','delta','white rock') and not re.search(r'\b(?:B\.?C\.?|British Columbia|Canada|Vancouver)\b',line,re.I):continue
+                elif re.match(r'\s*,?\s*(?:BC|British Columbia)\b',after,re.I):continue
+                elif city.lower() in ('aurora','concord','bolton','georgetown','woodbridge','king city','uxbridge','milton','burlington','ajax') and not re.search(r'\b(?:ON|Ontario|Canada|GTA|Toronto)\b',line):continue
+                places[region]=city
+                break
+    return places
+
+def gta_evidence(body):
+    return agency_places(body).get('Toronto')
+
 def check_agency(x,get,now):
     url=x['url']
-    host=urlsplit(url).hostname or ''
+    host=(urlsplit(url).hostname or '').removeprefix('www.')
     if not re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}',host) or not url.startswith('https://') or 'linkedin.com' in host:return
-    places=signal=place_url=signal_url=None
-    root='https://'+host+'/'
+    places,sources={},{}
+    signal=signal_url=None
+    root='https://'+urlsplit(url).hostname+'/'
     pages=list(dict.fromkeys([url,root]))
-    extra=False
+    # Bound follow-up requests. One office page for each market and one
+    # shared directory and recruitment page can supplement the landing page.
+    links={}
     for link in pages:
         try:
             r=get(link)
-            if urlsplit(r.url).hostname.removeprefix('www.')!=host.removeprefix('www.'):continue
+            if (urlsplit(r.url).hostname or '').removeprefix('www.')!=host or not r.url.startswith('https://'):continue
             s=BeautifulSoup(r.content,'html.parser')
             body=' '.join(s.stripped_strings)
             if len(body)<120:continue
-            if not extra:
-                for a in s.select('a[href]'):
-                    dest=urlsplit(urljoin(root,a['href']))
-                    if dest.scheme=='https' and dest.hostname==host and re.search(r'francophone-mobility|mobilite-francophone|international-recruitment|foreign-workers|toronto-office',dest.path,re.I):
-                        extra=True
-                        candidate='https://'+host+dest.path
+            for a in s.select('a[href]'):
+                dest=urlsplit(urljoin(r.url,a['href']))
+                if dest.scheme!='https' or (dest.hostname or '').removeprefix('www.')!=host:continue
+                for key,pattern in [('route','francophone-mobility|mobilite-francophone|international-recruitment|foreign-workers'),('offices',r'/(?:contact(?:-us)?|locations|offices)/?$'),('Toronto','toronto'),('Vancouver','vancouver')]:
+                    if key not in links and re.search(pattern,dest.path,re.I):
+                        candidate='https://'+dest.hostname+dest.path
+                        links[key]=candidate
                         if candidate not in pages:pages.append(candidate)
                         break
-            location=gta_evidence(body)
-            if location:places,place_url=location,link
+            for region,city in agency_places(body).items():
+                places.setdefault(region,city)
+                sources.setdefault(region,r.url)
             value=agency_signals(body)
-            if value and signal!='C16 signal':signal,signal_url=value,link
-            if places and signal=='C16 signal':break
+            if value and signal!='C16 signal':signal,signal_url=value,r.url
+            if len(places)==2 and signal=='C16 signal':break
         except Exception:continue
     if places and signal:
-        return dict(x,permit=signal,gtaSource=place_url,recruitmentSource=signal_url,agencyChecked=now.date().isoformat(),gtaCity=places)
-
-def gta_evidence(body):
-    for line in re.split(r'[\n|•]|(?<=\.) ',body):
-        match=re.search(r'\b(Toronto|Greater Toronto Area|GTA|Mississauga|Brampton|Markham|Vaughan|North York|Oakville|Richmond Hill|Scarborough|Etobicoke|Oshawa|Pickering|Ajax|Milton|Whitby|Burlington)\b',line,re.I)
-        if match and not re.search('outside (?:of )?(?:the )?(?:GTA|Toronto)|not (?:in|serving) Toronto|not in major cities|outside major cities|Burlington,? VT',line,re.I):
-            return match[0]
+        primary=next(iter(places))
+        return dict(x,permit=signal,gtaSource=sources[primary],recruitmentSource=signal_url,agencyChecked=now.date().isoformat(),
+                    gtaCity=places[primary],regions=list(places),regionCities=places,regionSources=sources)
 
 def agencies(get,now,state,live=True):
     saved={x['id']:x for x in state.get('agencies',[])}
-    seeds=[x for x in load('agencies.json',[]) if not re.search(
-        r'outside (?:the )?GTA|separate from Toronto|Northern Ontario talent pool|BC only|not serving Toronto',
-        x.get('notes',''),re.I)]
-    # Screen newly discovered staffing firms with the same geographic and
-    # international recruitment evidence gates as the original directory.
-    hosts={urlsplit(x['url']).hostname for x in seeds}
+    seeds=load('agencies.json',[])
+    history={x['id']:x for x in state.get('agencyHistory',[])+seeds}
+    hosts={urlsplit(x['url']).hostname.removeprefix('www.') for x in seeds}
     for name,p in state.get('profiles',{}).items():
-        site=p.get('website','')
-        host=urlsplit(site).hostname
-        if host and host not in hosts and re.search(r'\b(?:recruiting|recruitment|staffing)\b',p.get('industry',''),re.I):
+        site=p.get('website') or ''
+        host=(urlsplit(site).hostname or '').removeprefix('www.')
+        if host and host not in hosts and re.search(r'\b(?:recruiting|recruitment|staffing)\b',p.get('industry') or '',re.I):
             seeds.append(dict(id=site,url=site,company=name,kind='Agencies',title=name,notes='',agencyType='Recruitment'))
             hosts.add(host)
     if live and due(state.get('agencyRun'),now,0.8):
@@ -133,16 +161,28 @@ def agencies(get,now,state,live=True):
         if fresh:state['agencySuccess']=now.isoformat()
         if not fresh:print('::warning::No fresh agency matches. Retaining dated evidence only.')
     active={}
+    history.update(saved)
     for x in seeds:
         record=saved.get(x['id'],x)
         if x.get('agencyChecked','')>record.get('agencyChecked',''):record=x
         if not all(record.get(k) for k in ('agencyChecked','gtaSource','recruitmentSource','gtaCity')):continue
-        if not gta(record['gtaCity']) or record.get('permit') not in ('Explicit pathway','C16 signal','International'):continue
+        if record.get('permit') not in ('Explicit pathway','C16 signal','International'):continue
         if not all(record[k].startswith('https://') for k in ('gtaSource','recruitmentSource')):continue
         try:age=(now.date()-dt.date.fromisoformat(record['agencyChecked'])).days
         except ValueError:continue
         if not 0<=age<=14:continue
-        y={**record,**{k:x[k] for k in ('notes','license','company','title') if k in x}}
+        y={**record,**{k:x[k] for k in ('notes','company','title') if k in x}}
+        cities=y.get('regionCities') or agency_places(y['gtaCity'])
+        sources=y.get('regionSources') or {r:y['gtaSource'] for r in cities}
+        regions=[r for r in cities if r in _AGENCY_PATTERNS and _AGENCY_PATTERNS[r].fullmatch(cities[r]) and sources.get(r,'').startswith('https://')]
+        if re.search(r'outside (?:the )?GTA|separate from Toronto|Northern Ontario talent pool|BC only|not serving Toronto',y.get('notes',''),re.I):
+            regions=[r for r in regions if r!='Toronto']
+        if not regions:continue
+        y.update(regions=regions,gtaCity=cities[regions[0]],gtaSource=sources[regions[0]],
+                 regionCities={r:cities[r] for r in regions},regionSources={r:sources[r] for r in regions},
+                 license=('ON/BC' if len(regions)>1 else 'ON' if 'Toronto' in regions else 'BC')+' unverified')
         active.setdefault(urlsplit(y['url']).hostname.removeprefix('www.'),y)
+        history.pop(y['id'],None)
+    state['agencyHistory']=list(history.values())
     state['agencies']=list(active.values())
-    return [dict(y,license='ON unverified',notes=y.get('notes','')+' • '+y['gtaCity']+' • Public evidence '+y['agencyChecked']+'. Verify recruitment scope, current licence and fees. '+y['gtaSource']+' '+y['recruitmentSource']) for y in active.values()]
+    return [dict(y,notes=y.get('notes','')+' • '+', '.join(y['regionCities'].values())+' • Public evidence '+y['agencyChecked']+'. Verify recruitment scope, current licence and fees. '+' '.join(dict.fromkeys([*y['regionSources'].values(),y['recruitmentSource']]))) for y in active.values()]
