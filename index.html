@@ -147,7 +147,7 @@ tr.job-jump>td:first-child{box-shadow:inset 3px 0 #d73240,inset 0 1px #e6a8ad,in
 .agencies-view .badge{white-space:normal;line-height:1.35}
 @media(max-width:690px){.agencies-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.agencies-view table{min-width:0}.agencies-view td:first-child{width:100%}.agencies-view .tools select[data-key="permit"],.agencies-view .tools select[data-key="registry"]{max-width:100%;flex:1 1 40%}}
 .jobs-view .app-stats{grid-template-columns:repeat(5,minmax(0,1fr))}.jobs-view table{min-width:0;width:100%;table-layout:fixed}.jobs-view th:first-child,.jobs-view td:first-child{width:23%}.jobs-view .tools{flex-wrap:wrap}@media(max-width:1100px){.jobs-view .app-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:690px){.jobs-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.jobs-view table{min-width:0}.jobs-view td:first-child{width:100%}}
-main.wrap.jobs-view{width:calc(100% - 32px);max-width:none}
+main.wrap.jobs-view{width:min(1440px,95%);margin-inline:auto}
 .jobs-view th,.jobs-view td{padding:10px 6px;font-size:12px;white-space:normal;overflow-wrap:anywhere;max-width:none}
 .jobs-view th:first-child,.jobs-view td:first-child{padding-left:12px}
 .jobs-view th:last-child,.jobs-view td:last-child{padding-right:10px;white-space:normal}
