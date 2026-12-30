@@ -80,7 +80,7 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 .applications-view .app-job-name b{display:block;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
 .applications-view .app-save{margin-left:auto;flex-shrink:0}
 .applications-view .app-date{white-space:nowrap;font-variant-numeric:tabular-nums}
-.app-folder{display:inline-flex;align-items:center;gap:6px;color:#345fa1;font-weight:600;font-size:12px;border:1px solid #dfe5ec;border-radius:8px;padding:7px 10px;white-space:nowrap}
+.app-folder{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;color:#345fa1;vertical-align:middle}.app-folder img{width:24px;height:24px;object-fit:contain}.app-folder .app-folder-fallback{display:none}.app-folder img[hidden]{display:none}.app-folder img[hidden]+.app-folder-fallback{display:inline-flex}.app-source{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.app-source img{width:17px;height:17px;object-fit:contain;border-radius:3px}
 .app-folder:hover{background:#edf3fe}
 [data-theme=dark] .app-stat{background:var(--panel);border-color:var(--line)}
 [data-theme=dark] .app-stat:hover,[data-theme=dark] .app-stat.selected{border-color:#ff8795;color:inherit!important}
@@ -533,7 +533,24 @@ function applicationStage(x){
 }
 function applicationFolder(x){
  const id=packets.jobs?.[x.packetKey||x.id]?.folder||packets.jobs?.[x.id]?.folder
- return driveId(id)?'<a class="app-folder" aria-label="Open application folder" title="Open application folder" href="https://drive.google.com/drive/folders/'+id+'" target="_blank" rel="noopener noreferrer">'+icon('folder',18)+'<span>Folder</span>'+icon('open',12)+'</a>':'<span class="muted" title="No linked application folder">—</span>'
+ return driveId(id)?'<a class="app-folder" aria-label="Open application folder" title="Open application folder" href="https://drive.google.com/drive/folders/'+id+'" target="_blank" rel="noopener noreferrer">'+'<img src="https://drive.google.com/favicon.ico" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true"><span class="app-folder-fallback">'+icon('folder',20)+'</span>'+'</a>':'<span class="muted" title="No linked application folder">—</span>'
+}
+function relativeApplicationDate(raw){
+ const value=String(raw||'').trim();
+ if(!value)return '—';
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return value;
+ const days=Math.round((Date.parse(value)-Date.parse(today()))/86400000);
+ if(!Number.isFinite(days))return value;
+ const span=Math.abs(days);
+ if(days===0)return 'Today';
+ const [n,unit]=span<7?[span,'day']:span<30?[Math.floor(span/7),'week']:span<365?[Math.floor(span/30),'month']:[Math.floor(span/365),'year'];
+ return new Intl.RelativeTimeFormat('en',{numeric:'always'}).format(Math.sign(days)*n,unit);
+}
+function applicationSource(x){
+ const label=x.channel||'Manual';
+ const hosts={'Job Bank':'jobbank.gc.ca','LinkedIn':'linkedin.com','Indeed':'indeed.com','Lever':'lever.co','Greenhouse':'greenhouse.io','Workday':'workday.com','Ashby':'ashbyhq.com'};
+ const line=name=>'<span class="app-source">'+(hosts[name]?'<img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(hosts[name])+'&amp;sz=32" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+esc(name)+'</span>';
+ return line(label)+(x.linkedin&&label!=='LinkedIn'?'<div class="sub">'+line('LinkedIn')+'</div>':'');
 }
 function showApplications(j){
  const rows=j.filter(x=>info(x).saved||status(x)!=='Unreviewed'||info(x).date)
@@ -586,10 +603,10 @@ function drawApplications(){
   const detail=stage==='Archived'&&original!=='Archived'?original:original==='Offer'?'Offer':''
   const color={Saved:'','In Progress':'amber',Applied:'green',Interview:'purple',Archived:''}[stage]||''
   const pay=annualApplicationPay(x.salary),folder=applicationFolder(x)
-  const source=esc(x.channel||'Manual')+(x.linkedin&&x.channel!=='LinkedIn'?'<div class="sub">LinkedIn</div>':'')
+  const source=applicationSource(x)
   const title='<a class="app-title" href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+' '+icon('open',12)+'</a>'
   const actions='<div class="app-actions"><button type="button" class="icon app-save '+(d.saved?'saved':'')+'" aria-label="'+(d.saved?'Remove bookmark':'Save job')+'" title="'+(d.saved?'Remove bookmark':'Save job')+'" aria-pressed="'+!!d.saved+'">'+icon('save',18,d.saved)+'</button><select class="app-move" aria-label="Move application to another stage"><option value="">Move to…</option>'+['In Progress','Applied','Interview','Archived'].filter(v=>v!==stage).map(v=>'<option>'+v+'</option>').join('')+'</select></div>'
-  return '<tr><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+esc(x.company)+'</div></div></div></td><td>'+source+'</td><td>'+esc(x.city||'—')+'<div class="sub" title="'+esc(x.salary||'')+'">'+esc(pay)+'</div></td><td class="app-date">'+esc(d.date||'—')+'</td><td>'+badge(stage,color)+(detail?'<div class="sub">'+esc(detail)+'</div>':'')+'</td><td>'+folder+'</td><td>'+actions+'</td></tr>'
+  return '<tr><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+esc(x.company)+'</div></div></div></td><td>'+source+'</td><td>'+esc(x.city||'—')+'<div class="sub" title="'+esc(x.salary||'')+'">'+esc(pay)+'</div></td><td class="app-date" title="'+esc(d.date||'')+'">'+esc(relativeApplicationDate(d.date))+'</td><td>'+badge(stage,color)+(detail?'<div class="sub">'+esc(detail)+'</div>':'')+'</td><td>'+folder+'</td><td>'+actions+'</td></tr>'
  }).join('')
  $('tbody').querySelectorAll('tr').forEach((row,i)=>{
   const x=visible[i]
