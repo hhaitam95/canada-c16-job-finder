@@ -77,18 +77,25 @@ def check_agency(x,get,now):
     if not re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}',host) or not url.startswith('https://') or 'linkedin.com' in host:return
     places=signal=place_url=signal_url=None
     root='https://'+host+'/'
-    pages=[url,root]
-    for link in dict.fromkeys(pages):
+    pages=list(dict.fromkeys([url,root]))
+    for link in pages:
         try:
             r=get(link)
             if urlsplit(r.url).hostname.removeprefix('www.')!=host.removeprefix('www.'):continue
             s=BeautifulSoup(r.content,'html.parser')
             body=' '.join(s.stripped_strings)
             if len(body)<120:continue
+            if len(pages)==2:
+                for a in s.select('a[href]'):
+                    dest=urlsplit(urljoin(root,a['href']))
+                    if dest.scheme=='https' and dest.hostname==host and re.search(r'francophone-mobility|mobilite-francophone|international-recruitment|foreign-workers|toronto-office',dest.path,re.I):
+                        pages.append('https://'+host+dest.path)
+                        break
             location=gta_evidence(body)
             if location:places,place_url=location,link
             value=agency_signals(body)
             if value and signal!='C16 signal':signal,signal_url=value,link
+            if places and signal=='C16 signal':break
         except Exception:continue
     if places and signal:
         return dict(x,permit=signal,gtaSource=place_url,recruitmentSource=signal_url,agencyChecked=now.date().isoformat(),gtaCity=places)
@@ -104,13 +111,14 @@ def agencies(get,now,state,live=True):
     seeds=[x for x in load('agencies.json',[]) if not re.search(
         r'outside (?:the )?GTA|separate from Toronto|Northern Ontario talent pool|BC only|not serving Toronto',
         x.get('notes',''),re.I)]
-    if live and due(state.get('agencyRun'),now,6):
+    if live and due(state.get('agencyRun'),now,0.8):
         with ThreadPoolExecutor(5) as pool:
             checked=list(pool.map(lambda x:check_agency(x,get,now),seeds))
         fresh={x['id']:x for x in checked if x}
         saved.update(fresh)
         state['agencyRun']=now.isoformat()
         state['agencyMatches']=len(fresh)
+        if fresh:state['agencySuccess']=now.isoformat()
         if not fresh:print('::warning::No fresh agency matches. Retaining dated evidence only.')
     active={}
     for x in seeds:

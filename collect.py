@@ -13,6 +13,7 @@ today = dt.datetime.now(ZoneInfo('America/Toronto')).date()
 date = today.isoformat()
 from matching import classify, gta, eligible
 import discovery
+import enrichment
 now = dt.datetime.now(ZoneInfo('America/Toronto'))
 def smart(board,name):
     return discovery.smart(board,name,get,row,day)
@@ -23,13 +24,13 @@ def get(url):
     bank_request=urlsplit(url).hostname=='www.jobbank.gc.ca'
     for attempt in range(2):
         try:
-            r=requests.get(url,timeout=(12,50) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
-            if r.status_code not in (502,503,504) or attempt:
+            r=requests.get(url,timeout=(6,23) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+            if r.status_code not in (429,502,503,504) or attempt or bank_request:
                 r.raise_for_status()
                 return r
         except (requests.Timeout,requests.ConnectionError):
-            if attempt or bank_request:raise
-        time.sleep(1)
+            if attempt or bank_request:raise  # bank() retries via the alternate endpoint
+        time.sleep(2)
 def text(node,sel):
     a=node.select_one(sel)
     return a.get_text(' ',strip=True) if a else ''
@@ -48,7 +49,7 @@ def row(company,title,location,url,body='',salary='',jid='',source='',agency=Fal
     permit=public.pop('permit','Unknown')
     if not salary:
         found=re.search(r'\$[\d,]{5,8}(?:\.\d+)?\s*(?:-|–|to)\s*\$[\d,]{5,8}',body)
-        if found:salary=found[0]
+        if found and not re.search(r'USD|US\$',body[max(0,found.start()-20):found.end()+20],re.I):salary=found[0]
     fit='High' if tier=='Direct' and set(public['signals']) & {'SaaS','API','Diagnosis','Incidents','Systems','Data','Integration','Vault'} else 'Review'
     return dict(**public,id=str(jid or hashlib.sha256(url.split('?')[0].encode()).hexdigest()[:20]),company=company,title=title,city=loc,salary=salary or 'Unlisted',lang=language,permit=permit,url=url,fit=fit,notes=source+' • '+location[:120]+'. Verify requirements and permit support at source.')
 def builtin(path,name):
@@ -81,21 +82,59 @@ def eluta(query):
     cards=s.select('.organic-job[data-url]')
     if not cards:raise ValueError('No job cards')
     return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
-def bank(query):
-    url='https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?fprov=ON'+('&searchstring='+quote_plus(query) if query else '')
-    entries=ET.fromstring(get(url).content).findall('{*}entry')
-    if not entries:raise ValueError('Empty or invalid Atom response')
+def bank_params(query):
+    return 'fprov=ON&fglo=1&sort=D&'+('fn21='+query if query.isdigit() else 'searchstring='+quote_plus(query))
+
+def bank_search(query):
+    url='https://www.jobbank.gc.ca/jobsearch/jobsearch?'+bank_params(query)
+    doc=Soup(get(url).content,'html.parser')
+    cards=doc.select('article a.resultJobItem')
+    if not cards and text(doc,'#results-count')!='0':
+        raise ValueError('Unrecognized Job Bank search')
+    rows=[]
+    for card in cards:
+        path=re.match(r'^/jobsearch/jobposting/(\d+)(?:[;?]|$)',card.get('href',''))
+        ref=re.search(r'Job number:\s*(\d+)',text(card,'.source'))
+        if not path or not ref or not card.select_one('.postedonJB'):continue
+        item=row(text(card,'.business'),text(card,'.noctitle'),text(card,'.location'),
+                 'https://www.jobbank.gc.ca/jobsearch/jobposting/'+path[1],
+                 salary=text(card,'.salary').removeprefix('Salary').strip(),jid=ref[1],source='Job Bank feed')
+        if item:
+            try:item['posted']=dt.datetime.strptime(text(card,'.date'),'%B %d, %Y').date().isoformat()
+            except ValueError:pass
+            rows.append(item)
+    return rows,len(cards)
+
+def bank_atom(query):
+    url='https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?'+bank_params(query)
+    root=ET.fromstring(get(url).content)
+    if root.tag!='{http://www.w3.org/2005/Atom}feed' or not root.findtext('{*}id','').startswith('https://www.jobbank.gc.ca/'):
+        raise ValueError('Invalid Job Bank feed')
+    entries=root.findall('{*}entry')
     rows=[]
     for e in entries:
-        fields=[clean(x).split(': ',1)[-1] for x in re.split('<br[^>]*>',e.findtext('{*}summary') or '')]
-        if len(fields)<3:continue
-        rows.append(row(fields[2],e.findtext('{*}title'),fields[1],e.find('{*}link').get('href'),salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank feed'))
-        if rows[-1]:
-            link=re.match(r'https://(?:[a-z.]+\.)?jobbank\.gc\.ca/jobsearch/jobposting/(\d+)',rows[-1]['url'])
-            if link:rows[-1]['url']='https://www.jobbank.gc.ca/jobsearch/jobposting/'+link[1]
+        fields=[clean(x).split(': ',1)[-1] for x in re.split('<br[^>]*>',e.findtext('{*}summary') or '',flags=re.I)]
+        link=e.find('{*}link')
+        if len(fields)<3 or link is None:continue
+        path=re.match(r'https://(?:[a-z.]+\.)?jobbank\.gc\.ca/jobsearch/jobposting/(\d+)',link.get('href',''))
+        if not path:continue
+        item=row(fields[2],e.findtext('{*}title'),fields[1],'https://www.jobbank.gc.ca/jobsearch/jobposting/'+path[1],salary=fields[3] if len(fields)>3 else '',jid=fields[0],source='Job Bank feed')
+        if item:
             posted=day(e.findtext('{*}published'))
-            if posted:rows[-1]['posted']=posted
+            if posted:item['posted']=posted
+            rows.append(item)
     return rows,len(entries)
+
+def bank(query):
+    # Search includes older still-open listings. Atom covers recent additions.
+    primary,alternate=(bank_search,bank_atom) if query else (bank_atom,bank_search)
+    try:return primary(query)
+    except (requests.RequestException,ValueError,ET.ParseError) as exc:
+        if isinstance(exc,requests.HTTPError) and exc.response is not None and exc.response.status_code in (403,429):raise
+        print('Job Bank retry',query,type(exc).__name__,flush=True)
+        time.sleep(2)
+        return alternate(query)
+
 def ats(k,b,name):
     urls={'lever':f'https://api.lever.co/v0/postings/{b}?mode=json','greenhouse':f'https://boards-api.greenhouse.io/v1/boards/{b}/jobs?content=true','ashby':f'https://api.ashbyhq.com/posting-api/job-board/{b}'}
     data=get(urls[k]).json()
@@ -112,6 +151,7 @@ def ats(k,b,name):
         if j.get('isRemote') or j.get('workplaceType')=='remote': l='Remote '+(l or '')
         item=row(name,t,l,u,desc,jid=j['id'],source=k.title())
         if item:
+            item.update(enrichment.ats_fields(j))
             posted=day(j.get('first_published') or j.get('publishedAt') or j.get('datePosted'))
             if posted:item['posted']=posted
             if day(j.get('validThrough')):item['until']=day(j['validThrough'])
@@ -128,8 +168,9 @@ def task(args):
 def batch(tasks,n):
     with ThreadPoolExecutor(n) as pool:return dict(zip(tasks,pool.map(task,tasks.values())))
 def jobs(directory=None):
-    sources={'Job Bank '+(q or 'Ontario'):(bank,q) for q in ['', 'bilingual','analyst','technical','software','support','user support','business systems','service desk','application support','information systems','integration','Veeva','network support','IT specialist','computer network technician','systems testing','database analyst','help desk','technical support','implementation','SaaS','software tester']}
-    sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Customer-Success Implementation-Specialist Bilingual-Support'.split()})
+    # Group overlapping searches by occupation. Keep targeted searches for cross-category titles.
+    sources={'Job Bank '+q:(bank,q) for q in ['22221','22220','22222','21221','21222','21223','technical support','application support','Veeva','implementation specialist','bilingual support','service desk','integration specialist']}
+    sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Production-Support Integration-Specialist Implementation-Consultant Application-Support-Analyst Customer-Success Implementation-Specialist Bilingual-Support'.split()})
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
     dirs={'Built In '+name:(builtin,p,name) for p,name in (directory or json.loads(Path('employers.json').read_text())).items()}
     atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
@@ -165,11 +206,11 @@ def detail(job):
         return {'state':'Verify'}
     try:
         time.sleep(.45)
-        r=requests.get(url,timeout=(10,40) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+        r=requests.get(url,timeout=(6,15) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
         if r.status_code in (404,410):return {'state':'Closed'}
         if r.status_code!=200:return {'state':'Verify'}
         s=Soup(r.content,'html.parser')
-        content=(s.select_one('main') or s).get_text(' ',strip=True)
+        content=' '.join((s.select_one('main') or s).get_text(' ',strip=True).split())
         if re.search(r'(?:this (?:job|position|posting|job posting|vacancy) (?:has (?:expired|closed|been filled)|is (?:closed|no longer (?:available|active|accepting applications)))|job posting expired|no longer accepting applications|job not found)',content,re.I):
             return {'state':'Closed'}
         if bank:
@@ -180,6 +221,7 @@ def detail(job):
             if ref[1]!=job['id'] and not re.fullmatch(r'\d{12,}',job['id']):
                 return {'state':'Verify'}
             out={'state':'Verify','bankRef':ref[1],**signals(job['title'],content),'bankEligibility':'Unverified','bankEligibilityChecked':date}
+            out.update(enrichment.bank_fields(s,content,job))
             m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
             if m and day(m[1]):out.update(until=m[1],state='Active')
             m=re.search(r'Posted on (\w+ \d+, \d{4})',content)
@@ -212,6 +254,7 @@ def detail(job):
                 out={'state':'Active',**signals(job['title'],clean(entry.get('description')) or content)}
                 for field,prop in [('posted','datePosted'),('until','validThrough')]:
                     if day(entry.get(prop)):out[field]=day(entry[prop])
+                out.update(enrichment.structured_fields(entry))
                 logo=(entry.get('hiringOrganization') or {}).get('logo')
                 if isinstance(logo,dict):logo=logo.get('url')
                 if isinstance(logo,str) and logo.startswith('https://') and '?' not in logo:out['logo']=logo
@@ -245,6 +288,7 @@ def verify(output):
         checks=check_subset({k:v for k,v in queue.items() if k not in bank_urls},5)
         checks.update(slow.result())
     prior_checks=discovery.load('feed.json',{}).get('Job Bank checks',{}).get('checks',{})
+    failed={url for url,v in checks.items() if v=={'state':'Verify'}}
     for url,v in checks.items():
         prior=prior_checks.get(url,{})
         if v=={'state':'Verify'} and prior:
@@ -254,7 +298,9 @@ def verify(output):
             elif prior.get('bankEligibility')=='International':
                 v.update(prior,state='Verify')
 
-        v['checkedAt']=now
+        if url in failed:
+            v['attemptedAt']=now
+        else:v['checkedAt']=now
         if v.get('until','9999')<date:v['state']='Closed'
     for group in output.values():
         kept=[]
@@ -271,7 +317,7 @@ def verify(output):
         group['rows']=kept
     # Keep negative checks so the separate curated list cannot reintroduce a closed role.
     output['Job Bank checks']={'channel':'bank','date':date,'rows':[],
-        'checks':{j['url']:checks[j['url']] for j in supplemental}}
+        'checks':{url:checks[url] for url in bank_urls},'unconfirmed':sum(url in failed for url in bank_urls)}
     print('Detail checks:',{k:sum(v['state']==k for v in checks.values()) for k in ('Active','Closed','Verify')})
 
 def publish(results):
@@ -281,6 +327,8 @@ def publish(results):
     stats={}
     seen=set()
     # Board IDs precede marketplace matches. Preserve multiple direct requisitions.
+    # Revalidate previous Job Bank hits even if the search that found them changed.
+    carry={j['url']:j for group in old.values() if group.get('channel')=='bank' for j in group.get('rows',[]) if bank_eligible(j)}
     for source,res in sorted(results.items(),key=lambda x: ['ats','smart','bank','bilingual','builtin','eluta'].index(x[1]['channel'])):
         channel=res['channel']
         prior=old.get(source,{})
@@ -288,7 +336,7 @@ def publish(results):
             prior=json.loads(Path('bank-cache.json').read_text()).get(source,{})
         counts=stats.setdefault(channel,[0,0,0,0])
         counts[0]+=1
-        if not res.get('total') and prior.get('rows') and not res.get('error') and not prior.get('emptyOnce'):
+        if channel!='bank' and not res.get('total') and prior.get('rows') and not res.get('error') and not prior.get('emptyOnce'):
             res=dict(channel=channel,error='EmptyResponse',emptyOnce=True)
         if 'error' in res:
             res={**prior,**res,'rows':[x for x in prior.get('rows',[]) if (today-dt.date.fromisoformat(prior['date'])).days<=3]}
@@ -309,6 +357,8 @@ def publish(results):
             rows.append(j)
             if 'error' not in res and j.get('seen',date)==date:counts[3]+=1
         output[source]={**res,'rows':rows}
+    if carry:
+        output['Job Bank rolling checks']={'channel':'bank','rows':[v for k,v in carry.items() if k not in seen],'date':date}
     lines=['| Source | Requested | OK | Scanned | Unique fresh |','|---|---:|---:|---:|---:|']+['| '+k+' | '+' | '.join(map(str,v))+' |' for k,v in stats.items()]
     print('\n'.join(lines))
     if os.getenv('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('\n'.join(lines)+'\n')
@@ -321,6 +371,17 @@ def publish(results):
     compile_feed(output,now,live=__name__=='__main__')
     if any(d.get('rows') for d in old.values()) and not any(d.get('rows') for d in output.values()) and any(d.get('error') for d in results.values()):
         raise RuntimeError('Suspicious empty refresh during errors, preserving last snapshot')
+    intake=output['GTA intake']
+    intake['generated']=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    intake['started']=now.isoformat(timespec='seconds')
+    intake['runId']=os.getenv('GITHUB_RUN_ID','')
+    intake['trigger']=os.getenv('GITHUB_EVENT_NAME','manual')
+    intake['sources']=len(results)
+    intake['errors']={k:v['error'] for k,v in output.items() if v.get('error')}
+    state=discovery.load('discovery.json',{})
+    intake['agencyRun']=state.get('agencyRun')
+    intake['agencySuccess']=state.get('agencySuccess')
+    intake['agencyMatches']=state.get('agencyMatches')
     write_feed(path,output)
 def write_feed(path,output):
     data=json.dumps(output,ensure_ascii=False,indent=1,allow_nan=False)+'\n'
@@ -336,7 +397,7 @@ def compile_feed(output,stamp,live=False):
     def allowed(j,bank=False):
         prior=evidence.get(j['id'],{})
         if prior.get('permit')=='Restricted' and (not bank or prior.get('date','')>=j.get('bankEligibilityChecked','')):return False
-        j['signals']=sorted(set(j.get('signals',[])+prior.get('signals',[])))
+        j['signals']=sorted(set(j.get('signals',[])+(prior.get('signals',[]) if day(prior.get('date')) and 0<=(today-dt.date.fromisoformat(prior['date'])).days<=14 else [])))
         return eligible(j,bank) and j.get('until','9999')>=date and j.get('state')!='Closed'
     checks=output.get('Job Bank checks',{}).get('checks',{})
     official=[]
@@ -344,7 +405,7 @@ def compile_feed(output,stamp,live=False):
     for entry in discovery.load('jobbank.json',[]):
         j={**entry,**checks.get(entry['url'],{})}
         if j.get('bankRef') and j['bankRef']!=entry['id']:continue
-        if allowed(j,True) and bank_eligible(j):
+        if allowed(j,True) and bank_eligible(j) and j['url'] not in known:
             official.append(j)
             known.add(j['url'])
     for group in output.values():
@@ -367,6 +428,7 @@ def compile_feed(output,stamp,live=False):
             print('Qualified rows:',sum(len(g['rows']) for g in output.values()),'Curated Job Bank:',len(official),'Indexed:',len(indexed),'Recruiters:',len(company_data),file=summary)
     output['GTA intake']={'channel':'intake','date':date,'rows':[],'official':official,'indexed':indexed,'agencies':company_data,'generated':stamp.isoformat()}
     if live:
+        enrichment.enrich(output,state,get,stamp)
         write_feed(Path('discovery.json'),state)
     return output
 

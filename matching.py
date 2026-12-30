@@ -31,6 +31,8 @@ def classify(job,bank=False,body='',pre=False):
     if job.get('permit') in ('Restricted','Declined') or tags & {'Stretch','Credential'}:return
     if re.search(r'\b(?:minimum(?: of)?|at least|must have|requires?)\s+(?:[5-9]|1\d)\+? years|\b[5-9]\+ years (?:of )?(?:professional |relevant |technical )?experience|(?:fluen\w*|proficien\w*) in (?:Mandarin|Spanish|German|Japanese) (?:required|mandatory)',body,re.I):return
     if bank and re.search(r'\bmercor\b',job.get('company',''),re.I):return
+    if not bank and re.search(r'\b(?:technical account manager|field engineer|hardware support|desktop deployment|field technician)\b',title,re.I) and not (tags & {'Vault','API','SaaS','Integration'}):return
+    if not bank and not pre and re.search(r'\b(?:customer success|customer support|client support)\b',title,re.I) and not (tags & {'Vault','API','SaaS','Integration','Data'} and tags & work):return
     if direct.search(title):
         if not bank and not pre and not (tags & (work|tech)):return
         return 'Direct'
