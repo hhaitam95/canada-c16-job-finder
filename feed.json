@@ -22,7 +22,7 @@
     "fit": "High",
     "notes": "Lever • Toronto, Ontario. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.numeris.ca",
     "companyIndustry": "Marketing Tech"
    }
@@ -53,7 +53,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.pointclickcare.com",
     "companyIndustry": "Healthtech, Software"
    },
@@ -77,7 +77,7 @@
     "fit": "High",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.pointclickcare.com",
     "companyIndustry": "Healthtech, Software"
    }
@@ -108,7 +108,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.tali.ai",
     "companyIndustry": "Artificial Intelligence, Healthtech, Machine Learning"
    }
@@ -141,7 +141,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -165,7 +165,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 5,
@@ -196,7 +196,7 @@
     "fit": "High",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -216,7 +216,7 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 12,
@@ -286,7 +286,7 @@
     "notes": "Greenhouse • Toronto, ON (Hybrid). Verify requirements and permit support at source.",
     "posted": "2026-12-18",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.capintel.com",
     "companyIndustry": "Sales, Software"
    }
@@ -319,7 +319,7 @@
     "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-24",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 64,
@@ -354,7 +354,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 720,
@@ -497,7 +497,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-10-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "companyWebsite": "https://www.opentable.com",
     "companyIndustry": "Food, Mobile"
    }
@@ -566,7 +566,7 @@
     "notes": "Greenhouse • Remote - Toronto. Verify requirements and permit support at source.",
     "posted": "2026-12-17",
     "state": "Active",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 313,
@@ -575,7 +575,7 @@
  "greenhouse zscaler": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 311,
+  "total": 310,
   "channel": "ats"
  },
  "greenhouse cockroachlabs": {
@@ -677,7 +677,7 @@
  "greenhouse rocketlab": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 599,
+  "total": 600,
   "channel": "ats"
  },
  "greenhouse tenstorrent": {
@@ -829,14 +829,16 @@
   "rows": []
  },
  "Job Bank 22222": {
-  "error": "ReadTimeout",
-  "channel": "bank",
-  "rows": []
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "bank"
  },
  "Job Bank 21221": {
-  "error": "ReadTimeout",
-  "channel": "bank",
-  "rows": []
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "bank"
  },
  "Job Bank 21222": {
   "error": "ReadTimeout",
@@ -857,20 +859,19 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank Veeva": {
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank implementation specialist": {
-  "error": "ReadTimeout",
-  "channel": "bank",
-  "rows": []
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "bank"
  },
  "Job Bank bilingual support": {
   "error": "ReadTimeout",
@@ -880,9 +881,8 @@
  "Job Bank service desk": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 3,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "total": 0,
+  "channel": "bank"
  },
  "Job Bank integration specialist": {
   "date": "2026-12-30",
@@ -976,7 +976,7 @@
     "until": "2027-01-08",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Artificial Intelligence, Healthtech, Machine Learning"
    },
@@ -1003,7 +1003,7 @@
     "until": "2027-01-03",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Artificial Intelligence, Healthtech, Machine Learning"
    }
@@ -1281,7 +1281,7 @@
     "until": "2027-01-21",
     "companyWebsite": "https://builtin.com",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Productivity, Software"
    }
@@ -1555,7 +1555,7 @@
     "until": "2027-01-12",
     "companyWebsite": "https://builtin.com",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Fashion, Retail"
    }
@@ -1790,7 +1790,7 @@
     "until": "2027-01-17",
     "companyWebsite": "https://builtin.com",
     "logo": "https://static.builtin.com/companies-assets/287090/logo/a9de306d-f7a0-432b-9ff6-154ed0f4d0af/company-logo-287090.png",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Fintech, Financial Services"
    }
@@ -2431,7 +2431,7 @@
     "until": "2027-01-05",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/TMX group.jpeg",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Fintech, Software, Financial Services"
    }
@@ -3132,7 +3132,7 @@
     "until": "2027-01-08",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-03/benevity_logo.JPEG",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Software"
    }
@@ -3466,7 +3466,7 @@
     "until": "2027-01-28",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-07/aviso_logo.JPEG",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Fintech, Payments, Financial Services"
    }
@@ -3796,7 +3796,7 @@
     "until": "2027-01-13",
     "companyWebsite": "https://builtin.com",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/interac_corp_logo.JPEG",
-    "checkedAt": "2026-12-30T17:20:36+00:00",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
     "seen": "2026-12-30",
     "companyIndustry": "Fintech, Payments, Financial Services"
    }
@@ -3940,8 +3940,9 @@
     "url": "https://www.eluta.ca/spl/senior-technical-support-specialist-7b04c2dd034fd8e3631baf85e4d1a22b",
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -3962,8 +3963,9 @@
     "url": "https://www.eluta.ca/spl/senior-technical-it-support-7dbb57d2e88cea12be0036b044981282",
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -3983,8 +3985,9 @@
     "url": "https://www.eluta.ca/spl/technical-support-specialist-7471d5730a37d675403c985d0041f7ec",
     "fit": "Review",
     "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4007,8 +4010,32 @@
     "url": "https://www.eluta.ca/spl/technical-support-specialist-%E2%80%93-permanent-full-time-e235390dfb32462898e15411d2f14f3a",
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Ownership",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "e3f326c7c7d50a9eaab4",
+    "company": "Invixium Inc.",
+    "title": "Technical Support Engineer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-support-engineer-712ab201e128c0ccec2ef8d3bc7f0437",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 10,
@@ -4017,6 +4044,74 @@
  "Eluta Application-Support": {
   "date": "2026-12-30",
   "rows": [
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Ownership",
+     "Support",
+     "Systems"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "62c5d27a00ddcf953851",
+    "company": "Partners Community Health",
+    "title": "IT Coordinator Application Support Specialist",
+    "city": "Mississauga",
+    "salary": "$70,000 - $85,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-coordinator-application-support-specialist-1c595fc6e8bd98f374a20b2cc0f6e6f2",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Data",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "900215b596051248b034",
+    "company": "MUFG Investor Services",
+    "title": "Senior Associate, IT, Application Support Analyst (Core Banking)",
+    "city": "Toronto",
+    "salary": "$91,000 - $110,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-associate-it-application-support-analyst-core-banking-73137e29a03674757ff1dc6a226a7851",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Data",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "c4685ab0b7f44e07f530",
+    "company": "MUFG Fund Services Limited",
+    "title": "Senior Associate, IT, Application Support Analyst (Core Banking)",
+    "city": "Toronto",
+    "salary": "$91,000 - $110,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-associate-it-application-support-analyst-core-banking-48fea89ebb4c0cbd7478d3de3455c7fc",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
+   },
    {
     "signals": [
      "API",
@@ -4037,7 +4132,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4057,8 +4152,9 @@
     "url": "https://www.eluta.ca/spl/application-support-intermediate-analyst-121fdb35e56a045c3f2d3b4fcd347bf8",
     "fit": "High",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T17:24:08+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 10,
@@ -4094,7 +4190,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4118,7 +4214,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4138,7 +4234,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4172,7 +4268,7 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4212,7 +4308,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4234,7 +4330,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4256,7 +4352,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4286,7 +4382,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4310,7 +4406,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4336,7 +4432,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4358,7 +4454,7 @@
     "fit": "High",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4379,7 +4475,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    {
     "signals": [
@@ -4399,7 +4495,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4426,7 +4522,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "total": 10,
@@ -4439,74 +4535,28 @@
   "channel": "eluta"
  },
  "Eluta Application-Support-Analyst": {
-  "error": "ValueError",
-  "channel": "eluta",
-  "rows": []
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 10,
+  "channel": "eluta"
  },
  "Eluta Customer-Success": {
   "date": "2026-12-30",
   "rows": [],
   "total": 10,
-  "channel": "eluta",
-  "error": "ValueError"
+  "channel": "eluta"
  },
  "Eluta Implementation-Specialist": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "API",
-     "Integration"
-    ],
-    "language": "Unknown",
-    "matchTier": "Transferable",
-    "id": "a234e1c29c46c05834f6",
-    "company": "Accenture Inc.",
-    "title": "ServiceNow Senior Implementation Specialist",
-    "city": "Toronto",
-    "salary": "$69,450 - $119,450",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/servicenow-senior-implementation-specialist-1ba237e1d4eafe87a17d29b4244a6125",
-    "fit": "Review",
-    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:30:04+00:00",
-    "seen": "2026-12-30"
-   },
-   {
-    "signals": [
-     "Diagnosis",
-     "Incidents",
-     "Integration"
-    ],
-    "language": "Unknown",
-    "matchTier": "Transferable",
-    "id": "5f726330ceeb2e9f4cb4",
-    "company": "Paymentus",
-    "title": "Client Implementation Specialist",
-    "city": "Richmond Hill",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/client-implementation-specialist-fe1f5a8654b811ff257514f4e344e806",
-    "fit": "Review",
-    "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:30:04+00:00",
-    "seen": "2026-12-30"
-   }
-  ],
+  "rows": [],
   "total": 10,
-  "channel": "eluta",
-  "error": "ValueError"
+  "channel": "eluta"
  },
  "Eluta Bilingual-Support": {
   "date": "2026-12-30",
   "rows": [],
   "total": 10,
-  "channel": "eluta",
-  "error": "ValueError"
+  "channel": "eluta"
  },
  "Job Bank checks": {
   "channel": "bank",
@@ -4515,67 +4565,67 @@
   "checks": {
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898205": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577": {
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00"
+    "attemptedAt": "2026-12-30T17:24:08+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601": {
     "state": "Active",
@@ -4594,7 +4644,7 @@
     "salary": "$36.50/hr · 32–40 hours/week",
     "until": "2027-01-18",
     "posted": "2026-12-28",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   },
   "unconfirmed": 16
@@ -4628,7 +4678,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": [
      "Support"
     ]
@@ -4658,7 +4708,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4686,7 +4736,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4712,7 +4762,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4738,7 +4788,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4764,7 +4814,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4792,7 +4842,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4820,7 +4870,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "applyMethod": "phone",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4848,7 +4898,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4876,7 +4926,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4904,7 +4954,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4933,7 +4983,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4962,7 +5012,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -4990,7 +5040,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -5019,7 +5069,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -5046,7 +5096,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "phone",
     "state": "Verify",
-    "attemptedAt": "2026-12-30T17:20:36+00:00",
+    "attemptedAt": "2026-12-30T17:24:08+00:00",
     "signals": []
    },
    {
@@ -5083,7 +5133,7 @@
     ],
     "language": "Unknown",
     "companyWebsite": "https://www.veraciousinc.com",
-    "checkedAt": "2026-12-30T17:20:36+00:00"
+    "checkedAt": "2026-12-30T17:24:08+00:00"
    }
   ],
   "indexed": [
@@ -5275,7 +5325,7 @@
     "gtaCity": "Toronto"
    }
   ],
-  "generated": "2026-12-30T17:21:51+00:00",
+  "generated": "2026-12-30T17:25:08+00:00",
   "profiles": {
    "EliseAI": {
     "profileSource": "https://builtintoronto.com/company/eliseai",
@@ -5469,6 +5519,198 @@
     "industry": "Big Data, Fintech, Information Technology",
     "checked": "2026-12-30"
    },
+   "CDW": {
+    "profileSource": "https://builtintoronto.com/company/cdw",
+    "website": "https://www.cdw.com",
+    "industry": "Artificial Intelligence, Cloud, Information Technology",
+    "checked": "2026-12-30"
+   },
+   "Justworks": {
+    "profileSource": "https://builtintoronto.com/company/justworks",
+    "website": "https://justworks.com",
+    "industry": "HR Tech, Payments, Professional Services",
+    "checked": "2026-12-30"
+   },
+   "Mastercard": {
+    "profileSource": "https://builtintoronto.com/company/mastercard",
+    "website": "https://www.mastercard.com",
+    "industry": "Blockchain, Fintech, Payments",
+    "checked": "2026-12-30"
+   },
+   "Magnite": {
+    "profileSource": "https://builtintoronto.com/company/magnite",
+    "website": "https://www.magnite.com",
+    "industry": "AdTech, Big Data, Digital Media",
+    "checked": "2026-12-30"
+   },
+   "Block": {
+    "profileSource": "https://builtintoronto.com/company/block-inc",
+    "website": "https://block.xyz",
+    "industry": "Blockchain, eCommerce, Fintech",
+    "checked": "2026-12-30"
+   },
+   "Magna International": {
+    "profileSource": "https://builtintoronto.com/company/magna-international",
+    "website": "https://www.magna.com",
+    "industry": "Automotive, Hardware, Robotics",
+    "checked": "2026-12-30"
+   },
+   "Rokt": {
+    "profileSource": "https://builtintoronto.com/company/rokt",
+    "website": "https://www.rokt.com",
+    "industry": "AdTech, Artificial Intelligence, Digital Media",
+    "checked": "2026-12-30"
+   },
+   "Box": {
+    "profileSource": "https://builtintoronto.com/company/box",
+    "website": "https://www.box.com",
+    "industry": "Cloud, Information Technology, Software",
+    "checked": "2026-12-30"
+   },
+   "Identity Digital": {
+    "profileSource": "https://builtintoronto.com/company/identity-digital",
+    "website": "https://www.identity.digital",
+    "industry": "Consumer Web, eCommerce, Internet of Things",
+    "checked": "2026-12-30"
+   },
+   "iManage": {
+    "profileSource": "https://builtintoronto.com/company/imanage",
+    "website": "https://imanage.com",
+    "industry": "Artificial Intelligence, Cloud, Information Technology",
+    "checked": "2026-12-30"
+   },
+   "8am (Formerly AffiniPay)": {
+    "profileSource": "https://builtintoronto.com/company/8am",
+    "website": "https://www.8am.com",
+    "industry": "Software",
+    "checked": "2026-12-30"
+   },
+   "Collectors": {
+    "profileSource": "https://builtintoronto.com/company/collectors",
+    "website": "https://www.collectors.com",
+    "industry": "Consumer Web, eCommerce, Machine Learning",
+    "checked": "2026-12-30"
+   },
+   "Grow Therapy": {
+    "profileSource": "https://builtintoronto.com/company/grow-therapy",
+    "website": "https://growtherapy.com",
+    "industry": "Healthtech, Social Impact, Software",
+    "checked": "2026-12-30"
+   },
+   "Affirm": {
+    "profileSource": "https://builtintoronto.com/company/affirm",
+    "website": "https://www.affirm.com",
+    "industry": "Big Data, Fintech, Mobile",
+    "checked": "2026-12-30"
+   },
+   "Light & Wonder": {
+    "profileSource": "https://builtintoronto.com/company/light-wonder",
+    "website": "https://www.lnw.com",
+    "industry": "Gaming",
+    "checked": "2026-12-30"
+   },
+   "Teragonia": {
+    "profileSource": "https://builtintoronto.com/company/teragonia",
+    "website": "https://teragonia.com",
+    "industry": "Artificial Intelligence, Big Data, Machine Learning",
+    "checked": "2026-12-30"
+   },
+   "Vivid Seats": {
+    "profileSource": "https://builtintoronto.com/company/vivid-seats",
+    "website": "https://www.vividseats.com",
+    "industry": "Consumer Web, eCommerce, Events",
+    "checked": "2026-12-30"
+   },
+   "VelocityEHS": {
+    "profileSource": "https://builtintoronto.com/company/velocityehs",
+    "website": "https://www.ehs.com",
+    "industry": "Cloud, Greentech, Social Impact",
+    "checked": "2026-12-30"
+   },
+   "SharkNinja": {
+    "profileSource": "https://builtintoronto.com/company/sharkninja",
+    "website": "https://www.sharkninja.com",
+    "industry": "Beauty, Robotics, Design",
+    "checked": "2026-12-30"
+   },
+   "McCain Foods": {
+    "profileSource": "https://builtintoronto.com/company/mccain-foods",
+    "website": "https://www.mccain.com",
+    "industry": "Food, Retail, Agriculture",
+    "checked": "2026-12-30"
+   },
+   "Citadel Securities": {
+    "profileSource": "https://builtintoronto.com/company/citadel-securities",
+    "website": "https://www.citadelsecurities.com",
+    "industry": "Information Technology, Software, Financial Services",
+    "checked": "2026-12-30"
+   },
+   "Clear Street": {
+    "profileSource": "https://builtintoronto.com/company/clear-street",
+    "website": "https://clearstreet.io",
+    "industry": "Fintech, Software, Financial Services",
+    "checked": "2026-12-30"
+   },
+   "PIMCO": {
+    "profileSource": "https://builtintoronto.com/company/pimco",
+    "website": "https://www.pimco.com",
+    "industry": "Financial Services",
+    "checked": "2026-12-30"
+   },
+   "KUBRA (now part of REPAY)": {
+    "profileSource": "https://builtintoronto.com/company/kubra",
+    "website": "https://www.kubra.com",
+    "industry": "Artificial Intelligence, Information Technology, Mobile",
+    "checked": "2026-12-30"
+   },
+   "Kepler Communications": {
+    "profileSource": "https://builtintoronto.com/company/kepler-communications",
+    "website": "https://keplercommunications.com",
+    "industry": "Aerospace",
+    "checked": "2026-12-30"
+   },
+   "Infrastructure Ontario": {
+    "profileSource": "https://builtintoronto.com/company/infrastructure-ontario",
+    "website": "https://www.infrastructureontario.ca",
+    "industry": "Professional Services, Real Estate, Financial Services",
+    "checked": "2026-12-30"
+   },
+   "Munchkin, Inc.": {
+    "profileSource": "https://builtintoronto.com/company/munchkin-inc",
+    "website": "https://www.munchkin.com",
+    "industry": "Consumer Web, eCommerce, Food",
+    "checked": "2026-12-30"
+   },
+   "Fragomen": {
+    "profileSource": "https://builtintoronto.com/company/fragomen",
+    "website": "https://www.fragomen.com",
+    "industry": "Legal Tech",
+    "checked": "2026-12-30"
+   },
+   "IXL Learning": {
+    "profileSource": "https://builtintoronto.com/company/ixl-learning",
+    "website": "https://www.ixl.com",
+    "industry": "Edtech",
+    "checked": "2026-12-30"
+   },
+   "WalterFedy": {
+    "profileSource": "https://builtintoronto.com/company/walterfedy",
+    "website": "https://www.walterfedy.com",
+    "industry": "Professional Services, Design",
+    "checked": "2026-12-30"
+   },
+   "Moneris": {
+    "profileSource": "https://builtintoronto.com/company/moneris",
+    "website": "https://www.moneris.com",
+    "industry": "Fintech, Payments, Financial Services",
+    "checked": "2026-12-30"
+   },
+   "ZS": {
+    "profileSource": "https://builtintoronto.com/company/zs",
+    "website": "https://www.zs.com",
+    "industry": "Artificial Intelligence, Healthtech, Professional Services",
+    "checked": "2026-12-30"
+   },
    "Veracious Canada Inc.": {
     "website": "https://www.veraciousinc.com"
    }
@@ -5510,31 +5752,58 @@
    "www.squareup.com": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABgElEQVRYhe3Xv0ocURQG8N+uo5uoBG0sBBsfQxQiCGJjcBsb30IfQF/DRuy0UJCQIkEUsfIxLAOBRPC/qClmB+LuzDgzzs5a5INbne+e75t7z71zbs1LLGIJo3jCs/IQ4ALfsBsX3GsJVjG+o/Gvgf0KxaNxHInP9kA8Gs06mu37USGWA4ynEJ5xhb6CAo8YQi0hPhSkJD/AKq7faGAQ61iJid+RXP2TBUXjMNISa9fYq6dMGijRQD8e4gJVGWgkaaUZqARBTn4NC/ikc0n7cYkfuO+WgTnhXZ6GRXzNmjDvFoxl4AznSZjXwG0GTublL2KgdPw3kNfAxwycxuuU4gbOM3B+50mY9x44xWfhL7y92gfwC0fdNAAnBeYk4l0X4U2JOrfCNj+XgaJdUByehD+rDgSS62ATa7Jdv2kIsCGhvwgkdCqYwdkbxV9Doy7b2e4W/sCU3j1M5iMn2z0Q72hatioU39E6Ze0vlml8wQQ+CB8WZaBPeJp+Cr/8MAr8Bb7H5luNxN1qAAAAAElFTkSuQmCC",
    "www.capco.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEUAAAD////h4eGSkpJQUFBiYmJlZWWgoKClpaXd3d309PTp6elbW1upqalVVVXIyMjR0dGzs7NHR0eEhIQMDAwtLS12dnbCwsI6OjqYmJhsbGwcHBx+fn5AQEAXFxciIiKFVhXqAAABZElEQVRYhe2W3XKDIBCFQRJ/MIqo0ZrG5v3fsnECBhlYNjLT6YXfpcs5ArssEHJw8N+pmRRFkhRCsvpzddfQDQ3rP1D3kjpoLlh95pIvJCeM/Fr69E/GsP4MyBfSgH4wBxcyZyyT2/3Msf8fjX+1GX8HBLT+dZS0Q2nxToffQO8fbx3BVM2Cf3n1k167Jy6h4IJOt3dACidSFxAwpJ2AIFFrRFeszTm4xwHUCXIlAMcrh+VuPcFUKkSLOyx+bi+D790G92ARBOhiDaJnMMQa1LF1pOqA7TfgkUeBiNhC6DzdEI/qJ/6WF2KkiPMItZs53LafP4EcRNBBwC3vR18d5cMZV/cu4HBfbx9X9811EOgZ4+rALYveeDVA5W7exA3TD4p6KozvM6DfOiwTKUvrwcGvoJ6QioJAl7viwgH9ENYT4JVVoeQLk2MWdl4CnHJz42lSoZ54FvONZVWVsyGizx0c/Am/oiwLI7dfj8AAAAAASUVORK5CYII=",
    "www.fluentco.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAbFBMVEX///8qLqwADKYkKKsXHammp9bq6vUtMa0PFqcGEKfe3u/IyOXt7fbLy+ZYWrkoLKzk5PKgodQxNa5SVbdiZLxAQ7I7P7A2Oa98fcUAAKRwcsEcIal/gcZsbr+am9Hz8/lFSLNKTbS9vuCQks1iREC4AAAA5klEQVRYhe3Xaw+CIBSAYQTCa6FlGVnZ5f//x2zlCj0Iiluu8X4/z7yCIiSVZPl2VxTrOl/Ok8IMge0FJfyV1xsMVD7tH9MBnJjOw8ChNJ4HgUiYz4PAccABgADVXHgdkAw5AxDAcwNISXsSqQ7Ap3P2bAGXVRogiLu3SZMEcD54vgVcbIGrJUCsgc3PgZUDrC8i57dYbtkUd18jAPA4DRSJyAhQFzpgzgD7OyAIv8OflI8ya20sqRxL2TvFvAyM2ReY7bLObBeUiYERa6IDHOAABzRN/JGVjwCEJYDqH/5m3ud347EHQusVTxK0gQ0AAAAASUVORK5CYII=",
-   "www.morningstar.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAASFBMVEVHcEz8BBL8BBL8BBL8AxH9ARP8BBH8BBL8BBL8AxLwCBP8AAT/4+T5RE3+ub30LDb/ztH0GSP6WGD+k5n+par9f4b8a3L/8/RTufk6AAAACXRSTlMA6skxfw2faG/4WWEwAAAC3klEQVRYhaVXibKrIAyttbVFFGTR+/9/ehNQwiZ1xvNm3p2S5GQDDI9HHe++fw3PjgG65/Dq+/eJYh39bksAlv6y9TczDiTfSxyvE3NH8fpl/f6cW3t8msV4P3/ZM/ZsMPx0vwdxmv01e8ZOKpGHzwEKgH/zNGrpD7n1vIrFQaxzzjH88M+VttNfhMlqlVAUMcT5c67F9DfFDPBT6CSKrA5x/fkspgNoGSDmmCHpxTt2vy7TMpWAtWWNg4j2Q7R/uLS+cikJ/sRFK4kh2lGfyP9uv6C9MCvAYEbHqo1ioCQS/3vvFizaAR0WFxt1o+wAN0Is+G8RM4vS5cxTgEgYWt870YfzyzfhsGQt21u7eOkWRJ2/H77UP+tVwJ4VAAYPS938OgIKwAjHYFXFHrfnzk9JdC4DCkBYQOwhY8AIUYMUMAc6RMY6glr8IQunYsLKEG0i4PfSU3tM0uuEEGAzhR7wzRgTC+tJgAdjQyOgD1QC47CemyNWa4AhRMl72kXSE7QCwBC8ljwWXqGGIFpR1A4AKp26GcJNxDd3cNZmAKC2ugMWivB8UA1RsJ73cFfTTm07fnd0Ei8SzCkBCwRKbxtwtGt4EGwVAoYE23aBANX0DYItIwhncdZ605cIQC8QdNRGIED87IIDHQY6jNKL2vaQqUPYiQNtZTUjtGrbK/Cu5zloveL7xKNNsCtFNwpdqdLLmiH4MOeQARxn+iopCZilrJseTlBDBif4daIrTXo0QlC7SlgY4ks1iE8ZSoU+udaZUlIlDuoEZN+lHxY2qgO17TTKXTiGpW/2aSOGsWJfyvZPWzzejB5qLBjQUjkhrYUxpyDIFM+WqxPSmKFcCKABIx6Rc/1T82RojoasNkWslwzdn2sMsVY2cqeD9m/zcuDOR+2mdXXcHliBkWMT4D+W78zKsF3G0EBt3C/q0MDp0+vuk+f+o+v+s89V4tbDE3H36es4bj2+HS4///8Bx/GGckNa6gwAAAAASUVORK5CYII="
+   "www.morningstar.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAASFBMVEVHcEz8BBL8BBL8BBL8AxH9ARP8BBH8BBL8BBL8AxLwCBP8AAT/4+T5RE3+ub30LDb/ztH0GSP6WGD+k5n+par9f4b8a3L/8/RTufk6AAAACXRSTlMA6skxfw2faG/4WWEwAAAC3klEQVRYhaVXibKrIAyttbVFFGTR+/9/ehNQwiZ1xvNm3p2S5GQDDI9HHe++fw3PjgG65/Dq+/eJYh39bksAlv6y9TczDiTfSxyvE3NH8fpl/f6cW3t8msV4P3/ZM/ZsMPx0vwdxmv01e8ZOKpGHzwEKgH/zNGrpD7n1vIrFQaxzzjH88M+VttNfhMlqlVAUMcT5c67F9DfFDPBT6CSKrA5x/fkspgNoGSDmmCHpxTt2vy7TMpWAtWWNg4j2Q7R/uLS+cikJ/sRFK4kh2lGfyP9uv6C9MCvAYEbHqo1ioCQS/3vvFizaAR0WFxt1o+wAN0Is+G8RM4vS5cxTgEgYWt870YfzyzfhsGQt21u7eOkWRJ2/H77UP+tVwJ4VAAYPS938OgIKwAjHYFXFHrfnzk9JdC4DCkBYQOwhY8AIUYMUMAc6RMY6glr8IQunYsLKEG0i4PfSU3tM0uuEEGAzhR7wzRgTC+tJgAdjQyOgD1QC47CemyNWa4AhRMl72kXSE7QCwBC8ljwWXqGGIFpR1A4AKp26GcJNxDd3cNZmAKC2ugMWivB8UA1RsJ73cFfTTm07fnd0Ei8SzCkBCwRKbxtwtGt4EGwVAoYE23aBANX0DYItIwhncdZ605cIQC8QdNRGIED87IIDHQY6jNKL2vaQqUPYiQNtZTUjtGrbK/Cu5zloveL7xKNNsCtFNwpdqdLLmiH4MOeQARxn+iopCZilrJseTlBDBif4daIrTXo0QlC7SlgY4ks1iE8ZSoU+udaZUlIlDuoEZN+lHxY2qgO17TTKXTiGpW/2aSOGsWJfyvZPWzzejB5qLBjQUjkhrYUxpyDIFM+WqxPSmKFcCKABIx6Rc/1T82RojoasNkWslwzdn2sMsVY2cqeD9m/zcuDOR+2mdXXcHliBkWMT4D+W78zKsF3G0EBt3C/q0MDp0+vuk+f+o+v+s89V4tbDE3H36es4bj2+HS4///8Bx/GGckNa6gwAAAAASUVORK5CYII=",
+   "www.zynga.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAdVBMVEXcBgb////cAADbAADna2v/+fn86en63d3eERH+9fXYAADeJSX98vL2x8f75ub87Oz51tbeKir4z8/fHh7od3feFxfulZXztrbkTU3iR0fxpKTysLDpgYHxqKjhOzvkW1vmYmLtjIzkU1P2vr7vnZ3hMzPpcnI9h8NxAAADoklEQVRYhe1W27aiMAwlieV+swiKIIgX/v8TJ21ROVjnMHOeZq3JkwLZzWVnp47z3/7G6Kf+Jf4Igi6XDf7E39/tNocfhMAA7fhHAISIRCZoVL/r/rw+BeOKx2arzqStsmgb+WsiYF/27od9InMAryAHSxeMbVYAoDPktyYWkwsjIPopgOAn4rwCgFqYm3usyaEExs1mFB6uKAJ5XwAGrgVGcR5yXkf4FMGMYVi4c/+Yz3eoCzwGCAeo7ADojK/fdRLPANJCNaPM4Nq2FcDODkC30/MFlf5hBpDdUX8wFdReA6xj//WCMNzParhFneKQC3Cb6EMAO/HlBZ1mKRjoqOj6vi6ikmwh0C0OZwHwcS8ATwfg566xvLIlwRmax4qDWG7vxxfAkTRA+nxwsmTB1GlJO/fVNZFeNiui6RsTqW3bEzQnyMr3EOggRI39LYV3S3QERaaJFLhhLiwTjSjBlcLiPrWR6kABhKko9jYA/sDqrK0lHQEcx/EIAcqgswAgeh8BdBWpMX/2oZf6tjbsPkcgTRtuzO/g5CPZ2ojl5wAgM23A+qKI5NuJdP7sD6BT6BJPW2/lMu2/AXjVaLQBEGa/A1Bt7GK4tco6awa1nQKzCO5xoIhE1go8RDCOrf6proEE/A2Amp1s9xCNhTW6jSPInbK7NQWuYVCTUgHxnowSsdc0WvcCx6fUlicOTrVc+GtFYgChLbADpHrmKANREC5ImarpJb+PykiZdbVRoOWeI+DhxzB4Oqt8UtSqnMqzKqH1goGOEVtuhlIPs1faw6XTwXi6hg4/zKqO7Dzsp4nrxDVEXQqIO9WzXkyz5OCl4t8ur2pLI7kJRiP4bNmhluQUNX0ytdnMR0TjlTGS8S0LlqNAa7+jxHggLclXHThy8yb94TG+G57IaBEDa4GcZhzvNfNtA0aGdHtiwxyMBtXf9LSHpSKpRB8AKlCWLz738sgp981e4CIKb4wID81inrC+Ju2XR+wmzEeUQ4JGkGJozlr436uob1JfAHLwTJ4MdTVNKHeFcj6MywIYj8VfCblZHlyD/QRQqVN43NbckZgI0nkAyEcKPAVI1ToAOVWVVBulGSa+tTT+WoBH6RythANNAOCeh3UA3hOgrvaViSBzNzEIdw2AUuDkxQsyPMjcsEs+CcoiAL5K5YsVrgAYigdqDYASgiXbnDxmjlKfWvfCIgUZiGux4Mu0Egm3399U0b/07wv0eev/1v9x0f9v/4b9AtFDLslHr+hNAAAAAElFTkSuQmCC",
+   "www.servicenow.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAASFBMVEVHcEwGMkgZQGglTIIlS4MWP2YFMkhi2U4ELkU1Q5MKM08PQF8VN2ILOVUeXIEsP4UZVHQUSmkjZY4hOnRBlVtZxlExdl9MrVVneYczAAAAB3RSTlMAhRmPfDbfAUjzqQAAA6pJREFUWIWNlwlygzAMRZ1mgXgBOxi4/02rxYtsIK2cplM37+tLFjBRSqnn7TWW0CksxUIxp3i3cf9RGD83LXBcQONCnhRmUnj3PMQDJW6jDM0WGj6lPwjA1gMM9PzYVTAvlwZg79kZSHwqQTo4E4DNu3qd8MkB89yCUwMYajxxUHr43QBZUCd87aEtLbgy0AnoPAe9g/dVE3sHtYn9HP3Xgazhr0P424EYxH8K6JNJnJdvFg4Ouia0fTwxcOEAB0Fbv8UdIm6ffwvUURxDXIcSa5xOFJA/OuBR3Pahi3XrZoHwgwOaJMje4xj7R07DnBTUER+39YxHE7mOTJ+UAK8rHiK+ZyIrvxxL2C5xVJAw8ocSRv+NH4YtzUTmpQO6t4bv/DBMMj0MmRI4nuDh+PpYBS4EGO8bAEO4bTG2onFJ8ExjrooBXE5+dveBL4fQjNU6LXPlQUDnBSMgB2hz5bZiF/mPuIiwql5D0MGaad20c9aeKew+ZwceHeT0WnYgOm2dJYnFgILQHrZEG+CtKnhTwRrQACkYfC1WzGesuAUBDgc/pmaJGmCqwfD93dr6zz0gyzwKjFki1CReI04mDC2wIOwxa5MAZXfwJgRGl+DSSCtm3GdXpQRHq35kBQEDy0FycoCFtAIcGgQcZoeEjYAmGsMmiTMBmBPNAhyNAOJQA/5i/iiAd16tXA1RJeEmw/QrNAIO79z4pkp+40QTN/afAyWaU9AoIRxgNmfEtEUraVpyDrBjXAEJGMd2jZhEb9poJpHGPE2gqrgx4lrYgwmSb64FOnQ2oJUR1XpxP47wd0CV0JnjC5WmjwVS0Geby57pAz/sTvBYQsGDaR4J++aJDr7ZJgOdA8YhTPtMW2OEW2JsHzTFgKO7gGI+x3T9VCrnwwaqg1B5H0L3XFoh2p3IY5dwdJB5j8vL44rb5CEmeVPey+AnBVWze4499yrQDrWmdHeni7xzQHjh/bTDh9edktMuVmY8tXLHAW0tqCa7n8hyRPNT3qPaoDuwG+giZZwPgUrIPEITh6dXVeFCOFiBx3lEB4LvwieF4FOjeC6TQiqh2D/yk/SQNNiD6IJiAwL5pNVKJBPCQjnGJj+Q/OK3g4JpLHAJvhpgMIWwIWqQFlx1IPI3cSpRLWQHk3Tf8R9RRLVQTlK/1L2UcMgvPXQWykDf1DMbOOU/spEJD7kGnCX47vsoLbyKzoKcxht++X5c+q8OhAXZhVv6/n7/fMmfRIqDMgqv2xPgXwvJu9l6iNOAAAAAAElFTkSuQmCC",
+   "cash.app": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACu0lEQVQ4jVWSTWicVRSGn3PvnWQymTBpIpo0tJMgShPamGwkIC5kQqwpRgi48GchqKDi2o0uRLstbgRBFykiFlcuxLiZgVIKFUoKlqSlDFi0Jck0f9MkTpr5vnuOi4kxfffP4XnPOQLA7VfKri1T0kcxOsFzEMXokkAOx5olKIARpSN4drVio79MCkszZXJSYjeJHIE90ENgTetgm+BP4BHiwRDyGc/WbkWozpg00mgOLwaG0S2BLMKq/s1sxxQjbUV+2r3MPWuwb4YJiBGtw3mRm9MpmG8Nhm4CdX0IAhNtI/ww+BnFbD+ZxVlIlugPI6yQIABIdKLmRUEUutRRT3d4KTPCracvcu3UNwxljxNw3Br8ivfzb7MStzimjhZj3qmBKqDQawG0yuf97zLcOcSPtd94r/oll1bnKeYGeDE/DvEvOs2jCmoQwDjwQVGQAoVMAYD7+zXmtr9gbjNCbRosBTfMfZqHjCMaREOjkSqQGpX1qyjwycl3WD5T41JxHhRIm+TN8R9DNESuv2wcRuhB2IiLfHzsA9548hzPF84QxHFzp8pzdz4iZ55EhBQ7MDgCm6U8FMdYtsTXa5/ywtIY7X+8yUpzg9GuZ5jNjdGwOp1HsGBqOIQByXAvvcH3Qxd5ve8sv66+RXn7BqezJ+lr66We7vD7o7tgnTRNMWsZBLRVb5sUeJb59Sucyg3yWt8kr/ZN4oAHyRYX7s6xvFflqXCCWkz+95arU6l5PAY94tlMH4AssDj+J8O5Ih/ePs+32xVI6jwRBli3pNVcQJQoLJw1GhpF8IbSKwGAmcIEQRzfbfwMrofj0s6yNXE4rPW1kax4YWGqjPgS/8ToRL0CGRxJXAOU7tDPPsaexcPVqblIPni336gIgFyfLptoib00OvAKdEvAAxuWPnYuFRelHS+xWdGJy5P/AvKtO205+a5xAAAAAElFTkSuQmCC",
+   "www.airwallex.com": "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",
+   "buildops.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEVHcEwAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAr2YAsmUAsGZszh30AAAAD3RSTlMA8tDjuSo/WHMboQ+KBwLelFuMAAAC6UlEQVRYhZ1YWaKDIAyMCxYr4v1v+5JAkC1oH58Wss1kIIV5tdt+wj/WuW92nWFev/Zj9uM3G/48dvOxXzQwTcv8dZ8fo0DvH/edl2mC67qmhaLYMAr/1vtG3pcJD5OBi6JYHdbieGMAj1u3kvdLDNAKiWAxhlF4TD0EL+eSgYuioHqOLPgjVI6Drw2QDU5Eg4QKz8FP+ZnCQIqiB8m5N95bAwkSU0EisFenewauHjFu2JvtSKT2I0FiCRKKwp9UeJsVPnc2QZOURMH1PDwWPsLeOY+7wCqhMSQYBcFeFT5P1YLZ+sUJUXydawsfvTP/DebYh0diVGNPcHuuUkMQCWOQHdYYi2zIDFdKiaKbGdeXuGXAMf0DVq6LVXU+Nt3puTEcrJH+ZIML3oUk884c814aA7ImLISidz4JT9aWtyJxE3rm7Lq0NqYFd5H3ylGmSEx/Ca22kDrdQ5kqJAehONiEZ6Mad5r0Y+yr+FupSJH+ARIhxpTB3jZGo0hBF++deVvtncYoDRSQhC4JjC8Kf6kGbqwYEqqWtVzbfyoSHUumdEVqvjEkkTFBD4Mi9Vr+QZGoXc/iIqq2oSI5jf6RGAF2RZFW53RFun5RJHXXjEu1LReQ715ZEqemSFYuYrPrJOmtkmy7gUCUiv4jA4nugWhwU3WAV+6d0b2pDkvWhIfRGBPOxxvvyNpygaJdB5xFRRKGF/lCNC118UrXpB7zVcVvRUrItJBUDgrM4d6URLNWjqzwrejm7VzKdqNIfdlvFSnAJOq5rqK1Csy1oIg6CyS2IFrn6usoUnZ5iiINLt++IuXNoqixJA3jB4R/fIDAWDAMrrHgwPbwiFIfYeE63eDpGff0DOT5YfCQXLpqfLclS9rwKaukVs1IXr+6Wu/KlOaV53wduzoOaANFEfxwIAk21ChyNR6sdqiS9W4o43U0bfvbWFgNllcuNK8GUzIRpYuiyGB/e5xXJMa8MOnqGexlJjzeP/098AeTn4w5qb3a8wAAAABJRU5ErkJggg==",
+   "www.transunion.com": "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",
+   "www.cdw.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJ1BMVEVHcEzMAADMAADMAADMAADMAADMAADMAADMAADMAADMAADMAADMAAAe2ygmAAAADHRSTlMAvCCl1+5yiUVZLwukXLAiAAAB7ElEQVRYhe1WSWLDIAwEBAJh//+9RZv3uM61tQ5hMTNaEQnhlVde+XfSscZcZpaSAdNXYAJBlqIEKnV6Bk61zLHSojEROAU+gGOJeNaExhB/Uw6xffhkvtQ7+IR3JhrDXRzu49x3YeAoD2d52qII1D4WlWfjM++Mr8Cj6yyrD92jWsZiCTFHKOumnIWQdnGDhaDNR4wJhDh+sx2oofLQnaC6C5OezhYThUYZjMB1ybFwIgAzXjCUFKmrlgViGRNPaSFQHcMgGZsVB5F5ois+FM1FBKV28ag1UxmmNETtQTNQCNgdtgT3hdPcA9x7ls0eMbDziinZrqgx2h3ktKHnhliC26OjpJEnNsaDAT2sFshO7sZblTZ7Pi2xSw7DvDikVNSlWEjt6WjHjSAZwcHTuOHyA3GzAq+q7Idohx8VBrxDC6JMoezwRtC0iNccun6067Pe7WmF9/XCBCOwHE7F+SvZVickAUgtDPFs6conhwLg+VpXDxukX8Jzr3jSHxf1V60QnsBTtKBefHpAMME2lAfp+XJ7p0Kz8ylYt+2VO6U6/7nR5nKjvFpt3PXpNJfrz73ag3r7hgRJ0OkZ6uh3Az69UFsbpAECErXWaLzlfi/KE7Qasb2LDv7yj0CrELPIeJuw/w545ZVX/o78AEPGIqGzLBJNAAAAAElFTkSuQmCC",
+   "justworks.com": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAUVBMVEUemP8AAAD///8ahd/H5f8HJkA6pf8cju8VaK8RVpALOWABChAYe88NQ3ATX58FHTAXcr8DEyAua58SGiAQEBArWX84nO/v7++/v7/Pz8/f399S+EkzAAAAZ0lEQVQ4je3OyQqAMAxF0cTa1tZ5Hv7/Q01AwUXajQgK3k0W7xQK8MmspmJAIfWDO8BmzkdBToMCKIJA01ACVHRqETT8VDNDJ3/P41Frxd2Yrud5GCcjgoSal3XjGwRnD4H0kgje2w4klgKaj+7DVQAAAABJRU5ErkJggg==",
+   "www.mastercard.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAArlBMVEX////rABv3nhv/XwDqAAD3mAD/WwD/YwDrABb3mgD3oRz3mwz3nRbsGy370aL4pjLrAA74pzn/+vv0kJf5jRX96dH//Pf+7vD5t2X84OL2oqjxbHTuM0PtIjXtKjvwXGb60NP+7dr5u274t7v71qr3rLH948X1mqH3b0f6x4vyeYD2PA/9cQv8dw35w8fxKBX7gxL6v3n6Swv4sFP+9Or4lBf7zJb3kXnvTlnyg4gYnm0/AAABlUlEQVRYhe2V3XKCMBCFA0mACApIERRUQMXaH21ra+v7v1gBLYPZQOGiM73gu4CZzJwzm5PdBKGenp6eP2M6C8L5cLF0onIpHiW2adrJKP5dvgoJsbQMi5ChM86X1jZlupGhM2qvm+VRSDSpRCPSBqUmNeQSg5ppg35LLOkGjdyzivxisavVPxCJ5xE/DWQO6tfoHYFexcozdEiE+j3UH1SMsfICHURRjiUNGCg4R/ngDWT63nYDhQGMgb22KgBfaVXCqiaBwkCQ44g3CCxg8PZTAVaBgX7kDeZ1ERYlgC0YxuRW70G9pOIOIUxhBFrF4A4auP/NwNNgCJ0yQIuOpzDgTkE0yt36oG4Wcet5bOgkxeD1MuN3gNCmfhoFo3ACeoRCOA3XEmCEhkAvbIVLE8AC3Fh0s4onWpSgaAM5MwKCPHTRZ2epcUVY5JPpXAewpsfJC7J3rSIPIxQfacVCp77gPr2JMsgeRWLlH/K1L5Zcn1HGdJ1lv8RtlueMo+15uTw7e69cmqSnne/vTilsn56enp6Sb3FCIE6rpuI+AAAAAElFTkSuQmCC",
+   "www.magnite.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEX///8iIiITExMgICCBgYH7+/sXFxcAAACzs7O2trYFBQUcHBympqaurq7p6enGxsbg4OD19fUrKys9PT1zc3PU1NS+vr5MTEyNjY2VlZVfX1/v7+9aWlpmZmadnZ2Hh4c7jxUlAAABvElEQVRYhe2W2ZqCMAyFgQqFln0fFXz/txy4IacOjEe98zNXCWl/u6THeP6b5n0BHwVQe/YwJQAV7ZldU3Y3pVxAcPLCv+YV2vd1sZs6BfeAPetWQLeb4gDlCiifBfTV5uYrIN/CsKcA6WVzL8soI2E1PwuorFKRLOiScgBYc61UHcqOSACcWmNVI1FJAuDeBmuHtwBXa68SdSSgEH+KokmiggNkcNttFLUS9SQgw2FOhgRAuYxBMMLmMg7wI/5sDOB+SMANfGNg0o0DxHBsiTaxRC0JOItfaA13ciYBgwOAqhhiCpBA9XcaBakhAbX4pUZBqklAJH6uQZA8SwK0SEilNciLYQEyJwwCECSdkADYtq9AkF4B1M6JsgC8OedOWQDWjlNV7CHCuPP1IPEvAHRjAkVLaQAIQgtPc6YBIAgnSIw0AH51RBgJiDXse4btTDQAri4FSRxoABQPanxDA3wJEig+nwYEEvQgiRENAEEopKwrwwNEhToB5NqQqmzgPXfyMssnADIrh8WwgMzgexYrHgC2Jnb5P4x3uttlZQvgqNXFZtse9Nfu97tmG3t6Nzr67t8DXrUv4CMAv70BH1Hm19FUAAAAAElFTkSuQmCC",
+   "block.xyz": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABBCAYAAABhNaJ7AAACM0lEQVR4nO2c4Y3aQBBG37mBUMJ2EJfgEtzB0cFdB6ED6ABSQa4D6ABSgenApALnh3F0iRjv7e5Yo4vmSejAOj1/jBD2fhieGAlAC6xI4wK8Rf5nBawz3FfgdP87RwvUie4bY+7rJOiBIfO2n9lRALoCd3d3SOwL3APQAJwLJX9ED9gpuHeCu1VwnyvSXz6PaITtXxXckkMjd10pSD41PgDrANb4AKwDWOMDsA5gjQ/AOoA1PgDrANZUjEvDUiSHhvvXgu4blK/YeuQla1PoHhi7hEesKFvG/7XS3GXKjsRXZWvyltwd8Bpx15nuHthE3I7jOP8/T+/u1+TV4h85Hgfm291HXIlX4jBmzqnFL9ODQFl1/S2ys32Bextxv5B/LtDdnzvHgoDTrRECrhXcG8EdFNzHaiZ8CtJL8HlBd6vgbrQWQ6nvHSl8WXKfvhq0DmCND8A6gDU+AOsA1vgArANY4wOwDmCN1gCWrMVT95lExXgpWinSpXI/Fdzfhe0XYXsKJyjrA3ri1XXJ5w6HiHtT4O6A4I2Q4ziOM1bbOfXymfg78At5h9kz8kfjEzV5rXbPu8p9myH4VyYdPteF7gG5tQ6UXx+wRUEyIJ8M/VBwS2eZrwruvkKnXpYcGu4la/GVrwatA1jjA7AOYI0PwDqANT4A6wDW+ACsA1jjA0CnHJQcGrW45DgpuC9Qfkn7YWYHgWW/PX4ocPdAO9XigeV+PyAwDjkkum+MTzBWuxf9fsBv2Ag/mdqskOwAAAAASUVORK5CYII=",
+   "www.magna.com": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAk1BMVEX////+/v4zMTE3NTUxLy8vLS0sKipCQEA6ODgoJibOAQDk5ORUUlI7OTl3dXVubGyMi4tMSkqKiYn66efhaGTcS0jwr67xcW7cBgHiIh3/5OPZOjXRDwnxtrXzoJ3hRED/9fXj4uLtu7rvp6fk1NSkrq7g7e1FSUm1tbXJycldW1ucm5vY2NiAf3+gn58iICCrqqqnj5nUAAAAr0lEQVQYlU3O2RKDIAwFUEgARahC933fBLX9/69rpM609ylzIAvjKZPpbP6tGGd9Fsvlap2qATbFttj9w74oDscfmJM5X67G8AGMzfLb/ZHlzwFqLVSIGnT1BV57gRgzgNEpQVO2ClVbKdRdgg5ijsI6iSrwHsLLBYkQPSA0BIYeHPWUJfU4gk5j3k/0EVBa2kHf00TprEDZsHokQFmn6IqWThmzse3zrrwPb2t9+QFWDAusAk1F8QAAAABJRU5ErkJggg==",
+   "www.rokt.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEVHcEzCAHXBAHTCAHXCAHXCAHXCAHXCAHXCAHXCAHXCAHW+LnUYAAAACnRSTlMA7w2vzjuRcSRTEp9zGQAAAZpJREFUWIXtlsuigyAMRA0PA/n/D74JJIBYW29ZdOMsrRMnJ5G6bY8ePbotpLTk32mtAPv3RT+s+D0RxUV/WPSTW/QvEAwEfoVgYHxHgnfWwYExY/8G5PtP8U47uUFnv8ORIAqQT/4+dfE7Imw/7Seg8dSRAwKFBvLsMBAMNE2Usw7l7VIMlJsfO0EuTYeVcrXgFN8zJ2h+bsAIJqpqE0G9cIwfJSgWP7g6hZ5WZA1FmAvKPb4+qZJwxYUDPt9adl7tw4Q5fqqkdvNv7YHl/uQtsKUPwwySjqcEUL+3gBIXZKLliZYexgVF0GISgKo/asKk8CVA0jTz/LxtB9+c1L9p4Ki9ulLG0k8L3ZbDU9D8wg2tX1SOGJTd1fngSm9Os4DhixrI2F2fb775BVyq21svYPPnS3sJoIND6btsr+6uLc7bt7kf31Kq4lNDPi/OC/VN5eg5j8Py8+K8FJifGwj7YdM5DbxpflJh0XkWpft2Ozm+/zfJN3i/1cdxf1B9W77/HIg04fuvYAXfVgkufY1wgu/xPXr06Lf6A8qDEmdIfwieAAAAAElFTkSuQmCC",
+   "www.box.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAV1BMVEUCX9FOiM6jzvABULHs//8OZLpHcEzN7/13qN3A4fVflNA0dMXk+f7a/P+PvOcCYdcBYNgNX70AYdUAYtUBYtf+//71//8BW8wCX9wBWMD++/4CY8sBZdp89Z2TAAAAEnRSTlP/9/H++/gA8+3y8vT09+25YzChgWBZAAAEK0lEQVRYhe2X22LjKAyGMZgan1NzNrz/c+4vcFo77cxsMt275aY1oE8SOgTYG8Zt1XVsz4z1RrLs7e19DeEVgMnrOwHecwjmFQAJvAOwhlw/ngWQ1PrGbiFs7CUABHO+sTWYwnpSOYYJmzEr04/Kn2R9B3gK8T/gPwI8If5zgNPMS4CkQ/DplXy+A6IQ/qWCqIDNLzMf/wLAxta2yn8L+FOZF4Af3G55/AtAUwC/Ev8t4wBY+y1APwK+gu6AkwXmBNiuAG3M46YrgDG2ZfM5fNZe5wOQGcv6Ywl7y8fFBeZpsI0WymouM8WVC12bDfsuAFggYqMWvqhGQmvO0BHHYeF8GcYI9b5RatyyJkdyGpZBnAEUhYZP1jpr576JieXsJe92mGb3bvGMydk6LnIx3SskTsPOALe3zu57EYA7MrHYdJZmMJzthjiAbZdIamPjrHOLvwCqpC1/XcuTHyd757l9n0Y5YbFVYjNs7GjPgwWkbO7VoPjsMHiRd/2i1NLBONuNw4T5tvFMdtjtFvEQBWhpcORRNFi3e7/bveUyMpYkJwIXCnpdP4qFDIWX5gLYbYfTx//BCyJgwimRkDAsCQWfW0jCl73n5FovaekKUKwANhOHtrjei5SMRviT6KBbRdkfp2q7xpt8AexuEpRzKSXmY0/y7SB8KvnDIkywfWSyHuzejj6ERwAHAATKr8gJgCNJqciz0CBFerCHqdiAaLIvFqAfQN7gV/8AzA3TiZ0B2lQnJmRa1ukTwEaKk2BQwUJg0fdwGS4gBJ4qYAtDi3PzKXJXfOhE0riWfAIE1uEX6cKNyTczAeAUC9UCEqRiUfd84+jB2ydAi34nH3AyIeeAcJVde9qAC8iNccZMI4YZNTNNdMCLYEcYS1dA4GDyEiOsjJKi7kr2ka+ZqgI52IlxhvnzMJZEG+J2AiTZU6rwUQgxcmSB61FvEFJSCKkmKN4V9sDORaKsQJhGfQKgdGdS6+ZucjVR5FIKrJ2mUqZIfUoO10dkiqJEm2UtpqPF+WJmLUb42SR0g1OBoioacqqXniWd+F7KGTfUD0CIks+2FjBKEYmSIsqPygeTHZKSANPIsOBTsUaVQBwAnH6SDe/mtu24kqWTpjiqbsbo1ejRYJa5H2ImGXQUPveypkA1wFD8NkRASoQCN9Bcu6KgCUGJT4UecQCmNltM1nZ/ByDfUAol8z2lGMmHLcVE9eXRIVGTCWbWvo7k2HAnOANqUKljUwc3VFfU/NHQ603e4Efm3uyPhbMFH+LHAgnVz+P7OkjJrwD6KqD17wCnPLgDDpHr5i8Ac8L+HKAiHn+N9fX7+htf/p4ANRZPX/O+zLxwT3xK4OcBKzxHJ35hHI+uWwG89mrT9Ox7W0n4MVL/amidV3r60t3rFQD1jPf6+H4NcH98fz7/nwTU5/8/kuQZ/WiLh88AAAAASUVORK5CYII=",
+   "www.identity.digital": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEUAYnEAYnH///8AXW0AVGVrl6Da4+VEf4u5zdCRsLfp8PGze/1NAAAAAXRSTlPA24Ia1gAAAZxJREFUWIXt18mWgyAQBVCRYvz/D24CMj8MwyaLrlX04A2UUMJ1saO4Dp93wo8AHEZowclFvBgBNwxL7nHx+aGNcsgYIAzoCIQrBYkAWAgYXgKuIwIQHuAGAqoBPIEBNUpBA7iBtOkMSSQNAMEB4PpFAEDvQfqGPXAbAkA/CBu6CoBaiD1oBRunEQAqIU1lzmTRRMcmEAjpaQCXSREJzdJfYMC/4Q74zHolhHCztriHAUsIYM+qqm5gII/x6p+fAtIg6iEoo7URrJjyQ0BSC/C8IoopPwRiFxJAVUvJ3uZBmYUIULsg1XgmPlENAbT71gNfLlJNBOvZjhZTjJDGZzlL0MDg5ZwjA7ig3KiglOHTFGoiqieopIEurhTVNnQGcANJXwBKOdgD5D9wnsT8GjcBcwqoU6BYTFuAPAWKgrIHFEV1CyiL6hagDntQfVh2gOrTtgHUH9d1oPm8rwPNBmMZaLc4q0C3yVoE+m3eGgA2mksA2uouABJutqeB4XZ/Dng5cMwAb0eeATB/6Boc+55t1syx7yB+ADg9/v8BvAEfLbqEm7wAAAAASUVORK5CYII=",
+   "imanage.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAb1BMVEVHcEwmIupgWfJDvfpVo/xHzfsvNOwkTu1HzvxHzftHzftHzvxHzvxGzPs2j/Qwe/IrZ/BoZPw8o/dgX/pgY/pnY/tnY/tnY/sSAedHzftoZPsDAOb///9I0/zBvPnn5f0bEulNRe/W0/uln/aEfvLYVaXoAAAAGHRSTlMA/v7+DiL+/bhS7ZfXcP7+/pD+UXfXpSOv8OyeAAACb0lEQVRYhe1W2RKjIBAMKijxNiYrovHK/3/jDiIRBXM87lb6Zaqs6p6ZnhE4nX744X8ExlQCe/KD53lfsGkYROcZURCE8aXM89vtlpeXPx/xaXBmCm1bpD5CZHBqwPV6u7wvJF7prHUzVAn0iMwSIFK+KQNr9DaR9EVjWCTyl1UEevpqi36RqMtjCa0A168MPKs49CJe81v4AOVFfmBFuOVzbij0ciJHRURKQPbv1KZChZxjJ7xFoE3m/FPXTRYFZebNbMM7Lw2I+XEyNk2DLAoVWRSMGvBZbwAJgYqDE1KEr5agRcFeQVvIBeLDOA6cwwoRxFWUAryXRuT2FtQGcZFzmLqmGR9oiT3fWHmxTKEtyNotd4AmcB9lnPrNMK47gXmTU31mwBvv95kr40MZIXdqV0K420FeA8+p0KN5xvE5l3ma5VYgXi2UAlPTPcQcujUOSmA2cmcjhQ4SrQN+bzqHm3Fdh10FWJvBewFY9Xq/jdH2N34twJGxCODiFwJQgrHM9CsBVO758DccCtSmQBIbAtDDxsRpvIux7aMcY8pCU4BuxginIOltUfJtAjhyia6gfuF9rFACI7e0AMuo/wuH8N0WBLBFAEqwH8ibzpJW8AML/+TFR0e6Qk/SOT1j1CZwwoF5KenJfaBLfnhwvdCoZYnf29i9nyaKzgKbA4uPcCokGdmRSZYWLlP0F3ywQdzNzC2SzPcJwPezNClcjQ31H/OlgrpjZ4ijkq1kxiL65qmx3rICbI8j+zTgwGA9s39AF9AfS0/Auyv++MHm0TA6b8jAfmWdrREah2EwI4xj+iVbFYIFvnlp/vDDv4u/b4iTIr6Ex4UAAAAASUVORK5CYII=",
+   "www.8am.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAHlBMVEVHcEzwVyLwVyLwVyLwVyLwVyHwVyLwVyLwVyHwVyJ0dq+2AAAACXRSTlMAlbtK3A3vbyhTtBHuAAABmElEQVRYhd1Xy4KEIAwTkNf///COIqVgdZO57fY0OjQ0fQTctv9uJTvncvjWPad6mf8GI+5VWaIhYl3MkQBpBaie8vc3fy6GYvjXSuTBmQAVBxjEnVfZgEn0ErSYAx9Cc0mxP0tLoFloAOUWEcyhrIt7UncQYFvDlbKiAAfpqF90gPjksVheN2MBjlEo6jGyFA7SOon58k8wwFHJOaDWmDjAp3JjtcwmJSuDRCfATFOrZD5/jVnIhL+XkJW4Ef69d4sWNyIDwjqNSWQImIpGlPAm6YfBg7hZks5MgdKfc98k2UTNzftGtgBTAsv1gjlTNAHpRMJfabjs65gxVoeinkYcYfhrnx1uA8VgEVWwEd0tAc0yWglvB3BSg4ZJunjl7MFuHhez5Q8HttMrANJP+xsFZCLekghxGGWccx7MsAx7us7YvCwbAHq1xwHUMO1dheTajLTzpCc+fBQpPLX37yHcDBJG+5YLp2DTZ/FqqLI+kcCPJhuBOZqsyzrjP2szG78dxBefbTHLaCfmajNhhPPDkzhX/6L9AP8GIMTyMOBjAAAAAElFTkSuQmCC",
+   "www.collectors.com": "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",
+   "growtherapy.com": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEUAAQP///8CAwX6+voMDA7a2tusra3CwsPIyMlwcXIvMDJPUFG5urqOjo/19fXp6emampuKW1wKAAAAmklEQVQ4jdWU2xLCIAxEs9zahEv7/19rrDhaCfqo7kOGyR4yZAgQPcl10URuWLz6gVOMiYNNOJIIlAWIYhG6f1PvFq0ajioaFgoRHmwCRZ0O7COgifUBpB8HKFw1NHkHSt5ZlecVpOLzGdq32/xr4DxyNlDVWcnNAWnAJtlPAE2xh15lVc4EVFJLypTNeeidHPHN8z7e/vkDuAAtyAYDfKdW4gAAAABJRU5ErkJggg==",
+   "www.affirm.com": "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",
+   "www.lnw.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEX///8AAAC4uLjp6elGRkbd3d2VlZWQkJC1tbV5eXnu7u75+fn8/PwyMjL09PQfHx/W1tY4ODg+Pj5qamonJyelpaW/v78YGBjj4+MTExNlZWWurq5QUFCBgYHLy8teXl6dnZ0eGJ+FAAAB/0lEQVRYhe1V2ZaCMAxtRShQqSigIi78/1dOSdJ0cTjjwzxyXzS34aZZCEJs2LBhw3+hVYXFkLAGWGU8U1pGTd7W6JGJUi44p7pHoC8JcQ0Cg4MUYge/+1TgCXTH9g39cyYKsO+rAhjgyPaMAoqJE9i7VQE9An9z9hkFTs6u0TarAqIDvoj9pcyI8I+tCVwivnQCrl13tiIBPVWTiWLq0N/iTQJXzjAUODRL4UjhETZSMsIa9yIR2Mm7rmSJPgMcPOH/ywugovKHocBg2zS7NHM4wNGBqTjtvSI25ZUK1HK00i2l2ftGwhgqmJ1xsU1QoKgGNu/RZpAf/DUHvswLE2+5KV3SUKzhYxmBzDdy8ZqpfFD62RIVEFMqUMr+UMnOJlwHpdfUkDcN15lP6lRgXsJ1fnruVKnaxcM7ZdREeoMDAdus4tK5QgsxwZGi52pXu4lSKj4EsFtN4945jHzCm8NrBI180Iy1nwJ2PT13BzMXmB11Ox/xInynTHI/U4EEuDSw5LBKbgHRfSFAa2jBEUZDNJ65fCFAwwhRkVBewHwj8GT3FxL+rXqISOB8y2Ok/i4eE0MskIK2qXG22yM0xNLvthWBhk7fZPMXpUwc/hJw/hxPE6G+FMCZCWuMU8hLI9i3EXp3vE/iuS+MZkJnv8IdG7C8O/nXYsOGDRv+HT+pYxScwNF5jgAAAABJRU5ErkJggg==",
+   "www.vividseats.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAeFBMVEVHcEy9QpS9QJIgVLAqabBWusE7h7NKp8G5QpVUuMFSscAnUa5WusJTkbNEmrltSKFUuMRNqr5MTaiaR56WRJoubrO8Q5UrUq86c7RXu8OZRZo9UKo5g7JUuMFWu8IpYLJWu8K8R5fBQ5RGe6++QpQ4grFWusEeU7AqdV8gAAAAJHRSTlMA2iLk5NToCPHuK/WKAdzZEN/sENZAnpsYPe3QjnCxW1ZaQbj09XsDAAACQElEQVRYhdWU0WKjIBBFsRZFI42tjSYajUm69v//cAcEREWF+NT7PpfDHBShv5+3XTmfUe7tSF4U6O79vBbv+/j1VdxQlhP3YVKW5bHyf/3ijOg9d50mJRx++IUUN4pQdndCIIB+gLB5/5YxDw/7SxB27/5wyKE4cZGZ3R6BvDwefTnNAc7iKWwjEAKHV9owmy/EPMoeWwhMmbj3kOoUigKa5SsNsDW4tz+Z5gBUvefHgsr+3tVsmCs8Dd8DNavkwudHyw1m2hdFDSqJ6d4qBx1grpJ4I+GGVCMArtLTyNlDX5nWFSoEsUd+b/PWRgBK4bBHhkCMwk0AGUXTPPJvOLuqfIsUp/k87PH5fLfLbIN94uQj+GeT4Bqb5lF4wZ9WFcFsgwoBRxYVwXWqcEBoOtawUfFcAkA0THDXbUEE16V5aLgkHTREn2sNV5NCmbQFhHWI4JYuz7M9Rt1qxZJChXDhCBBsblhUqBoS2WCEWFYoQplK2WCoWFaoEioEA8SaQhWucqFiVaFCaLHeABWaQgsARKXKGcSWQplB5aTCYoM9QppMGvpHsalQJYybSQGHeMZ2AIjSsJ4iwDI/6tBCgagYqRRJ7DYoGtoZAm6tz2eZqIQrOAGwT2KMEOGL5QZlJipxsvobMSGMVTa2CrUGXSWuXefhMcSaSrcNimhfJW6dAViUSkeFKlSqdFYoC9J+j7h2VKjSq4zcFSoEyhBw7fQRjMNUvrjBPmHbNK8pVAh1vQcAENJ0FwDske5Y4R/JfxgD37SEyURYAAAAAElFTkSuQmCC",
+   "www.ehs.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAApVBMVEUsPLmN/T4rOrqO/zyQ/zgqN7uR/zQlK74mL70oMrwpNbsmLb0oMroqOLonMb0ySLGL+D4xRrOC509msXl1zWOD6Uw6WKptvm8vQrN93VZ72Vljq31zyWY4VKpBZ6Jns3ZrunKJ9EKG70ZRh5I7W6g+YqUtP7ZcnIZwxGx30mFKeplDbKBVj45YlYkgH8AdFcJeoYM2UK1MfpdgpYBPg5VGcJ40TK/to1E/AAAC8ElEQVRYhe1XW3uiMBAFMrlASEWtIN7BS7XKbmu1//+nbYJdS0ig2rf9tvP5os05mTlzkkwd5yf+k/BkfBeLH/iDN+x2NwHnwd0sAcezp22aR66b9Xb9Z4fjO9CeT/dJTgAQctUHgETJmopb8T4+9AggVwsgjzG/CY7ZckBq6AsFKvgNUrB4V9/8GiTBXzF4/OBCA1wxTMJ2BuEnpBmuGBa0DR8M03a8ZDiwZjzu9FrS/4ho2NhNsbHjoYzrt0VTMz08suJRfywj+dsZ5HYaUuB2/WDyizH2e3slJy92FfjBrh+Zyg2D2ecfUfpgFXAaWfGQqL7x9NNbCL3aauA7uwCuWu0vq9mR58DEh0d7A2FO1aUyqJobbCLwnt3/mZKcPWny2BoZHhsUfJNrRTfT2GFi2pmPrAmgfCPPDp3r5VkIRNyQQCGrxSuks8PWIGBv2h7ow7hoIFQCk5q+MDc0YFoFMFg8jxWILH3poX09O3iqO8nruBWCfMooPRGVgEqVpnV5TB8E58omKHI8R6zkL+QY1j1ULjCd6BfVKslKON4GIRhxw0MlQS80mtjXCJZyAc8QnAPDQw0a0m2VAMayd3QEO6mA6GR1vEtmxlHQGwUTuQNNynV1D5UVmKdZJyhrZG/KboaHVAKFhSDRCKKu5wTHtZSaPpoJZJaHumZEWKuHWN1DZ/OMQ2E5y+FJk7psQ5mZ4SFZn21SELGewfjSJ9ND8pScDROoCPQb57E8bZ7ITQX79pdNd5JMs/zxxfTQqOFtFSuthqgjPA+/G9c0ypveFIdr/YK9s9ngRb0FKFpZBVCBY22oyFQYhyiaWV+US9BxtWDrgJOtW/DSTPaH5RokfW/Mvwxv2DYbILLwvpoTcTdtYkCQn+jX8xl2Eut0h8CdD1vLv1ZBT7lBgQAtpjdsfwk/LNSI+vcSQEBI+jK8fcRVQzJbj3e5QhKIetsiZuzeOR0z7ryu9/tZPAy5f8fm1TwExgEW3/5H4yf+rfgDZAgsnFNUSi8AAAAASUVORK5CYII=",
+   "www.sharkninja.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEUAAAD////R0dGCgoKGhoatra3CwsKJiYn5+fnX19dKSkp2dnY1NTVgYGC8vLxxcXHw8PDLy8srKyve3t7l5eWmpqYcHByPj498fHwmJiafn59oaGhXV1cJCQlQUFA8PDwWFhaTYCJxAAABw0lEQVRYhe2V27ZDMBBAE4oEUSTqTv//Kw+dqFx1rfNsv2VkdiQzAqGbm5sbJ/W6rv2/s9Mo4EIITqPsDE7RTpOrEyHWGulZiRXiSYYfMKbq1MQOIVRgHVJAPJTjRJkL0kBNf1XYomSqgIyXgtbOl4seAiwuBXJS0D6zpKAwGLQtYFxcCDqY0sHoPRbniqcAP/2CGE7+DCy0XC0B7r2CQHlnoD7OTBXEXgHUoHwjG1WAG59ANgF9+gRcHmzuEUzHEiR+sNohCBCBWtZuAVLamPAq7G2B7JTII5i0D2F7GM6GAEVnLR0CxLBBlRqCWW5idQvQOzJeAo+6ADEwUI9ga56Wa4Iy1QVogHjiE+yMDRXnLgwBgloS1vkF21bX7ns1mAJ51PxSsJNDa+PJEKAM4uSXAPVnyTQBUu8dTTAHoWYoPYKaewTt90MBYEpqCdR+UQXLp2zJ8RWs1H2IO41L0MsEXnRLXbNBeMq48+IOwYBdkMklOA5Yi9XmT+ED/HkswXc57RBDYaYTecHZguP60fsgb4iWL447Efpe+429sB3bGSMqSkJIKWiRntEq3hi0mSy2Yx/mfGKMLetsP7q5ubn5yR8CDxNRzgbkvQAAAABJRU5ErkJggg==",
+   "www.mccain.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAflBMVEUAAAAAAAH/7gH/8wH/8QH/9QH/9wH56QH87AHWyQHj1AGkmQEJCAHw4QHSxAHq2wG9sQGDegHdzwEZFwDEtwHKvQGJgAFrZQGbkQFbVAFKRQEwLQBkXQEiIACuowEmIwBRTAA1MQA8OAF6cgF0bAFDPgEsKQERDwEVEwCUigHD+AH0AAADQklEQVRYhd1XabOiOhBNZyFhCYSdIEYEEfn/f/AlXHWcmTvjnZtvr61Ci8o5fXpJJyL0RQOANuPtV5d/QoAgl5n+PgGCpMNF76PgaEh99lCAzoqYkwce+pR1pQce6Ug0iQcBtFJeAL7PkOQi0h54dOtY6FFFhE6GVZMHHs61XxXRUuDu5qNAZ7zxySG0Iru4dvg2QUMKDR59kMQs7X36qFRMXX1ycA2J8dhKtoqZ6HwEIM2lVxXRTLLWqw26oBh9BIBhqddARCFRRx8Ba0aNRwoAJs43DwF2L2I5e8ARzEHmNRAhDqLJYysDqCD1KALAGjL1OFS+IQTQOaPxjgTo53/f1YBGSe1WcsAxdZPtnxlmwQc3jmAJefxGQfLJ7IaOyn7XX4v49CaCpbtcYZ+ePxaCIdHR4sdadMc3+KQRWdVM6HUAw61idWL9V9yU8K4OupKEF/EILxSHIjAASyXM9S0eJUcdR4xJ1d6eK/ss2GBS2Bwc/n0V4XipOKPF1pe7DrhI1k4V/ulw/RuNQ2lTcCJNe7axQ8P5rITzD09sspbHw7T8gcAtWpoqw7xuxiPEghfS4p2c2+kw9Xq45Ftsqrr4k4L969rGIbcJnSuBaa0XC2ssTFVhEUmOKWFB8BrQXSC6d4GzUscZFZnEGBdVWkSZxWESWCMUc5lF4YvqR3btr6S8Lrp1IlVqwRQ7o9S6ZIxyGRV1ZeItv7R6fKLdB9bTpC95Z1QdWmeSCyHwh1FiHzw03Za3w7hMh2O5wsMfgtMyto3NiYNxQXcjLsIgwNyKxqIOBSO8btdHfp5VHKxKF5lbzQjZsVhw6XSqeJv1UFkCOdq6RpzhIl9W9FM3qoBZHKFCcIuyWamV6fKL7g/lnsdkk2FIs8m6nJpaUhbFwyF56aLU5bJIHayZ23G5lskjn3tqNp4OhqanPdhysHUlUuX9+iTYtrnV/fn04Q8eZbxbkstUHyqmyo/usDuyUZHg1Y9zEu4leO2jxwOSRqYj9GEQr893cB26VF0/7cDfOrJUob1YDRHNX9nhtnz1zgtj704l+fJv7RHcVxmcbSIb4ZeXX8S71aiMRbr4HO03PY/r+3V/keBzP71nwZPj/27/ASWYNDy0oZTGAAAAAElFTkSuQmCC",
+   "www.citadelsecurities.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAFVBMVEVHcEwALm0ALm4ALm0ALm0ALm0ALm05tU5cAAAABnRSTlMA+kLCgGcnQfFFAAAAZ0lEQVRYhe3SQQrAIAxE0cTU3P/IpSA4CE0WWbTKvO3ED4WKEBENDb0uwROfVPGsw+IdF8MFA24M7BrQaQ3AsgTgkXxPY/mBh55AfMHABgGX9KDFJD+ouoqyT0wxcEbAiuq/MhH9xA0lsyGi5hCeOAAAAABJRU5ErkJggg==",
+   "clearstreet.io": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAWlBMVEVHcExLP+IzJ9MqHsw4LNdGOtpRReJUSN0tIs4/M9hhVd4uId7///8qHswtINwsH9YPAMsSAdghEdH9/fu5t+zp6PnBv+41KNv6+vpoYtualuXU0/M+M9iEf99pCcGIAAAAC3RSTlMA+fHyzFG5KbKPECp236AAAALQSURBVFiFxVfreoMgDNXW2ovlIlWx1b3/ay5cRMDgaPtj5+u3rZNzEkgMSVE4nK6X6piB6nI9FRucL4QQRlgOYB2pziEf6IzRbDDKyMWj346K3rwDEGHOiRuYf4+uJVaF4yd8AGPL/j/jg0Klz/9jPuzirB3Y4wuxq6Bc2HFAtO3z2bYibYHdihNhKfL8mu6A6TWDSMKFU3HFHFCmu/7u0HcJR+i1uMQCq+kQuCNVUQUCsekQiCOH4uCOgCZMI45QRIDSHdMbR5yCXD1oM+laos0W6PH/IgI0FOin7vXzJBxAnj+vbgqfulPYCHhELgTREIJHQogApQKILCDGsEIMhASlGwEqUsStkGCIgKqW4SruEGkzlhBgzk0+qw0PUz+O/TSoY5m52x7DBSAReVta3kNhHOEzqp/6q1UqBYdU3AhAFLreLNTUcaGO61cr9Bj7AQmjSiTHs7g/VMzgV6SbzERHxPFweCOV898FSKShy8TwEkgmUtHyTGBRWPIgB4k8+FpAJdIXW1CJNGSjSyTSV2H8fwHaDn0qhyM8sJdJRQHOtzR1b8R4o6mXpQpDOpHigqLKbGZBMf2fV9L8yGeVtNyiytCiChcz+ClzyrrUZT0VRtjxRsgjDsvF8mceeEIe8YNE+vhy3Qd+N77TYGB3I/RHPK/FgeN1YTxAk7VmIlHX+n6TBeQgkQ7Q5vkCKmgcd8SYjjOxWhpNGlzPsSPaNA8y2QhAo3myfaJ5m9a3YXXEM72pqQ2MX9L+bRX8F0o54pu27NWBRt6KonaN4iIRNhoEoy8OqHb/vLjQ2HkscUFYMmtWeiP11LS4YDRAjsmtiGE3nnG1ujZDUxm0z3YylHbCNNMofJOK3gQr52Xsm+NJwJyHXEZVaWfSaNW8Do7l5qF1ROoP25JhQXnzZtd6xpZQw8UeNbKOhu96ltmjcyPnOhq+zfhfV2UGqtof/38BxxnQ4+KgpiAAAAAASUVORK5CYII=",
+   "www.pimco.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEXt7e7q7O7t7e7t7e4CLV719fUACEb///8AHFKHkqbU2uGuusg8SWtYZIFwfJXIztdkC/+LAAAAA3RSTlPs+dgX+O0IAAABd0lEQVRYhe2X2XLDIAxFTUESu///bwtNwBNbRDjuQzvj+5TMmOPDJvDydTGL0peiluUaYLkBvw8APvMAxaRgqYSnvAJAIxtrYnKr5hg7A1idQTQttqT9QBuzJ3kMiHy2DRBrDLb/iOkwHMdZAPDPBujq08qH3KUwaZAAugOsexgT6Yy9UzsHbh1sBq3LQK47ZBFwMPix6ATrQQAwBnVkuoIjAcAabArWSADWoKyQPpkvwzhtoFVsAC8AeAOtpwEDA0j2msEGUBcNLF0bA3kaeQMYYGcNFIW2kMSlPFiJ5lla0ie7sbRvArh+tBu39m5X1eYMyD9rI+Z9VZQNAAjc6P2igSrlzLv4aI8YjnVdMKBo8VFRLcZAx6ouGVDte2XYFDTTXDaoZ0PKYSXu7RMG9aysh834eJ3fjfOA0W68DW6D/2rwGaBsPdeveX50Px0D1JrNdtFE41b1HiFfdeP7j6q9QTjmXBdOXfU5wOncgD8C4D7U5rN8A/wDOT4r9h7YAAAAAElFTkSuQmCC",
+   "www.kubra.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAASFBMVEVHcEyAvACAvAADfrNTY3IGfbIDfrNTY3JtqjKAvACAvACAvACAvACAvABTY3JTY3IDfrNTY3IDfrMDfrNTY3JTY3KAvAADfrNc5TF/AAAAFXRSTlMAHe7zQTGGhgvTZzywjOEdvrBVGGYwoKLPAAABgElEQVRYhb3X63KCQAwFYBYUASti7W7f/01rR/ZqsjkbZ8zPDn6b5kTArvN1P4J17+gafweoNh5AavhmPg4C4/S82EwqIBy/9EYBDON+5Xl2GmA7Pq+bLr1TAKH7x/FOAfjspi/nFEAc3uw0QMhuP74RSLJzGiBkF49vAbLs2oF0dZwC8NmZiysLAYrVaQaI7FqAjcquAfDDo48XgZDdwny8DoTsDDE8AAjfu9fsEKCaHQCMxde+EfDD47KTAH88m50A+OKzg4AzcHwFqKwOBAjZSUB9dT4BvP0v/Je8QgIAbRED+FcGqAkKON2u+DBJwK4HeJg0YC3cBAfY9QdrggViE13zLW0HrD1VHykAECfBJ1oHHk3sf2PvjRKQJIo/2jIgmQQ5TACoJ4oA1bXCAGtDE+UwUcDewoNafskigdiEEV/zGCAmusw6IK6V8KrLA8SNohFIE+11QLlW7UByo1iYnzwSkDWhArJEdYBdQ6LED08ESJrQAskwy7oewMqBP5UAwdDRDYSMAAAAAElFTkSuQmCC",
+   "keplercommunications.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAclBMVEVHcEwbDikbDikbDikbDikbDikbDikbDikhHjkbDikbDilxGeL///8hpv8MAB8ZCiYAABIZABYhq/9kXWwVDRny8vMeaKYcQG3KyM3m5edLQ1RnF8yKhpAsDk5zbXpIE4tYFa6Dfogfitc6EW19eIQdV44E+CJhAAAACnRSTlMAiGniyROpRPkyrkhsWAAAArRJREFUWIWlV4lyqzAMBAwBHIIxEPKao7na///FZxswkrGxO9lOZ1qGXaSVDymKHMjyeJcSKkDSXZxnrvfsyGNFhSBxGUxPVmwFRpIQdhZTZuVLCRp7U0lc5AnFdhRZ6uGLINKNIBJ39BDOIOIQtkRs5+9C+ZTubHxv+hDpR9+3xoDz78WPB4YPqPx9f98/vBKoFhni3y57gXvvkYDrARjY08d+xOW9rZDaEujpfb/gcduUSNYJ9O/LHmHTisKswJQ8xt2pwHQl5gfvNV1acXPHYDjAbw8L/+11YTp/+PCi3PTAU0wi+eX8/aE9DJzDKviXUwkslALt68T1OhDZBy3o+QSVAoe2fRV8KsbbtxTHHPQiUAJSYlBW3P37SSKLckNASBx+OfNHPyJf9rEWEBKvIuhwpLKQ+iCBAq3wMgy7ZSMCgcMswOq6xoR6hA4w1UWwCbCi6zqYTN2cOwWdIonohkD9XVXV8rW66f5VEl9PzSq2BbqqOs4C4usT/bsBeYUKIDrMKgJ/D4fWIbDQfxrsKolAL8CLV2sTqJtipB9/6sZYIARdSJyfRgkkoL/+xMErpMaNxPmvzAMKNN1ErxuTTeVCMq9kLq1AAkcZ/HUV/Ihk2UwzmLQCCMjfa2Ony82UrR8yfjoxKPDlFsiiyNaS8fH10USVwtMuka7uZQRo4tFqYgwOVZcAKqP5RgmOdacAQ+sQJULWvYFNAO0EdEAk6GrbEIBbGe5Fa3tjF4BRdLOEbnMKlwA+UNgShfqX2DskAHa+Xp8wZ5HIVeHMKOqSHD2i8N+snHgioJyEvaJlPfuBmm5fl2+JLseNYnCjPWPVcH/a6v5Rwdquf9rufz5wBNcid/FDhi66OXRFzqFTI2D43HTCmX1QFGGjr0IZr8xI/zB8K2R5IsZ/EQsR43/iHv//Aww5kWPDKzZQAAAAAElFTkSuQmCC",
+   "www.infrastructureontario.ca": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAclBMVEX///8ODg4UFBQICAgVFRUQEBAREREPDw8NDQ2KiopHR0eDg4MgICAqKir09PSxsbHV1dXHx8dqamq5ubk1NTXBwcGXl5d4eHg+Pj7a2tp9fX0aGhrj4+OkpKTy8vJnZ2dPT09dXV2fn583NzeUlJRKSkqB7X4MAAAAyklEQVQYlSWP0ZaDIAxEQwIICgKCQmWx1bX//4tLu/OQc2YeMnMBun6cznlqfoavjsmiYGyQ5uk/fj6lUgKxXxpDDzZkNhmimiyn5YB5lFvwXk/R+5ZsBG/UepWXO3TScWQaItLiiz2vX+O2qjK4QdRtDfm5RFdILD1AZu7Ha3+0IoVcIHLkva6UkElIzP2p5IMJ59udxFm9ey1DJO3CbRWnFAEaV5zZtr4HVKwPgyNXUpSSJGJn+LLq0VYiNCWHf1zwTe/7dK0f/D/oWg01c8YNVwAAAABJRU5ErkJggg==",
+   "www.munchkin.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEX////kICvkGyfiAADjABDmPEP3ysvjDh776enuiY3jABbzsLLjAAnlKTP40tPjFiP98/PwmZz529zxoaPyq63++fn0tbf64eLrbXHnREvlLjfnTVTse3/pW2HpY2jvlJf2w8UQStMnAAABkElEQVRYhe2W3ZKCMAyFaVOshkKRuiryo+//lKsrLR2lELq3nMsM55s0TVKSZNOmkCpzrfNb02ZllP2UA2rOuZYIXbHaXjDBmZOG/med/w6e/SWJ1Rp/q9inOKw4xv3b/xTsqf4CpvyM51RAzicBDO80fyY8k5ZyxAHtKm6jQ6rr4VCDtikYir8aKwDvnC8NDlVIKQCDzv+wsascIpSmbqXN36vZUFexIwAae2LlBc/vtDAjANKhhrr3guVQGMTuuNTTFiAPftRVVkuoHxEAv7k5NHPFXAY801Azk0UBPC80TKABZmYzUET8k3YAflsHOGUvmd7NBROhwZgGWJWd63QRBUiS3rY6nuMAiQXoLhLgxhUiAZW9UnWJA+ztXASGexFwsRmIRxzgjP8E2A+Ymt4MSwDjtn5gyy8AjFstoR3tAG25/1SVpa6TGR4XjijhSwq9Vy+049PAy/gp2U77yQAVeiiJgPHZigNAoIJUwIyfApCBJqYBOEI7+6ORKzEjBbVZeON3cyqmd8imTZsG/QJOMxMM8H5MiQAAAABJRU5ErkJggg==",
+   "www.fragomen.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEVHcEwkNkUAnNwAm90AnN0A1v8SdKAkNUUlN0YAnNwAnuC6X86LAAAACHRSTlMAWbZZgALc5nIDDBwAAABXSURBVFiF7cxBCsAgDETRaFtbc/8D66K4cCAg1E35n2wCwzN7S89SyeYAAAB2AbdM4gAAAD4CjjJ3SlcIuHv1Oq5/UgzoHgAA4C9AltaAHK0BAAAANgANbCM72/ekkMoAAAAASUVORK5CYII=",
+   "www.ixl.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAflBMVEX///+y5RX4wwGw5ADM7X34wwAAp9T4wQB6xeL978wApNP72XAAn9H524D4vwD7xQHL5vL168zYsAHluAD//vjo0H/88cf++eb61nqq2OttwOD76rH52nvv1X/+99v4yz775pr4xh386KT834r51Fv4yC/vvQP512Xb7vb++u0kL/N5AAABrElEQVRYhe2X21KDMBCG19WYYm2qgEULcipt7fu/oJvDBlqZAYYLdYaPXiRL+PfPYZkCdzOBReAvCNzPBB5mAgsLC56PlWUPkGYbJtv5ATb4+UboRnorsHqyPAPkhZIOVSTufmljURiGkb5x/inwaCAByFGiRci1vR1Upr8lgQgFIsf7BWBXSRqlL1S1DlyENH0SiHBLrQEBSBUyxxwgXrs+CdDzOOgAoNb+zSWrGDY2Pzk4mfzDDvSisQVV7rgtseDWoABslMtKP7cisgoOzssIAZq3cFvhvdSwlqMdADQ8c+dElkACox0AJA120c9PcwAH1XWAAUx0UEpx5eAYTHOQXuenrCKZ4kAfZ7sJiitDNXE22gEVlMuFdcGVoZpsrINLobgeS6j5JNJRFmKUg/jI51Blcbv2VI1Rez4NmPUJ+OqjedDzkBTSV+Np65y5Ae99AmfOj1XgVoQdhFqhsze9AlSJzp99nZiQCWgBUhAtXmD/7N+JbSVL/+aL7QkSWiA88b52V/PrxUF+A8/FL3JiA6+GoEN+ux0LC/+Y2X/3Z39w/P430yIwX+Abv5cn9Gz5Hn4AAAAASUVORK5CYII=",
+   "www.walterfedy.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAHlBMVEVHcEziIhniIhriHBXiIhniIhniIRjiIRniIxriJBt7bbrVAAAACXRSTlMAtpMXO9hXde1zHymhAAABXUlEQVRYhe1W2Y7EMAgLd+b/f3hpmul9QPdltapbaaSoOIZgMqW8ePEiAuItkgT22SJJANv4miSQ3xLsMoBcPG3jha4+V9wBHEgzrvfDneBk2n+WIF54gi0agYYJjiXJ83huAhCGdqyCWR+VUpuA2Q6STEZHAct6Yl5AXfsxY4VZQK11YkhkMQaZ8WAA4q+SpACbF/pwsvOQNUAG7FeSA+EBVA3VJ0MB3xINwARIQAFURIFuT3IwBDJAcflS2MicUPxHi5BYoJkEsHKtNBIomXyKKGkjKIFTMGVUVhfhcj0FZWMchHkWXHK9+Bh22PgYt8PYhOQVWCz2ER8xtXXfeDPWiYLGSyo0XroA6kOgeeF7y2YETPfiwoyJCvDRkA4ZwaZPtW7iY05c5roSAbGpOgtoUBhluBtC4WsBHXeX8pWAPE5O20W091YMnlSbVZUp8DdPB5zsQu158eJ/4gfhsBS0ZY3KsAAAAABJRU5ErkJggg==",
+   "www.moneris.com": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAKlBMVEVHcEwAZ38AZ38Aa4IAaIAAaYEAaYEAZ4AAaIAAZ4AAaIAAbYMAaIAAZ3+E9zMxAAAADXRSTlMA7NYUdCM0wY+qXQhI8IyuHAAAA3xJREFUWIXdV0mChCAMFAg7/P+7kw1FwZ6e6+TUrSapVBbCcfxncaGVUqCU1kL9s3KDFK0xncSYmFNx/MKHb9Q9oDLrdhtjtJasxES6YOFXNCFbcZxL8N45570PEPFB8ofLPX4G4aO4TqHeXFUHphs4jmJMeVevSZynLU40ER2BeAujBivq7nrGEWAgrOJzN+Fwqe8dVGDm7IXQhcLJsDFD86QE3TTCmTb6LrF+PjnyJWsuWDQNxrIF2OjzZzDgOxA6oyaFsFFsQGmoubengSzkj78hGqYjlDjBQA7Re0YmjfV3ffF/klOM5PIQXiK00AgScKKRpfagobB+drM5pAsBk7r2Qg3g2Th6r9nMQQQBqKhqHv/Irln4Ygp9z1cunR0eWT8NNJ7wr3xjMTIXV75vBEg5RKfP81ozbrAwXkkBWi2AxvR7fW52rYOJIDNDQxtAWZVuYnTEYN7oU474tcbQbgwIAQSOudx2HoJ0xLDGAJICjY//hBPLUnBqwFOEltMepGRhBuBOMt4MNHbAeW/9cnoc/Fu0ymT3Lpgn/NxJQ4wZclxKWlBliuwuSI5jA8SQl2ZTtuNUEGVGNgupHEwy4fN9Qi0UlgnN1R9TBOLPiQFHTi1MOiOhzfQtC1RfjD3yu+rx9Bk401ySQcf7wwJll/OH75cqidK98sfJjHnMaM46KxazJtnOXa09NmE65jqh9D0ZlrY+j55wTkOMI+CAL4IpOn37HGtq4PRXc9+JICQAy/GgBs7ImlnVx7HTdnUuBiZuBYK5QrG5XeHFZwRK4pR5nXUZUraWz6d66e8O2fgsPpm2PbfqQ/DjeQW7r9EBecpO0cjz9KzxWbOkYPp8rj24wseFA49bPTC3w3J01s34LhU6dTdiVwi48ywmjAz7zZYAO/v1dsDSwiX8t7SG4fSbxzR3LY3FDXe+sfLFHlcMo3qXKeBx7QSAcm6dPAtXA2Hg/LCKidAGYDYsjB7+tMwxIrvDeeiJ/LuFat9qaZwTZP99q3XmPcx61l7PL1ttleJKm2Zg69ccsbADGYSn96XZT5MoludnAaRc7fbYXC3gdljC2ccBkv2C4+pu05BW3ZQgpXzeI7r54J9NQP8o+2a+yb6LR3pe+L+DSG8m7K9lruKTXbWNhW/cq4Tr+qXa+S/qLHgBzHRzw/sbXv6+uvUtQiM9TFP9n8kP+Dw9yv2bHG0AAAAASUVORK5CYII=",
+   "www.zs.com": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB7UlEQVRYha2VMUhbURSGP9piQUuxkoqDYJZOWZwkkiFk6loy2CmQgEugQztlFaFDpro96pIHr/Ojs5O2GBwc3lYQBB0clAzBtpSq5XXQgkjPuffc57+e+8738/83N1BQUZK2oyRdC/3+QVE4MCiyI9hAlKSvisKDDURJOg0sSvNRj7LvrkcB8DbIgFGPAXAMrPnsMyXg6vwG3rbs9Dbg6nzU460V7m0gStIySuecfgOYlsY7u3vizGnAFXs+3CTfei9+v7O7N0Axrxpwwvc/weEXF7ytMcRfQZSkiyp8uOmCf3DBQU9A7I0fIxX+89dj0O7MLZnfAQ6/kg8/iuOTs2eMzye919leQgE+NZEHwcGQgNR5eeaKpYULDo7nuLx8aIKDJQEFPv4+GQSHkDtwo6WFC8ozV0Gx31bQv+HURK7DKw3vXeYEnJ2/fGMyYErgHxy4FzgYEmi8+M3zJ3/kA6sRPJ01wcE/gUyFVxou+LiIgbjbar4Tp8uvr6OX1anXqlmogbjbanbEaaUByysueKwd0O5A1m01t8XpyjrMV1zwI+0AKAl0W02xN2DsgGc+cNWAorjUZ0OZd+q16mffZVYDcamPfCc8Or8ry0sYl/ocKfONeq2q1fZfeSfggGchcJMBRabO79uAufO7+gteQLUuls9UPgAAAABJRU5ErkJggg=="
   },
   "profileAttempts": 32,
-  "iconAttempts": 40,
-  "started": "2026-12-30T12:18:27-05:00",
-  "runId": "52800809665",
+  "iconAttempts": 38,
+  "started": "2026-12-30T12:22:06-05:00",
+  "runId": "52800907472",
   "trigger": "push",
   "sources": 574,
   "errors": {
    "Job Bank 22221": "ReadTimeout",
    "Job Bank 22220": "ReadTimeout",
-   "Job Bank 22222": "ReadTimeout",
-   "Job Bank 21221": "ReadTimeout",
    "Job Bank 21222": "ReadTimeout",
    "Job Bank 21223": "ReadTimeout",
    "Job Bank technical support": "ReadTimeout",
-   "Job Bank application support": "ReadTimeout",
-   "Job Bank Veeva": "ReadTimeout",
-   "Job Bank implementation specialist": "ReadTimeout",
-   "Job Bank bilingual support": "ReadTimeout",
-   "Job Bank service desk": "ReadTimeout",
-   "Eluta Application-Support-Analyst": "ValueError",
-   "Eluta Customer-Success": "ValueError",
-   "Eluta Implementation-Specialist": "ValueError",
-   "Eluta Bilingual-Support": "ValueError"
+   "Job Bank bilingual support": "ReadTimeout"
   },
   "agencyRun": "2026-12-30T12:18:27.963703-05:00",
   "agencySuccess": "2026-12-30T12:18:27.963703-05:00",
