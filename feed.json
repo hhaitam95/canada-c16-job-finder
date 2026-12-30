@@ -1050,14 +1050,16 @@
     "notes": "Job Bank feed • Location Brampton (ON). Verify requirements and permit support at source.",
     "posted": "2026-12-25",
     "seen": "2026-12-30",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3751095",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
     "until": "2027-01-15",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    {
     "signals": [
@@ -1082,14 +1084,16 @@
     "notes": "Job Bank feed • Location Mississauga (ON). Verify requirements and permit support at source.",
     "posted": "2026-10-16",
     "seen": "2026-12-30",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3698168",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
     "until": "2027-01-06",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    {
     "signals": [
@@ -1113,15 +1117,17 @@
     "notes": "Job Bank feed • Location Woodbridge (ON). Verify requirements and permit support at source.",
     "posted": "2026-09-04",
     "seen": "2026-12-30",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3665329",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
     "companyWebsite": "https://www.shabadtransport.com",
     "until": "2027-01-02",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    }
   ],
   "total": 9,
@@ -1184,15 +1190,17 @@
     "notes": "Job Bank feed • Location Toronto (ON). Verify requirements and permit support at source.",
     "posted": "2026-11-18",
     "seen": "2026-12-30",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3722749",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
     "companyWebsite": "https://www.miratechgroup.com",
     "until": "2027-01-06",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    }
   ],
   "total": 8,
@@ -1227,7 +1235,8 @@
     "bankEligibilityChecked": "2026-12-30",
     "companyWebsite": "https://vicuna.com",
     "until": "2027-01-13",
-    "checkedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:08:30+00:00",
+    "firstSeen": "2026-12-30"
    }
   ],
   "total": 4,
@@ -6311,7 +6320,41 @@
  },
  "Job Bank rolling checks": {
   "channel": "bank",
-  "rows": [],
+  "rows": [
+   {
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "matchTier": "Transferable",
+    "id": "3674300",
+    "company": "Global Fleet Management Inc.",
+    "title": "information systems analyst - computer systems",
+    "city": "Burnaby",
+    "regions": [
+     "Vancouver"
+    ],
+    "salary": "$48.08/hr · 40 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902",
+    "fit": "Review",
+    "notes": "Job Bank feed • Burnaby , BC V5H 2E8. Verify requirements and permit support at source.",
+    "state": "Active",
+    "bankRef": "3674300",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://positrace.com",
+    "until": "2026-12-31",
+    "posted": "2026-09-16",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
+    "seen": "2026-12-30"
+   }
+  ],
   "date": "2026-12-30"
  },
  "Job Bank checks": {
@@ -6320,7 +6363,7 @@
   "rows": [],
   "checks": {
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3694671",
     "signals": [
      "Systems",
@@ -6335,11 +6378,13 @@
     "salary": "$37.00/hr · 30–35 hours/week",
     "until": "2027-01-04",
     "posted": "2026-10-13",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3710172",
     "signals": [
      "Diagnosis",
@@ -6353,11 +6398,13 @@
     "salary": "$36.95/hr · 37.5 hours/week",
     "until": "2027-01-05",
     "posted": "2026-11-02",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3679518",
     "signals": [
      "Data"
@@ -6371,11 +6418,13 @@
     "salary": "$45.00/hr · 35 hours/week",
     "until": "2027-01-07",
     "posted": "2026-09-23",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3663125",
     "signals": [
      "Diagnosis",
@@ -6388,13 +6437,15 @@
     "bankEligibilityChecked": "2026-12-30",
     "companyWebsite": "https://www.wecantruck.com",
     "salary": "$37.00/hr · 30–40 hours/week",
-    "until": "2026-12-30",
+    "until": "2026-12-31",
     "posted": "2026-09-02",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3749533",
     "signals": [
      "API"
@@ -6408,11 +6459,13 @@
     "salary": "$48.10/hr · 35 hours/week",
     "until": "2027-01-05",
     "posted": "2026-12-22",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3677552",
     "signals": [
      "Systems",
@@ -6428,11 +6481,13 @@
     "salary": "$37.75/hr · 30 hours/week",
     "until": "2027-01-04",
     "posted": "2026-09-21",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3678619",
     "signals": [],
     "language": "Unknown",
@@ -6444,11 +6499,13 @@
     "salary": "$45.00/hr · 32–35 hours/week",
     "until": "2027-01-07",
     "posted": "2026-09-22",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3748198",
     "signals": [
      "Data",
@@ -6463,11 +6520,13 @@
     "salary": "$49.52/hr · 35 hours/week",
     "until": "2027-01-11",
     "posted": "2026-12-21",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898205": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3740928",
     "signals": [],
     "language": "Unknown",
@@ -6478,11 +6537,13 @@
     "salary": "$51.00/hr · 37.5 hours/week",
     "until": "2027-01-11",
     "posted": "2026-12-10",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3740911",
     "signals": [
      "Data",
@@ -6496,11 +6557,13 @@
     "salary": "$46.00/hr · 37.5 hours/week",
     "until": "2027-01-11",
     "posted": "2026-12-10",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3668985",
     "signals": [
      "Systems",
@@ -6514,11 +6577,13 @@
     "salary": "$37.00/hr · 35 hours/week",
     "until": "2027-01-01",
     "posted": "2026-09-10",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3730693",
     "signals": [
      "Data"
@@ -6531,15 +6596,34 @@
     "companyWebsite": "https://www.crediblegroup.com",
     "until": "2027-01-01",
     "posted": "2026-11-27",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50834651": {
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "state": "Active",
+    "bankRef": "3731220",
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "permit": "International",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "salary": "$39.00/hr · 35 hours/week",
+    "until": "2027-01-01",
+    "posted": "2026-11-29",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3710169",
     "signals": [],
     "language": "Unknown",
@@ -6550,11 +6634,13 @@
     "salary": "$41.05/hr · 40 hours/week",
     "until": "2027-01-05",
     "posted": "2026-11-02",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3746087",
     "signals": [],
     "language": "Unknown",
@@ -6565,11 +6651,13 @@
     "salary": "$52.00/hr · 37.5 hours/week",
     "until": "2027-01-08",
     "posted": "2026-12-18",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3717129",
     "signals": [
      "Data"
@@ -6583,11 +6671,13 @@
     "salary": "$45.00/hr · 37.5 hours/week",
     "until": "2027-01-10",
     "posted": "2026-11-10",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3748330",
     "signals": [
      "Data",
@@ -6601,11 +6691,13 @@
     "salary": "$50.00/hr · 35 hours/week",
     "until": "2027-01-11",
     "posted": "2026-12-21",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3752016",
     "signals": [
      "Systems",
@@ -6621,11 +6713,13 @@
     "salary": "$36.50/hr · 32–40 hours/week",
     "until": "2027-01-18",
     "posted": "2026-12-28",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3751095",
     "signals": [
      "Systems",
@@ -6640,11 +6734,13 @@
     "salary": "$36.50/hr · 30 hours/week",
     "until": "2027-01-15",
     "posted": "2026-12-25",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50514570": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3698168",
     "signals": [
      "Systems",
@@ -6659,11 +6755,13 @@
     "salary": "$36.50/hr · 37.5 hours/week",
     "until": "2027-01-06",
     "posted": "2026-10-16",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50224887": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3665329",
     "signals": [
      "Systems",
@@ -6678,11 +6776,13 @@
     "salary": "$37.00/hr · 30–40 hours/week",
     "until": "2027-01-02",
     "posted": "2026-09-04",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50753412": {
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3722749",
     "signals": [
      "Systems",
@@ -6697,8 +6797,10 @@
     "salary": "$54.81/hr · 35 hours/week",
     "until": "2027-01-06",
     "posted": "2026-11-18",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50981721": {
     "state": "Active",
@@ -6713,14 +6815,882 @@
     "salary": "$52.88/hr · 40 hours/week",
     "until": "2027-01-13",
     "posted": "2026-12-23",
-    "checkedAt": "2026-12-30T19:08:30+00:00"
+    "checkedAt": "2026-12-30T19:08:30+00:00",
+    "firstSeen": "2026-12-30"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902": {
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T19:08:30+00:00"
+    "state": "Active",
+    "bankRef": "3674300",
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "permit": "International",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://positrace.com",
+    "salary": "$48.08/hr · 40 hours/week",
+    "until": "2026-12-31",
+    "posted": "2026-09-16",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
    }
   },
-  "unconfirmed": 23
+  "candidates": [
+   {
+    "id": "3694671",
+    "company": "Quantum First Automation Inc.",
+    "title": "Technical Support Analyst – Network",
+    "city": "Mississauga",
+    "salary": "$37.00/hr · 30–35 hours/week",
+    "until": "2027-01-04",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3694671 • Accepts applications without a current work permit. Check live deadline and confirm employer participation.",
+    "applyRoute": "Employer résumé upload form",
+    "applyUrl": "https://www.qfautomation.com/career",
+    "applyPhone": "+1 905-625-3500",
+    "applySource": "https://www.qfautomation.com/career",
+    "applyNote": "Use the official career form and upload the résumé. Include Job Bank #3694671 in the subject. Confirm the vacancy is open; earlier advertisements carried different dates.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "form",
+    "state": "Active",
+    "bankRef": "3694671",
+    "signals": [
+     "Systems",
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "posted": "2026-10-13",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3710172",
+    "company": "Smart IT Innovations",
+    "title": "User Support Technician",
+    "city": "Brampton",
+    "salary": "$36.95/hr · 37.5 hours/week",
+    "until": "2027-01-05",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3710172 • Accepts applications without a current work permit. Check live deadline and confirm employer participation.",
+    "applyRoute": "Email inquiry · confirm recruitment route",
+    "applyEmail": "info@smartitinnovations.ca",
+    "applyUrl": "https://smartitinnovations.ca/contact.html",
+    "applyPhone": "+1 647-535-5500",
+    "applySource": "https://smartitinnovations.ca/contact.html",
+    "applyNote": "Official Brampton company contact; ask for the recruiting team and whether this posting is still open. Same role appeared on CareerBeacon but an aggregator marks it closed; recheck Job Bank.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3710172",
+    "signals": [
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "posted": "2026-11-02",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3679518",
+    "company": "ITECH Consulting Group",
+    "title": "Business Systems Specialist",
+    "city": "Richmond Hill",
+    "salary": "$45.00/hr · 35 hours/week",
+    "until": "2027-01-07",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3679518 • Two permanent on-site vacancies. SQL, requirements gathering, application testing and client support. Accepts candidates without a current work permit. C16 unconfirmed. Direct Apply or phone.",
+    "applyRoute": "Email inquiry · confirm recruitment route",
+    "applyEmail": "info@itcg.ca",
+    "applyUrl": "https://itcg.ca/contact-us/",
+    "applyPhone": "+1 905-604-3088",
+    "applySource": "https://itcg.ca/contact-us/",
+    "applyNote": "Official Richmond Hill headquarters contact. Job Bank previously offered Direct Apply or phone; general inbox/form is an inquiry, not a confirmed application channel.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3679518",
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.itcg.ca",
+    "posted": "2026-09-23",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3663125",
+    "company": "Canamex-Carbra Transportation Services Inc.",
+    "title": "User Support Technician",
+    "city": "Mississauga",
+    "salary": "$37.00/hr · 30–40 hours/week",
+    "until": "2026-12-31",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3663125 • On-site business systems and network support. Applicants without a valid Canadian work permit accepted. C16 unconfirmed. Cover letter required. No application email listed on Job Bank.",
+    "applyRoute": "Email application · verify address",
+    "applyEmail": "harjeet@wecantruck.com",
+    "applySource": "https://www.jobboard247.ca/1573198/user-support-technician-job-postings-mississauga-on-canada",
+    "applyNote": "A separate same-role advertisement lists this email and requests a cover letter. Confirm the current vacancy and inbox before sharing documents.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "email",
+    "state": "Active",
+    "bankRef": "3663125",
+    "signals": [
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.wecantruck.com",
+    "posted": "2026-09-02",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3749533",
+    "company": "F J Construction specialties ltd",
+    "title": "Information Systems Analyst – Computer Systems",
+    "city": "Mississauga",
+    "salary": "$48.10/hr · 35 hours/week",
+    "until": "2027-01-05",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3749533 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed.",
+    "applyRoute": "Email inquiry · confirm recruitment route",
+    "applyEmail": "hr.fjconstruction@gmail.com",
+    "applySource": "https://www.workdirectory.ca/1570190/painter-job-postings-otherson-canada",
+    "applyNote": "Recruitment email publicly advertised for a different vacancy at this employer; ask if they accept applications for #3749533. It is not confirmed as the inbox for this exact role.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3749533",
+    "signals": [
+     "API"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.fjconstructionsltd.ca",
+    "posted": "2026-12-22",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3677552",
+    "company": "Dhatt Transfreight Service Inc.",
+    "title": "Network Support Technician",
+    "city": "Mississauga",
+    "salary": "$37.75/hr · 30 hours/week",
+    "until": "2027-01-04",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472",
+    "fit": "Review",
+    "lang": "Unclear",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3677552 • Accepts candidates without a valid Canadian work permit. C16 unconfirmed.",
+    "applyRoute": "Email inquiry · confirm recruitment route",
+    "applyEmail": "info@dhatttrans.com",
+    "applySource": "https://ai.fmcsa.dot.gov/SMS/Carrier/2048655/CarrierRegistration.aspx",
+    "applyNote": "Public carrier registration confirms legal employer and general business email. Ask for the recruitment route. No exact-vacancy email verified; do not assume LMIA or C16 approval.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3677552",
+    "signals": [
+     "Systems",
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unclear",
+    "companyWebsite": "https://www.dhatttrans.com",
+    "posted": "2026-09-21",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3678619",
+    "company": "ITECH Consulting Group",
+    "title": "Information Technology (IT) Specialist",
+    "city": "Richmond Hill",
+    "salary": "$45.00/hr · 32–35 hours/week",
+    "until": "2027-01-07",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3678619 • Two on-site vacancies. Accepts candidates without a current work permit. C16 unconfirmed. Verify start date and duties.",
+    "applyRoute": "Email inquiry · confirm recruitment route",
+    "applyEmail": "info@itcg.ca",
+    "applyUrl": "https://itcg.ca/contact-us/",
+    "applyPhone": "+1 905-604-3088",
+    "applySource": "https://itcg.ca/contact-us/",
+    "applyNote": "Official Richmond Hill headquarters contact. Ask the recruiting team about Job Bank #3678619; not a confirmed application inbox.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3678619",
+    "signals": [],
+    "language": "Unknown",
+    "companyWebsite": "https://www.itcg.ca",
+    "posted": "2026-09-22",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3748198",
+    "company": "KB Civil Constructors Inc.",
+    "title": "Information Systems Technical Specialist",
+    "city": "North York",
+    "salary": "$49.52/hr · 35 hours/week",
+    "until": "2027-01-11",
+    "posted": "2026-12-21",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655",
+    "permit": "International",
+    "fit": "Review",
+    "lang": "Unclear",
+    "seen": "2026-12-30",
+    "notes": "Official indexed posting explicitly accepts applicants with or without a valid work permit. 3–5 years experience; systems analysis, testing, integrations and security. Live detail page not independently verified. C16 unconfirmed.",
+    "applyRoute": "Call employer for application contact",
+    "applyPhone": "+1 416-398-1717",
+    "applyUrl": "https://www.kbciv.com/contact-2",
+    "applySource": "https://www.kbciv.com/contact-2",
+    "applyNote": "Official company head office matches posting address. Phone inquiry for recruiting contact; no recruiting email verified.",
+    "applyChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "applyMethod": "phone",
+    "state": "Active",
+    "bankRef": "3748198",
+    "signals": [
+     "Data",
+     "Systems",
+     "Integration"
+    ],
+    "language": "Unclear",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3740928",
+    "company": "Clientserver Tech Systems",
+    "title": "Systems Testing Technician",
+    "city": "Mississauga",
+    "salary": "$51.00/hr · 37.5 hours/week",
+    "posted": "2026-12-10",
+    "until": "2027-01-11",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898205",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3740928 • Software testing, monitoring, defect reproduction and documentation. Full-time contract; confirm contract duration. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email application · same-role mirror",
+    "applyEmail": "jobs@clientservertech.com",
+    "applyUrl": "https://clientservertech.com/contact-us",
+    "applySource": "https://www.jobboard247.ca/1584274/systems-testing-technician-job-postings-mississauga-on-canada",
+    "applyNote": "Same-role mirror gives jobs@clientservertech.com; official site also has Canadian HR inbox hrca@clientservertech.ca. Verify vacancy and contract duration.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "email",
+    "state": "Active",
+    "bankRef": "3740928",
+    "signals": [],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3740911",
+    "company": "Clientserver Tech Systems",
+    "title": "Database Analyst",
+    "city": "Mississauga",
+    "salary": "$46.00/hr · 37.5 hours/week",
+    "posted": "2026-12-10",
+    "until": "2027-01-11",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3740911 • SQL and database testing overlap; database design and data-administration leadership are less direct matches. Full-time contract; review duration. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email application · same-role mirror",
+    "applyEmail": "jobs@clientservertech.com",
+    "applyUrl": "https://clientservertech.com/contact-us",
+    "applySource": "https://www.workdirectory.ca/1578423/database-analyst-job-postings-mississauga-on-canada",
+    "applyNote": "Matching vacancy mirror gives recruitment email; official Canadian HR email hrca@clientservertech.ca. Review actual SQL/database responsibilities.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "email",
+    "state": "Active",
+    "bankRef": "3740911",
+    "signals": [
+     "Data",
+     "Systems"
+    ],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3668985",
+    "company": "Canadian Systems Inc.",
+    "title": "Computer Network Technician",
+    "city": "Etobicoke",
+    "salary": "$37.00/hr · 35 hours/week",
+    "posted": "2026-09-10",
+    "until": "2027-01-01",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3668985 • LMIA requested (under review). Permanent full time; network/server troubleshooting and monitoring; hands-on LAN/WAN administration is a learning gap. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Employer contact form / phone",
+    "applyUrl": "https://canadiansystems.net/contact-us/",
+    "applyPhone": "+1 416-213-0672",
+    "applySource": "https://canadiansystems.net/contact-us/",
+    "applyNote": "Official address and contact form match employer; no verified vacancy email or attachment upload. Request recruitment contact for #3668985.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "form",
+    "state": "Active",
+    "bankRef": "3668985",
+    "signals": [
+     "Systems",
+     "Diagnosis"
+    ],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3730693",
+    "company": "Credible Group",
+    "title": "Data Warehouse Analyst",
+    "city": "Concord",
+    "salary": "$70,000–81,000/year · 30–35 hrs/week",
+    "posted": "2026-11-27",
+    "until": "2027-01-01",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3730693 • SQL and Python crossover; requires 3–5 years and database design/model testing, so lower-priority fit. Recent indexed deadline Jan 1; older snapshot Dec 18. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email contact · general inbox",
+    "applyEmail": "info@crediblegroup.com",
+    "applyUrl": "https://www.crediblegroup.com/contact/",
+    "applyPhone": "+1 416-745-9100",
+    "applySource": "https://www.crediblegroup.com/contact/",
+    "applyNote": "Employer contact matches current posting address; recruitment inbox not confirmed. Confirm deadline and role before sending documents.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3730693",
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.crediblegroup.com",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3731220",
+    "company": "Surrey Mitsubishi",
+    "title": "User Support Technician",
+    "city": "Surrey, BC",
+    "salary": "$39.00/hr · 35 hours/week",
+    "posted": "2026-11-29",
+    "until": "2027-01-01",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834651",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3731220 • Strong incident/user troubleshooting match, permanent full time. Employer careers page says no openings despite indexed Job Bank posting; confirm vacancy first. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Hiring contact form · confirm vacancy",
+    "applyUrl": "https://www.surreymitsubishi.ca/contact-hiring/",
+    "applyPhone": "+1 604-498-2888",
+    "applySource": "https://www.surreymitsubishi.ca/contact-hiring/",
+    "applyNote": "Official hiring contact. Careers page https://www.surreymitsubishi.ca/careers/ reports no openings. Do not send documents until employer confirms the vacancy.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "form",
+    "state": "Active",
+    "bankRef": "3731220",
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3710169",
+    "company": "Smart IT Innovations",
+    "title": "Systems Testing Technician",
+    "city": "Brampton",
+    "salary": "$41.05/hr · 40 hours/week",
+    "posted": "2026-11-02",
+    "until": "2027-01-05",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3710169 • Software testing plans, monitoring and issue reproduction. Separate vacancy from previously applied user support technician #3710172. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email contact · general inbox",
+    "applyEmail": "info@smartitinnovations.ca",
+    "applyUrl": "https://smartitinnovations.ca/contact.html",
+    "applyPhone": "+1 647-535-5500",
+    "applySource": "https://smartitinnovations.ca/contact.html",
+    "applyNote": "Official company contact already used for a different vacancy; submit as a distinct application identifying #3710169. Inbox not confirmed for this position.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3710169",
+    "signals": [],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3746087",
+    "company": "Clientserver Tech Systems",
+    "title": "Information Technology (IT) Specialist",
+    "city": "Mississauga",
+    "salary": "$52.00/hr · 37.5 hours/week",
+    "posted": "2026-12-18",
+    "until": "2027-01-08",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3746087 • Technical requirements, systems solutions, testing and quality assurance. Full-time contract, verify duration. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email application · same-role mirror",
+    "applyEmail": "jobs@clientservertech.com",
+    "applyUrl": "https://clientservertech.com/contact-us",
+    "applySource": "https://www.workdirectory.ca/1579267/information-technology-%28it%29-specialist-job-postings-mississauga-on-canada",
+    "applyNote": "Same-role mirror lists jobs@clientservertech.com. Official site also lists Canadian HR hrca@clientservertech.ca; verify contract duration.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "email",
+    "state": "Active",
+    "bankRef": "3746087",
+    "signals": [],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3717129",
+    "company": "Snappay Inc.",
+    "title": "Data Analyst – Informatics and Systems",
+    "city": "Mississauga",
+    "salary": "$45.00/hr · 37.5 hours/week",
+    "posted": "2026-11-10",
+    "until": "2027-01-10",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3717129 • Fintech software and SQL experience crossover; data science/warehouse/database design are less direct. Permanent full-time. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Employer careers page / general email",
+    "applyEmail": "info@snappay.ca",
+    "applyUrl": "https://www.snappay.ca/about/careers/",
+    "applyPhone": "+1 905-279-1717",
+    "applySource": "https://www.snappay.ca/contact/",
+    "applyNote": "Official general contact and careers page. No exact-vacancy recruiting email verified; review requirements before applying.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "inquiry",
+    "state": "Active",
+    "bankRef": "3717129",
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.snappay.ca",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3748330",
+    "company": "Cen-Ta Technology Inc.",
+    "title": "Information Systems Analyst – Computer Systems",
+    "city": "North York",
+    "salary": "$50.00/hr · 35 hours/week",
+    "posted": "2026-12-21",
+    "until": "2027-01-11",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577",
+    "fit": "Review",
+    "lang": "Unclear",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3748330 • Systems integration, IT service delivery, requirements and software testing; permanent full-time. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Call employer for application contact",
+    "applyPhone": "+1 416-491-7555",
+    "applySource": "https://www.yellowpages.ca/bus/Ontario/North-York/Cen-Ta-Technology-Inc/101790845.html",
+    "applyNote": "Public business directory phone matches exact Job Bank address. No verified recruitment email. Ask for application route; reference CEN-TA-21222-2026 appears on a listing mirror.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "phone",
+    "state": "Active",
+    "bankRef": "3748330",
+    "signals": [
+     "Data",
+     "Integration"
+    ],
+    "language": "Unclear",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "id": "3752016",
+    "company": "Veracious Canada Inc.",
+    "title": "Network Administrator",
+    "city": "Mississauga",
+    "salary": "$36.50/hr · 32–40 hours/week",
+    "posted": "2026-12-28",
+    "until": "2027-01-18",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601",
+    "fit": "Review",
+    "lang": "Unknown",
+    "permit": "International",
+    "seen": "2026-12-30",
+    "notes": "Job Bank #3752016 • Permanent full-time; server monitoring, troubleshooting and backup/network administration. Direct network hardware work is a learning gap. • Recent indexed official posting explicitly accepts applicants without a current Canadian work permit. Live vacancy and C16 participation not independently confirmed.",
+    "applyRoute": "Email application · verify mirror address",
+    "applyEmail": "info.veraciousinc@gmail.com",
+    "applyUrl": "https://veraciousinc.com/contact-us/",
+    "applyPhone": "+1 416-640-5364",
+    "applySource": "https://canadajobbank.org/network-administrator-5/",
+    "applyNote": "Same-role older mirror lists this Gmail address; official company lists info@veraciousinc.com and exact location. Confirm recruitment address before sending documents.",
+    "applyChecked": "2026-12-30",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "applyMethod": "email",
+    "state": "Active",
+    "bankRef": "3752016",
+    "signals": [
+     "Systems",
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "companyWebsite": "https://www.veraciousinc.com",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Systems",
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "3751095",
+    "company": "Black Pearl Transport",
+    "title": "network support technician",
+    "city": "Brampton",
+    "regions": [
+     "Toronto"
+    ],
+    "salary": "$36.50/hr · 30 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+    "fit": "Review",
+    "notes": "Job Bank feed • Location Brampton (ON). Verify requirements and permit support at source.",
+    "posted": "2026-12-25",
+    "seen": "2026-12-30",
+    "state": "Active",
+    "bankRef": "3751095",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "until": "2027-01-15",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Systems",
+     "Diagnosis",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "IT bridge",
+    "id": "3698168",
+    "company": "TECH GUYS CORPORATION",
+    "title": "computer network technician",
+    "city": "Mississauga",
+    "regions": [
+     "Toronto"
+    ],
+    "salary": "$36.50/hr · 37.5 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50514570",
+    "fit": "Review",
+    "notes": "Job Bank feed • Location Mississauga (ON). Verify requirements and permit support at source.",
+    "posted": "2026-10-16",
+    "seen": "2026-12-30",
+    "state": "Active",
+    "bankRef": "3698168",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "until": "2027-01-06",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Systems",
+     "Diagnosis"
+    ],
+    "language": "Unknown",
+    "matchTier": "IT bridge",
+    "id": "3665329",
+    "company": "Shabad Transport Inc.",
+    "title": "computer network technician",
+    "city": "Woodbridge",
+    "regions": [
+     "Toronto"
+    ],
+    "salary": "$37.00/hr · 30–40 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50224887",
+    "fit": "Review",
+    "notes": "Job Bank feed • Location Woodbridge (ON). Verify requirements and permit support at source.",
+    "posted": "2026-09-04",
+    "seen": "2026-12-30",
+    "state": "Active",
+    "bankRef": "3665329",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://www.shabadtransport.com",
+    "until": "2027-01-02",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Systems",
+     "Integration"
+    ],
+    "language": "Unclear",
+    "matchTier": "Transferable",
+    "id": "3722749",
+    "company": "Miratech",
+    "title": "information systems analyst - computer systems",
+    "city": "Toronto",
+    "regions": [
+     "Toronto"
+    ],
+    "salary": "$54.81/hr · 35 hours/week",
+    "lang": "Unclear",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50753412",
+    "fit": "Review",
+    "notes": "Job Bank feed • Location Toronto (ON). Verify requirements and permit support at source.",
+    "posted": "2026-11-18",
+    "seen": "2026-12-30",
+    "state": "Active",
+    "bankRef": "3722749",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://www.miratechgroup.com",
+    "until": "2027-01-06",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [],
+    "language": "Unknown",
+    "matchTier": "IT bridge",
+    "id": "3749492",
+    "company": "Vicuna Corporation",
+    "title": "information technology (IT) specialist",
+    "city": "Vancouver",
+    "regions": [
+     "Vancouver"
+    ],
+    "salary": "$52.88/hr · 40 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50981721",
+    "fit": "Review",
+    "notes": "Job Bank feed • Location Vancouver (BC). Verify requirements and permit support at source.",
+    "posted": "2026-12-23",
+    "seen": "2026-12-30",
+    "state": "Active",
+    "bankRef": "3749492",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://vicuna.com",
+    "until": "2027-01-13",
+    "checkedAt": "2026-12-30T19:08:30+00:00",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Data"
+    ],
+    "language": "Unknown",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
+    "matchTier": "Transferable",
+    "id": "3674300",
+    "company": "Global Fleet Management Inc.",
+    "title": "information systems analyst - computer systems",
+    "city": "Burnaby",
+    "regions": [
+     "Vancouver"
+    ],
+    "salary": "$48.08/hr · 40 hours/week",
+    "lang": "Unknown",
+    "permit": "International",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902",
+    "fit": "Review",
+    "notes": "Job Bank feed • Burnaby , BC V5H 2E8. Verify requirements and permit support at source.",
+    "state": "Active",
+    "bankRef": "3674300",
+    "bankEligibility": "International",
+    "bankEligibilityChecked": "2026-12-30",
+    "companyWebsite": "https://positrace.com",
+    "until": "2026-12-31",
+    "posted": "2026-09-16",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
+    "seen": "2026-12-30"
+   }
+  ],
+  "unconfirmed": 0,
+  "queued": 0,
+  "failed": 0,
+  "attempted": 23
  },
  "GTA intake": {
   "channel": "intake",
@@ -6750,7 +7720,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "form",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3694671",
     "signals": [
      "Diagnosis",
@@ -6759,8 +7729,10 @@
     ],
     "language": "Unknown",
     "posted": "2026-10-13",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6789,7 +7761,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3710172",
     "signals": [
      "Diagnosis",
@@ -6797,8 +7769,10 @@
     ],
     "language": "Unknown",
     "posted": "2026-11-02",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6827,7 +7801,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3679518",
     "signals": [
      "Data"
@@ -6835,8 +7809,10 @@
     "language": "Unknown",
     "companyWebsite": "https://www.itcg.ca",
     "posted": "2026-09-23",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6847,7 +7823,7 @@
     "title": "User Support Technician",
     "city": "Mississauga",
     "salary": "$37.00/hr · 30–40 hours/week",
-    "until": "2026-12-30",
+    "until": "2026-12-31",
     "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135",
     "fit": "Review",
     "lang": "Review",
@@ -6863,7 +7839,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "email",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3663125",
     "signals": [
      "Diagnosis",
@@ -6872,8 +7848,10 @@
     "language": "Unknown",
     "companyWebsite": "https://www.wecantruck.com",
     "posted": "2026-09-02",
-    "checkedAt": "2026-12-30T17:57:58+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6900,7 +7878,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3749533",
     "signals": [
      "API"
@@ -6908,8 +7886,10 @@
     "language": "Unknown",
     "companyWebsite": "https://www.fjconstructionsltd.ca",
     "posted": "2026-12-22",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6936,7 +7916,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3677552",
     "signals": [
      "Diagnosis",
@@ -6946,8 +7926,10 @@
     "language": "Unclear",
     "companyWebsite": "https://www.dhatttrans.com",
     "posted": "2026-09-21",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -6976,14 +7958,16 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3678619",
     "signals": [],
     "language": "Unknown",
     "companyWebsite": "https://www.itcg.ca",
     "posted": "2026-09-22",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7012,7 +7996,7 @@
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
     "applyMethod": "phone",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3748198",
     "signals": [
      "Data",
@@ -7020,8 +8004,10 @@
      "Systems"
     ],
     "language": "Unclear",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7050,12 +8036,14 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "email",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3740928",
     "signals": [],
     "language": "Unknown",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7084,15 +8072,17 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "email",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3740911",
     "signals": [
      "Data",
      "Systems"
     ],
     "language": "Unknown",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7121,15 +8111,17 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "form",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3668985",
     "signals": [
      "Diagnosis",
      "Systems"
     ],
     "language": "Unknown",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7159,15 +8151,17 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3730693",
     "signals": [
      "Data"
     ],
     "language": "Unknown",
     "companyWebsite": "https://www.crediblegroup.com",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7177,7 +8171,7 @@
     "company": "Surrey Mitsubishi",
     "title": "User Support Technician",
     "city": "Surrey, BC",
-    "salary": "$39/hr · 35 hrs/week",
+    "salary": "$39.00/hr · 35 hours/week",
     "posted": "2026-11-29",
     "until": "2027-01-01",
     "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834651",
@@ -7194,14 +8188,23 @@
     "applyChecked": "2026-12-30",
     "bankEligibility": "International",
     "bankEligibilityChecked": "2026-12-30",
-    "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
+    "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "form",
-    "state": "Verify",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "state": "Active",
+    "bankRef": "3731220",
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Vancouver"
-    ],
-    "signals": []
+    ]
    },
    {
     "id": "3710169",
@@ -7228,12 +8231,14 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3710169",
     "signals": [],
     "language": "Unknown",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7262,12 +8267,14 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "email",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3746087",
     "signals": [],
     "language": "Unknown",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7297,15 +8304,17 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "inquiry",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3717129",
     "signals": [
      "Data"
     ],
     "language": "Unknown",
     "companyWebsite": "https://www.snappay.ca",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7333,15 +8342,17 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "phone",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3748330",
     "signals": [
      "Data",
      "Integration"
     ],
     "language": "Unclear",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -7371,7 +8382,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "reason": "Job Bank eligibility explicitly accepts candidates with or without a valid Canadian work permit.",
     "applyMethod": "email",
-    "state": "Verify",
+    "state": "Active",
     "bankRef": "3752016",
     "signals": [
      "Diagnosis",
@@ -7380,8 +8391,10 @@
     ],
     "language": "Unknown",
     "companyWebsite": "https://www.veraciousinc.com",
-    "checkedAt": "2026-12-30T19:01:08+00:00",
-    "attemptedAt": "2026-12-30T19:08:30+00:00",
+    "checkedAt": "2026-12-30T19:33:22+00:00",
+    "attemptedAt": "2026-12-30T19:33:22+00:00",
+    "verificationStatus": "Checked",
+    "firstSeen": "2026-12-30",
     "regions": [
      "Toronto"
     ]
@@ -9658,6 +10671,7 @@
   },
   "agencyRun": "2026-12-30T13:58:25.158039-05:00",
   "agencySuccess": "2026-12-30T13:58:25.158039-05:00",
-  "agencyMatches": 19
+  "agencyMatches": 19,
+  "bankRecoveryAt": "2026-12-30T19:36:04+00:00"
  }
 }

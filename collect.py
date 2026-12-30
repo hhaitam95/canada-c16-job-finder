@@ -16,7 +16,18 @@ import discovery
 import enrichment
 import threading
 local=threading.local()
+# Share request pacing across search and detail work in each process.
+_rate_lock=threading.Lock()
+_next_request={}
+def paced(host,interval):
+    with _rate_lock:
+        start=max(time.monotonic(),_next_request.get(host,0))
+        _next_request[host]=start+interval
+    delay=start-time.monotonic()
+    if delay>0:time.sleep(delay)
+
 def bank_get(url,**kwargs):
+    paced('jobbank',2)
     if not hasattr(local,'session'):
         local.session=requests.Session()
     return local.session.get(url,**kwargs)
@@ -26,12 +37,20 @@ def smart(board,name):
     return discovery.smart(board,name,get,row,day)
 def clean(t):
     return ' '.join(html.unescape(re.sub('<[^>]*>',' ',html.unescape(t or ''))).split())
+def eluta_get(url,**kwargs):
+    paced('eluta',7)
+    if not hasattr(local,'eluta_session'):
+        local.eluta_session=requests.Session()
+    return local.eluta_session.get(url,**kwargs)
+
 def get(url):
     # Job Bank feeds respond substantially more slowly than ATS boards.
-    bank_request=urlsplit(url).hostname=='www.jobbank.gc.ca'
+    host=urlsplit(url).hostname
+    bank_request=host in ('www.jobbank.gc.ca','jobbank.gc.ca')
+    fetch=bank_get if bank_request else eluta_get if host in ('www.eluta.ca','eluta.ca') else requests.get
     for attempt in range(2):
         try:
-            r=(bank_get if bank_request else requests.get)(url,timeout=(20,30) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+            r=fetch(url,timeout=(12,35) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
             if r.status_code not in (429,502,503,504) or attempt or bank_request:
                 r.raise_for_status()
                 return r
@@ -86,19 +105,36 @@ def bilingual(n,url):
         rows.append(row(n,a.get_text(strip=True),loc,urljoin(url,a['href']),loc,source=n,agency=True))
     return rows,len(cards)
 def eluta(query,market='Toronto-ON'):
-    time.sleep(4)  # A single paced worker shares the search budget between metros.
     base='https://www.eluta.ca/'
-    s=Soup(get(base+query+'-jobs-in-'+market).content,'html.parser')
-    cards=s.select('.organic-job[data-url]')
-    if not cards:raise ValueError('No job cards')
+    url=base+query+'-jobs-in-'+market
+    for attempt in range(2):
+        s=Soup(get(url).content,'html.parser')
+        cards=s.select('.organic-job[data-url]')
+        if cards:break
+        # An explicitly empty, recognizable results page is different from a soft block.
+        title=s.title.get_text(' ',strip=True) if s.title else ''
+        body=s.get_text(' ',strip=True)
+        if 'Eluta.ca' in title and re.search(r'\b(?:no jobs found|no matching jobs|no results found|0 jobs found)\b',body,re.I):
+            return [],0
+        if not attempt:time.sleep(25)
+    else:raise ValueError('Eluta returned no readable result cards')
     return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
 def bank_params(query):
     province='BC' if query.startswith('BC:') else 'ON'
     query=query.removeprefix('BC:')
     return 'fprov='+province+'&fglo=1&sort=D&'+('fn21='+query if query.isdigit() else 'searchstring='+quote_plus(query))
 
+# The interactive Job Bank search normally supplies both the NOC filter and its
+# search term. Including the term avoids broad, slow facet-only search responses.
+NOC_TERMS={'22221':'user support technician','22220':'computer network technician',
+           '22222':'information systems testing technician','21221':'business systems specialist',
+           '21222':'information systems specialist','21223':'database analyst'}
+
 def bank_search(query):
-    url='https://www.jobbank.gc.ca/jobsearch/jobsearch?'+bank_params(query)
+    code=query.removeprefix('BC:')
+    params=bank_params(query)
+    if code in NOC_TERMS:params+='&searchstring='+quote_plus(NOC_TERMS[code])
+    url='https://www.jobbank.gc.ca/jobsearch/jobsearch?'+params
     doc=Soup(get(url).content,'html.parser')
     cards=doc.select('article a.resultJobItem')
     if not cards and text(doc,'#results-count')!='0':
@@ -175,12 +211,45 @@ def task(args):
     func,*args=args
     try:
         rows,n=func(*args)
-        return {'date':date,'rows':[x for x in rows if x], 'total':n,'channel':func.__name__}
+        return {'date':date,'collectedAt':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),'rows':[x for x in rows if x], 'total':n,'channel':func.__name__}
     except Exception as exc:
         print('::warning::',args[0],str(exc)[:155],flush=True)
         return {'error':type(exc).__name__,'channel':func.__name__}
+def paced_search_plan(tasks,prior):
+    # All core terms are searched each cycle. Rotate the overlapping secondary terms
+    # in Toronto/Vancouver pairs, oldest result first, to avoid exhausting Eluta's budget.
+    core={'Technical-Support','Application-Support','Bilingual-Technical-Support','Product-Support',
+          'Veeva','Software-Support','IT-Support','Support-Engineer'}
+    secondary={}
+    for key,args in tasks.items():
+        if args[0]==eluta and args[1] not in core:secondary.setdefault(args[1],[]).append(key)
+    def order(pair):
+        keys=secondary[pair]
+        return (not any(prior.get(k,{}).get('error') for k in keys),
+                min(prior.get(k,{}).get('collectedAt') or prior.get(k,{}).get('date','') for k in keys))
+    # A missing result is prioritized and never silently deferred.
+    chosen=set(sorted(secondary,key=order)[:5])
+    run={}
+    deferred={}
+    for key,args in tasks.items():
+        previous=prior.get(key,{})
+        if args[0]==eluta and args[1] in secondary and args[1] not in chosen and previous.get('date'):
+            deferred[key]={**previous,'deferred':True}
+        else:run[key]=args
+    return run,deferred
+
 def batch(tasks,n):
-    with ThreadPoolExecutor(n) as pool:return dict(zip(tasks,pool.map(task,tasks.values())))
+    deferred={}
+    if any(args[0]==eluta for args in tasks.values()):
+        tasks,deferred=paced_search_plan(tasks,discovery.load('feed.json',{}))
+    with ThreadPoolExecutor(n) as pool:results=dict(zip(tasks,pool.map(task,tasks.values())))
+    if tasks and all(args[0]==bank for args in tasks.values()):
+        retry=[key for key,v in results.items() if v.get('error') in ('ReadTimeout','ConnectTimeout','Timeout','ConnectionError','ValueError','ParseError')]
+        for key in retry[:6]:
+            time.sleep(4)
+            results[key]=task(tasks[key])
+    return {**results,**deferred}
+
 def jobs(directory=None):
     # Group overlapping searches by occupation. Keep targeted searches for cross-category titles.
     sources={'Job Bank '+q:(bank,q) for q in ['22221','22220','22222','21221','21222','21223','technical support','application support','Veeva','implementation specialist','bilingual support','service desk','integration specialist']}
@@ -195,7 +264,7 @@ def jobs(directory=None):
     dirs={('Built In Vancouver ' if p.startswith('https://') else 'Built In ')+name:(builtin,p,name) for p,name in (directory or json.loads(Path('employers.json').read_text())).items()}
     atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
     atslist.update({'smart '+b:(smart,b,name) for b,name in discovery.load('smart.json',{}).items()})
-    return [({k:v for k,v in sources.items() if v[0]==bank},2),({k:v for k,v in sources.items() if v[0]!=bank},1),(dirs,4),(atslist,7)]
+    return [({k:v for k,v in sources.items() if v[0]==bank},1),({k:v for k,v in sources.items() if v[0]!=bank},1),(dirs,4),(atslist,7)]
 
 def norm(s):
     return re.sub('[^a-z0-9]','',re.sub(r'\b(inc|corp|ltd|canada|limited|technologies|corporation)\b','',s.lower()))
@@ -233,8 +302,8 @@ def detail(job):
         time.sleep(.45)
         for attempt in range(2):
             try:
-                fetch=bank_get if bank else requests.get
-                r=fetch(url,timeout=(20,25) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+                fetch=bank_get if bank else eluta_get if host in ('www.eluta.ca','eluta.ca') else requests.get
+                r=fetch(url,timeout=(12,35) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
                 if not bank or r.status_code not in (502,503,504) or attempt:break
             except (requests.Timeout,requests.ConnectionError):
                 if not bank or attempt:raise
@@ -250,8 +319,21 @@ def detail(job):
             ref=re.search(r'Job Bank\s*#\s*(\d+)\b',content,re.I)
             if not ref or not re.fullmatch(r'/jobsearch/jobposting/\d+',urlsplit(url).path):
                 return {'state':'Verify'}
-            if ref[1]!=job['id'] and not re.fullmatch(r'\d{12,}',job['id']):
+            if job.get('id') and ref[1]!=job['id'] and not re.fullmatch(r'\d{12,}',job['id']):
                 return {'state':'Verify'}
+            # Recover a queued URL whose previous search metadata was lost.
+            # Accept only public identity fields on the exact posting.
+            if not job.get('id'):
+                main=s.select_one('main') or s
+                title=text(main,'h1.title')
+                company=re.sub(r'^Employer details\s*|\s*This link will open in a new window$','',text(main,'.business'))
+                location=text(main,'.city')
+                recovered=row(company,title,location,url,content,jid=ref[1],source='Job Bank feed')
+                if not recovered:
+                    return {'state':'Verify','bankEligibility':'Unverified','bankRef':ref[1],'reason':'Posting identity or profile match could not be established.'}
+                job=recovered
+            else:
+                recovered=None
             out={'state':'Verify','bankRef':ref[1],**signals(job['title'],content),'bankEligibility':'Unverified','bankEligibilityChecked':date}
             out.update(enrichment.bank_fields(s,content,job))
             m=re.search(r'Advertised until\s+(\d{4}-\d\d-\d\d)',content,re.I)
@@ -275,6 +357,7 @@ def detail(job):
                 email=re.search(r'\b[A-Z0-9._+%-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b',apply[1],re.I)
                 if email:
                     out.update(applyMethod='email',applyRoute='Job Bank advertised email',applyEmail=email[0],applySource=url,applyChecked=date,applyNote='Application email published on this Job Bank posting; recheck before applying.')
+            if recovered:out['candidate']=recovered
             return out
         for tag in s.select('script[type="application/ld+json"]'):
             try:data=json.loads(tag.get_text())
@@ -299,64 +382,122 @@ def detail(job):
     return {'state':'Verify'}
 
 def verify(output):
-    now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
-    supplemental=[j for j in discovery.load('jobbank.json',[]) if eligible(j,True) and day(j.get('until')) and (today-dt.date.fromisoformat(j['until'])).days<=7]
-    queue={j['url']:j for j in supplemental}
+    stamp=dt.datetime.now(dt.timezone.utc)
+    checked_at=stamp.isoformat(timespec='seconds')
+    old=discovery.load('feed.json',{})
+    previous=old.get('Job Bank checks',{})
+    prior_checks=previous.get('checks',{})
+    queue={j['url']:j for j in discovery.load('jobbank.json',[])
+           if eligible(j,True) and j.get('until','9999')>=local_date(j)}
+    for j in previous.get('candidates',[]):
+        if j.get('url') and j.get('until','9999')>=local_date(j) and bank_relevant(j):
+            if day(j.get('seen')) and (today-dt.date.fromisoformat(j['seen'])).days<=14:queue.setdefault(j['url'],j)
     for group in output.values():
         for j in group['rows']:
-            if group['channel']=='bank' and not bank_relevant(j):continue
-            if group.get('error'):
+            if group['channel']=='bank':
+                if bank_relevant(j):queue.setdefault(j['url'],j)
+            elif group.get('error'):
                 j['state']='Verify'
-                if group['channel']=='bank':queue.setdefault(j['url'],j)
             elif group['channel'] in ('ats','smart'):
-                j.update(state='Active',checkedAt=now)
+                j.update(state='Active',checkedAt=checked_at)
             else:queue.setdefault(j['url'],j)
-    def check_subset(items,workers):
-        with ThreadPoolExecutor(workers) as pool:
-            return dict(zip(items,pool.map(detail,items.values())))
-    bank_urls={k:v for k,v in queue.items() if urlsplit(k).hostname in ('www.jobbank.gc.ca','jobbank.gc.ca')}
-    # Bound detail work on a slow source. Rotate unchecked discoveries before older checks.
-    prior_checks=discovery.load('feed.json',{}).get('Job Bank checks',{}).get('checks',{})
-    def priority(url):
-        prev=prior_checks.get(url,{})
-        return (prev.get('until','')!=date,prev.get('attemptedAt') or prev.get('checkedAt',''))
-    selected={u:bank_urls[u] for u in sorted(bank_urls,key=priority)[:30]}
+    def is_bank(url):
+        u=urlsplit(url)
+        return u.scheme=='https' and u.hostname in ('www.jobbank.gc.ca','jobbank.gc.ca') and bool(re.fullmatch('/jobsearch/jobposting/[0-9]+',u.path))
+    def age_of_attempt(v):
+        last=day(v.get('firstSeen') or v.get('attemptedAt') or v.get('checkedAt'))
+        return (today-dt.date.fromisoformat(last)).days if last else 0
+    # Migrate unresolved URLs from the old feed even if their source rows were pruned.
+    for url,v in prior_checks.items():
+        if is_bank(url) and v.get('state')=='Verify' and v.get('until','9999')>=date and age_of_attempt(v)<=14:
+            queue.setdefault(url,{'url':url})
+    bank_urls={u:j for u,j in queue.items() if is_bank(u)}
+    def age_hours(value):
+        try:return (stamp-dt.datetime.fromisoformat(value)).total_seconds()/3600
+        except (ValueError,TypeError):return float('inf')
+    def needs_check(u):
+        prev=prior_checks.get(u,{})
+        if prev.get('state')=='Closed':return False
+        # Keep fresh positive or negative observations. Do not renew their stamps.
+        if prev.get('state')=='Active' and prev.get('bankEligibility') in ('International','Restricted','Unverified'):
+            limit=1.5 if prev.get('until','9999')<=str(today+dt.timedelta(days=1)) else 4
+            if prev.get('until','9999')>=local_date(bank_urls[u]) and 0<=age_hours(prev.get('checkedAt'))<limit:return False
+        return True
+    def priority(u):
+        p=prior_checks.get(u,{})
+        return (p.get('state')=='Active',p.get('attemptedAt') or p.get('checkedAt') or '',p.get('until','9999'))
+    due=[u for u in sorted(bank_urls,key=priority) if needs_check(u)]
+    selected=due[:45]
+    def check_bank():
+        results={}
+        deadline=time.monotonic()+540
+        for u in selected:
+            if time.monotonic()>deadline:break
+            v=detail(bank_urls[u])
+            results[u]=v
+        return results
     with ThreadPoolExecutor(2) as pool:
-        slow=pool.submit(check_subset,selected,2)
-        checks=check_subset({k:v for k,v in queue.items() if k not in bank_urls},5)
+        slow=pool.submit(check_bank)
+        others={k:v for k,v in queue.items() if not is_bank(k)}
+        with ThreadPoolExecutor(5) as workers:checks=dict(zip(others,workers.map(detail,others.values())))
         checks.update(slow.result())
-    checks.update({u:{'state':'Verify'} for u in bank_urls if u not in selected})
-    failed={url for url,v in checks.items() if v=={'state':'Verify'}}
-    for url,v in checks.items():
-        prior=prior_checks.get(url,{})
-        if v=={'state':'Verify'} and prior:
-            # An outage cannot revive a confirmed closure or renew evidence.
-            if prior.get('state')=='Closed' or prior.get('bankEligibility') in ('Restricted','Unverified'):
-                v.update(prior)
-            elif prior.get('bankEligibility')=='International':
-                v.update(prior,state='Verify')
-
-        if url in failed:
-            if url in selected:v['attemptedAt']=now
-        else:v['checkedAt']=now
-        if v.get('until','9999')<local_date(queue[url]):v['state']='Closed'
+    # Preserve terminal negatives for curated rows and avoid reopening them on an outage.
+    bank_checks={u:v for u,v in prior_checks.items() if is_bank(u) and v.get('state')=='Closed' and (u in bank_urls or age_of_attempt(v)<=30)}
+    candidates=[]
+    pending=0
+    failed=0
+    recovered_rows=[]
+    existing_urls={x['url'] for group in output.values() for x in group['rows']}
+    for u,j in bank_urls.items():
+        prev=prior_checks.get(u,{})
+        if u not in due:
+            v=dict(prev)
+        elif u not in checks:
+            v={**prev,'state':'Verify','verificationStatus':'Queued'}
+            pending+=1
+        else:
+            fresh=dict(checks[u])
+            recovered=fresh.pop('candidate',None)
+            if recovered:j=recovered
+            complete=fresh.get('state')=='Closed' or (fresh.get('state')=='Active' and fresh.get('bankEligibility') in ('International','Restricted','Unverified'))
+            if complete:
+                v={**fresh,'checkedAt':checked_at,'attemptedAt':checked_at,'verificationStatus':'Checked'}
+            else:
+                failed+=1
+                v={**prev,'state':'Verify','attemptedAt':checked_at,'verificationStatus':'Retry'}
+                # Keep the last proven eligibility and deadline, never claim new proof.
+                if not prev.get('bankEligibility') and fresh.get('bankEligibility'):v['bankEligibility']=fresh['bankEligibility']
+        if v.get('until','9999')<local_date(j):v['state']='Closed'
+        v.setdefault('firstSeen',prev.get('firstSeen') or day(prev.get('attemptedAt')) or day(j.get('seen')) or date)
+        bank_checks[u]=v
+        checks[u]=v
+        if j.get('id') and v.get('state')!='Closed':
+            candidate={**j,**v}
+            if v.get('bankRef'):candidate['id']=v['bankRef']
+            if v.get('state')=='Active':candidate['seen']=date
+            candidate.setdefault('seen',date)
+            candidates.append(candidate)
+            if candidate['url'] not in existing_urls:
+                recovered_rows.append(candidate)
+    if recovered_rows:
+        output.setdefault('Job Bank rolling checks',{'channel':'bank','date':date,'rows':[]})['rows'].extend(recovered_rows)
     for group in output.values():
         kept=[]
         for j in group['rows']:
             result=checks.get(j['url'])
             if result:
-                if result.get('state')=='Active' and group['channel']!='bank':
-                    j.pop('until',None)
+                if result.get('state')=='Active' and group['channel']!='bank':j.pop('until',None)
                 j.update(result)
                 if result.get('language'):j['lang']=result['language']
                 if 'bankRef' in j:j['id']=j['bankRef']
                 if result['state']=='Active':j['seen']=date
             if j.get('state')!='Closed' and j.get('until','9999')>=local_date(j) and (group['channel']!='bank' or bank_eligible(j)):kept.append(j)
         group['rows']=kept
-    # Keep negative checks so the separate curated list cannot reintroduce a closed role.
-    output['Job Bank checks']={'channel':'bank','date':date,'rows':[],
-        'checks':{url:checks[url] for url in bank_urls},'unconfirmed':sum(url in failed for url in bank_urls)}
-    print('Detail checks:',{k:sum(v['state']==k for v in checks.values()) for k in ('Active','Closed','Verify')})
+    output['Job Bank checks']={'channel':'bank','date':date,'rows':[],'checks':bank_checks,
+        'candidates':candidates,'unconfirmed':sum(v.get('state')=='Verify' for v in bank_checks.values()),
+        'queued':pending,'failed':failed,'attempted':sum(u in checks and u in due and bank_checks[u].get('verificationStatus')!='Queued' for u in bank_urls)}
+    print('Job Bank verification:',output['Job Bank checks']['attempted'],'attempted,',failed,'failed,',pending,'queued',flush=True)
+    print('Detail checks:',{k:sum(v.get('state')==k for v in checks.values()) for k in ('Active','Closed','Verify')})
 
 def publish(results):
     path=Path('feed.json')
@@ -374,9 +515,14 @@ def publish(results):
             prior=json.loads(Path('bank-cache.json').read_text()).get(source,{})
         counts=stats.setdefault(channel,[0,0,0,0])
         counts[0]+=1
-        if channel!='bank' and not res.get('total') and prior.get('rows') and not res.get('error') and not prior.get('emptyOnce'):
+        if res.get('deferred'):
+            counts[0]-=1
+            res={**res,'rows':[x for x in res.get('rows',[]) if (today-dt.date.fromisoformat(res['date'])).days<=1]}
+        elif channel!='bank' and not res.get('total') and prior.get('rows') and not res.get('error') and not prior.get('emptyOnce'):
             res=dict(channel=channel,error='EmptyResponse',emptyOnce=True)
-        if 'error' in res:
+        if res.get('deferred'):
+            pass
+        elif 'error' in res:
             res={**prior,**res,'rows':[x for x in prior.get('rows',[]) if (today-dt.date.fromisoformat(prior['date'])).days<=3]}
         else:
             counts[1]+=1
@@ -393,7 +539,7 @@ def publish(results):
             if (channel!='bank' and j.get('until','9999')<local_date(j)) or j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
             seen.update([j['id'],j['url'],ident])
             rows.append(j)
-            if 'error' not in res and j.get('seen',date)==date:counts[3]+=1
+            if 'error' not in res and j.get('seen',date)==date:counts[3]+=int(not res.get('deferred'))
         output[source]={**res,'rows':rows}
     if carry:
         output['Job Bank rolling checks']={'channel':'bank','rows':[v for k,v in carry.items() if k not in seen],'date':date}
@@ -403,7 +549,7 @@ def publish(results):
     if stats.get('bank') and stats['bank'][1]<stats['bank'][0]/2:
         print('::warning::Job Bank coverage degraded. Check feed errors and dated eligibility before applying.')
     if not sum(v[1] for v in stats.values()):raise RuntimeError('No boards responded')
-    if len(results)>=20 and sum(v[1] for v in stats.values())<len(results)*.35:
+    if sum(v[0] for v in stats.values())>=20 and sum(v[1] for v in stats.values())<sum(v[0] for v in stats.values())*.35:
         raise RuntimeError('Widespread source failure. Keep the last published snapshot.')
     verify(output)
     compile_feed(output,now,live=__name__=='__main__')
@@ -414,7 +560,8 @@ def publish(results):
     intake['started']=now.isoformat(timespec='seconds')
     intake['runId']=os.getenv('GITHUB_RUN_ID','')
     intake['trigger']=os.getenv('GITHUB_EVENT_NAME','manual')
-    intake['sources']=len(results)
+    intake['sources']=sum(not x.get('deferred') for x in results.values())
+    intake['deferredSources']=sum(bool(x.get('deferred')) for x in results.values())
     intake['errors']={k:v['error'] for k,v in output.items() if v.get('error')}
     state=discovery.load('discovery.json',{})
     intake['agencyRun']=state.get('agencyRun')

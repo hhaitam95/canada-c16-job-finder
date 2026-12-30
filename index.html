@@ -963,7 +963,7 @@ function drawEmployers(){
 }
 
 
-const agencyTabs=['All Agencies','New','C16 Leads','Contacted','Replied','Archived','History']
+const agencyTabs=['All Agencies','New','C16 Leads','Contacted','Replied','Archived','History','Current']
 const agencyIcons=['Agencies','clock','star','check','chat','archive']
 const agencyOutreach=['New','Contacted','Replied','Archived']
 function agencyStage(x){const s=status(x);return s==='Closed'?'Archived':s==='Follow up'?'Replied':s}
@@ -1017,19 +1017,19 @@ function showAgencies(){
  const rows=[...db.custom.filter(x=>x.kind==='Agencies'),...agencies]
  const history=(feed['GTA intake']?.agencyHistory||[]).filter(x=>!rows.some(y=>y.id===x.id)).map(x=>({...x,historical:true,license:'',permit:'Unknown'}))
  const tracked=[...rows,...history]
- const groups=[rows,rows.filter(x=>agencyStage(x)==='New'),rows.filter(agencyC16Lead),tracked.filter(agencyContacted),tracked.filter(x=>agencyStage(x)==='Replied'),tracked.filter(x=>agencyStage(x)==='Archived'),history]
+ const groups=[tracked,rows.filter(x=>agencyStage(x)==='New'),rows.filter(agencyC16Lead),tracked.filter(agencyContacted),tracked.filter(x=>agencyStage(x)==='Replied'),tracked.filter(x=>agencyStage(x)==='Archived'),history,rows]
  tab=Math.min(Math.max(tab,0),agencyTabs.length-1)
  all=groups[tab]
  tags.clear();tagSets.clear();filterOpen=false
  drawNavigation(true,false)
- $('#desc').textContent=tab===6?'Earlier leads without current verification. Outreach status is saved separately.':'Track recruitment agencies and Francophone Mobility leads.'
+ $('#desc').textContent=tab===6?'Earlier leads without current verification. Outreach status is saved separately.':'Track current and historical recruitment leads. '+rows.length+' current · '+history.length+' historical.'
  const summary=$('.app-stats')
  summary.innerHTML=agencyTabs.slice(0,6).map((name,i)=>'<button type="button" class="app-stat'+(tab===i?' selected':'')+'" data-tab="'+i+'" aria-pressed="'+(tab===i)+'"><span class="app-stat-label"><span class="app-stat-icon">'+icon(agencyIcons[i],18)+'</span>'+esc(name)+'</span><strong>'+groups[i].length+'</strong></button>').join('')
  $('.tabs').innerHTML=agencyTabs.map((name,i)=>'<button type="button" data-tab="'+i+'" class="'+(tab===i?'active':'')+'" aria-pressed="'+(tab===i)+'">'+esc(name)+'</button>').join('')
  for(const btn of document.querySelectorAll('.app-stats [data-tab],.tabs [data-tab]'))btn.onclick=()=>show('Agencies',Number(btn.dataset.tab))
  $('.queue').hidden=true
  $('.queue').replaceChildren()
- const choices={location:['Location','All locations',[...Object.keys(metroOptions),...rows.map(x=>agencyLocation(x).value)]],type:['Agency type','All types',rows.map(agencyType)],registry:['Registry','All registry statuses',rows.map(x=>agencyRegistry(x).label)],permit:['C16 evidence','All C16 evidence',rows.map(agencyC16)],status:['Status','All statuses',rows.map(agencyStage)]}
+ const choices={location:['Location','All locations',[...Object.keys(metroOptions),...tracked.map(x=>agencyLocation(x).value)]],type:['Agency type','All types',tracked.map(agencyType)],registry:['Registry','All registry statuses',tracked.map(x=>agencyRegistry(x).label)],permit:['C16 evidence','All C16 evidence',tracked.map(agencyC16)],status:['Status','All statuses',tracked.map(agencyStage)]}
  $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search agencies…" aria-label="Search agencies"></label>'+Object.entries(choices).map(([k,[label,placeholder,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+esc(placeholder)+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
  $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawAgencies()}
  $('.tools').querySelectorAll('select').forEach(e=>e.onchange=()=>{filters[e.dataset.key]=e.value;drawAgencies()})
@@ -1360,7 +1360,8 @@ function ago(iso){
 function feedStatus(){
  const intake=feed['GTA intake']||{},stamp=intake.generated
  const problems=Object.entries(feed).filter(([,v])=>v.error).map(([k,v])=>k+' · '+v.error)
- const detail=feed['Job Bank checks']?.unconfirmed||0
+ const bank=feed['Job Bank checks']||{},detail=bank.unconfirmed||0
+ const verification=detail+' unconfirmed Job Bank checks'+(bank.queued?' ('+bank.queued+' queued)':'')
  const ageM=(Date.now()-Date.parse(stamp))/60000
  const stale=!Number.isFinite(ageM)||ageM>90||ageM < -2
  const failed=lastRun?.conclusion&& !['success','skipped'].includes(lastRun.conclusion)
@@ -1370,9 +1371,10 @@ function feedStatus(){
  const partial=problems.length||errors.length||detail||agencyOld
  const status=!ready?'Loading':failed?'Run failed':stale?'Stale':partial?'Partial':'Current'
  const when=stamp?'Feed updated '+ago(stamp):'No published timestamp'
- const run=lastRun?(pending?'Run '+lastRun.status.replaceAll('_',' '):'Last run '+(lastRun.conclusion||lastRun.status)+' · '+ago(lastRun.created_at)):intake.started?'Last recorded start '+ago(intake.started):'Run status unavailable'
+ const trigger=lastRun?.event==='schedule'?'Scheduled':lastRun?.event==='push'?'Deployment':lastRun?.event==='workflow_dispatch'?'Dispatched':'Last'
+ const run=lastRun?(pending?'Run '+lastRun.status.replaceAll('_',' '):trigger+' run '+(lastRun.conclusion||lastRun.status)+' · '+ago(lastRun.created_at)):intake.started?'Last recorded start '+ago(intake.started):'Run status unavailable'
  const info=[...problems,...errors.map(x=>'Unavailable · '+x),detail?detail+' Job Bank details unconfirmed':'',stamp?'Published '+new Date(stamp).toLocaleString():'',runUnavailable?'Live run history unavailable':'',agency?'Last agency evidence refresh · '+ago(intake.agencySuccess):''].filter(Boolean).join('\n')
- const msg=[when,problems.length+' source error'+(problems.length===1?'':'s'),detail?detail+' unconfirmed Job Bank checks':'',agency?'Agency evidence '+ago(intake.agencySuccess):'',errors.length?errors.length+' data files unavailable':''].filter(Boolean).join(' · ')
+ const msg=[when,problems.length+' source error'+(problems.length===1?'':'s'),detail?verification:'',agency?'Agency evidence '+ago(intake.agencySuccess):'',errors.length?errors.length+' data files unavailable':''].filter(Boolean).join(' · ')
  return '<span class="feed-health" title="'+esc(info)+'"><b class="'+(status==='Current'?'healthy':'degraded')+'">'+status+'</b> · Hourly target · '+esc(msg)+' · <a target="_blank" rel="noopener" href="https://github.com/hhaitam95/canada-c16-job-finder/actions/workflows/refresh.yml">'+esc(run)+' ↗</a></span>'
 }
 function updateHealth(){

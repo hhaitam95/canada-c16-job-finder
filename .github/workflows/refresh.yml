@@ -1,11 +1,11 @@
-name: Refresh Toronto vacancies
+name: Refresh Toronto and Vancouver vacancies
 on:
   push:
     branches: [main]
     paths: ['*.py', employers.json, boards.json, smart.json, jobbank.json, agencies.json, linkedin.json, evidence.json, .github/workflows/refresh.yml]
   workflow_dispatch:
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '8,23,38,53 * * * *'
 concurrency:
   group: refresh-toronto
   cancel-in-progress: false
@@ -29,7 +29,7 @@ jobs:
               age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds()
           except (OSError, KeyError, ValueError, TypeError):
               age = None
-          skip = os.environ['GITHUB_EVENT_NAME'] == 'schedule' and age is not None and 0 <= age < 45 * 60
+          skip = os.environ['GITHUB_EVENT_NAME'] == 'schedule' and age is not None and 0 <= age < 50 * 60
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('collect=' + ('no' if skip else 'yes'), file=f)
           print('Recent refresh, skipping duplicate' if skip else 'Refresh due')
@@ -47,7 +47,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feed.json discovery.json employers.json
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh Toronto vacancies and recruiter evidence"
+            git commit -m "Refresh Toronto and Vancouver vacancies and recruiter evidence"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
