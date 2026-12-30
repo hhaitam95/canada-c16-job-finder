@@ -1359,7 +1359,7 @@ function ago(iso){
 }
 function feedStatus(){
  const intake=feed['GTA intake']||{},stamp=intake.generated
- const problems=Object.entries(feed).filter(([,v])=>v.error).map(([k,v])=>k+' · '+v.error)
+ const problems=Object.entries(feed).filter(([,v])=>v.error).map(([k,v])=>k+' · '+v.error+(v.deferred?' (awaiting next rotation)':''))
  const bank=feed['Job Bank checks']||{},detail=bank.unconfirmed||0
  const verification=detail+' unconfirmed Job Bank checks'+(bank.queued?' ('+bank.queued+' queued)':'')
  const ageM=(Date.now()-Date.parse(stamp))/60000
@@ -1373,7 +1373,7 @@ function feedStatus(){
  const when=stamp?'Feed updated '+ago(stamp):'No published timestamp'
  const trigger=lastRun?.event==='schedule'?'Scheduled':lastRun?.event==='push'?'Deployment':lastRun?.event==='workflow_dispatch'?'Dispatched':'Last'
  const run=lastRun?(pending?'Run '+lastRun.status.replaceAll('_',' '):trigger+' run '+(lastRun.conclusion||lastRun.status)+' · '+ago(lastRun.created_at)):intake.started?'Last recorded start '+ago(intake.started):'Run status unavailable'
- const info=[...problems,...errors.map(x=>'Unavailable · '+x),detail?detail+' Job Bank details unconfirmed':'',stamp?'Published '+new Date(stamp).toLocaleString():'',runUnavailable?'Live run history unavailable':'',agency?'Last agency evidence refresh · '+ago(intake.agencySuccess):''].filter(Boolean).join('\n')
+ const info=[...problems,intake.deferredSources?intake.deferredSources+' search queries deferred to future refreshes':'',...errors.map(x=>'Unavailable · '+x),detail?detail+' Job Bank details unconfirmed':'',stamp?'Published '+new Date(stamp).toLocaleString():'',runUnavailable?'Live run history unavailable':'',agency?'Last agency evidence refresh · '+ago(intake.agencySuccess):''].filter(Boolean).join('\n')
  const msg=[when,problems.length+' source error'+(problems.length===1?'':'s'),detail?verification:'',agency?'Agency evidence '+ago(intake.agencySuccess):'',errors.length?errors.length+' data files unavailable':''].filter(Boolean).join(' · ')
  return '<span class="feed-health" title="'+esc(info)+'"><b class="'+(status==='Current'?'healthy':'degraded')+'">'+status+'</b> · Hourly target · '+esc(msg)+' · <a target="_blank" rel="noopener" href="https://github.com/hhaitam95/canada-c16-job-finder/actions/workflows/refresh.yml">'+esc(run)+' ↗</a></span>'
 }

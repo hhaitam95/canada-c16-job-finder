@@ -49,15 +49,16 @@ def get(url):
     # Job Bank feeds respond substantially more slowly than ATS boards.
     host=urlsplit(url).hostname
     bank_request=host in ('www.jobbank.gc.ca','jobbank.gc.ca')
+    eluta_request=host in ('www.eluta.ca','eluta.ca')
     fetch=bank_get if bank_request else eluta_get if host in ('www.eluta.ca','eluta.ca') else requests.get
     for attempt in range(2):
         try:
             r=fetch(url,timeout=(12,35) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
-            if r.status_code not in (429,502,503,504) or attempt or bank_request:
+            if r.status_code not in (429,502,503,504) or attempt or bank_request or eluta_request:
                 r.raise_for_status()
                 return r
         except (requests.Timeout,requests.ConnectionError):
-            if attempt or bank_request:raise  # bank() retries via the alternate endpoint
+            if attempt or bank_request or eluta_request:raise  # retry on another cycle or the Bank alternate endpoint
         time.sleep(2)
 def text(node,sel):
     a=node.select_one(sel)
@@ -109,17 +110,16 @@ def bilingual(n,url):
 def eluta(query,market='Toronto-ON'):
     base='https://www.eluta.ca/'
     url=base+query+'-jobs-in-'+market
-    for attempt in range(2):
-        s=Soup(get(url).content,'html.parser')
-        cards=s.select('.organic-job[data-url]')
-        if cards:break
-        # An explicitly empty, recognizable results page is different from a soft block.
+    s=Soup(get(url).content,'html.parser')
+    cards=s.select('.organic-job[data-url]')
+    if not cards:
+        # Distinguish genuine empty results from soft blocks. Retry only on a
+        # later collection cycle, avoiding repeated requests to a stressed host.
         title=s.title.get_text(' ',strip=True) if s.title else ''
         body=s.get_text(' ',strip=True)
         if 'Eluta.ca' in title and re.search(r'\b(?:no jobs found|no matching jobs|no results found|0 jobs found)\b',body,re.I):
             return [],0
-        if not attempt:time.sleep(25)
-    else:raise ValueError('Eluta returned no readable result cards')
+        raise ValueError('Eluta returned no readable result cards')
     return [row(text(a,'.employer'),text(a,'h2 a'),text(a,'.location'),urljoin(base,a['data-url'].split('?')[0]),text(a,'.description'),text(a,'.position-salary'),source='Eluta') for a in cards],len(cards)
 def bank_params(query):
     province='BC' if query.startswith('BC:') else 'ON'
@@ -251,41 +251,57 @@ def task(args):
         return {'date':date,'collectedAt':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),'rows':[x for x in rows if x], 'total':n,'channel':func.__name__}
     except Exception as exc:
         print('::warning::',args[0],str(exc)[:155],flush=True)
-        return {'error':type(exc).__name__,'channel':func.__name__}
+        return {'error':type(exc).__name__,'channel':func.__name__,'attemptedAt':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+ELUTA_SEARCH_PAIRS=5
+ELUTA_DETAIL_LIMIT=2
+
 def paced_search_plan(tasks,prior):
-    # All core terms are searched each cycle. Rotate the overlapping secondary terms
-    # in Toronto/Vancouver pairs, oldest result first, to avoid exhausting Eluta's budget.
-    core={'Technical-Support','Application-Support','Bilingual-Technical-Support','Product-Support',
-          'Veeva','Software-Support','IT-Support','Support-Engineer'}
-    secondary={}
+    # The source has returned soft blocks after about 13 successful searches in
+    # a single cycle. Keep combined search/detail traffic below that threshold.
+    pairs={}
     for key,args in tasks.items():
-        if args[0]==eluta and args[1] not in core:secondary.setdefault(args[1],[]).append(key)
+        if args[0]==eluta:pairs.setdefault(args[1],[]).append(key)
+    def last_attempt(key):
+        previous=prior.get(key,{})
+        return max(previous.get('attemptedAt') or '',previous.get('collectedAt') or '',previous.get('date') or '')
     def order(pair):
-        keys=secondary[pair]
-        return (not any(prior.get(k,{}).get('error') for k in keys),
-                min(prior.get(k,{}).get('collectedAt') or prior.get(k,{}).get('date','') for k in keys))
-    # A missing result is prioritized and never silently deferred.
-    chosen=set(sorted(secondary,key=order)[:5])
-    run={}
+        return min(last_attempt(k) for k in pairs[pair])
+    chosen=sorted(pairs,key=order)[:ELUTA_SEARCH_PAIRS]
+    run={key:tasks[key] for pair in chosen for key in sorted(pairs[pair],key=last_attempt)}
     deferred={}
     for key,args in tasks.items():
         previous=prior.get(key,{})
-        if args[0]==eluta and args[1] in secondary and args[1] not in chosen and previous.get('date'):
-            deferred[key]={**previous,'deferred':True}
-        else:run[key]=args
+        if args[0]!=eluta:run[key]=args
+        elif key not in run:
+            # Even a not-yet-attempted query is explicitly deferred, not passed.
+            deferred[key]={'channel':'eluta','rows':[],**previous,'deferred':True}
     return run,deferred
 
 def batch(tasks,n):
     deferred={}
     if any(args[0]==eluta for args in tasks.values()):
-        tasks,deferred=paced_search_plan(tasks,discovery.load('feed.json',{}))
+        prior=discovery.load('feed.json',{})
+        tasks,deferred=paced_search_plan(tasks,prior)
+        results={}
+        blocked=False
+        for key,args in tasks.items():
+            if args[0]==eluta and blocked:
+                deferred[key]={'channel':'eluta','rows':[],**prior.get(key,{}),'deferred':True}
+                continue
+            result=task(args)
+            results[key]=result
+            if args[0]==eluta and result.get('error'):
+                # Stop hitting the host for the remainder of this cycle after
+                # an unavailable response; remaining pairs stay on the queue.
+                blocked=True
+        return {**results,**deferred}
     with ThreadPoolExecutor(n) as pool:results=dict(zip(tasks,pool.map(task,tasks.values())))
     if tasks and all(args[0]==bank for args in tasks.values()):
         retry=[key for key,v in results.items() if v.get('error') in ('ReadTimeout','ConnectTimeout','Timeout','ConnectionError','ValueError','ParseError')]
         for key in retry[:6]:
             time.sleep(4)
             results[key]=task(tasks[key])
-    return {**results,**deferred}
+    return results
 
 def jobs(directory=None):
     # Group overlapping searches by occupation. Keep targeted searches for cross-category titles.
@@ -473,10 +489,34 @@ def verify(output):
             v=detail(bank_urls[u])
             results[u]=v
         return results
+    def is_eluta(url):
+        return urlsplit(url).hostname in ('www.eluta.ca','eluta.ca')
+    prior_eluta={j['url']:j for g in old.values() if g.get('channel')=='eluta' for j in g.get('rows',[])}
+    eluta_jobs={u:j for u,j in queue.items() if is_eluta(u)}
+    eluta_blocked=any(g.get('channel')=='eluta' and g.get('error') and not g.get('deferred') for g in output.values())
+    eluta_due=[]
+    eluta_checks={}
+    for u,j in eluta_jobs.items():
+        p=prior_eluta.get(u,{})
+        old_check=p.get('checkedAt') or ''
+        # A previous real check can be reused briefly, but not refreshed by
+        # seeing a result card or deferring a request.
+        if p.get('state')=='Active' and 0<=age_hours(old_check)<4:
+            eluta_checks[u]={k:p[k] for k in ('state','checkedAt','until','posted','permit','signals','language','salary','companyWebsite','logo','detailAttemptedAt') if k in p}
+        else:
+            eluta_due.append(u)
+            eluta_checks[u]={'state':'Verify',**({'detailAttemptedAt':p['detailAttemptedAt']} if p.get('detailAttemptedAt') else {})}
+    eluta_selected=sorted(eluta_due,key=lambda u:prior_eluta.get(u,{}).get('detailAttemptedAt',''))[:ELUTA_DETAIL_LIMIT] if not eluta_blocked else []
     with ThreadPoolExecutor(2) as pool:
         slow=pool.submit(check_bank)
-        others={k:v for k,v in queue.items() if not is_bank(k)}
+        others={k:v for k,v in queue.items() if not is_bank(k) and not is_eluta(k)}
         with ThreadPoolExecutor(5) as workers:checks=dict(zip(others,workers.map(detail,others.values())))
+        for u in eluta_selected:
+            result={**detail(eluta_jobs[u]),'detailAttemptedAt':checked_at}
+            if result.get('state')=='Active':result['checkedAt']=checked_at
+            eluta_checks[u]=result
+            if result.get('state')=='Verify':break
+        checks.update(eluta_checks)
         checks.update(slow.result())
     # Preserve terminal negatives for curated rows and avoid reopening them on an outage.
     bank_checks={u:v for u,v in prior_checks.items() if is_bank(u) and v.get('state')=='Closed' and (u in bank_urls or age_of_attempt(v)<=30)}
@@ -527,7 +567,7 @@ def verify(output):
                 j.update(result)
                 if result.get('language'):j['lang']=result['language']
                 if 'bankRef' in j:j['id']=j['bankRef']
-                if result['state']=='Active':j['seen']=date
+                if result['state']=='Active' and not group.get('deferred'):j['seen']=date
             if j.get('state')!='Closed' and j.get('until','9999')>=local_date(j) and (group['channel']!='bank' or bank_eligible(j)):kept.append(j)
         group['rows']=kept
     output['Job Bank checks']={'channel':'bank','date':date,'rows':[],'checks':bank_checks,
@@ -545,7 +585,7 @@ def publish(results):
     # Board IDs precede marketplace matches. Preserve multiple direct requisitions.
     # Revalidate previous Job Bank hits even if the search that found them changed.
     carry={j['url']:j for group in old.values() if group.get('channel')=='bank' for j in group.get('rows',[]) if bank_eligible(j)}
-    for source,res in sorted(results.items(),key=lambda x: ['ats','smart','bank','bilingual','builtin','eluta'].index(x[1]['channel'])):
+    for source,res in sorted(results.items(),key=lambda x: (['ats','smart','bank','bilingual','builtin','eluta'].index(x[1]['channel']),bool(x[1].get('deferred')),bool(x[1].get('error')))):
         channel=res['channel']
         prior=old.get(source,{})
         if channel=='bank' and not prior.get('date'):
@@ -554,13 +594,13 @@ def publish(results):
         counts[0]+=1
         if res.get('deferred'):
             counts[0]-=1
-            res={**res,'rows':[x for x in res.get('rows',[]) if (today-dt.date.fromisoformat(res['date'])).days<=1]}
+            res={**res,'rows':[x for x in res.get('rows',[]) if day(res.get('date')) and (today-dt.date.fromisoformat(res['date'])).days<=1]}
         elif channel!='bank' and not res.get('total') and prior.get('rows') and not res.get('error') and not prior.get('emptyOnce'):
-            res=dict(channel=channel,error='EmptyResponse',emptyOnce=True)
+            res=dict(channel=channel,error='EmptyResponse',emptyOnce=True,attemptedAt=res.get('collectedAt'))
         if res.get('deferred'):
             pass
         elif 'error' in res:
-            res={**prior,**res,'rows':[x for x in prior.get('rows',[]) if (today-dt.date.fromisoformat(prior['date'])).days<=3]}
+            res={**prior,**res,'deferred':False,'rows':[x for x in prior.get('rows',[]) if day(prior.get('date')) and (today-dt.date.fromisoformat(prior['date'])).days<=3]}
         else:
             counts[1]+=1
             counts[2]+=res['total']

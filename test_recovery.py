@@ -45,29 +45,51 @@ class Recovery(unittest.TestCase):
         self.assertEqual(v['candidate']['city'],'Burnaby')
         self.assertEqual(v['bankRef'],'1234567')
         self.assertEqual(v['bankEligibility'],'International')
-    def test_eluta_retry_and_empty(self):
+    def test_eluta_empty_is_not_soft_failure(self):
         html=b'<html><title>Technical Support jobs | Eluta.ca</title><p>No matching jobs</p></html>'
-        with patch.object(c,'get',side_effect=[Mock(content=b'<html>temporary error</html>'),Mock(content=html)]) as get,patch.object(c.time,'sleep'):
+        with patch.object(c,'get',return_value=Mock(content=html)):
             self.assertEqual(c.eluta('Technical-Support'),([],0))
-            self.assertEqual(get.call_count,2)
-        with patch.object(c,'get',return_value=Mock(content=b'<html>temporary error</html>')),patch.object(c.time,'sleep'):
+        with patch.object(c,'get',return_value=Mock(content=b'<html>temporary error</html>')) as get:
             with self.assertRaises(ValueError):c.eluta('Technical-Support')
+            self.assertEqual(get.call_count,1)
     def test_paired_rotation(self):
         tasks={k:v for t,n in c.jobs({}) for k,v in t.items() if v[0]==c.eluta}
-        prior={k:{'date':c.date,'collectedAt':'2026-01-01T00:00:00+00:00','total':10,'rows':[]} for k in tasks}
+        prior={k:{'date':'2026-01-01','collectedAt':'2026-01-01T00:00:00+00:00','total':10,'rows':[]} for k in tasks}
         for k in prior:
-            if k.endswith('Bilingual-Support'):prior[k]['error']='ValueError'
-        run,deferred=c.paced_search_plan(tasks,prior)
-        self.assertEqual(len(run),26)
-        self.assertEqual(len(deferred),8)
-        self.assertIn('Eluta Bilingual-Support',run)
-        self.assertIn('Eluta Vancouver Bilingual-Support',run)
-        for key in run:
-            if 'Vancouver' in key: self.assertIn(key.replace('Vancouver ',''),run)
-        for key in deferred:self.assertTrue(deferred[key]['deferred'])
-        for key in run:prior[key].update(collectedAt='2026-01-01T01:00:00+00:00');prior[key].pop('error',None)
-        next_run,_=c.paced_search_plan(tasks,prior)
-        self.assertTrue(set(deferred)<=set(next_run))
+            if k.endswith('Bilingual-Support'):
+                prior[k].pop('collectedAt');prior[k].pop('date')
+                prior[k]['error']='ValueError'
+        seen=set()
+        for hour in range(1,5):
+            run,deferred=c.paced_search_plan(tasks,prior)
+            self.assertEqual(len(run),10)
+            self.assertEqual(len(deferred),24)
+            if hour==1:self.assertIn('Eluta Bilingual-Support',run)
+            for key in run:
+                if 'Vancouver' in key:self.assertIn(key.replace('Vancouver ',''),run)
+            for key in deferred:self.assertTrue(deferred[key]['deferred'])
+            for key in run:
+                prior[key].update(date='2026-01-01',collectedAt=f'2026-01-01T0{hour}:00:00+00:00');prior[key].pop('error',None)
+            seen.update(run)
+        self.assertEqual(seen,set(tasks))
+
+    def test_stops_after_unavailable_eluta_search(self):
+        tasks={k:v for t,n in c.jobs({}) for k,v in t.items() if v[0]==c.eluta}
+        with patch.object(c.discovery,'load',return_value={}),patch.object(c,'task',return_value={'channel':'eluta','error':'ValueError'}) as run:
+            results=c.batch(tasks,1)
+        self.assertEqual(run.call_count,1)
+        self.assertEqual(sum(bool(x.get('deferred')) for x in results.values()),len(tasks)-1)
+        self.assertEqual(sum(bool(x.get('error')) for x in results.values()),1)
+    def test_eluta_detail_budget(self):
+        with tempfile.TemporaryDirectory() as temp,chdir(temp):
+            Path('jobbank.json').write_text('[]')
+            rows=[dict(self.item(i),url=f'https://www.eluta.ca/spl/test-{i}',id=str(i)) for i in range(5)]
+            output={'e':{'channel':'eluta','rows':rows}}
+            with patch.object(c,'detail',return_value={'state':'Active'}) as detail:
+                c.verify(output)
+            self.assertEqual(detail.call_count,2)
+            self.assertEqual(sum(x.get('state')=='Active' for x in output['e']['rows']),2)
+            self.assertEqual(sum(x.get('state')=='Verify' for x in output['e']['rows']),3)
 
     def test_complete_national_query_reused_for_both_metros(self):
         def card(num,city):
