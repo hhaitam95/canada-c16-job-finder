@@ -22,7 +22,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -48,7 +48,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -126,7 +126,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
+  "seen": "2026-12-30",
   "notes": "Public LinkedIn result • Verify availability and work authorization."
  },
  {
@@ -217,7 +217,7 @@
   "permit": "Unknown",
   "salary": "$56,000–$79,400",
   "fit": "Review",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "English and Canadian French service desk support. Verify availability and work authorization."
  },
  {
@@ -230,7 +230,7 @@
   "permit": "Unknown",
   "salary": "$42,000/year",
   "fit": "Review",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Downtown Toronto help desk in English and French. Verify availability and work authorization."
  },
  {
@@ -295,7 +295,7 @@
   "permit": "Unknown",
   "salary": "$73,200–$86,100",
   "fit": "High",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Verify opening. Production application stability and major incident escalation."
  },
  {
@@ -308,7 +308,7 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Verify opening. Q Wealth application support, production SQL and incident ownership. Confirm hiring entity."
  },
  {
@@ -360,7 +360,7 @@
   "permit": "Restricted",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-28",
+  "seen": "2026-12-30",
   "notes": "Verify opening. Full-time eligibility to work in Canada required."
  },
  {
@@ -412,7 +412,7 @@
   "permit": "Unknown",
   "salary": "$25–$35/hr",
   "fit": "Review",
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "notes": "Public LinkedIn result • Verify availability. January 2027 start. Digital service desk, IVR and user guidance."
  },
  {
@@ -440,5 +440,18 @@
   "fit": "Review",
   "seen": "2026-12-29",
   "notes": "Public LinkedIn result • Verify availability. Store hardware, registers and application support. Shift work."
+ },
+ {
+  "company": "APPLY",
+  "title": "IT Analyst",
+  "city": "Toronto",
+  "url": "https://ca.linkedin.com/jobs/view/it-analyst-at-apply-4502259441",
+  "id": "li-4502259441",
+  "lang": "Review",
+  "permit": "Screening",
+  "salary": "$65,000–$85,000",
+  "fit": "Review",
+  "seen": "2026-12-30",
+  "notes": "Verify opening • On-site IT systems support. Employer form asks about Canadian residence and work authorization."
  }
 ]
