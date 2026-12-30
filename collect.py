@@ -19,14 +19,16 @@ def smart(board,name):
 def clean(t):
     return ' '.join(html.unescape(re.sub('<[^>]*>',' ',html.unescape(t or ''))).split())
 def get(url):
+    # Job Bank feeds respond substantially more slowly than ATS boards.
+    bank_request=urlsplit(url).hostname=='www.jobbank.gc.ca'
     for attempt in range(2):
         try:
-            r=requests.get(url,timeout=(4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+            r=requests.get(url,timeout=(12,50) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
             if r.status_code not in (502,503,504) or attempt:
                 r.raise_for_status()
                 return r
         except (requests.Timeout,requests.ConnectionError):
-            if attempt:raise
+            if attempt or bank_request:raise
         time.sleep(1)
 def text(node,sel):
     a=node.select_one(sel)
@@ -163,7 +165,7 @@ def detail(job):
         return {'state':'Verify'}
     try:
         time.sleep(.45)
-        r=requests.get(url,timeout=(8,22) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+        r=requests.get(url,timeout=(10,40) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
         if r.status_code in (404,410):return {'state':'Closed'}
         if r.status_code!=200:return {'state':'Verify'}
         s=Soup(r.content,'html.parser')
@@ -234,8 +236,14 @@ def verify(output):
             elif group['channel'] in ('ats','smart'):
                 j.update(state='Active',checkedAt=now)
             else:queue.setdefault(j['url'],j)
-    with ThreadPoolExecutor(5) as pool:
-        checks=dict(zip(queue,pool.map(detail,queue.values())))
+    def check_subset(items,workers):
+        with ThreadPoolExecutor(workers) as pool:
+            return dict(zip(items,pool.map(detail,items.values())))
+    bank_urls={k:v for k,v in queue.items() if urlsplit(k).hostname in ('www.jobbank.gc.ca','jobbank.gc.ca')}
+    with ThreadPoolExecutor(2) as pool:
+        slow=pool.submit(check_subset,bank_urls,2)
+        checks=check_subset({k:v for k,v in queue.items() if k not in bank_urls},5)
+        checks.update(slow.result())
     prior_checks=discovery.load('feed.json',{}).get('Job Bank checks',{}).get('checks',{})
     for url,v in checks.items():
         prior=prior_checks.get(url,{})
@@ -304,6 +312,8 @@ def publish(results):
     lines=['| Source | Requested | OK | Scanned | Unique fresh |','|---|---:|---:|---:|---:|']+['| '+k+' | '+' | '.join(map(str,v))+' |' for k,v in stats.items()]
     print('\n'.join(lines))
     if os.getenv('GITHUB_STEP_SUMMARY'): Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('\n'.join(lines)+'\n')
+    if stats.get('bank') and stats['bank'][1]<stats['bank'][0]/2:
+        print('::warning::Job Bank coverage degraded. Check feed errors and dated eligibility before applying.')
     if not sum(v[1] for v in stats.values()):raise RuntimeError('No boards responded')
     if len(results)>=20 and sum(v[1] for v in stats.values())<len(results)*.35:
         raise RuntimeError('Widespread source failure. Keep the last published snapshot.')

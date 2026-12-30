@@ -101,7 +101,9 @@ def gta_evidence(body):
 
 def agencies(get,now,state,live=True):
     saved={x['id']:x for x in state.get('agencies',[])}
-    seeds=load('agencies.json',[])
+    seeds=[x for x in load('agencies.json',[]) if not re.search(
+        r'outside (?:the )?GTA|separate from Toronto|Northern Ontario talent pool|BC only|not serving Toronto',
+        x.get('notes',''),re.I)]
     if live and due(state.get('agencyRun'),now,6):
         with ThreadPoolExecutor(5) as pool:
             checked=list(pool.map(lambda x:check_agency(x,get,now),seeds))

@@ -36,7 +36,7 @@ class GtaTests(unittest.TestCase):
         self.assertTrue(due((c.now-dt.timedelta(hours=7)).isoformat(),c.now,6))
         with tempfile.TemporaryDirectory() as path,chdir(path):
             a=dict(id='one',url='https://example.org',company='Test',notes='',title='Recruiter',permit='International',gtaCity='Toronto',gtaSource='https://example.org',recruitmentSource='https://example.org',agencyChecked=c.date)
-            Path('agencies.json').write_text(json.dumps([a,dict(a,id='two',url='https://example.net',gtaCity='Surrey')]))
+            Path('agencies.json').write_text(json.dumps([a,dict(a,id='two',url='https://example.net',gtaCity='Surrey'),dict(a,id='three',url='https://example.ca',notes='Northern Ontario talent pool. Separate from Toronto.')]))
             self.assertEqual(len(agencies(None,c.now,{},False)),1)
             self.assertFalse(agencies(None,c.now+dt.timedelta(days=15),{},False))
     def test_smart_pages(self):
