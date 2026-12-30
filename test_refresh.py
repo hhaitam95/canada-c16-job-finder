@@ -32,3 +32,7 @@ class Refresh(unittest.TestCase):
     def test_no_social_icon(self):
         self.assertFalse(e.origin('https://ca.linkedin.com/jobs'))
         self.assertFalse(e.origin('https://127.0.0.1'))
+
+    def test_explicit_hq(self):
+        html=b'<link rel="canonical" href="https://builtintoronto.com/company/test"><div class="office-name"><span>HQ</span><span>Oakville, Ontario, CAN</span></div>'
+        self.assertEqual(e.profile('/company/test',lambda url:Mock(content=html))['hq'],'Oakville, Ontario, CAN')

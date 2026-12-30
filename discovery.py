@@ -78,6 +78,7 @@ def check_agency(x,get,now):
     places=signal=place_url=signal_url=None
     root='https://'+host+'/'
     pages=list(dict.fromkeys([url,root]))
+    extra=False
     for link in pages:
         try:
             r=get(link)
@@ -85,11 +86,13 @@ def check_agency(x,get,now):
             s=BeautifulSoup(r.content,'html.parser')
             body=' '.join(s.stripped_strings)
             if len(body)<120:continue
-            if len(pages)==2:
+            if not extra:
                 for a in s.select('a[href]'):
                     dest=urlsplit(urljoin(root,a['href']))
                     if dest.scheme=='https' and dest.hostname==host and re.search(r'francophone-mobility|mobilite-francophone|international-recruitment|foreign-workers|toronto-office',dest.path,re.I):
-                        pages.append('https://'+host+dest.path)
+                        extra=True
+                        candidate='https://'+host+dest.path
+                        if candidate not in pages:pages.append(candidate)
                         break
             location=gta_evidence(body)
             if location:places,place_url=location,link
@@ -111,6 +114,15 @@ def agencies(get,now,state,live=True):
     seeds=[x for x in load('agencies.json',[]) if not re.search(
         r'outside (?:the )?GTA|separate from Toronto|Northern Ontario talent pool|BC only|not serving Toronto',
         x.get('notes',''),re.I)]
+    # Screen newly discovered staffing firms with the same geographic and
+    # international recruitment evidence gates as the original directory.
+    hosts={urlsplit(x['url']).hostname for x in seeds}
+    for name,p in state.get('profiles',{}).items():
+        site=p.get('website','')
+        host=urlsplit(site).hostname
+        if host and host not in hosts and re.search(r'\b(?:recruiting|recruitment|staffing)\b',p.get('industry',''),re.I):
+            seeds.append(dict(id=site,url=site,company=name,kind='Agencies',title=name,notes='',agencyType='Recruitment'))
+            hosts.add(host)
     if live and due(state.get('agencyRun'),now,0.8):
         with ThreadPoolExecutor(5) as pool:
             checked=list(pool.map(lambda x:check_agency(x,get,now),seeds))

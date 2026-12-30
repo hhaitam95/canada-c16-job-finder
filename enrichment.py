@@ -67,6 +67,12 @@ def profile(path,get):
         if node.get_text(strip=True).lower().rstrip(':') in ('headquarters','global headquarters','hq'):
             value=node.find_next_sibling(['dd','td'])
             if value and 1<len(value.get_text(strip=True))<90:out['hq']=value.get_text(' ',strip=True)
+    for label in doc.select('.office-name > span'):
+        if label.get_text(strip=True).lower() in ('hq','headquarters','global headquarters'):
+            city=label.find_next_sibling('span')
+            if city and 1<len(city.get_text(strip=True))<90:
+                out['hq']=city.get_text(strip=True)
+                break
     return out if len(out)>1 else {}
 
 def enrich(output,state,get,stamp):
@@ -79,16 +85,16 @@ def enrich(output,state,get,stamp):
     targets={j['company'] for j in jobs}
     candidates=[(path,name) for path,name in directory.items() if isinstance(name,str)]
     candidates.sort(key=lambda t:(t[1] not in targets,companies.get(t[1],{}).get('attempt','')))
-    pending=[t for t in candidates if due(companies.get(t[1],{}).get('attempt'),stamp,168 if companies.get(t[1],{}).get('website') else 24)][:32]
+    pending=[t for t in candidates if companies.get(t[1],{}).get('version')!=2 or due(companies.get(t[1],{}).get('attempt'),stamp,168 if companies.get(t[1],{}).get('website') else 24)][:32]
     def lookup(pair):
         try:return profile(pair[0],get)
         except Exception:return {}
     with ThreadPoolExecutor(4) as pool:
         for (_,name),fields in zip(pending,pool.map(lookup,pending)):
             record=companies.setdefault(name,{})
-            record.update(attempt=stamp.isoformat())
+            record.update(attempt=stamp.isoformat(),version=2)
             if fields:record.update(fields,checked=stamp.date().isoformat())
-    profiles={k:{a:b for a,b in v.items() if a!='attempt'} for k,v in companies.items() if v.get('checked')}
+    profiles={k:{a:b for a,b in v.items() if a not in ('attempt','version')} for k,v in companies.items() if v.get('checked')}
     for j in jobs:
         p=profiles.setdefault(j['company'],{})
         for k,field in [('companyWebsite','website'),('companyIndustry','industry'),('companyHQ','hq')]:
@@ -98,8 +104,14 @@ def enrich(output,state,get,stamp):
     # Cache small raster icons only. The image service receives a public hostname only.
     icons=state.setdefault('icons',{})
     hosts=[]
+    # Refresh the existing curated domain mappings as well as discovered sites.
+    from pathlib import Path
+    html=Path('index.html').read_text() if Path('index.html').exists() else ''
+    mapping=re.search(r'for\(const pair of `([^`]+)`',html)
+    known=[pair.split(':',1)[1] for pair in mapping[1].split('|') if ':' in pair] if mapping else []
     for site in [j.get('companyWebsite') for j in jobs]+[a['url'] for a in intake['agencies']]+[p.get('website') for p in profiles.values()]:
         if origin(site):hosts.append(urlsplit(origin(site)).hostname)
+    hosts.extend(h for h in known if origin('https://'+h))
     def icon(host):
         try:
             r=get('https://www.google.com/s2/favicons?sz=64&domain='+host)
