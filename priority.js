@@ -31,7 +31,7 @@ function assess(x){
  x.category=vault?'Vault / RIM':direct?'Technical support':/implementation|integration/i.test(t)?'Implementation':/desk|helpdesk/i.test(t)?'Service desk':'Other'
  x.blocked=!!(x.check||lead||tags.has('Stretch')||tags.has('Credential')||['Restricted','Declined'].includes(x.permit)||['Restricted','Declined'].includes(d.permit)||packets.jobs?.[x.packetKey||x.id]?.restricted)
  const rights=d.permit||x.permit
- const days=(Date.parse(x.until)-Date.parse(localDay()))/86400000
+ const days=(Date.parse(x.until)-Date.parse(localDay(x)))/86400000
  x.rank=x.score+(['C16 confirmed','Confirmed'].includes(rights)?25:rights==='International'?16:rights==='Potential'?5:0)+(days<=7?8:0)+(vault?8:0)
  return x
 }

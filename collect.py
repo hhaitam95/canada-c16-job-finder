@@ -86,6 +86,7 @@ def bilingual(n,url):
         rows.append(row(n,a.get_text(strip=True),loc,urljoin(url,a['href']),loc,source=n,agency=True))
     return rows,len(cards)
 def eluta(query,market='Toronto-ON'):
+    time.sleep(4)  # A single paced worker shares the search budget between metros.
     base='https://www.eluta.ca/'
     s=Soup(get(base+query+'-jobs-in-'+market).content,'html.parser')
     cards=s.select('.organic-job[data-url]')
@@ -184,14 +185,17 @@ def jobs(directory=None):
     # Group overlapping searches by occupation. Keep targeted searches for cross-category titles.
     sources={'Job Bank '+q:(bank,q) for q in ['22221','22220','22222','21221','21222','21223','technical support','application support','Veeva','implementation specialist','bilingual support','service desk','integration specialist']}
     sources.update({'Eluta '+q:(eluta,q) for q in 'Technical-Support Application-Support Bilingual-Technical-Support Product-Support Veeva Bilingual-IT-Support Bilingual-Customer-Service Software-Support IT-Support Support-Engineer Production-Support Integration-Specialist Implementation-Consultant Application-Support-Analyst Customer-Success Implementation-Specialist Bilingual-Support'.split()})
-    for handler,q in list(sources.values()):
-        if handler==bank:sources['Job Bank BC '+q]=(bank,'BC:'+q)
-        else:sources['Eluta Vancouver '+q]=(eluta,q,'Vancouver-BC')
+    paired={}
+    for key,(handler,q) in list(sources.items()):
+        paired[key]=(handler,q)
+        if handler==bank:paired['Job Bank BC '+q]=(bank,'BC:'+q)
+        else:paired['Eluta Vancouver '+q]=(eluta,q,'Vancouver-BC')
+    sources=paired
     sources.update({'Beyond Bilingual':(bilingual,'Beyond Bilingual','https://beyondbilingual.net/jobs/'),'Bilingual Source':(bilingual,'Bilingual Source','https://bilingualsource.com/jobs/')})
     dirs={('Built In Vancouver ' if p.startswith('https://') else 'Built In ')+name:(builtin,p,name) for p,name in (directory or json.loads(Path('employers.json').read_text())).items()}
     atslist={k+' '+b:(ats,k,b,name) for k,b,name in json.loads(Path('boards.json').read_text())}
     atslist.update({'smart '+b:(smart,b,name) for b,name in discovery.load('smart.json',{}).items()})
-    return [({k:v for k,v in sources.items() if v[0]==bank},2),({k:v for k,v in sources.items() if v[0]!=bank},3),(dirs,4),(atslist,7)]
+    return [({k:v for k,v in sources.items() if v[0]==bank},2),({k:v for k,v in sources.items() if v[0]!=bank},1),(dirs,4),(atslist,7)]
 
 def norm(s):
     return re.sub('[^a-z0-9]','',re.sub(r'\b(inc|corp|ltd|canada|limited|technologies|corporation)\b','',s.lower()))

@@ -5,6 +5,9 @@ import collect as c
 class BothMarkets(unittest.TestCase):
     def test_equal_queries(self):
         bank, other, dirs, _ = c.jobs({'https://builtinvancouver.org/company/a':'A','/company/a':'A'})
+        self.assertEqual(other[1],1)
+        queries=[q for q in other[0].values() if q[0]==c.eluta]
+        self.assertEqual([x[1] for x in queries[::2]],[x[1] for x in queries[1::2]])
         for _,q in bank[0].values():
             if not q.startswith('BC:'):
                 self.assertEqual(c.bank_params('BC:'+q), c.bank_params(q).replace('fprov=ON','fprov=BC'))
