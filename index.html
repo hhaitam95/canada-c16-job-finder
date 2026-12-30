@@ -120,7 +120,11 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 .employer-position-main strong{font-weight:600;font-size:13px}
 .employer-position-main .sub{margin-top:0;max-width:none}
 .employer-position:hover .employer-position-main strong{text-decoration:underline;text-underline-offset:3px}
-.employer-position .position-link-icon{color:#768193;flex-shrink:0}
+.employer-position .position-link-icon{color:#768193;display:inline-block;margin-left:4px;vertical-align:middle}
+tr.job-jump>td{background:#fff1f2;box-shadow:inset 0 1px #e6a8ad,inset 0 -1px #e6a8ad}
+tr.job-jump>td:first-child{box-shadow:inset 3px 0 #d73240,inset 0 1px #e6a8ad,inset 0 -1px #e6a8ad}
+[data-theme=dark] tr.job-jump>td{background:#3b252e;box-shadow:inset 0 1px #8c4a59,inset 0 -1px #8c4a59}
+[data-theme=dark] tr.job-jump>td:first-child{box-shadow:inset 3px 0 #ff8795,inset 0 1px #8c4a59,inset 0 -1px #8c4a59}
 .employer-positions .empty-positions{padding:7px 0}
 .sort-header{padding:0;letter-spacing:inherit;text-transform:inherit;font-weight:inherit;font-size:inherit;gap:5px;text-align:left;justify-content:flex-start;white-space:nowrap;color:inherit}
 .sort-header svg{opacity:.42}
@@ -170,6 +174,7 @@ try{db=JSON.parse(localStorage.getItem(key))||db}catch{storageOK=false}
 function persist(){try{localStorage.setItem(key,JSON.stringify(db))}catch{storageOK=false;alert('Storage unavailable. Export your backup before closing.')}}
 let tags=new Set(),filterOpen=false,tagSets=new Map()
 let page='Jobs',tab=0,all=[],visible=[],feed={},filters={},query=''
+let jobJumpId='',pendingJobJump=false
 const info=x=>db.records[x.id]||{},status=x=>info(x).status||(x.kind?'New':'Unreviewed'),applied=x=>['Applied','Interview','Offer','Rejected','Closed','Archived'].includes(status(x)),today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10),due=x=>info(x).next&&info(x).next<=today()&&status(x)!=='Closed',safe=url=>/^https?:\/\//i.test(url)?esc(url):'#'
 const options=(a,current)=>a.map(v=>'<option '+(v===current?'selected':'')+'>'+esc(v)+'</option>').join('')
 
@@ -797,6 +802,17 @@ function showEmployers(j){
  $('footer').innerHTML=icon('lock',14)+(storageOK?'Your changes stay in this browser. Use Backup to transfer them.':'Storage unavailable. Export before closing.')
  drawEmployers()
 }
+function employerPostedDate(j){
+ const raw=String(j.posted||'').trim()
+ const d=raw.slice(0,10)
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!Number.isFinite(Date.parse(d))||Date.parse(d)>Date.parse(today()))return ''
+ const relative=relativeApplicationDate(d)
+ return 'Posted '+(relative==='Today'?'today':relative)
+}
+function employerPosition(j){
+ const posted=employerPostedDate(j)
+ return '<a class="employer-position" href="?page=jobs&amp;jobId='+encodeURIComponent(String(j.id))+'" data-job-jump="'+esc(String(j.id))+'" title="Locate this posting on the Jobs page"><span class="employer-position-main"><strong>'+esc(j.title)+'<span class="position-link-icon">'+icon('chevron',13)+'</span></strong><span class="sub">'+esc([j.city,annualApplicationPay(j.salary)].filter(Boolean).join(' · '))+'</span>'+(posted?'<span class="sub" title="'+esc(j.posted)+'">'+esc(posted)+'</span>':'')+'</span></a>'
+}
 function drawEmployers(){
  visible=all.filter(x=>[x.company,x.hq,x.industry,x.website,employerC16(x),...x.positions.map(j=>j.title)].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='status'?employerStage(x)===v:k==='permit'?employerC16(x)===v:x[k]===v)))
  const columns=employerColumns()
@@ -807,9 +823,10 @@ function drawEmployers(){
   const title=x.website?'<a class="app-title" href="'+safe(x.website)+'" target="_blank" rel="noopener noreferrer">'+esc(x.company)+' '+icon('open',12)+'</a>':esc(x.company)
   const location=x.hq?esc(x.hq):'<span class="muted">—</span>'
   const actions='<div class="app-actions"><button type="button" class="icon employer-toggle" aria-label="'+(expanded?'Hide':'Show')+' tracked job postings" aria-expanded="'+expanded+'" '+(expanded?'aria-controls="employer-positions-'+i+'" ':'')+' title="'+(expanded?'Hide':'Show')+' tracked postings">'+icon('chevron',18)+'</button><select class="app-move" aria-label="Change employer status"><option value="">Move to…</option><option>'+ (stage==='Applied'?'New':'Applied')+'</option></select></div>'
-  const positions=x.positions.length?'<div class="employer-positions-label">Tracked positions</div>'+x.positions.map(j=>'<a class="employer-position" href="'+safe(j.url)+'" target="_blank" rel="noopener noreferrer"><span class="employer-position-main"><strong>'+esc(j.title)+'</strong><span class="sub">'+esc([j.city,annualApplicationPay(j.salary)].filter(Boolean).join(' · '))+'</span></span>'+badge(life(j),life(j)==='Active'?'green':'')+'<span class="position-link-icon">'+icon('open',15)+'</span></a>').join(''):'<p class="muted empty-positions">No tracked job postings.</p>'
+  const positions=x.positions.length?'<div class="employer-positions-label">Tracked positions</div>'+x.positions.map(employerPosition).join(''):'<p class="muted empty-positions">No tracked job postings.</p>'
   return '<tr class="employer-row" data-index="'+i+'"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+x.positions.length+' tracked '+(x.positions.length===1?'job':'jobs')+'</div></div></div></td><td>'+location+'</td><td>'+esc(x.industry||'—')+'</td><td>'+badge(p,employerLead(x)?'green':['Restricted','Declined','Screening'].includes(p)?'amber':'')+'</td><td>'+badge(stage,stage==='Applied'?'green':'')+'</td><td>'+employerFolder(x)+'</td><td>'+actions+'</td></tr>'+(expanded?'<tr class="employer-detail" id="employer-positions-'+i+'"><td colspan="7"><div class="employer-positions">'+positions+'</div></td></tr>':'')
  }).join('')
+ $('tbody').querySelectorAll('[data-job-jump]').forEach(link=>link.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();show('Jobs',0,false,link.dataset.jobJump)})
  $('tbody').querySelectorAll('.employer-row').forEach(row=>{
   const x=visible[Number(row.dataset.index)]
   row.querySelector('.employer-toggle').onclick=()=>{if(employerExpanded.has(x.id))employerExpanded.delete(x.id);else employerExpanded.add(x.id);drawEmployers();$('tbody').querySelector('[data-index="'+row.dataset.index+'"] .employer-toggle')?.focus()}
@@ -821,8 +838,8 @@ function drawEmployers(){
  $('.end button').onclick=()=>show('Employers',tab)
 }
 
-function show(next=page,idx=0,keep=false){
-if(!keep){tags.clear();filterOpen=false}
+function show(next=page,idx=0,keep=false,focusId=''){
+if(!keep){tags.clear();filterOpen=false;jobJumpId=next==='Jobs'?String(focusId||''):'';pendingJobJump=!!jobJumpId}
 page=next;tab=idx;filters={};query=''
 let j=jobs(),org=page==='Agencies'||page==='Employers',ag=page==='Agencies'
 $('main').classList.toggle('applications-view',['Applications','Employers'].includes(page))
@@ -864,6 +881,11 @@ let groups=tabs.map(name=>rows.filter(x=>{
  if(name==='C16 leads')return ['Explicit pathway','C16 signal','Other roles','Confirmed'].includes(info(x).permit||x.permit)
  return name.startsWith('All ')||(name==='Due now'?due(x):status(x)===name)
 }))
+// A direct employer link may point to a saved, closed or ignored job.
+if(page==='Jobs'&&tab===0&&jobJumpId){
+ const target=rows.find(x=>String(x.id)===jobJumpId)
+ if(target&&!groups[0].some(x=>String(x.id)===jobJumpId))groups[0]=[target,...groups[0]]
+}
 all=groups[tab]
 tagSets=new Map(choices.map(name=>{
  const matches=groups[tabs.indexOf(name)]
@@ -965,7 +987,7 @@ if(x.channel==='Job Bank')source+='<div class="sub">'+esc(x.applyRoute||'Check h
 let evidence=badge(p,p==='C16 confirmed'||p==='Confirmed'||p==='International'||p==='Explicit pathway'?'green':['Restricted','Screening'].includes(p)?'amber':''),next=badge(d.next||'—',due(x)?'amber':''),st=badge(status(x),'purple')
 let cells=org?[main,...(page==='Agencies'?[action]:[]),page==='Agencies'?badge(x.license,x.license==='ON active'?'green':'amber'):esc(d.contact||'—'),evidence,st,next]:app?[main,esc(x.city),esc(d.date||'—'),st,next]:[main,source,dates(x),esc(x.city)+'<div class="sub">'+esc(x.salary)+'</div>','<span class="badge '+(x.fit==='High'?'green':x.fit==='Medium'?'amber':'')+'"><i></i>'+esc(x.score)+' / 100</span>',x.lang==='Unspecified'?'<span class="muted">Unspecified</span>':badge(x.lang,'purple'),evidence]
 cells.push((org?'':'<button title="Save job" aria-pressed="'+!!d.saved+'" class="icon '+(d.saved?'saved':'')+'">'+icon('save',18,d.saved)+'</button>')+'<a class="icon" aria-label="Open website" target="_blank" rel="noopener noreferrer" href="'+safe(x.url)+'">'+icon('open',18)+'</a>')
-return '<tr tabindex="0">'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>'
+return '<tr tabindex="0"'+(page==='Jobs'&&String(x.id)===jobJumpId?' class="job-jump"':'')+'>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>'
 }).join('')
 $('tbody').querySelectorAll('tr').forEach((r,i)=>{
 let x=visible[i];r.onclick=e=>{if(e.target.closest('a'))return;if(e.target.closest('button')){update(x,{saved:!info(x).saved});refresh()}else edit(x)}
@@ -974,6 +996,16 @@ r.onkeydown=e=>{if(e.key==='Enter'&&e.target===r)edit(x)}
 $('.empty').textContent=!ready?'Loading listings…':'No results. Try a different filter.';$('.empty').hidden=!!visible.length
 $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown · '+(!ready?'Loading…':errors.length?'Unavailable: '+esc(errors.join(', ')):page==='Agencies'?'Registry snapshot · Dec 21, 2026':('Latest feed · '+Object.values(feed).map(x=>x.date||'').sort().pop()+' · '+Object.values(feed).filter(x=>x.error).length+' source errors'))+'</span><button>'+icon("reset",15)+'Reset filters</button>'
 $('.end button').onclick=()=>show(page,tab)
+if(page==='Jobs'&&pendingJobJump){
+ const row=$('tbody').querySelector('.job-jump')
+ if(row){
+  pendingJobJump=false
+  requestAnimationFrame(()=>{if(page==='Jobs'&&row.isConnected){row.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});row.focus({preventScroll:true})}})
+ }else if(ready){
+  pendingJobJump=false
+  $('.end span').insertAdjacentText('beforeend',' · The linked posting is no longer available.')
+ }
+}
 }
 function refresh(){let q=query,f=filters;show(page,tab,true);query=q;filters=f;$('.search input').value=q;$('.tools').querySelectorAll('select').forEach(s=>{let k=s.dataset.key;s.value=f[k]||'';if(!s.value)delete f[k]});draw()}
 const field=(name,title,v='',type='text',required=false)=>'<label class="field">'+title+(Array.isArray(type)?'<select name="'+name+'">'+options(type,v)+'</select>':type==='area'?'<textarea name="'+name+'">'+esc(v)+'</textarea>':'<input '+(required?'required ':'')+'name="'+name+'" type="'+type+'" value="'+esc(v)+'">')+'</label>'
@@ -1028,7 +1060,7 @@ $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObj
 $('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;packets=db.packets||{};persist();modal.close();show()}}catch{alert('Invalid backup')}}
 }
 const start=new URLSearchParams(location.search)
-show('Jobs')
+show('Jobs',0,false,start.get('jobId')||'')
 if(start.get('page')==='applications')show('Applications')
 if(start.get('page')==='employers')show('Employers')
 if(start.get('view')==='international'){filters.permit='International';filterOpen=true}
