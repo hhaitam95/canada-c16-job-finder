@@ -10,6 +10,7 @@
      "Support"
     ],
     "language": "Unclear",
+    "matchTier": "Direct",
     "id": "b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
     "company": "Numeris",
     "title": "Service Desk Analyst",
@@ -18,11 +19,10 @@
     "lang": "Unclear",
     "permit": "Unknown",
     "url": "https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3",
-    "fit": "Review",
+    "fit": "High",
     "notes": "Lever • Toronto, Ontario. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 2,
@@ -39,6 +39,7 @@
      "Regulated"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "83ca2463-47c9-4efe-82fe-6e9dd288a48b",
     "company": "PointClickCare",
     "title": "(Canada) Software Implementation Consultant - Clinical & Pharmacy",
@@ -50,8 +51,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -61,6 +61,7 @@
      "SaaS"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "56e13d29-7f5e-4c80-b9cf-8f12a17db1a0",
     "company": "PointClickCare",
     "title": "Ai Solution Engineer - (Technology Support)",
@@ -69,11 +70,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://jobs.lever.co/pointclickcare/56e13d29-7f5e-4c80-b9cf-8f12a17db1a0",
-    "fit": "Review",
+    "fit": "High",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 73,
@@ -90,6 +90,7 @@
      "Ownership"
     ],
     "language": "Required",
+    "matchTier": "Transferable",
     "id": "bdd4c6b1-2669-482d-a755-1a3c09a12ea5",
     "company": "Tali AI",
     "title": "Bilingual Customer Support Specialist",
@@ -101,8 +102,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 4,
@@ -121,6 +121,7 @@
      "Systems"
     ],
     "language": "Required",
+    "matchTier": "Direct",
     "id": "685e401f-52a0-44dc-b5b1-9315862ca330",
     "company": "ChargeLab Inc.",
     "title": "Bilingual Technical Support Specialist, EV Charging (French/ English)",
@@ -132,8 +133,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -145,6 +145,7 @@
      "Systems"
     ],
     "language": "Preferred",
+    "matchTier": "Direct",
     "id": "db9169b4-2292-4d9f-9a5c-592321d4c747",
     "company": "ChargeLab Inc.",
     "title": "Technical Support Specialist, EV Charging",
@@ -156,8 +157,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 5,
@@ -176,6 +176,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "a9121d2e-9514-4eee-8dd4-45359f90c3ec",
     "company": "Air-tek",
     "title": "Application Support Analyst",
@@ -187,8 +188,7 @@
     "fit": "High",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -196,6 +196,7 @@
      "SaaS"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "e667ae89-b1ab-42ea-b0f0-a16cd3bb3f7d",
     "company": "Air-tek",
     "title": "Senior Technical Account Manager",
@@ -207,8 +208,7 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 12,
@@ -240,32 +240,7 @@
  },
  "lever eqbank": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "Data",
-     "Diagnosis",
-     "Incidents",
-     "Integration",
-     "Support",
-     "Systems"
-    ],
-    "language": "Unknown",
-    "id": "62912703-403b-417f-988d-bc7a3ad80daa",
-    "company": "EQ Bank",
-    "title": "Senior Application Analyst (12 Months contract)",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://jobs.lever.co/eqbank/62912703-403b-417f-988d-bc7a3ad80daa",
-    "fit": "Review",
-    "notes": "Lever • Toronto. Verify requirements and permit support at source.",
-    "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
-   }
-  ],
+  "rows": [],
   "total": 58,
   "channel": "ats"
  },
@@ -290,6 +265,7 @@
      "Systems"
     ],
     "language": "Required",
+    "matchTier": "Direct",
     "id": "5331419007",
     "company": "CapIntel",
     "title": "Bilingual Product Support Representative",
@@ -302,8 +278,7 @@
     "notes": "Greenhouse • Toronto, ON (Hybrid). Verify requirements and permit support at source.",
     "posted": "2026-12-18",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 8,
@@ -321,6 +296,7 @@
      "Systems"
     ],
     "language": "Required",
+    "matchTier": "Direct",
     "id": "5514027008",
     "company": "Geotab",
     "title": "Technical Support Specialist - Bilingual French",
@@ -333,8 +309,7 @@
     "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-24",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 64,
@@ -356,6 +331,7 @@
      "Integration"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "8237533",
     "company": "Stripe",
     "title": "Implementation Consultant",
@@ -368,8 +344,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 720,
@@ -432,7 +407,7 @@
  "greenhouse datadog": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 374,
+  "total": 373,
   "channel": "ats"
  },
  "greenhouse elastic": {
@@ -499,6 +474,7 @@
      "Integration"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "8702798002",
     "company": "OpenTable",
     "title": "Senior Business Systems Analyst",
@@ -511,8 +487,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-10-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 70,
@@ -539,7 +514,7 @@
  "greenhouse zoominfo": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 70,
+  "total": 71,
   "channel": "ats"
  },
  "greenhouse gitlab": {
@@ -566,6 +541,7 @@
      "SaaS"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "8498922",
     "company": "Samsara",
     "title": "Scaled Implementation Consultant, Canada",
@@ -578,8 +554,7 @@
     "notes": "Greenhouse • Remote - Toronto. Verify requirements and permit support at source.",
     "posted": "2026-12-17",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 315,
@@ -588,7 +563,7 @@
  "greenhouse zscaler": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 312,
+  "total": 315,
   "channel": "ats"
  },
  "greenhouse cockroachlabs": {
@@ -771,17 +746,79 @@
   "total": 27,
   "channel": "ats"
  },
+ "smart Visa": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart ServiceNow": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart Ubisoft2": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 101,
+  "channel": "smart"
+ },
+ "smart Experian": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart SopraSteria": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart PublicisGroupe": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart Daxko": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
+ "smart Intelerad": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 6,
+  "channel": "smart"
+ },
+ "smart Eurofins": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 72,
+  "channel": "smart"
+ },
+ "smart SailPoint": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "smart"
+ },
  "Job Bank Ontario": {
   "date": "2026-12-30",
   "rows": [],
   "total": 100,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank bilingual": {
   "date": "2026-12-30",
   "rows": [],
   "total": 19,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank analyst": {
   "date": "2026-12-29",
@@ -794,20 +831,21 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 15,
-  "channel": "bank"
- },
- "Job Bank software": {
-  "date": "2026-12-29",
-  "rows": [],
-  "total": 0,
   "channel": "bank",
   "error": "ReadTimeout"
+ },
+ "Job Bank software": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "bank"
  },
  "Job Bank support": {
   "date": "2026-12-30",
   "rows": [],
   "total": 1,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank user support": {
   "date": "2026-12-29",
@@ -820,7 +858,8 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 1,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank service desk": {
   "date": "2026-12-29",
@@ -833,26 +872,28 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank"
- },
- "Job Bank information systems": {
-  "date": "2026-12-29",
-  "rows": [],
-  "total": 0,
   "channel": "bank",
   "error": "ReadTimeout"
+ },
+ "Job Bank information systems": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 1,
+  "channel": "bank"
  },
  "Job Bank integration": {
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank Veeva": {
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank network support": {
   "date": "2026-12-29",
@@ -865,39 +906,48 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
-  "channel": "bank"
- },
- "Job Bank customer service representative": {
-  "date": "2026-12-29",
-  "rows": [],
-  "total": 4,
   "channel": "bank",
-  "error": "ReadTimeout"
+  "error": "ValueError"
  },
- "Job Bank call centre": {
-  "date": "2026-12-30",
-  "rows": [],
-  "total": 1,
-  "channel": "bank"
- },
- "Job Bank administrative assistant": {
-  "date": "2026-12-29",
-  "rows": [],
-  "total": 5,
+ "Job Bank computer network technician": {
+  "error": "ValueError",
   "channel": "bank",
-  "error": "ReadTimeout"
+  "rows": []
  },
- "Job Bank operations coordinator": {
-  "date": "2026-12-30",
-  "rows": [],
-  "total": 0,
-  "channel": "bank"
+ "Job Bank systems testing": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
  },
- "Job Bank client service": {
-  "date": "2026-12-30",
-  "rows": [],
-  "total": 3,
-  "channel": "bank"
+ "Job Bank database analyst": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank help desk": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank technical support": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank implementation": {
+  "error": "ValueError",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank SaaS": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
+ },
+ "Job Bank software tester": {
+  "error": "ReadTimeout",
+  "channel": "bank",
+  "rows": []
  },
  "Beyond Bilingual": {
   "date": "2026-12-30",
@@ -969,6 +1019,7 @@
      "SaaS"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "1f275b047cf73574d94a",
     "company": "EliseAI",
     "title": "Implementation Specialist | Housing",
@@ -983,9 +1034,8 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -994,6 +1044,7 @@
      "SaaS"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "e29e709454ce709e8f1c",
     "company": "EliseAI",
     "title": "Customer Success Specialist | Housing",
@@ -1008,9 +1059,8 @@
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 19,
@@ -1270,6 +1320,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "54ead024e49cdf64349a",
     "company": "Jonas Software",
     "title": "Product Support Technician",
@@ -1284,9 +1335,8 @@
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 20,
@@ -1542,6 +1592,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "04c3e25b92c3b907dd85",
     "company": "Harry Rosen Inc.",
     "title": "Service Desk Analyst - End User Support (Contract)",
@@ -1550,15 +1601,14 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/service-desk-analyst-end-user-support-contract/13263531",
-    "fit": "Review",
+    "fit": "High",
     "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-13",
     "until": "2027-01-12",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 6,
@@ -1775,6 +1825,7 @@
      "Systems"
     ],
     "language": "Required",
+    "matchTier": "Direct",
     "id": "cbc0746367552d512765",
     "company": "Fundserv Inc",
     "title": "Bilingual Technical Support Analyst",
@@ -1789,9 +1840,8 @@
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://static.builtin.com/companies-assets/287090/logo/a9de306d-f7a0-432b-9ff6-154ed0f4d0af/company-logo-287090.png",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 4,
@@ -1979,32 +2029,7 @@
  },
  "Built In 7shifts": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "Diagnosis",
-     "SaaS"
-    ],
-    "language": "Required",
-    "id": "f15d667262573c7ce03d",
-    "company": "7shifts",
-    "title": "Customer Support Representative",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/customer-support-representative/12736475",
-    "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Saskatoon, SK, CAN Vancouver, BC, CAN 27 Days Ago Saved Hybrid 3 Locations. Verify requirements and permit support at source.",
-    "state": "Active",
-    "posted": "2026-12-02",
-    "until": "2027-01-01",
-    "logo": "https://builtin.com/sites/www.builtin.com/files/2023-03/7shifts.jpg",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
-   }
-  ],
+  "rows": [],
   "total": 10,
   "channel": "builtin"
  },
@@ -2439,6 +2464,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "e768495b3a74a26891de",
     "company": "TMX group",
     "title": "Analyst, Application Support & Maintenance",
@@ -2453,9 +2479,8 @@
     "posted": "2026-12-06",
     "until": "2027-01-05",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/TMX group.jpeg",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 20,
@@ -2716,7 +2741,7 @@
  "Built In Smile Digital Health": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 7,
+  "total": 5,
   "channel": "builtin"
  },
  "Built In ASP Incorporated": {
@@ -2859,34 +2884,7 @@
  },
  "Built In Clio": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "API",
-     "Data",
-     "Diagnosis",
-     "Integration"
-    ],
-    "language": "Unknown",
-    "id": "304b00015c245f93b5eb",
-    "company": "Clio",
-    "title": "Customer Support Specialist",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/customer-support-specialist/13865647",
-    "fit": "Review",
-    "notes": "Built In Toronto • Toronto, ON, CAN Calgary, AB, CAN Vancouver, BC, CAN 7 Days Ago Saved In-Office 3 Locations. Verify requirements and permit support at source.",
-    "state": "Active",
-    "posted": "2026-12-23",
-    "until": "2027-01-22",
-    "logo": "https://builtin.com/sites/www.builtin.com/files/2022-10/Clio.jpg",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
-   }
-  ],
+  "rows": [],
   "total": 20,
   "channel": "builtin"
  },
@@ -2928,34 +2926,7 @@
  },
  "Built In iA Financial Group": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "Diagnosis",
-     "Incidents",
-     "Integration",
-     "Support"
-    ],
-    "language": "Unclear",
-    "id": "4ca9ac0b30e0ac1ebb6a",
-    "company": "iA Financial Group",
-    "title": "Application Support Technician",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/application-support-technician/13718242",
-    "fit": "High",
-    "notes": "Built In Toronto • Québec, QC, CAN Toronto, ON, CAN Montréal, QC, CAN Vancouver, BC, CAN 12 Days Ago Saved In-Office or Remote 4 Locations. Verify requirements and permit support at source.",
-    "state": "Active",
-    "posted": "2026-12-17",
-    "until": "2027-01-16",
-    "logo": "https://builtin.com/sites/www.builtin.com/files/2024-08/1631307570237.JPEG",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
-   }
-  ],
+  "rows": [],
   "total": 20,
   "channel": "builtin"
  },
@@ -3192,6 +3163,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "bf4b96fcafcc39043c46",
     "company": "Benevity",
     "title": "Implementation Consultant",
@@ -3206,9 +3178,8 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-03/benevity_logo.JPEG",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 10,
@@ -3306,38 +3277,7 @@
  },
  "Built In Hopper": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "API",
-     "Data",
-     "Diagnosis",
-     "Incidents",
-     "Integration",
-     "SaaS",
-     "Support",
-     "Systems"
-    ],
-    "language": "Unknown",
-    "id": "14e2991b27f212476db5",
-    "company": "Hopper",
-    "title": "Senior Technical Account Manager - Travel Supply",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://builtintoronto.com/job/senior-technical-account-manager-travel-supply/12827005",
-    "fit": "Review",
-    "notes": "Built In Toronto • Ontario, ON, CAN Alberta, AB, CAN Toronto, ON, CAN British Columbia, BC, CAN 26 Days Ago Saved In-Office or Remote 4 Loc. Verify requirements and permit support at source.",
-    "state": "Active",
-    "posted": "2026-12-04",
-    "until": "2027-01-03",
-    "logo": "https://builtin.com/sites/www.builtin.com/files/2021-06/Hopper Logo.png",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
-   }
-  ],
+  "rows": [],
   "total": 14,
   "channel": "builtin"
  },
@@ -3555,23 +3495,23 @@
      "Support"
     ],
     "language": "Asset",
+    "matchTier": "Direct",
     "id": "4b6b056f64459817d4bb",
     "company": "Aviso",
     "title": "System Support Technician II, Temporary",
     "city": "Toronto",
     "salary": "Unlisted",
-    "lang": "Unknown",
+    "lang": "Asset",
     "permit": "Unknown",
     "url": "https://builtintoronto.com/job/system-support-technician-ii-temporary/14016966",
-    "fit": "Review",
-    "notes": "Built In Toronto • 6 Hours Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "fit": "High",
+    "notes": "Built In Toronto • 9 Hours Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
     "state": "Active",
     "posted": "2026-12-29",
     "until": "2027-01-28",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-07/aviso_logo.JPEG",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 20,
@@ -3871,6 +3811,154 @@
   "total": 12,
   "channel": "builtin"
  },
+ "Built In Interac (interac.ca)": {
+  "date": "2026-12-30",
+  "rows": [
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Ownership",
+     "Support",
+     "Systems"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "d313232b6a67ee4cf78c",
+    "company": "Interac (interac.ca)",
+    "title": "IT Service Desk, Coordinator",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://builtintoronto.com/job/it-service-desk-coordinator/13303358",
+    "fit": "High",
+    "notes": "Built In Toronto • 16 Days Ago Saved In-Office Toronto, ON, CAN. Verify requirements and permit support at source.",
+    "state": "Active",
+    "posted": "2026-12-14",
+    "until": "2027-01-13",
+    "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/interac_corp_logo.JPEG",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
+   }
+  ],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In MetCap Living Management Inc.": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Scribd, Inc.": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 15,
+  "channel": "builtin"
+ },
+ "Built In Paladin Technologies": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Voiant": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Cmg Marketing": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In MCW Consultants Ltd": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 8,
+  "channel": "builtin"
+ },
+ "Built In PocketHealth": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 6,
+  "channel": "builtin"
+ },
+ "Built In Choice Properties": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Crawford & Company": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 7,
+  "channel": "builtin"
+ },
+ "Built In BrainStation": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 3,
+  "channel": "builtin"
+ },
+ "Built In Klick Health": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Richardson Wealth": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Chatbase": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 12,
+  "channel": "builtin"
+ },
+ "Built In Shift Technology": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 1,
+  "channel": "builtin"
+ },
+ "Built In Bulk Barn Foods Limited": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 0,
+  "channel": "builtin"
+ },
+ "Built In Medcan": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 5,
+  "channel": "builtin"
+ },
+ "Built In Mattamy Homes": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 19,
+  "channel": "builtin"
+ },
+ "Built In Lyft": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 20,
+  "channel": "builtin"
+ },
+ "Built In Bird Construction": {
+  "date": "2026-12-30",
+  "rows": [],
+  "total": 19,
+  "channel": "builtin"
+ },
  "Eluta Technical-Support": {
   "date": "2026-12-30",
   "rows": [
@@ -3882,6 +3970,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "d8459330a431171bc27e",
     "company": "Canada Life Assurance Company, The",
     "title": "Senior Technical Support Specialist",
@@ -3890,11 +3979,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/senior-technical-support-specialist-7b04c2dd034fd8e3631baf85e4d1a22b",
-    "fit": "High",
+    "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -3903,6 +3991,7 @@
      "Ownership"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "a67fc7b50515610015da",
     "company": "Wipro Technologies",
     "title": "Technical Field Engineer - Desktop Support",
@@ -3914,8 +4003,7 @@
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -3925,6 +4013,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "c98358f4a402e6cad116",
     "company": "ALMAG Aluminum Inc.",
     "title": "Senior Technical IT Support",
@@ -3936,8 +4025,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -3946,6 +4034,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "34cfda484611ebd79961",
     "company": "Siemens Canada Limited",
     "title": "Technical Support Specialist",
@@ -3954,11 +4043,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/technical-support-specialist-7471d5730a37d675403c985d0041f7ec",
-    "fit": "High",
+    "fit": "Review",
     "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -3970,6 +4058,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "1eee531bce1265df64d5",
     "company": "Runnymede Healthcare Centre",
     "title": "Technical Support Specialist – Permanent Full-Time",
@@ -3981,8 +4070,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 10,
@@ -3990,30 +4078,7 @@
  },
  "Eluta Application-Support": {
   "date": "2026-12-30",
-  "rows": [
-   {
-    "signals": [
-     "API",
-     "Data",
-     "Incidents",
-     "Support"
-    ],
-    "language": "Unknown",
-    "id": "f7eaea3fab9c20f6feea",
-    "company": "Citi Canada",
-    "title": "Application Support Analyst",
-    "city": "Mississauga",
-    "salary": "$79,320 - $110,680",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/application-support-analyst-83177b049501d0265802b23598d951d5",
-    "fit": "High",
-    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
-   }
-  ],
+  "rows": [],
   "total": 10,
   "channel": "eluta"
  },
@@ -4035,6 +4100,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "52d075d9999a93178c6e",
     "company": "Stripe, Inc.",
     "title": "Product Support Specialist",
@@ -4046,8 +4112,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -4059,6 +4124,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "45f0991c4a4e60ff94ae",
     "company": "Float Financial Solutions Inc.",
     "title": "Bilingual Product Support Associate",
@@ -4067,11 +4133,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/bilingual-product-support-associate-ee7b2e2578a0b0f32e692527f0c6abd7",
-    "fit": "High",
+    "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -4079,6 +4144,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "aca8ebba032839017fe9",
     "company": "Apex Time Solutions",
     "title": "Technical Support Product Specialist",
@@ -4090,8 +4156,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 10,
@@ -4113,6 +4178,7 @@
      "Integration"
     ],
     "language": "Required",
+    "matchTier": "Transferable",
     "id": "717d47ee943672b2d9ef",
     "company": "Olympus Canada Inc.",
     "title": "Customer Support Representative II, Bilingual - OCI Job Details | Olympus Corporation of the Americas",
@@ -4124,28 +4190,7 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
-   },
-   {
-    "signals": [
-     "Data",
-     "Incidents"
-    ],
-    "language": "Required",
-    "id": "c852e2bffc2d7f55796f",
-    "company": "Staples Canada ULC",
-    "title": "Service Ontario - Bilingual Customer Support Specialist - French and English (Part-time)",
-    "city": "Toronto",
-    "salary": "Unlisted",
-    "lang": "Required",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/service-ontario-bilingual-customer-support-specialist-french-and-english-part-time-8b8dc986dc8feafe361f2d5250a28ac2",
-    "fit": "Review",
-    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 10,
@@ -4173,6 +4218,7 @@
      "Ownership"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "6956903ca7af686a6219",
     "company": "Jones Healthcare Group",
     "title": "IT Support Analyst",
@@ -4184,8 +4230,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -4195,6 +4240,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "141cd896dbb9e3f60824",
     "company": "Azrieli Foundation, The",
     "title": "IT Support Technician, Level 1",
@@ -4203,11 +4249,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/it-support-technician-level-1-cbed11a6a99f0855c7005055a0b1091c",
-    "fit": "Review",
+    "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -4217,6 +4262,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "feaab5a5c0c085a80b0a",
     "company": "Vretta",
     "title": "IT Support Analyst",
@@ -4225,11 +4271,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/it-support-analyst-1336b223cfb6d84cb5f929d310b1bbdd",
-    "fit": "Review",
+    "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 10,
@@ -4247,6 +4292,7 @@
      "Support"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "9b9467f9f94ca19d7cb3",
     "company": "UST",
     "title": "Platform Support Engineer I Cyber Security – Privileged Access Management (PAM)",
@@ -4255,11 +4301,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/platform-support-engineer-i-cyber-security-%E2%80%93-privileged-access-management-pam-a07ffc4b232ebab3a8e3fa2731404126",
-    "fit": "High",
+    "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    {
     "signals": [
@@ -4271,6 +4316,7 @@
      "Systems"
     ],
     "language": "Unknown",
+    "matchTier": "Direct",
     "id": "2e0279b87966e2dc9ec9",
     "company": "Scotiabank",
     "title": "PAM Solution Support Engineer Job Details | Scotiabank",
@@ -4279,36 +4325,10 @@
     "lang": "Unknown",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/pam-solution-support-engineer-job-details-scotiabank-8c9c6eb7f454d8b71c4c1c6490d4ebde",
-    "fit": "High",
+    "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
-   },
-   {
-    "signals": [
-     "Data",
-     "Diagnosis",
-     "Incidents",
-     "Integration",
-     "Ownership",
-     "Support",
-     "Systems"
-    ],
-    "language": "Unknown",
-    "id": "c0f3fbf7cc982e37c792",
-    "company": "Sun Life Assurance Company of Canada Inc.",
-    "title": "Support Engineer, Cloud",
-    "city": "North York",
-    "salary": "$39 /hr",
-    "lang": "Unknown",
-    "permit": "Unknown",
-    "url": "https://www.eluta.ca/spl/support-engineer-cloud-b53ed0aacf8df1b424c55cd6e7deac23",
-    "fit": "High",
-    "notes": "Eluta • North York, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "matchTier": "Direct"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   ],
   "total": 10,
@@ -4329,6 +4349,7 @@
      "Integration"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "a234e1c29c46c05834f6",
     "company": "Accenture Inc.",
     "title": "ServiceNow Senior Implementation Specialist",
@@ -4340,9 +4361,8 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4351,6 +4371,7 @@
      "Integration"
     ],
     "language": "Unknown",
+    "matchTier": "Transferable",
     "id": "5f726330ceeb2e9f4cb4",
     "company": "Paymentus",
     "title": "Client Implementation Specialist",
@@ -4362,9 +4383,8 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
-    "seen": "2026-12-30",
-    "matchTier": "Transferable"
+    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 10,
@@ -4383,83 +4403,71 @@
   "checks": {
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
-   },
-   "https://www.jobbank.gc.ca/jobsearch/jobposting/50918972": {
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898205": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
-   },
-   "https://www.jobbank.gc.ca/jobsearch/jobposting/50834651": {
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
-   },
-   "https://www.jobbank.gc.ca/jobsearch/jobposting/50295353": {
-    "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00"
+    "checkedAt": "2026-12-30T09:25:14+00:00"
    }
   }
  },
@@ -4492,7 +4500,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": [
      "Support"
     ]
@@ -4522,7 +4530,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4550,7 +4558,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4576,7 +4584,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4602,7 +4610,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4628,7 +4636,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4656,7 +4664,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4684,7 +4692,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "applyMethod": "phone",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4712,7 +4720,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4740,7 +4748,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4768,7 +4776,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4797,7 +4805,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4826,7 +4834,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4854,7 +4862,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4883,7 +4891,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4910,7 +4918,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "phone",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    },
    {
@@ -4939,7 +4947,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T06:59:24+00:00",
+    "checkedAt": "2026-12-30T09:25:14+00:00",
     "signals": []
    }
   ],
@@ -4964,11 +4972,25 @@
   ],
   "agencies": [
    {
+    "company": "Bilingual Talent Inc.",
+    "id": "https://bilingualtalent.agency/en/cv/",
+    "title": "bilingualtalent.agency",
+    "url": "https://bilingualtalent.agency/en/cv/",
+    "permit": "C16 signal",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "REC-0000016327 • expires 2028-07-14 • BILINGUAL TALENT INC. • Ontario snapshot 2026-12-21. Check current status before contact. Strong technical and French fit. Invites overseas CVs. Confirm worker fees first. Prefer the CV form after verification. https://bilingualtalent.agency/en/ • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://bilingualtalent.agency/ https://bilingualtalent.agency/",
+    "gtaSource": "https://bilingualtalent.agency/",
+    "recruitmentSource": "https://bilingualtalent.agency/",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "Toronto"
+   },
+   {
     "company": "JIK & Partners",
     "id": "https://jikpartners.ca/candidates/",
     "title": "jikpartners.ca",
     "url": "https://jikpartners.ca/employers/ontario/",
-    "permit": "Explicit pathway",
+    "permit": "C16 signal",
     "kind": "Agencies",
     "license": "ON unverified",
     "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask whether Toronto SaaS support is in scope before making a profile or video. Current focus includes hospitality and trades. https://jikpartners.ca/candidates/ • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://jikpartners.ca/employers/ontario/ https://jikpartners.ca/employers/ontario/",
@@ -4978,18 +5000,46 @@
     "gtaCity": "Toronto"
    },
    {
+    "company": "VanHack",
+    "id": "https://vanhack.com/",
+    "title": "vanhack.com",
+    "url": "https://vanhack.com/get-hired",
+    "permit": "International",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "REC-0000003291 • expires 2028-04-08 • VANHACK TECHNOLOGIES INC. • Ontario snapshot 2026-12-21. Median hourly wage condition for foreign nationals. Verify the role and current status. BC record IS-0056676 retained separately. International tech hiring only, C16 unconfirmed. https://blog.vanhack.com/how-to-get-a-software-engineer-job-in-canada-the-us-or-europe-with-vanhack/ • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://vanhack.com/get-hired https://vanhack.com/get-hired",
+    "gtaSource": "https://vanhack.com/get-hired",
+    "recruitmentSource": "https://vanhack.com/get-hired",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "Toronto"
+   },
+   {
+    "company": "Groom & Associates",
+    "id": "https://groomassocies.com/",
+    "title": "groomassocies.com",
+    "url": "https://groomassocies.com/",
+    "permit": "International",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "REC-0000007852 • expires 2027-04-01 • GROOM & ASSOCIES LTEE; GROOM & ASSOCIATES LTD. • Ontario snapshot 2026-12-21. Check current status before contact. • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://groomassocies.com/ https://groomassocies.com/",
+    "gtaSource": "https://groomassocies.com/",
+    "recruitmentSource": "https://groomassocies.com/",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "Toronto"
+   },
+   {
     "company": "Ann Arbour Consultants",
     "id": "https://www.annarbour.com/pages/recruitment-empoyers",
     "title": "Francophone recruitment",
     "url": "https://www.annarbour.com/pages/recruitment-empoyers",
-    "permit": "Explicit pathway",
+    "permit": "C16 signal",
     "kind": "Agencies",
     "license": "ON unverified",
-    "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://ca.linkedin.com/company/ann-arbour-consultants-inc. https://www.annarbour.com/pages/recruitment-empoyers",
-    "gtaSource": "https://ca.linkedin.com/company/ann-arbour-consultants-inc.",
+    "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services • Whitby • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://www.annarbour.com/ https://www.annarbour.com/pages/recruitment-empoyers",
+    "gtaSource": "https://www.annarbour.com/",
     "recruitmentSource": "https://www.annarbour.com/pages/recruitment-empoyers",
     "agencyChecked": "2026-12-30",
-    "gtaCity": "Toronto"
+    "gtaCity": "Whitby"
    },
    {
     "company": "Global Link Consulting",
@@ -4999,11 +5049,39 @@
     "permit": "C16 signal",
     "kind": "Agencies",
     "license": "ON unverified",
-    "notes": "No verified Ontario recruiter match for the consulting brand. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact. Shared phone with Global Link Recruitment. A separate operating-name match REC-0000004809 does not verify Consulting. Confirm entity, licence and fee terms. One contact only. https://globallinkrecruitment.com/service/francophone-mobility-work-permit/ • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://www.globallinkconsulting.org/recruitment/francophone-mobility https://www.globallinkconsulting.org/recruitment/francophone-mobility",
-    "gtaSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
+    "notes": "No verified Ontario recruiter match for the consulting brand. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact. Shared phone with Global Link Recruitment. A separate operating-name match REC-0000004809 does not verify Consulting. Confirm entity, licence and fee terms. One contact only. https://globallinkrecruitment.com/service/francophone-mobility-work-permit/ • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://www.globallinkconsulting.org/ https://www.globallinkconsulting.org/recruitment/francophone-mobility",
+    "gtaSource": "https://www.globallinkconsulting.org/",
     "recruitmentSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
     "agencyChecked": "2026-12-30",
     "gtaCity": "Toronto"
+   },
+   {
+    "company": "VIP Recrutements Services",
+    "id": "https://viprecrutement.com/en/",
+    "title": "Research only • verify Ontario",
+    "url": "https://viprecrutement.com/en/",
+    "permit": "C16 signal",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "Agency site states no applicant fees and Francophone Mobility recruitment outside Quebec. Ontario snapshot 2026-12-21 (Oshawa operating name) • renewal under review, permitted to recruit foreign nationals only for positions at or above the median hourly wage. Hold pending current licence and conditions check. • Oshawa • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://viprecrutement.com/ https://viprecrutement.com/en/",
+    "gtaSource": "https://viprecrutement.com/",
+    "recruitmentSource": "https://viprecrutement.com/en/",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "Oshawa"
+   },
+   {
+    "company": "SÉO • Recrute Nord",
+    "id": "https://www.seo-ont.ca/recrutenord",
+    "title": "Regional program",
+    "url": "https://www.seo-ont.ca/recrutenord",
+    "permit": "International",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Northern Ontario talent pool for future needs. Separate from Toronto. Confirm candidate fees and whether a role uses C16. https://www.seo-ont.ca/article/destination-canada-la-soci%C3%A9t%C3%A9-%C3%A9conomique-de-l-ontario-%C3%A0-paris-et-rabat-pour-recruter-des-talents • TORONTO • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://www.seo-ont.ca/ https://www.seo-ont.ca/recrutenord",
+    "gtaSource": "https://www.seo-ont.ca/",
+    "recruitmentSource": "https://www.seo-ont.ca/recrutenord",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "TORONTO"
    },
    {
     "company": "Workvantage",
@@ -5034,12 +5112,26 @@
     "gtaCity": "Toronto"
    },
    {
+    "company": "RCI International",
+    "id": "https://rcinternational.net/employeurs.html",
+    "title": "Francophone Mobility • hold",
+    "url": "https://rcinternational.net/employeurs.html",
+    "permit": "C16 signal",
+    "kind": "Agencies",
+    "license": "ON unverified",
+    "notes": "Hold. Employer page describes Ontario recruitment and Francophone Mobility outside Quebec. No verified Canadian candidate-fee policy or matching recruiter licence under the advertised name in the 2026-12-21 Ontario snapshot. Confirm legal entity, fees and current licence. https://rcinternational.net/employeurs.html • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://rcinternational.net/ https://rcinternational.net/",
+    "gtaSource": "https://rcinternational.net/",
+    "recruitmentSource": "https://rcinternational.net/",
+    "agencyChecked": "2026-12-30",
+    "gtaCity": "Toronto"
+   },
+   {
     "company": "Global Link Recruitment",
     "id": "https://globallinkrecruitment.com/",
     "title": "International recruitment · Toronto",
     "kind": "Agencies",
     "url": "https://globallinkrecruitment.com/",
-    "permit": "International",
+    "permit": "C16 signal",
     "license": "ON unverified",
     "notes": "Toronto employer recruitment for local and international talent. Confirm scope and fees before outreach. Separate from Global Link Consulting. • Toronto • Public evidence 2026-12-30. Verify recruitment scope, current licence and fees. https://globallinkrecruitment.com/ https://globallinkrecruitment.com/",
     "gtaSource": "https://globallinkrecruitment.com/",
@@ -5048,6 +5140,6 @@
     "gtaCity": "Toronto"
    }
   ],
-  "generated": "2026-12-30T04:21:18.616862-05:00"
+  "generated": "2026-12-30T04:23:03.603588-05:00"
  }
 }
