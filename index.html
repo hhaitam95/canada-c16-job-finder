@@ -240,7 +240,7 @@ header .wrap{gap:3%}
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
 <section class="app-stats" aria-label="Application statistics" hidden></section><section class="card"><div class="tabs"></div><div class="queue" hidden></div><div class="tools"></div><div class="scroll"><table><thead></thead><tbody></tbody></table><p class="empty" hidden>No results. Try a different filter.</p></div><div class="end"></div></section>
 <footer></footer></main><dialog></dialog>
-<script src="priority.js?v=gta-refresh-2"></script><script>
+<script src="priority.js?v=dual-1"></script><script>
 const seed=[{"company":"Air-tek","title":"Application Support Analyst","city":"Toronto","salary":"$60–90k","lang":"Unspecified","fit":"High","permit":"Unknown","url":"https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply","notes":"Toronto • on-site • No French specified. Enterprise incidents, configuration, logs and database queries. Current location and LinkedIn required. No permit question visible.","id":"a9121d2e-9514-4eee-8dd4-45359f90c3ec"},{"company":"CapIntel","title":"Bilingual Product Support Representative","city":"Toronto","salary":"$60–75k","lang":"Required","fit":"High","permit":"Screening","url":"https://job-boards.greenhouse.io/capintel/jobs/5331419007","notes":"Toronto • hybrid • Required • chat, email, phone and video. B2B SaaS integrations, data and reporting errors, engineering escalation. Current authorization and sponsorship questions.","id":"5331419007"},{"company":"ITECH Consulting Group","title":"Business Systems Specialist","city":"Richmond Hill","salary":"$45/hr","lang":"Unspecified","fit":"High","permit":"International","url":"https://www.jobbank.gc.ca/jobsearch/jobposting/50348610","notes":"Job Bank #3679518 • Verify closing date. International applicants accepted. Requirements gathering, SQL, testing and client support.","id":"3679518"},{"company":"Tali AI","title":"Bilingual Customer Support Specialist","city":"Toronto / GTA","salary":"$60–65k","lang":"Required","fit":"High","permit":"Screening","url":"https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply","notes":"Toronto / GTA • hybrid • Required • professional spoken and written French. Clinician onboarding and troubleshooting. Asks current right to work via citizenship, PR or permit.","id":"bdd4c6b1-2669-482d-a755-1a3c09a12ea5"},{"company":"Numeris","title":"Service Desk Analyst","city":"Toronto","salary":"$60–65k","lang":"Required","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply","notes":"Toronto • hybrid • Required • front-line bilingual support. Jira and incident triage transfer well. Current authorization and sponsorship questions.","id":"b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3"},{"company":"ChargeLab Inc.","title":"Bilingual Technical Support Specialist, EV Charging (French/ English)","city":"Etobicoke","salary":"$55–68k","lang":"Fluent","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply","notes":"Etobicoke • primarily on-site • Fluent spoken and written • phone-heavy. Driver issues, payment troubleshooting and chat. Asks eligibility without sponsorship.","id":"685e401f-52a0-44dc-b5b1-9315862ca330"},{"company":"Volanté Systems","title":"Bilingual Technical Support Specialist","city":"North York","salary":"Undisclosed","lang":"Fluent","fit":"High","permit":"Unknown","url":"https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Volante/job/Bilingual-Technical-Support-Specialist_R53084","notes":"Opening unconfirmed. North York • hybrid • Fluent • phone, chat, email, translation. POS SaaS, Linux, SQL, APIs, logs and ticket escalation. Unknown. Workday form unverified.","id":"Bilingual-Technical-Support-Specialist_R53084"}]
 const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const paths={
@@ -510,10 +510,21 @@ const letters=x.company.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCas
 return '<div class="logo" aria-hidden="true" style="background:hsl('+[...x.company].reduce((n,c)=>(n*31+c.charCodeAt(0))%360,0)+' 42% 37%)">'+esc(letters)+(src?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+esc(src)+'" data-fallback="'+esc(src===fallback?'':fallback)+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback}else this.remove()">':'')+'</div>'
 }
 const bankDates={'3694671':'2026-10-13','3710172':'2026-11-02','3679518':'2026-09-23','3663125':'2026-09-02','3736204':'2026-12-04','3733452':'2026-12-03','3735490':'2026-12-03','3682110':'2026-09-25'}
-const localDay=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Toronto'}).format(new Date())
+const metroOptions={'Toronto & GTA':'Toronto','Metro Vancouver':'Vancouver'}
+function markets(x){
+ if(x.regions?.length)return x.regions
+ const city=x.gtaCity||x.city||''
+ if(/^(?:Metro Vancouver|Greater Vancouver Area|Greater Vancouver|Vancouver|Burnaby|Surrey|Richmond|New Westminster|North Vancouver|West Vancouver|Coquitlam|Port Coquitlam|Port Moody|Pitt Meadows|Maple Ridge|Langley|Langley Township|Township of Langley|Delta|White Rock|Anmore|Belcarra|Bowen Island|Lions Bay|Tsawwassen|Ladner|Aldergrove|Cloverdale|Fort Langley|GVRD)(?:,? (?:BC|British Columbia|Canada))?$/i.test(city))return ['Vancouver']
+ if(/^(?:Toronto|North York|Etobicoke|Scarborough|East York|York Region|Greater Toronto Area|GTA|Mississauga|Brampton|Caledon|Bolton|Oakville|Burlington|Milton|Halton Hills|Georgetown|Acton|Vaughan|Woodbridge|Concord|Thornhill|Maple|Markham|Unionville|Richmond Hill|Aurora|Newmarket|King City|King Township|East Gwillimbury|Georgina|Whitchurch[- ]Stouffville|Stouffville|Pickering|Ajax|Whitby|Oshawa|Clarington|Bowmanville|Uxbridge|Scugog|Port Perry|Brock Township)(?:,? (?:ON|Ontario|Canada))?$/i.test(city))return ['Toronto']
+ return []
+}
+function withinMarket(x,v){
+ return metroOptions[v]?markets(x).includes(metroOptions[v]):x.city===v
+}
+const localDay=(x={})=>new Intl.DateTimeFormat('sv-SE',{timeZone:markets(x).includes('Vancouver')?'America/Vancouver':'America/Toronto'}).format(new Date())
 const shortDate=d=>d?new Date(d+'T12:00:00Z').toLocaleDateString('en-CA',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'—'
 function dates(x){
-let days=(Date.parse(x.until)-Date.parse(localDay()))/86400000
+let days=(Date.parse(x.until)-Date.parse(localDay(x)))/86400000
 return '<div class="dates" title="'+(x.posted?'Published by source':'Posting date unavailable')+'">'+(x.posted?'Posted '+shortDate(x.posted):x.checked?'Checked '+shortDate(x.checked):'Posted date unknown')+'</div><div class="sub '+(days<=3?'urgent':'')+'">'+(x.until?(days===0?'Due today':days===1?'Due tomorrow':'Due '+shortDate(x.until)):'No deadline listed')+'</div>'
 }
 function route(x){
@@ -583,7 +594,7 @@ function packetLink(x){
 }
 function life(x){
  if(x.archived)return 'Archived'
- if(x.until&&x.until<localDay()||x.state==='Closed'||status(x)==='Closed')return 'Closed'
+ if(x.until&&x.until<localDay(x)||x.state==='Closed'||status(x)==='Closed')return 'Closed'
  if(x.state==='Active'&&age(x.checkedAt||x.checked)>=-0.01&&age(x.checkedAt||x.checked)<(x.checkedAt?0.55:1.5))return 'Active'
  return 'Verify'
 }
@@ -601,7 +612,7 @@ function bankEligible(x){
  const r=research[x.packetKey||x.id]||{},d=info(x)
  const a=age(x.bankEligibilityChecked)
  return bankRelevant({...x,signals:[...(x.signals||[]),...(r.signals||[])]})&&x.bankEligibility==='International'&&x.permit==='International'&&
- /^\d{4}-\d{2}-\d{2}$/.test(x.until||'')&&x.until>=localDay()&&a>=-1&&a<=14.99&&
+ /^\d{4}-\d{2}-\d{2}$/.test(x.until||'')&&x.until>=localDay(x)&&a>=-1&&a<=14.99&&
  !['Restricted','Declined'].includes(d.permit)&&
  !(r.permit==='Restricted'&&r.date>=x.bankEligibilityChecked)&&
  x.state!=='Closed'&&status(x)!=='Closed'
@@ -609,7 +620,7 @@ function bankEligible(x){
 function jobs(){
 let list=[],seen=new Set(),matches=new Map()
 function merge(x){
-if(x.until&&x.until<localDay()||x.state==='Closed')return
+if(x.until&&x.until<localDay(x)||x.state==='Closed')return
 if(packets.jobs?.[x.id]?.restricted)x.permit='Restricted'
 if(x.channel==='Job Bank'){
  if(!bankEligible(x))return
@@ -660,7 +671,7 @@ function update(x,values){db.records[x.id]={...info(x),...values};if(!x.kind&&!x
 function drawNavigation(org,ag){
 $('nav').innerHTML=pages.map(v=>'<button class="'+(v===page?'active':'')+'">'+icon(v)+v+'</button>').join('')
 $('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(pages[i]))
-$('#place').innerHTML=icon('pin',15)+(ag?' ONTARIO & BC':' GREATER TORONTO AREA')
+$('#place').innerHTML=icon('pin',15)+' TORONTO & VANCOUVER'
 $('h1').textContent=page==='Jobs'?'Job board':page
 $('#desc').textContent=org?'Track outreach, contacts and follow-ups.':page==='Jobs'?'Scheduled checks every six hours. Use Filters to narrow the list.':'Track interviews, decisions and follow-up dates.'
 $('#backup').innerHTML=icon('data')+'<span class="hide">Backup</span>'
@@ -710,7 +721,7 @@ function showApplications(j){
  $('.queue').hidden=true
  $('.queue').replaceChildren()
  const sources=x=>[x.channel||'Manual',...(x.linkedin?['LinkedIn']:[])]
- const choices={channel:['Source',rows.flatMap(sources)],city:['Location',rows.map(x=>x.city)],status:['Status',rows.map(applicationStage)]}
+ const choices={channel:['Source',rows.flatMap(sources)],city:['Location',[...Object.keys(metroOptions),...rows.map(x=>x.city)]],status:['Status',rows.map(applicationStage)]}
  $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search applications…" aria-label="Search applications"></label>'+Object.entries(choices).map(([k,[label,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">All '+label.toLowerCase()+(k==='status'?'es':'s')+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
  $('.tools').insertAdjacentHTML('beforeend','<select data-key="salary" aria-label="Salary"><option value="">All salaries</option><option value="under50">Under $50,000</option><option value="50-100">$50,000 – $100,000</option><option value="100-150">$100,000 – $150,000</option><option value="150-200">$150,000 – $200,000</option><option value="200plus">$200,000+</option><option value="unknown">Not disclosed</option></select>');
  $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawApplications()}
@@ -809,7 +820,7 @@ function labelDashboardCells(){
  $('tbody').querySelectorAll('tr:not(.employer-detail)').forEach(row=>[...row.cells].forEach((cell,i)=>cell.dataset.label=labels[i]||''))
 }
 function drawApplications(){
- visible=all.filter(x=>[x.title,x.company,x.city,x.salary,x.channel,x.id,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k.startsWith('salary')||(k==='status'?applicationStage(x)===v:k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:x.city===v))&&applicationSalaryMatches(x))
+ visible=all.filter(x=>[x.title,x.company,x.city,x.salary,x.channel,x.id,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k.startsWith('salary')||(k==='status'?applicationStage(x)===v:k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:withinMarket(x,v)))&&applicationSalaryMatches(x))
  visible=sortTableRows(visible,applicationColumns,'Applications')
  renderSortableHeader(applicationColumns,'Applications',drawApplications)
  $('tbody').innerHTML=visible.map(x=>{
@@ -849,7 +860,7 @@ function employerStage(x){
 }
 function employerWebsite(x){
  const known=domains[norm(x.company)]
- const blocked=/(^|\.)(?:jobbank\.gc\.ca|linkedin\.com|indeed\.[a-z.]+|builtintoronto\.com|builtin\.com|eluta\.ca|lever\.co|greenhouse\.io|workdayjobs\.com|ashbyhq\.com|smartrecruiters\.com|myworkdaysite\.com|jobvite\.com|bamboohr\.com|icims\.com|successfactors\.com|taleo\.net|workable\.com|google\.com|facebook\.com|jotform\.com|typeform\.com)$/i
+ const blocked=/(^|\.)(?:jobbank\.gc\.ca|linkedin\.com|indeed\.[a-z.]+|builtintoronto\.com|builtinvancouver\.org|builtin\.com|eluta\.ca|lever\.co|greenhouse\.io|workdayjobs\.com|ashbyhq\.com|smartrecruiters\.com|myworkdaysite\.com|jobvite\.com|bamboohr\.com|icims\.com|successfactors\.com|taleo\.net|workable\.com|google\.com|facebook\.com|jotform\.com|typeform\.com)$/i
  function acceptable(raw,explicit=false){
   try{
    const u=new URL(raw)
@@ -952,7 +963,7 @@ function drawEmployers(){
 }
 
 
-const agencyTabs=['All Agencies','New','C16 Leads','Contacted','Replied','Archived']
+const agencyTabs=['All Agencies','New','C16 Leads','Contacted','Replied','Archived','History']
 const agencyIcons=['Agencies','clock','star','check','chat','archive']
 const agencyOutreach=['New','Contacted','Replied','Archived']
 function agencyStage(x){const s=status(x);return s==='Closed'?'Archived':s==='Follow up'?'Replied':s}
@@ -970,7 +981,7 @@ function agencyContacted(x){return agencyStage(x)==='Contacted'}
 function agencyLocation(x){
  const d=info(x)
  const office=d.officeLocation||d.hq||d.location||x.officeLocation||x.headquarters||x.hq||x.location||x.city||''
- return {value:office||x.gtaCity||'',office:!!office}
+ return {value:office||Object.values(x.regionCities||{}).join(' / ')||x.gtaCity||'',office:!!office}
 }
 function agencyType(x){
  const d=info(x),explicit=d.agencyType||d.type||x.agencyType||x.type
@@ -984,7 +995,7 @@ function agencyType(x){
 }
 function agencyRegistry(x){
  const raw=String(x.license||'')
- return {label:raw==='ON active'?'ON active':raw==='ON unverified'||!raw?'Unverified':raw,raw}
+ return {label:raw==='ON active'?'ON active':/unverified/i.test(raw)||!raw?'Unverified':raw,raw}
 }
 function agencyFolderId(x){
  const entry=packets.agencies?.[x.id]||packets.agencies?.[x.company]
@@ -1004,19 +1015,21 @@ function agencyColumns(){return [
 ]}
 function showAgencies(){
  const rows=[...db.custom.filter(x=>x.kind==='Agencies'),...agencies]
- const groups=[rows,rows.filter(x=>agencyStage(x)==='New'),rows.filter(agencyC16Lead),rows.filter(agencyContacted),rows.filter(x=>agencyStage(x)==='Replied'),rows.filter(x=>agencyStage(x)==='Archived')]
+ const history=(feed['GTA intake']?.agencyHistory||[]).filter(x=>!rows.some(y=>y.id===x.id)).map(x=>({...x,historical:true,license:'',permit:'Unknown'}))
+ const tracked=[...rows,...history]
+ const groups=[rows,rows.filter(x=>agencyStage(x)==='New'),rows.filter(agencyC16Lead),tracked.filter(agencyContacted),tracked.filter(x=>agencyStage(x)==='Replied'),tracked.filter(x=>agencyStage(x)==='Archived'),history]
  tab=Math.min(Math.max(tab,0),agencyTabs.length-1)
  all=groups[tab]
  tags.clear();tagSets.clear();filterOpen=false
  drawNavigation(true,false)
- $('#desc').textContent='Track recruitment agencies and Francophone Mobility leads.'
+ $('#desc').textContent=tab===6?'Earlier leads without current verification. Outreach status is saved separately.':'Track recruitment agencies and Francophone Mobility leads.'
  const summary=$('.app-stats')
- summary.innerHTML=agencyTabs.map((name,i)=>'<button type="button" class="app-stat'+(tab===i?' selected':'')+'" data-tab="'+i+'" aria-pressed="'+(tab===i)+'"><span class="app-stat-label"><span class="app-stat-icon">'+icon(agencyIcons[i],18)+'</span>'+esc(name)+'</span><strong>'+groups[i].length+'</strong></button>').join('')
+ summary.innerHTML=agencyTabs.slice(0,6).map((name,i)=>'<button type="button" class="app-stat'+(tab===i?' selected':'')+'" data-tab="'+i+'" aria-pressed="'+(tab===i)+'"><span class="app-stat-label"><span class="app-stat-icon">'+icon(agencyIcons[i],18)+'</span>'+esc(name)+'</span><strong>'+groups[i].length+'</strong></button>').join('')
  $('.tabs').innerHTML=agencyTabs.map((name,i)=>'<button type="button" data-tab="'+i+'" class="'+(tab===i?'active':'')+'" aria-pressed="'+(tab===i)+'">'+esc(name)+'</button>').join('')
  for(const btn of document.querySelectorAll('.app-stats [data-tab],.tabs [data-tab]'))btn.onclick=()=>show('Agencies',Number(btn.dataset.tab))
  $('.queue').hidden=true
  $('.queue').replaceChildren()
- const choices={location:['Location','All locations',rows.map(x=>agencyLocation(x).value)],type:['Agency type','All types',rows.map(agencyType)],registry:['Registry','All registry statuses',rows.map(x=>agencyRegistry(x).label)],permit:['C16 evidence','All C16 evidence',rows.map(agencyC16)],status:['Status','All statuses',rows.map(agencyStage)]}
+ const choices={location:['Location','All locations',[...Object.keys(metroOptions),...rows.map(x=>agencyLocation(x).value)]],type:['Agency type','All types',rows.map(agencyType)],registry:['Registry','All registry statuses',rows.map(x=>agencyRegistry(x).label)],permit:['C16 evidence','All C16 evidence',rows.map(agencyC16)],status:['Status','All statuses',rows.map(agencyStage)]}
  $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search agencies…" aria-label="Search agencies"></label>'+Object.entries(choices).map(([k,[label,placeholder,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+esc(placeholder)+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
  $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawAgencies()}
  $('.tools').querySelectorAll('select').forEach(e=>e.onchange=()=>{filters[e.dataset.key]=e.value;drawAgencies()})
@@ -1026,18 +1039,18 @@ function showAgencies(){
 function drawAgencies(){
  const columns=agencyColumns()
  const values=Object.fromEntries(columns.filter(c=>c[0]).map(c=>[c[0],c[2]]))
- visible=all.filter(x=>[x.company,agencyLocation(x).value,agencyType(x),agencyRegistry(x).label,agencyC16(x),agencyStage(x),x.website,x.url].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='registry'?agencyRegistry(x).label:k==='permit'?agencyC16(x):values[k]?.(x))===v))
+ visible=all.filter(x=>[x.company,agencyLocation(x).value,agencyType(x),agencyRegistry(x).label,agencyC16(x),agencyStage(x),x.website,x.url].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='location'&&metroOptions[v]?withinMarket(x,v):(k==='registry'?agencyRegistry(x).label:k==='permit'?agencyC16(x):values[k]?.(x))===v)))
  visible=sortTableRows(visible,columns,'Agencies')
  renderSortableHeader(columns,'Agencies',drawAgencies)
  $('tbody').innerHTML=visible.map(x=>{
   const stage=agencyStage(x),c16=agencyC16(x),reg=agencyRegistry(x),location=agencyLocation(x)
   const website=agencyWebsite(x),title=website?'<a class="app-title" href="'+safe(website)+'" target="_blank" rel="noopener noreferrer">'+esc(x.company)+' '+icon('open',12)+'</a>':esc(x.company)
   const loc=location.value?esc(location.value):'<span class="muted">—</span>'
-  const registry='<span title="'+esc(reg.label==='Unverified'?'Current Ontario recruiter licence not verified. Check the registry before contacting.':'Recorded registry status; confirm current validity before outreach.')+'">'+badge(reg.label,reg.raw==='ON active'?'green':reg.label==='Unverified'?'amber':'')+'</span>'
+  const registry='<span title="'+esc(reg.label==='Unverified'?(reg.raw||'Licence unverified')+' · Check the applicable provincial registry before contacting.':'Recorded registry status; confirm current validity before outreach.')+'">'+badge(reg.label,reg.raw==='ON active'?'green':reg.label==='Unverified'?'amber':'')+'</span>'
   const c16color=c16==='Confirmed C16'?'green':c16==='Potential C16'||c16==='C16 · other roles'?'amber':c16==='International Recruitment'?'purple':''
   const stageColor=stage==='Replied'?'green':stage==='Contacted'?'amber':''
   const actions='<div class="app-actions"><select class="app-move" aria-label="Change agency status"><option value="">Move to…</option>'+agencyOutreach.filter(v=>v!==stage).map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></div>'
-  return '<tr class="agency-row"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b></div></div></td><td>'+loc+'</td><td>'+esc(agencyType(x)||'—')+'</td><td>'+registry+'</td><td><span title="'+esc(agencyC16Hint(x))+'">'+badge(c16,c16color)+'</span></td><td>'+badge(stage,stageColor)+'</td><td>'+agencyDocuments(x)+'</td><td>'+actions+'</td></tr>'
+  return '<tr class="agency-row"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b>'+(x.historical?'<small>Historical lead</small>':'')+'</div></div></td><td>'+loc+'</td><td>'+esc(agencyType(x)||'—')+'</td><td>'+registry+'</td><td><span title="'+esc(agencyC16Hint(x))+'">'+badge(c16,c16color)+'</span></td><td>'+badge(stage,stageColor)+'</td><td>'+agencyDocuments(x)+'</td><td>'+actions+'</td></tr>'
  }).join('')
  labelDashboardCells()
  $('tbody').querySelectorAll('.agency-row').forEach((row,i)=>{
@@ -1078,12 +1091,12 @@ function showJobs(j){
  if(tab===0&&jobJumpId){const target=j.find(x=>String(x.id)===jobJumpId);if(target&&!all.includes(target))all=[target,...all]}
  tags.clear();tagSets.clear();filterOpen=false
  drawNavigation(false,false)
- $('#desc').textContent='Discover and track relevant GTA job opportunities.'
+ $('#desc').textContent='Discover and track opportunities across the GTA and Metro Vancouver.'
  $('.queue').hidden=true;$('.queue').replaceChildren()
  $('.app-stats').innerHTML=jobTabs.map((name,i)=>'<button type="button" class="app-stat'+(tab===i?' selected':'')+'" data-tab="'+i+'" aria-pressed="'+(tab===i)+'"><span class="app-stat-label"><span class="app-stat-icon">'+icon(jobIcons[i],18)+'</span>'+esc(name)+'</span><strong>'+groups[i].length+'</strong></button>').join('')
  $('.tabs').innerHTML=jobTabs.map((name,i)=>'<button type="button" data-tab="'+i+'" class="'+(tab===i?'active':'')+'" aria-pressed="'+(tab===i)+'">'+esc(name)+'</button>').join('')
  for(const btn of document.querySelectorAll('.app-stats [data-tab],.tabs [data-tab]'))btn.onclick=()=>show('Jobs',Number(btn.dataset.tab))
- const choices={channel:['Source',rows.flatMap(x=>[x.channel||'Manual',...(x.linkedin?['LinkedIn']:[])])],city:['Location',rows.map(x=>x.city)],lang:['French',rows.map(jobFrench)],permit:['C16 Evidence',rows.map(jobPermit)]}
+ const choices={channel:['Source',rows.flatMap(x=>[x.channel||'Manual',...(x.linkedin?['LinkedIn']:[])])],city:['Location',[...Object.keys(metroOptions),...rows.map(x=>x.city)]],lang:['French',rows.map(jobFrench)],permit:['C16 Evidence',rows.map(jobPermit)]}
  $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search jobs or companies…" aria-label="Search jobs"></label>'+Object.entries(choices).map(([k,[label,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+label+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
  $('.tools').insertAdjacentHTML('beforeend','<select data-key="salary" aria-label="Salary"><option value="">All salaries</option><option value="under50">Under $50,000</option><option value="50-100">$50,000 – $100,000</option><option value="100-150">$100,000 – $150,000</option><option value="150-200">$150,000 – $200,000</option><option value="200plus">$200,000+</option><option value="unknown">Not disclosed</option></select><select data-key="match" aria-label="Match"><option value="">All matches</option><option value="80">80% and above</option><option value="60">60–79%</option><option value="0">Below 60%</option><option value="unknown">Not scored</option></select>')
  $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawJobs()}
@@ -1093,7 +1106,7 @@ function showJobs(j){
 }
 function jobMatchFilter(x,v){const n=jobScore(x);return !v|| (v==='unknown'?n===null:n!==null&&(v==='80'?n>=80:v==='60'?n>=60&&n<80:n<60))}
 function drawJobs(){
- visible=all.filter(x=>[x.title,x.company,x.city,x.id,x.bankRef,x.salary,x.channel,x.notes,x.applyEmail,x.applyRoute].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='salary'||(k==='match'?jobMatchFilter(x,v):k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:k==='lang'?jobFrench(x)===v:k==='permit'?jobPermit(x)===v:x.city===v))&&applicationSalaryMatches(x))
+ visible=all.filter(x=>[x.title,x.company,x.city,x.id,x.bankRef,x.salary,x.channel,x.notes,x.applyEmail,x.applyRoute].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='salary'||(k==='match'?jobMatchFilter(x,v):k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:k==='lang'?jobFrench(x)===v:k==='permit'?jobPermit(x)===v:withinMarket(x,v)))&&applicationSalaryMatches(x))
  visible=sortTableRows(visible,jobColumns,'Jobs')
  renderSortableHeader(jobColumns,'Jobs',drawJobs)
  $('tbody').innerHTML=visible.map(x=>{
@@ -1131,7 +1144,7 @@ if(page==='Employers'){
 for(const x of j)if(!emp.some(o=>o.company===x.company))emp.push({company:x.company,id:'org-'+x.company,kind:'Employers',title:'Previous or unverified posting',url:x.url,permit:'Unknown',notes:'Verify current openings.'})
 for(const [id,d] of Object.entries(db.records))if(id.startsWith('org-')&&!emp.some(o=>o.id===id))emp.push({id,company:id.slice(4),kind:'Employers',title:'Saved employer',url:d.website||'#',permit:'Unknown'})
 let labels=new Set(emp.map(x=>norm(x.company)))
-for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)))emp.push({company,title:'Monitored • Built In Toronto',url:'https://builtintoronto.com'+path+'/jobs',permit:'Unknown',kind:'Employers',id:'org-'+company,notes:'Monitored for GTA openings. No matching role in the current shortlist.'})
+for(let [path,company] of Object.entries(directory))if(!labels.has(norm(company)))emp.push({company,title:'Monitored • Built In',url:(path.startsWith('https://builtinvancouver.org/')?path:'https://builtintoronto.com'+path)+'/jobs',permit:'Unknown',kind:'Employers',id:'org-'+company,notes:'Monitored for regional openings. No matching role in the current shortlist.'})
 }
 let rows=org?[...db.custom.filter(x=>x.kind===page),...(ag?agencies:emp)]:page==='Jobs'?j:j.filter(applied)
 const primary=['All '+page.toLowerCase(),page==='Jobs'?'Saved':'Due now']
@@ -1152,7 +1165,7 @@ let groups=tabs.map(name=>rows.filter(x=>{
    if(life(x)!=='Active')return false
    if(name==='Strong matches')return eligible(x)&&x.fit==='High'
    if(name==='French leads')return ['Required','Preferred','Asset'].includes(x.lang)
-   if(name==='Closing soon')return Date.parse(x.until)-Date.parse(localDay())<=7*86400000
+   if(name==='Closing soon')return Date.parse(x.until)-Date.parse(localDay(x))<=7*86400000
    return true
  }
  if(name==='C16 leads')return ['Explicit pathway','C16 signal','Other roles','Confirmed'].includes(info(x).permit||x.permit)
@@ -1409,7 +1422,7 @@ const incoming=await Promise.all(files.map(load))
 errors=failures
 const fresh=incoming[0]?.['GTA intake']
 if(!fresh||!['official','indexed','agencies'].every(k=>Array.isArray(fresh[k]))||Date.parse(fresh.generated)<Date.parse(feed['GTA intake']?.generated)){
- errors.push('GTA snapshot')
+ errors.push('Regional snapshot')
  ready=true;updateHealth();return
 }
 feed=incoming[0]
@@ -1422,7 +1435,7 @@ if(intake){
  linkedin=intake.indexed
  agencies=intake.agencies
 }else{
- errors.push('GTA snapshot')
+ errors.push('Regional snapshot')
  official=[];linkedin=[];agencies=[];feed={}
 }
 ready=true;if(!modal.open)refresh()

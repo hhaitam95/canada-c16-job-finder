@@ -22,7 +22,7 @@ function assess(x){
  add(lead||tags.has('Stretch')?-10:/senior|lead\b/i.test(t)?6:15,lead||tags.has('Stretch')?'Seniority gap':'Seniority estimate')
  add(({Required:15,Preferred:15,Asset:12})[x.lang],'French '+x.lang.toLowerCase())
  add(5*(+tags.has('Incidents') + +tags.has('Ownership')),'Incident / case ownership')
- add(/toronto|gta|remote canada|mississauga|oakville|brampton|markham|vaughan|concord|etobicoke|richmond hill|scarborough|north york|burlington|waterloo|pickering|ajax/i.test(x.city)?5:0,'Location')
+ add(markets(x).length?5:0,'Location')
  if(tags.has('Credential'))add(-15,'Check mandatory credential')
  if(/simulation|hardware design|sales engineer|account executive/i.test(t))add(-15,'Specialization gap')
  x.score=Math.min(100,Math.max(0,parts.reduce((s,p)=>s+p[0],0)))
