@@ -2,7 +2,7 @@
 import os, json, re, time, datetime as dt, html, hashlib
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin, urlsplit, quote_plus
+from urllib.parse import urljoin, urlsplit, quote_plus, parse_qs
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 import requests
@@ -15,6 +15,8 @@ from matching import classify, target_city, regions, eligible
 import discovery
 import enrichment
 import threading
+from functools import lru_cache
+from copy import deepcopy
 local=threading.local()
 # Share request pacing across search and detail work in each process.
 _rate_lock=threading.Lock()
@@ -136,6 +138,9 @@ def bank_search(query):
     if code in NOC_TERMS:params+='&searchstring='+quote_plus(NOC_TERMS[code])
     url='https://www.jobbank.gc.ca/jobsearch/jobsearch?'+params
     doc=Soup(get(url).content,'html.parser')
+    return bank_cards(doc)
+
+def bank_cards(doc):
     cards=doc.select('article a.resultJobItem')
     if not cards and text(doc,'#results-count')!='0':
         raise ValueError('Unrecognized Job Bank search')
@@ -173,7 +178,39 @@ def bank_atom(query):
             rows.append(item)
     return rows,len(entries)
 
+@lru_cache(maxsize=12)
+def complete_national_noc(code):
+    """Reuse a national NOC search for both regions only if the entire result fits."""
+    query='searchstring='+quote_plus(NOC_TERMS[code])+'&fglo=1&sort=D&fn21='+code
+    doc=Soup(get('https://www.jobbank.gc.ca/jobsearch/jobsearch?'+query).content,'html.parser')
+    field=doc.select_one('input[name="querystring"]')
+    filters=parse_qs(field.get('value','')) if field else {}
+    if filters.get('fn21')!=[code] or filters.get('fglo')!=['1'] or filters.get('fprov'):
+        return None
+    count=text(doc,'#results-count').replace(',','').replace(' ','')
+    cards=doc.select('article a.resultJobItem')
+    # Never label a first page as full coverage when there are additional results.
+    if not count.isdigit() or int(count)!=len(cards):
+        return None
+    rows,total=bank_cards(doc)
+    for j in rows:j['bankSearchScope']='Complete national occupation results, filtered to target metro'
+    return rows,total
+
+
 def bank(query):
+    # Small occupation categories can be retrieved in one complete nationwide
+    # response rather than sending two slow regional facet queries.
+    code=query.removeprefix('BC:')
+    if code in NOC_TERMS:
+        try:
+            complete=complete_national_noc(code)
+            if complete is not None:
+                rows,total=complete
+                metro='Vancouver' if query.startswith('BC:') else 'Toronto'
+                return deepcopy([j for j in rows if metro in j['regions']]),total
+        except (requests.RequestException,ValueError) as exc:
+            if isinstance(exc,requests.HTTPError) and exc.response is not None and exc.response.status_code in (403,429):raise
+            print('National Job Bank query unavailable:',code,type(exc).__name__,flush=True)
     # Search includes older still-open listings. Atom covers recent additions.
     primary,alternate=(bank_search,bank_atom) if query else (bank_atom,bank_search)
     try:return primary(query)

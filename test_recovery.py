@@ -68,3 +68,18 @@ class Recovery(unittest.TestCase):
         for key in run:prior[key].update(collectedAt='2026-01-01T01:00:00+00:00');prior[key].pop('error',None)
         next_run,_=c.paced_search_plan(tasks,prior)
         self.assertTrue(set(deferred)<=set(next_run))
+
+    def test_complete_national_query_reused_for_both_metros(self):
+        def card(num,city):
+            return f'<article><a class="resultJobItem" href="/jobsearch/jobposting/{num}"><span class="source">Job number: {num}</span><span class="postedonJB"></span><span class="noctitle">User support technician</span><span class="business">Test</span><span class="location">{city}</span></a></article>'
+        header='<input name="querystring" value="fn21=22221&amp;fglo=1"><span id="results-count">2</span>'
+        html=(header+card(1,'Toronto (ON)')+card(2,'Vancouver (BC)')).encode()
+        c.complete_national_noc.cache_clear()
+        with patch.object(c,'get',return_value=Mock(content=html)) as get:
+            self.assertEqual(c.bank('22221')[0][0]['city'],'Toronto')
+            self.assertEqual(c.bank('BC:22221')[0][0]['city'],'Vancouver')
+            self.assertEqual(get.call_count,1)
+        c.complete_national_noc.cache_clear()
+        with patch.object(c,'get',return_value=Mock(content=html.replace(b'>2</span>',b'>42</span>'))):
+            self.assertIsNone(c.complete_national_noc('22221'))
+        c.complete_national_noc.cache_clear()
