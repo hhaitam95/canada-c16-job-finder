@@ -26,7 +26,7 @@ class CollectorTests(unittest.TestCase):
 
     def test_job_bank_bridge_roles(self):
         for title in ['Customer Service Representative','Administrative Assistant','Operations Coordinator']:
-            self.assertIsNotNone(c.row('Test',title,'Toronto','https://example.org',source='Job Bank feed'))
+            self.assertIsNone(c.row('Test',title,'Toronto','https://example.org',source='Job Bank feed'))
             self.assertIsNone(c.row('Test',title,'Toronto','https://example.org',source='Other'))
         self.assertIsNone(c.row('Test','Medical Administrative Assistant','Toronto','https://example.org',source='Job Bank feed'))
 
@@ -38,7 +38,7 @@ class CollectorTests(unittest.TestCase):
     def test_deduplication_expiry_and_failure(self):
         with tempfile.TemporaryDirectory() as tmp, chdir(tmp), patch.object(c, 'detail', return_value={'state':'Verify'}):
             Path('jobbank.json').write_text('[]')
-            j=c.row('Test','Product Support','Toronto','https://example.org')
+            j=c.row('Test','Product Support','Toronto','https://example.org','Troubleshoot SaaS incidents')
             src=dict(rows=[j,j,dict(j,id='expired',url='https://example.org/2',until='2000-01-01')],channel='ats',total=3)
             def run():
                 c.publish({'board':src,'failed':dict(channel='ats',error='TimeoutError')})

@@ -38,11 +38,13 @@ def signals(title, body):
     out = {'signals': tags, 'language': french}
     for pattern, level, reason in [
         (r'\b(?:must|are required to) (?:already |currently )?(?:have (?:valid |existing )?(?:Canadian work (?:authorization|permit))|be (?:legally )?(?:authori[zs]ed|eligible) to work in Canada|reside in Canada)|do not apply if you are not authorized|legally entitled to work in Canada[.]|work eligibility: legally entitled to work in canada|current work authorization for canada is required|canadian work authorization is a precondition', 'Restricted', 'Posting requires existing eligibility or residence.'),
-        (r'no (?:visa |immigration )?sponsorship|(?:unable|not able) to (?:provide )?sponsor|cannot sponsor|(?:will|do|does) not (?:offer|provide) (?:visa |immigration(?:-related)? )?sponsorship|sponsorship is not available|sponsorship: no', 'Restricted', 'Posting excludes sponsorship. Check any exception directly.'),
+        (r'cannot (?:provide|offer) (?:visa |work permit )?sponsorship|must (?:already )?be (?:based|located|living) in Canada|must (?:already )?(?:possess|hold|have) (?:a )?(?:valid )?(?:Canadian )?work permit|no (?:visa |immigration )?sponsorship|(?:unable|not able) to (?:provide )?sponsor|cannot sponsor|(?:will|do|does) not (?:offer|provide) (?:visa |immigration(?:-related)? )?sponsorship|sponsorship is not available|sponsorship: no', 'Restricted', 'Posting excludes sponsorship. Check any exception directly.'),
         (r'with or without a valid Canadian work permit|we welcome applications from (?:candidates outside Canada|international applicants)', 'International', 'Posting explicitly welcomes international applicants.'),
         (r'(?:authori[zs]ed|eligible|entitled) to work in Canada|require (?:visa |immigration )?sponsorship|without (?:visa )?sponsorship', 'Screening', 'Posting mentions work authorization or sponsorship.'),
     ]:
         if re.search(pattern, body, re.I):
             out.update(permit=level, reason=reason)
             break
+    if out.get('permit')!='Restricted' and re.search(r'(?:we (?:support|offer)|employer (?:supports|offers)) (?:the )?(?:francophone mobility|mobilité francophone)',body,re.I):
+        out.update(permit='Potential',reason='Posting mentions employer support for Francophone Mobility. Verify this vacancy.')
     return out

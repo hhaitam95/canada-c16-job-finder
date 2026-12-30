@@ -98,7 +98,7 @@ const info=x=>db.records[x.id]||{},status=x=>info(x).status||(x.kind?'New':'Unre
 const options=(a,current)=>a.map(v=>'<option '+(v===current?'selected':'')+'>'+esc(v)+'</option>').join('')
 
 const norm=s=>s.toLowerCase().replace(/\b(inc|corp|ltd|canada|limited|technologies|corporation)\b/g,'').replace(/[^a-z0-9]/g,'')
-const labels={ats:'Direct',eluta:'Eluta',bank:'Job Bank',builtin:'Built In',bilingual:'Bilingual boards'}
+const labels={smart:'Direct',ats:'Direct',eluta:'Eluta',bank:'Job Bank',builtin:'Built In',bilingual:'Bilingual boards'}
 const age=d=>(Date.now()-Date.parse(d))/86400000
 const guidance={
  "Bilingual Talent Inc.": [
@@ -396,7 +396,7 @@ function bankRelevant(x){
  return !/\bmercor\b/i.test(x.company||'')&&!/\b(?:manager|director|principal|head of|vice president|intern|co-op)\b/i.test(x.title||'')&&
  !/personal support|family support|sales support|administrative support|community support|support worker|residential support|child support|legal support|disability support|clinical support|home support|caregiver|office support|litigation support|education support|developmental support|learning support|dental support|peer support|support aide|behavio[u]?ral support|nursing|support staff|supportive housing|kitchen|warehouse(?! analyst)|operation[s]? support|investment support|executive support|retail support|field service technician|(?:spanish|mandarin|japanese|korean|german) speaking/i.test(x.title||'')&&
  !/\b(?:Portuguese|Mandarin|Cantonese|Japanese|Spanish|Italian|German|Korean)\b/i.test(x.title||'')&&!x.signals?.some(t=>['Stretch','Credential'].includes(t))&&!/\b(?:medical|dental|legal|retail|restaurant|food|cashier)\b.*\b(?:administrative assistant|office administrator|customer service|client service)\b/i.test(x.title||'')&&
- /\b(?:support|service desk|help ?desk|applications? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:technical )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|veeva|regulatory systems|vault rim|product specialist|client solutions engineer|customer service|call cent(?:re|er)|client service|administrative assistant|office administrator|operations coordinator|computer network technician|network administrator|systems testing technician|database analyst|data engineer|cybersecurity analyst|data warehouse analyst|data analyst\s*[-–—]\s*informatics and systems)\b/i.test(x.title||'')
+ /\b(?:support|service desk|help ?desk|applications? (?:analyst|specialist|consultant)|business systems? (?:specialist|analyst)|information (?:technology|systems?) (?:\(IT\) )?(?:technical )?(?:specialist|analyst|technician)|implementation|customer success|technical (?:services|account|consultant)|integration (?:consultant|specialist|engineer)|IT analyst|veeva|regulatory systems|vault rim|product specialist|client solutions engineer|customer service|call cent(?:re|er)|client service|administrative assistant|office administrator|operations coordinator|computer network technician|network administrator|systems testing technician|software tester|IT technician|database analyst|data engineer|cybersecurity analyst|data warehouse analyst|data analyst\s*[-–—]\s*informatics and systems)\b/i.test(x.title||'')
 }
 function bankEligible(x){
  const r=research[x.packetKey||x.id]||{},d=info(x)
@@ -453,7 +453,7 @@ if(old){for(let k of ['lang','fit','permit','salary'])if(['Unknown','Review','Un
 if(age(checked)>14||/product support sales|VIE -|(?:Portuguese|Mandarin|Cantonese|Spanish|Italian|German|Korean|Italien)(?!.*French)/i.test(j.title)&&!/French|français/i.test(j.title))continue
 merge(x)
 }}
-for(let x of linkedin)if(age(x.seen)<=14)merge({...x,source:'LinkedIn • '+x.seen+' • Verify opening',checked:x.seen,channel:'LinkedIn'})
+for(let x of linkedin)if(age(x.seen)<=14)merge({...x,source:(x.board||'LinkedIn')+' • '+x.seen+' • Verify opening',checked:x.seen,channel:x.board||'LinkedIn'})
 for(let d of Object.values(db.records))if(d.snapshot&&!seen.has(d.snapshot.id)&&(d.saved||d.status||d.notes))list.push({...d.snapshot,channel:d.snapshot.channel||'Archive',source:'Archived • verify listing',archived:true})
 return [...db.custom.filter(x=>!x.kind).map(x=>({...x})),...list].map(assess).sort((a,b)=>priorityTier(a)-priorityTier(b)||(priorityTier(a)===0?(a.until||'9999').localeCompare(b.until||'9999'):0)||b.rank-a.rank||(a.until||'9999').localeCompare(b.until||'9999')||String(a.id).localeCompare(String(b.id)))
 }
@@ -686,6 +686,16 @@ try{let r=await fetch(base+file+(base?'?refresh='+Math.floor(Date.now()/300000):
 errors.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
 }
 ;[feed,linkedin,agencies,directory,official,research]=await Promise.all(files.map(load))
+// Use the same qualified snapshot as the hourly backend for every public source.
+const intake=feed['GTA intake']
+if(intake){
+ official=intake.official
+ linkedin=intake.indexed
+ agencies=intake.agencies
+}else{
+ errors.push('GTA snapshot')
+ official=[];linkedin=[];agencies=[];feed={}
+}
 ready=true;if(!modal.open)refresh()
 }
 loadBoards()

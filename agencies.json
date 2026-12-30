@@ -17,7 +17,11 @@
   "permit": "Explicit pathway",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask whether Toronto SaaS support is in scope before making a profile or video. Current focus includes hospitality and trades. https://jikpartners.ca/candidates/"
+  "notes": "REC-0000018373 • expires 2028-10-14 • JIK &PARTNERS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Ask whether Toronto SaaS support is in scope before making a profile or video. Current focus includes hospitality and trades. https://jikpartners.ca/candidates/",
+  "gtaSource": "https://jikpartners.ca/employers/ontario/",
+  "recruitmentSource": "https://jikpartners.ca/employers/ontario/",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  },
  {
   "company": "Placement Pros",
@@ -337,7 +341,11 @@
   "permit": "Explicit pathway",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services"
+  "notes": "REC-0000005340 • expires 2027-12-04 • ANN ARBOUR CONSULTANTS INC. • Ontario snapshot 2026-12-21. Check current status before contact. Direct recruitment service under C16. Ask about SaaS roles before attaching a CV or signing up for immigration advice. https://www.annarbour.com/pages/immigration-services/other-services",
+  "gtaSource": "https://ca.linkedin.com/company/ann-arbour-consultants-inc.",
+  "recruitmentSource": "https://www.annarbour.com/pages/recruitment-empoyers",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  },
  {
   "company": "Bilingual Staffing Solutions",
@@ -447,7 +455,11 @@
   "permit": "C16 signal",
   "kind": "Agencies",
   "license": "ON unverified",
-  "notes": "No verified Ontario recruiter match for the consulting brand. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact. Shared phone with Global Link Recruitment. A separate operating-name match REC-0000004809 does not verify Consulting. Confirm entity, licence and fee terms. One contact only. https://globallinkrecruitment.com/service/francophone-mobility-work-permit/"
+  "notes": "No verified Ontario recruiter match for the consulting brand. Hold outreach until licensing and no-fee terms are checked. • Ontario snapshot 2026-12-21. Check current status before contact. Shared phone with Global Link Recruitment. A separate operating-name match REC-0000004809 does not verify Consulting. Confirm entity, licence and fee terms. One contact only. https://globallinkrecruitment.com/service/francophone-mobility-work-permit/",
+  "gtaSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
+  "recruitmentSource": "https://www.globallinkconsulting.org/recruitment/francophone-mobility",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  },
  {
   "company": "VIP Recrutements Services",
@@ -547,7 +559,11 @@
   "permit": "C16 signal",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "REC-0000003389 • expires 2027-01-07 • WORKVANTAGE INTERNATIONAL WORKFORCE SOLUTIONS INC. • Ontario snapshot 2026-12-21. Use the candidate portal. No worker recruitment fee stated. C16 discussed as a hiring route, no specific IT mandate confirmed. Recheck licence before submitting. https://workvantage.ca/ https://workvantage.ca/lmia-consultant/"
+  "notes": "REC-0000003389 • expires 2027-01-07 • WORKVANTAGE INTERNATIONAL WORKFORCE SOLUTIONS INC. • Ontario snapshot 2026-12-21. Use the candidate portal. No worker recruitment fee stated. C16 discussed as a hiring route, no specific IT mandate confirmed. Recheck licence before submitting. https://workvantage.ca/ https://workvantage.ca/lmia-consultant/",
+  "gtaSource": "https://workvantage.ca/",
+  "recruitmentSource": "https://workvantage.ca/",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  },
  {
   "company": "SYMY Immigration Consultants & Recruitment",
@@ -567,7 +583,11 @@
   "permit": "C16 signal",
   "kind": "Agencies",
   "license": "ON active",
-  "notes": "Hold. Ontario snapshot 2026-12-21 shows recruiter REC-0000020830 active, expiry 2028-12-09. Recheck current status. Toronto recruitment page confirms Ontario service. Public company profile lists Francophone Mobility. No candidate-fee policy or current C16 vacancy verified. https://ca.linkedin.com/company/allo-canada-rh"
+  "notes": "Hold. Ontario snapshot 2026-12-21 shows recruiter REC-0000020830 active, expiry 2028-12-09. Recheck current status. Toronto recruitment page confirms Ontario service. Public company profile lists Francophone Mobility. No candidate-fee policy or current C16 vacancy verified. https://ca.linkedin.com/company/allo-canada-rh",
+  "gtaSource": "https://allo-canada.ca/portal/villes/toronto/?lang=en",
+  "recruitmentSource": "https://allo-canada.ca/portal/villes/toronto/?lang=en",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  },
  {
   "company": "RCI International",
@@ -578,5 +598,19 @@
   "kind": "Agencies",
   "license": "ON unverified",
   "notes": "Hold. Employer page describes Ontario recruitment and Francophone Mobility outside Quebec. No verified Canadian candidate-fee policy or matching recruiter licence under the advertised name in the 2026-12-21 Ontario snapshot. Confirm legal entity, fees and current licence. https://rcinternational.net/employeurs.html"
+ },
+ {
+  "company": "Global Link Recruitment",
+  "id": "https://globallinkrecruitment.com/",
+  "title": "International recruitment · Toronto",
+  "kind": "Agencies",
+  "url": "https://globallinkrecruitment.com/",
+  "permit": "International",
+  "license": "ON unverified",
+  "notes": "Toronto employer recruitment for local and international talent. Confirm scope and fees before outreach. Separate from Global Link Consulting.",
+  "gtaSource": "https://globallinkrecruitment.com/",
+  "recruitmentSource": "https://globallinkrecruitment.com/",
+  "agencyChecked": "2026-12-30",
+  "gtaCity": "Toronto"
  }
 ]
