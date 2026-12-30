@@ -22,7 +22,7 @@
     "fit": "High",
     "notes": "Lever • Toronto, Ontario. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 2,
@@ -51,7 +51,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -73,7 +73,7 @@
     "fit": "High",
     "notes": "Lever • Remote Mississauga. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 73,
@@ -102,7 +102,7 @@
     "fit": "Review",
     "notes": "Lever • Remote Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 4,
@@ -133,7 +133,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -157,7 +157,7 @@
     "fit": "High",
     "notes": "Lever • Etobicoke. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 5,
@@ -188,7 +188,7 @@
     "fit": "High",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -208,7 +208,7 @@
     "fit": "Review",
     "notes": "Lever • Toronto. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 12,
@@ -278,7 +278,7 @@
     "notes": "Greenhouse • Toronto, ON (Hybrid). Verify requirements and permit support at source.",
     "posted": "2026-12-18",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 8,
@@ -309,7 +309,7 @@
     "notes": "Greenhouse • Oakville, Ontario - Canada; Toronto, Ontario - Canada; Waterloo, Ontario - Canada. Verify requirements and permit support at source.",
     "posted": "2026-12-24",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 64,
@@ -344,7 +344,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-11-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 720,
@@ -487,7 +487,7 @@
     "notes": "Greenhouse • Toronto, Canada. Verify requirements and permit support at source.",
     "posted": "2026-10-05",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 70,
@@ -502,7 +502,7 @@
  "greenhouse toast": {
   "date": "2026-12-30",
   "rows": [],
-  "total": 298,
+  "total": 297,
   "channel": "ats"
  },
  "greenhouse grafanalabs": {
@@ -554,7 +554,7 @@
     "notes": "Greenhouse • Remote - Toronto. Verify requirements and permit support at source.",
     "posted": "2026-12-17",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 315,
@@ -810,15 +810,13 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 100,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank bilingual": {
   "date": "2026-12-30",
   "rows": [],
   "total": 19,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank analyst": {
   "date": "2026-12-29",
@@ -844,8 +842,7 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 1,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "channel": "bank"
  },
  "Job Bank user support": {
   "date": "2026-12-29",
@@ -862,11 +859,10 @@
   "error": "ReadTimeout"
  },
  "Job Bank service desk": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rows": [],
-  "total": 2,
-  "channel": "bank",
-  "error": "ReadTimeout"
+  "total": 3,
+  "channel": "bank"
  },
  "Job Bank application support": {
   "date": "2026-12-30",
@@ -879,14 +875,15 @@
   "date": "2026-12-30",
   "rows": [],
   "total": 1,
-  "channel": "bank"
+  "channel": "bank",
+  "error": "ReadTimeout"
  },
  "Job Bank integration": {
   "date": "2026-12-30",
   "rows": [],
   "total": 0,
   "channel": "bank",
-  "error": "ReadTimeout"
+  "error": "ValueError"
  },
  "Job Bank Veeva": {
   "date": "2026-12-30",
@@ -910,7 +907,7 @@
   "error": "ValueError"
  },
  "Job Bank computer network technician": {
-  "error": "ValueError",
+  "error": "ReadTimeout",
   "channel": "bank",
   "rows": []
  },
@@ -920,7 +917,7 @@
   "rows": []
  },
  "Job Bank database analyst": {
-  "error": "ReadTimeout",
+  "error": "ValueError",
   "channel": "bank",
   "rows": []
  },
@@ -935,7 +932,7 @@
   "rows": []
  },
  "Job Bank implementation": {
-  "error": "ValueError",
+  "error": "ReadTimeout",
   "channel": "bank",
   "rows": []
  },
@@ -945,7 +942,7 @@
   "rows": []
  },
  "Job Bank software tester": {
-  "error": "ReadTimeout",
+  "error": "ValueError",
   "channel": "bank",
   "rows": []
  },
@@ -1034,7 +1031,7 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    },
    {
@@ -1059,7 +1056,7 @@
     "posted": "2026-12-04",
     "until": "2027-01-03",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2022-09/EliseAI.jpg",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -1335,7 +1332,7 @@
     "posted": "2026-12-22",
     "until": "2027-01-21",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -1607,7 +1604,7 @@
     "posted": "2026-12-13",
     "until": "2027-01-12",
     "logo": "https://static.builtin.com/dist/images/company-logo-fallback.png",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -1840,7 +1837,7 @@
     "posted": "2026-12-18",
     "until": "2027-01-17",
     "logo": "https://static.builtin.com/companies-assets/287090/logo/a9de306d-f7a0-432b-9ff6-154ed0f4d0af/company-logo-287090.png",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -2479,7 +2476,7 @@
     "posted": "2026-12-06",
     "until": "2027-01-05",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/TMX group.jpeg",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -3178,7 +3175,7 @@
     "posted": "2026-12-09",
     "until": "2027-01-08",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-03/benevity_logo.JPEG",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -3510,7 +3507,7 @@
     "posted": "2026-12-29",
     "until": "2027-01-28",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-07/aviso_logo.JPEG",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -3838,7 +3835,7 @@
     "posted": "2026-12-14",
     "until": "2027-01-13",
     "logo": "https://builtin.com/sites/www.builtin.com/files/2024-12/interac_corp_logo.JPEG",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -3981,8 +3978,9 @@
     "url": "https://www.eluta.ca/spl/senior-technical-support-specialist-7b04c2dd034fd8e3631baf85e4d1a22b",
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4002,8 +4000,9 @@
     "url": "https://www.eluta.ca/spl/technical-field-engineer-desktop-support-80db4eae24e8d5f3b32b1db6d37ff3b7",
     "fit": "Review",
     "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4024,8 +4023,9 @@
     "url": "https://www.eluta.ca/spl/senior-technical-it-support-7dbb57d2e88cea12be0036b044981282",
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4045,8 +4045,9 @@
     "url": "https://www.eluta.ca/spl/technical-support-specialist-7471d5730a37d675403c985d0041f7ec",
     "fit": "Review",
     "notes": "Eluta • Oakville, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4069,8 +4070,32 @@
     "url": "https://www.eluta.ca/spl/technical-support-specialist-%E2%80%93-permanent-full-time-e235390dfb32462898e15411d2f14f3a",
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Ownership",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "e3f326c7c7d50a9eaab4",
+    "company": "Invixium Inc.",
+    "title": "Technical Support Engineer",
+    "city": "Toronto",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/technical-support-engineer-712ab201e128c0ccec2ef8d3bc7f0437",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    }
   ],
   "total": 10,
@@ -4078,13 +4103,125 @@
  },
  "Eluta Application-Support": {
   "date": "2026-12-30",
-  "rows": [],
+  "rows": [
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents",
+     "Ownership",
+     "Support",
+     "Systems"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "62c5d27a00ddcf953851",
+    "company": "Partners Community Health",
+    "title": "IT Coordinator Application Support Specialist",
+    "city": "Mississauga",
+    "salary": "$70,000 - $85,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/it-coordinator-application-support-specialist-1c595fc6e8bd98f374a20b2cc0f6e6f2",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Data",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "900215b596051248b034",
+    "company": "MUFG Investor Services",
+    "title": "Senior Associate, IT, Application Support Analyst (Core Banking)",
+    "city": "Toronto",
+    "salary": "$91,000 - $110,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-associate-it-application-support-analyst-core-banking-73137e29a03674757ff1dc6a226a7851",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Data",
+     "Incidents",
+     "Support"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "c4685ab0b7f44e07f530",
+    "company": "MUFG Fund Services Limited",
+    "title": "Senior Associate, IT, Application Support Analyst (Core Banking)",
+    "city": "Toronto",
+    "salary": "$91,000 - $110,000",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/senior-associate-it-application-support-analyst-core-banking-48fea89ebb4c0cbd7478d3de3455c7fc",
+    "fit": "Review",
+    "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   }
+  ],
   "total": 10,
   "channel": "eluta"
  },
  "Eluta Bilingual-Technical-Support": {
   "date": "2026-12-30",
-  "rows": [],
+  "rows": [
+   {
+    "signals": [
+     "Data",
+     "Incidents"
+    ],
+    "language": "Asset",
+    "matchTier": "Transferable",
+    "id": "4befa9c66a984e23f9ef",
+    "company": "Fronius Canada Ltd.",
+    "title": "Bilingual Customer Support Specialist",
+    "city": "Mississauga",
+    "salary": "Unlisted",
+    "lang": "Asset",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-customer-support-specialist-758890fa0c99adeb89c69669959d6f58",
+    "fit": "Review",
+    "notes": "Eluta • Mississauga, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   },
+   {
+    "signals": [
+     "Diagnosis",
+     "Incidents"
+    ],
+    "language": "Unknown",
+    "matchTier": "Direct",
+    "id": "31d6c17e4964f8b75330",
+    "company": "Advance Auto Parts, Inc.",
+    "title": "Bilingual IT Support Specialist",
+    "city": "Bolton",
+    "salary": "Unlisted",
+    "lang": "Unknown",
+    "permit": "Unknown",
+    "url": "https://www.eluta.ca/spl/bilingual-it-support-specialist-21af9ad7767efc8261aae5fd42a70736",
+    "fit": "Review",
+    "notes": "Eluta • Bolton, ON. Verify requirements and permit support at source.",
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
+   }
+  ],
   "total": 10,
   "channel": "eluta"
  },
@@ -4111,8 +4248,9 @@
     "url": "https://www.eluta.ca/spl/product-support-specialist-e4d51c270555e6d85d4077abc29cf09e",
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4123,20 +4261,21 @@
      "SaaS",
      "Support"
     ],
-    "language": "Unknown",
+    "language": "Required",
     "matchTier": "Direct",
     "id": "45f0991c4a4e60ff94ae",
     "company": "Float Financial Solutions Inc.",
     "title": "Bilingual Product Support Associate",
     "city": "Toronto",
     "salary": "$50,000 - $70,000",
-    "lang": "Unknown",
+    "lang": "Required",
     "permit": "Unknown",
     "url": "https://www.eluta.ca/spl/bilingual-product-support-associate-ee7b2e2578a0b0f32e692527f0c6abd7",
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
-    "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "state": "Active",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
+    "seen": "2026-12-30"
    },
    {
     "signals": [
@@ -4156,7 +4295,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 10,
@@ -4190,7 +4329,7 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 10,
@@ -4230,7 +4369,7 @@
     "fit": "Review",
     "notes": "Eluta • Brampton, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -4252,7 +4391,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -4274,7 +4413,7 @@
     "fit": "High",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 10,
@@ -4304,7 +4443,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    {
     "signals": [
@@ -4328,7 +4467,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   ],
   "total": 10,
@@ -4361,7 +4500,7 @@
     "fit": "Review",
     "notes": "Eluta • Toronto, ON. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    },
    {
@@ -4383,7 +4522,7 @@
     "fit": "Review",
     "notes": "Eluta • Richmond Hill, ON. Verify requirements and permit support at source.",
     "state": "Active",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "seen": "2026-12-30"
    }
   ],
@@ -4403,71 +4542,71 @@
   "checks": {
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50209135": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898205": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    },
    "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601": {
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00"
+    "checkedAt": "2026-12-30T09:30:04+00:00"
    }
   }
  },
@@ -4500,7 +4639,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": [
      "Support"
     ]
@@ -4530,7 +4669,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4558,7 +4697,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4584,7 +4723,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4610,7 +4749,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4636,7 +4775,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4664,7 +4803,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4692,7 +4831,7 @@
     "bankEligibilityChecked": "2026-12-30",
     "applyMethod": "phone",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4720,7 +4859,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4748,7 +4887,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4776,7 +4915,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "form",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4805,7 +4944,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4834,7 +4973,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4862,7 +5001,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4891,7 +5030,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "inquiry",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4918,7 +5057,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "phone",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    },
    {
@@ -4947,7 +5086,7 @@
     "reason": "Indexed official Job Bank eligibility accepts applicants with or without a valid Canadian work permit. Verify live status. C16 unconfirmed.",
     "applyMethod": "email",
     "state": "Verify",
-    "checkedAt": "2026-12-30T09:25:14+00:00",
+    "checkedAt": "2026-12-30T09:30:04+00:00",
     "signals": []
    }
   ],
@@ -5126,6 +5265,6 @@
     "gtaCity": "Toronto"
    }
   ],
-  "generated": "2026-12-30T04:23:03.603588-05:00"
+  "generated": "2026-12-30T04:27:59.516146-05:00"
  }
 }
