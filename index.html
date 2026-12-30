@@ -134,6 +134,17 @@ tr.job-jump>td:first-child{box-shadow:inset 3px 0 #d73240,inset 0 1px #e6a8ad,in
 .app-folder.unlinked{opacity:.40;cursor:default}
 .app-folder.unlinked:hover{background:transparent}
 @media(max-width:690px){.applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 1 200px;min-width:190px;max-width:100%}.employers-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.employers-view table{min-width:0}.employers-view td:first-child{width:100%}.employers-view .employer-detail{padding-top:0} .employers-view .employer-detail td{width:100%;padding:0 0 5px 15px}.employer-positions{padding-left:12px;padding-right:3px}.employer-position{gap:7px}.employer-position .badge{font-size:10px}}
+.agencies-view .app-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.agencies-view .app-stat[data-tab="2"] .app-stat-icon{background:#fef2dc;color:#a86a1d}
+.agencies-view .app-stat[data-tab="3"] .app-stat-icon{background:#e6f7ef;color:#117553}
+[data-theme=dark] .agencies-view .app-stat[data-tab="2"] .app-stat-icon{background:#493521;color:#f5c27b}
+[data-theme=dark] .agencies-view .app-stat[data-tab="3"] .app-stat-icon{background:#123d37;color:#79e2b9}
+.agencies-view table{min-width:1000px}
+.agencies-view th:first-child,.agencies-view td:first-child{width:24%}
+.agencies-view .tools select[data-key="permit"]{max-width:205px;flex-basis:185px}
+.agencies-view .tools select[data-key="registry"]{max-width:185px;flex-basis:175px}
+.agencies-view .badge{white-space:normal;line-height:1.35}
+@media(max-width:690px){.agencies-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.agencies-view table{min-width:0}.agencies-view td:first-child{width:100%}.agencies-view .tools select[data-key="permit"],.agencies-view .tools select[data-key="registry"]{max-width:100%;flex:1 1 40%}}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
@@ -653,7 +664,7 @@ function moveApplication(x,next){
  update(x,v);refresh();
 }
 
-const tableSortState={Applications:{key:'',direction:1},Employers:{key:'company',direction:1}}
+const tableSortState={Applications:{key:'',direction:1},Employers:{key:'company',direction:1},Agencies:{key:'company',direction:1}}
 const applicationColumns=[
  ['title','Job / Company',x=>x.title],['source','Source',x=>x.channel||'Manual'],['city','Location',x=>x.city],
  ['salary','Salary (CAD)',x=>applicationPayRange(x.salary)?.min],['date','Applied',x=>{const t=Date.parse(info(x).date||'');return Number.isFinite(t)?t:null}],
@@ -838,16 +849,116 @@ function drawEmployers(){
  $('.end button').onclick=()=>show('Employers',tab)
 }
 
+
+const agencyTabs=['All Agencies','New','C16 Leads','Contacted']
+const agencyIcons=['Agencies','clock','star','check']
+const agencyOutreach=['New','Contacted','Replied','Closed']
+function agencyStage(x){return status(x)}
+function agencyC16Raw(x){return info(x).permit||x.permit||'Unknown'}
+function agencyC16(x){
+ const labels={'C16 confirmed':'Confirmed C16','Confirmed':'Confirmed C16','Explicit pathway':'Confirmed C16','C16 signal':'Potential C16','Potential':'Potential C16','Open to C16':'Potential C16','Other roles':'C16 · other roles','International':'International Recruitment','Unknown':'Unverified','Unspecified':'Unverified'}
+ return labels[agencyC16Raw(x)]||agencyC16Raw(x)
+}
+function agencyC16Lead(x){return ['Confirmed C16','Potential C16','C16 · other roles'].includes(agencyC16(x))}
+function agencyC16Hint(x){
+ const p=agencyC16(x)
+ return p==='Confirmed C16'?'Explicit C16 evidence or recorded confirmation; no guarantee of a job offer or employer participation.':p==='Potential C16'?'Indirect evidence or a public mention of Francophone Mobility; not confirmed participation.':p==='International Recruitment'?'International recruitment evidence, but C16 is not confirmed.':p==='C16 · other roles'?'C16 evidence relates to other roles; verify suitability.':p==='Unverified'?'Insufficient evidence to assess C16.':p
+}
+function agencyContacted(x){return ['Contacted','Replied','Follow up'].includes(agencyStage(x))||agencyStage(x)==='Closed'&&!!info(x).date}
+function agencyLocation(x){
+ const d=info(x)
+ const office=d.officeLocation||d.hq||d.location||x.officeLocation||x.headquarters||x.hq||x.location||x.city||''
+ return {value:office||x.gtaCity||'',office:!!office}
+}
+function agencyType(x){
+ const d=info(x),explicit=d.agencyType||d.type||x.agencyType||x.type
+ if(explicit)return explicit
+ const notes=String(x.notes||'')
+ if(/international tech hiring only|technology staffing|speciali[sz](?:es|ing) in (?:technology|IT) recruitment|technical recruitment agency/i.test(notes))return 'Technology staffing'
+ if(/bilingual (?:recruitment|staffing|placement)|French[- ]language recruitment/i.test(notes)||/\bbilingual\b/i.test(x.company)&&/French|bilingual/i.test(notes))return 'Bilingual recruitment'
+ if(/current focus includes hospitality and trades/i.test(notes))return 'Hospitality & trades recruitment'
+ if(/international (?:talent|recruitment|hiring|workforce)|local and international talent|overseas (?:applicants|CVs|candidates)/i.test(notes))return 'International recruitment'
+ return x.recruitmentSource?'Recruitment':''
+}
+function agencyRegistry(x){
+ const raw=String(x.license||'')
+ return {label:raw==='ON active'?'ON active':raw==='ON unverified'||!raw?'Unverified':raw,raw}
+}
+function agencyFolderId(x){
+ const entry=packets.agencies?.[x.id]||packets.agencies?.[x.company]
+ return entry?.folder||info(x).folder||x.folder
+}
+function agencyDocuments(x){
+ const id=agencyFolderId(x),art='<img src="https://drive.google.com/favicon.ico" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true"><span class="app-folder-fallback">'+icon('folder',20)+'</span>'
+ return driveId(id)?'<a class="app-folder" aria-label="Open agency documents" title="Open agency documents" href="https://drive.google.com/drive/folders/'+id+'" target="_blank" rel="noopener noreferrer">'+art+'</a>':'<span class="app-folder unlinked" aria-label="No linked agency document folder" title="No linked agency document folder">'+art+'</span>'
+}
+function agencyWebsite(x){
+ try{const u=new URL(x.website||x.url);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}
+}
+function agencyColumns(){return [
+ ['company','Agency',x=>x.company],['location','Location',x=>agencyLocation(x).value],['type','Type',agencyType],
+ ['registry','Registry',x=>agencyRegistry(x).label==='Unverified'?null:agencyRegistry(x).label],['permit','C16 Evidence',x=>agencyC16(x)==='Unverified'?null:agencyC16(x)],
+ ['status','Status',agencyStage],['documents','Documents',x=>driveId(agencyFolderId(x))?1:0],['','Actions']
+]}
+function showAgencies(){
+ const rows=[...db.custom.filter(x=>x.kind==='Agencies'),...agencies]
+ const groups=[rows,rows.filter(x=>agencyStage(x)==='New'),rows.filter(agencyC16Lead),rows.filter(agencyContacted)]
+ tab=Math.min(Math.max(tab,0),agencyTabs.length-1)
+ all=groups[tab]
+ tags.clear();tagSets.clear();filterOpen=false
+ drawNavigation(true,false)
+ $('#desc').textContent='Track recruitment agencies and Francophone Mobility leads.'
+ const summary=$('.app-stats')
+ summary.innerHTML=agencyTabs.map((name,i)=>'<button type="button" class="app-stat'+(tab===i?' selected':'')+'" data-tab="'+i+'" aria-pressed="'+(tab===i)+'"><span class="app-stat-label"><span class="app-stat-icon">'+icon(agencyIcons[i],18)+'</span>'+esc(name)+'</span><strong>'+groups[i].length+'</strong></button>').join('')
+ $('.tabs').innerHTML=agencyTabs.map((name,i)=>'<button type="button" data-tab="'+i+'" class="'+(tab===i?'active':'')+'" aria-pressed="'+(tab===i)+'">'+esc(name)+'</button>').join('')
+ for(const btn of document.querySelectorAll('.app-stats [data-tab],.tabs [data-tab]'))btn.onclick=()=>show('Agencies',Number(btn.dataset.tab))
+ $('.queue').hidden=true
+ $('.queue').replaceChildren()
+ const choices={location:['Location','All locations',rows.map(x=>agencyLocation(x).value)],type:['Agency type','All types',rows.map(agencyType)],registry:['Registry','All registry statuses',rows.map(x=>agencyRegistry(x).label)],permit:['C16 evidence','All C16 evidence',rows.map(agencyC16)],status:['Status','All statuses',rows.map(agencyStage)]}
+ $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search agencies…" aria-label="Search agencies"></label>'+Object.entries(choices).map(([k,[label,placeholder,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+esc(placeholder)+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
+ $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawAgencies()}
+ $('.tools').querySelectorAll('select').forEach(e=>e.onchange=()=>{filters[e.dataset.key]=e.value;drawAgencies()})
+ $('footer').innerHTML=icon('lock',14)+(storageOK?'Your changes stay in this browser. Use Backup to transfer them.':'Storage unavailable. Export before closing.')
+ drawAgencies()
+}
+function drawAgencies(){
+ const columns=agencyColumns()
+ const values=Object.fromEntries(columns.filter(c=>c[0]).map(c=>[c[0],c[2]]))
+ visible=all.filter(x=>[x.company,agencyLocation(x).value,agencyType(x),agencyRegistry(x).label,agencyC16(x),agencyStage(x),x.website,x.url].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='registry'?agencyRegistry(x).label:k==='permit'?agencyC16(x):values[k]?.(x))===v))
+ visible=sortTableRows(visible,columns,'Agencies')
+ renderSortableHeader(columns,'Agencies',drawAgencies)
+ $('tbody').innerHTML=visible.map(x=>{
+  const stage=agencyStage(x),c16=agencyC16(x),reg=agencyRegistry(x),location=agencyLocation(x)
+  const website=agencyWebsite(x),title=website?'<a class="app-title" href="'+safe(website)+'" target="_blank" rel="noopener noreferrer">'+esc(x.company)+' '+icon('open',12)+'</a>':esc(x.company)
+  const loc=location.value?esc(location.value)+(location.office?'':'<div class="sub">GTA presence</div>'):'<span class="muted">—</span>'
+  const registry='<span title="'+esc(reg.label==='Unverified'?'Current Ontario recruiter licence not verified. Check the registry before contacting.':'Recorded registry status; confirm current validity before outreach.')+'">'+badge(reg.label,reg.raw==='ON active'?'green':reg.label==='Unverified'?'amber':'')+'</span>'
+  const c16color=c16==='Confirmed C16'?'green':c16==='Potential C16'||c16==='C16 · other roles'?'amber':c16==='International Recruitment'?'purple':''
+  const stageColor=stage==='Contacted'||stage==='Replied'?'green':stage==='Follow up'?'amber':''
+  const actions='<div class="app-actions"><select class="app-move" aria-label="Change agency status"><option value="">Move to…</option>'+agencyOutreach.filter(v=>v!==stage).map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></div>'
+  return '<tr class="agency-row"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b></div></div></td><td>'+loc+'</td><td>'+esc(agencyType(x)||'—')+'</td><td>'+registry+'</td><td><span title="'+esc(agencyC16Hint(x))+'">'+badge(c16,c16color)+'</span></td><td>'+badge(stage,stageColor)+'</td><td>'+agencyDocuments(x)+'</td><td>'+actions+'</td></tr>'
+ }).join('')
+ $('tbody').querySelectorAll('.agency-row').forEach((row,i)=>{
+  const x=visible[i]
+  row.querySelector('.app-move').onchange=e=>{if(e.target.value){const next=e.target.value;update(x,{status:next,...(next==='Contacted'&&!info(x).date?{date:today()}:{})});refresh()}}
+ })
+ $('.empty').hidden=!!visible.length
+ $('.empty').textContent=!ready?'Loading agencies…':'No agencies match these filters.'
+ $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span><button>'+icon('reset',15)+'Reset filters</button>'
+ $('.end button').onclick=()=>show('Agencies',tab)
+}
+
 function show(next=page,idx=0,keep=false,focusId=''){
 if(!keep){tags.clear();filterOpen=false;jobJumpId=next==='Jobs'?String(focusId||''):'';pendingJobJump=!!jobJumpId}
 page=next;tab=idx;filters={};query=''
 let j=jobs(),org=page==='Agencies'||page==='Employers',ag=page==='Agencies'
-$('main').classList.toggle('applications-view',['Applications','Employers'].includes(page))
+$('main').classList.toggle('applications-view',['Applications','Employers','Agencies'].includes(page))
+$('main').classList.toggle('agencies-view',page==='Agencies')
 $('main').classList.toggle('employers-view',page==='Employers')
-$('.app-stats').hidden=!['Applications','Employers'].includes(page)
-$('.app-stats').setAttribute('aria-label',page==='Employers'?'Employer statistics':'Application statistics')
+$('.app-stats').hidden=!['Applications','Employers','Agencies'].includes(page)
+$('.app-stats').setAttribute('aria-label',page==='Employers'?'Employer statistics':page==='Agencies'?'Agency statistics':'Application statistics')
 if(page==='Applications'){showApplications(j);return}
 if(page==='Employers'){showEmployers(j);return}
+if(page==='Agencies'){showAgencies();return}
 
 let emp=[...new Set(j.filter(x=>life(x)==='Active').map(x=>x.company))].map(company=>{let group=j.filter(x=>x.company===company&&life(x)==='Active');return {company,id:'org-'+company,title:group.length+' tracked role'+(group.length===1?'':'s'),url:group[0].url,permit:'Unknown',kind:'Employers',notes:'Link opens a tracked vacancy. Outreach and C16 participation are unconfirmed.'}})
 if(page==='Employers'){
@@ -971,6 +1082,7 @@ function paintFilters(){
 function draw(){
 if(page==='Applications'){drawApplications();return}
 if(page==='Employers'){drawEmployers();return}
+if(page==='Agencies'){drawAgencies();return}
 paintFilters()
 let org=['Agencies','Employers'].includes(page),app=page==='Applications'
 visible=all.filter(x=>[...tags].every(t=>tagSets.get(t).has(x))&&[x.title,x.city,x.company,x.id,x.url,x.applyRoute,x.applyEmail,x.applyUrl,x.applyPhone,x.source,x.kind==='Agencies'?route(x).ask:sourceName(x),info(x).contact,x.notes,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k==='channel'&&v==='LinkedIn'&&x.linkedin||(k==='status'?status(x):info(x)[k]||x[k])===v))
@@ -1063,6 +1175,7 @@ const start=new URLSearchParams(location.search)
 show('Jobs',0,false,start.get('jobId')||'')
 if(start.get('page')==='applications')show('Applications')
 if(start.get('page')==='employers')show('Employers')
+if(start.get('page')==='agencies')show('Agencies')
 if(start.get('view')==='international'){filters.permit='International';filterOpen=true}
 if(start.get('job'))query=start.get('job').toLowerCase().trim()
 document.addEventListener('visibilitychange',()=>{if(!modal.open&&!document.hidden)refresh()})
