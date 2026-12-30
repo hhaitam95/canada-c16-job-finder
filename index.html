@@ -232,12 +232,15 @@ header .wrap{gap:3%}
  .applications-view .app-job-name b{font-size:14px}
  .applications-view .app-actions{gap:4px}
 }
+.end{gap:10px;align-items:center;line-height:1.55}.feed-health{flex:1;overflow-wrap:anywhere}.feed-health a{text-decoration:underline;text-underline-offset:2px}.healthy{color:#117553}.degraded{color:#975711}[data-theme=dark] .healthy{color:#79e2b9}[data-theme=dark] .degraded{color:#ffd090}
+@media(max-width:850px){.feed-health{order:3;flex-basis:100%}}
+@media(min-width:1051px) and (max-width:1220px){.applications-view th{padding-inline:3px;letter-spacing:0}.applications-view th .sort-header{gap:1px}.applications-view th .sort-header svg{width:9px}.applications-view td{padding-inline:5px}.applications-view .badge{padding-inline:4px}.jobs-view th:nth-child(1){width:19%}.jobs-view th:nth-child(6){width:6%}.jobs-view th:nth-child(7){width:10%}}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
 <section class="app-stats" aria-label="Application statistics" hidden></section><section class="card"><div class="tabs"></div><div class="queue" hidden></div><div class="tools"></div><div class="scroll"><table><thead></thead><tbody></tbody></table><p class="empty" hidden>No results. Try a different filter.</p></div><div class="end"></div></section>
 <footer></footer></main><dialog></dialog>
-<script src="priority.js?v=d938accd"></script><script>
+<script src="priority.js?v=gta-refresh-2"></script><script>
 const seed=[{"company":"Air-tek","title":"Application Support Analyst","city":"Toronto","salary":"$60–90k","lang":"Unspecified","fit":"High","permit":"Unknown","url":"https://jobs.lever.co/air-tek/a9121d2e-9514-4eee-8dd4-45359f90c3ec/apply","notes":"Toronto • on-site • No French specified. Enterprise incidents, configuration, logs and database queries. Current location and LinkedIn required. No permit question visible.","id":"a9121d2e-9514-4eee-8dd4-45359f90c3ec"},{"company":"CapIntel","title":"Bilingual Product Support Representative","city":"Toronto","salary":"$60–75k","lang":"Required","fit":"High","permit":"Screening","url":"https://job-boards.greenhouse.io/capintel/jobs/5331419007","notes":"Toronto • hybrid • Required • chat, email, phone and video. B2B SaaS integrations, data and reporting errors, engineering escalation. Current authorization and sponsorship questions.","id":"5331419007"},{"company":"ITECH Consulting Group","title":"Business Systems Specialist","city":"Richmond Hill","salary":"$45/hr","lang":"Unspecified","fit":"High","permit":"International","url":"https://www.jobbank.gc.ca/jobsearch/jobposting/50348610","notes":"Job Bank #3679518 • Verify closing date. International applicants accepted. Requirements gathering, SQL, testing and client support.","id":"3679518"},{"company":"Tali AI","title":"Bilingual Customer Support Specialist","city":"Toronto / GTA","salary":"$60–65k","lang":"Required","fit":"High","permit":"Screening","url":"https://jobs.lever.co/tali-ai/bdd4c6b1-2669-482d-a755-1a3c09a12ea5/apply","notes":"Toronto / GTA • hybrid • Required • professional spoken and written French. Clinician onboarding and troubleshooting. Asks current right to work via citizenship, PR or permit.","id":"bdd4c6b1-2669-482d-a755-1a3c09a12ea5"},{"company":"Numeris","title":"Service Desk Analyst","city":"Toronto","salary":"$60–65k","lang":"Required","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3/apply","notes":"Toronto • hybrid • Required • front-line bilingual support. Jira and incident triage transfer well. Current authorization and sponsorship questions.","id":"b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3"},{"company":"ChargeLab Inc.","title":"Bilingual Technical Support Specialist, EV Charging (French/ English)","city":"Etobicoke","salary":"$55–68k","lang":"Fluent","fit":"Medium","permit":"Screening","url":"https://jobs.lever.co/chargelab-inc/685e401f-52a0-44dc-b5b1-9315862ca330/apply","notes":"Etobicoke • primarily on-site • Fluent spoken and written • phone-heavy. Driver issues, payment troubleshooting and chat. Asks eligibility without sponsorship.","id":"685e401f-52a0-44dc-b5b1-9315862ca330"},{"company":"Volanté Systems","title":"Bilingual Technical Support Specialist","city":"North York","salary":"Undisclosed","lang":"Fluent","fit":"High","permit":"Unknown","url":"https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Volante/job/Bilingual-Technical-Support-Specialist_R53084","notes":"Opening unconfirmed. North York • hybrid • Fluent • phone, chat, email, translation. POS SaaS, Linux, SQL, APIs, logs and ticket escalation. Unknown. Workday form unverified.","id":"Bilingual-Technical-Support-Specialist_R53084"}]
 const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const paths={
@@ -493,11 +496,18 @@ function applicationIconHost(x){
  }catch{}
  return ''
 }
+function iconDomain(site){
+ try{return new URL(site).hostname}catch{return ''}
+}
 function companyIcon(x){
-const host=domains[norm(x.company)]||(page==='Applications'?applicationIconHost(x):'')||(!x.local&&x.kind==='Agencies'&&/^https:\/\//.test(x.url)?new URL(x.url).hostname:'')
-const src=/^https:\/\//.test(x.logo||'')?x.logo:host?'https://www.google.com/s2/favicons?domain='+encodeURIComponent(host)+'&sz=64':''
+const intake=feed['GTA intake']||{}
+const host=iconDomain(x.companyWebsite||x.website||intake.profiles?.[x.company]?.website)||domains[norm(x.company)]||applicationIconHost(x)||(!x.local&&x.kind==='Agencies'?iconDomain(x.url):'')
+const cached=intake.icons?.[host]
+const version=Math.floor(Date.now()/86400000)
+const fallback=host?'https://www.google.com/s2/favicons?domain='+encodeURIComponent(host)+'&sz=64&v='+version:''
+const src=cached?'data:image/png;base64,'+cached:/^https:\/\//.test(x.logo||'')?x.logo:fallback
 const letters=x.company.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase()
-return '<div class="logo" aria-hidden="true" style="background:hsl('+[...x.company].reduce((n,c)=>(n*31+c.charCodeAt(0))%360,0)+' 42% 37%)">'+esc(letters)+(src?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+esc(src)+'" onerror="this.remove()">':'')+'</div>'
+return '<div class="logo" aria-hidden="true" style="background:hsl('+[...x.company].reduce((n,c)=>(n*31+c.charCodeAt(0))%360,0)+' 42% 37%)">'+esc(letters)+(src?'<img loading="lazy" referrerpolicy="no-referrer" alt="" src="'+esc(src)+'" data-fallback="'+esc(src===fallback?'':fallback)+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;delete this.dataset.fallback}else this.remove()">':'')+'</div>'
 }
 const bankDates={'3694671':'2026-10-13','3710172':'2026-11-02','3679518':'2026-09-23','3663125':'2026-09-02','3736204':'2026-12-04','3733452':'2026-12-03','3735490':'2026-12-03','3682110':'2026-09-25'}
 const localDay=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Toronto'}).format(new Date())
@@ -608,7 +618,7 @@ if(x.channel==='Job Bank'){
  if(x.id.length>=12)x.notes=(x.notes||'').replace('Job Bank #'+x.id,'Job Bank feed')
 }
 x.availability=life(x)
-let key=norm(x.company)+'/'+norm(x.title)
+let key=norm(x.company)+'/'+norm(x.title)+'/'+norm(x.city||'')
 if(seen.has(x.id)||seen.has(x.url))return
 seen.add(x.url)
 if(matches.has(key)&&['Eluta','Built In','LinkedIn'].includes(x.channel)){
@@ -626,9 +636,9 @@ seen.add(x.id);matches.set(key,x);list.push(x)
 const checks=feed['Job Bank checks']?.checks||{}
 for(let j of official){
 const check=checks[j.url]||{}
-if(age(j.seen)<=14||check.state==='Active'&&age(check.checkedAt)<.55)
+if(age(j.seen)<=14||age(j.bankEligibilityChecked)<=14.99||check.state==='Active'&&age(check.checkedAt)<.55)
 {
- const verified=j.verifiedOn===localDay()&&check.state!=='Closed'&&check.state!=='Active'
+ const verified=j.verifiedOn===localDay()&&!check.state
  merge({...j,...check,...(verified?{state:'Active',checkedAt:null,until:j.until}:{}),channel:'Job Bank',checked:verified?j.verifiedOn:check.checkedAt?.slice(0,10)||j.seen,source:'Job Bank #'+j.id})
 }
 }
@@ -715,11 +725,15 @@ function applicationPayRange(raw){
  const amounts=[...clean.matchAll(/(?:CAD\s*)?\$?\s*(\d[\d,]*(?:\.\d+)?)\s*(k)?/gi)];
  if(!amounts.length||/undisclosed|unlisted|unknown|negotiable/i.test(clean))return null;
  if(!hourly&&!/\$|CAD|\bk\b|k\b|annual|year|salary/i.test(clean))return null;
+ if(/\b(?:USD|EUR|GBP|weekly|monthly|daily)\b|US\$|\/(?:month|day|week)\b/i.test(clean))return null;
+ const schedule=value.match(/(\d+(?:\.\d+)?)\s*(?:to|–|-)\s*(\d+(?:\.\d+)?)\s*(?:hrs?|hours?)\s*(?:\/|per)\s*week/i);
  const hours=Number(value.match(/(\d+(?:\.\d+)?)\s*(?:hrs?|hours?)\s*(?:\/|per)\s*week/i)?.[1])||40;
  const range=amounts.slice(0,2);
  const nums=range.map(m=>Number(m[1].replace(/,/g,''))*(m[2]||(!hourly&&range.some(n=>n[2]))?1000:1)*(hourly?hours*52:1));
  if(nums.some(n=>!Number.isFinite(n)||n<1000))return null;
- return {min:Math.min(...nums),max:Math.max(...nums),hourly};
+ const min=Math.min(...nums),max=Math.max(...nums);
+ if(hourly&&schedule&&Number(schedule[1])>0&&Number(schedule[1])<=Number(schedule[2])&&Number(schedule[2])<=80)return {min:min/hours*Number(schedule[1]),max:max/hours*Number(schedule[2]),hourly};
+ return {min,max,hourly};
 }
 function annualApplicationPay(raw){
  const range=applicationPayRange(raw);
@@ -816,7 +830,7 @@ function drawApplications(){
  })
  $('.empty').hidden=!!visible.length
  $('.empty').textContent=!ready?'Loading applications…':all.length?'No applications match these filters.':'No '+(tab===0?'applications':applicationTabs[tab].toLowerCase()+' applications')+' yet.'
- $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span><button>'+icon('reset',15)+'Reset filters</button>'
+ $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span>'+feedStatus()+'<button>'+icon('reset',15)+'Reset filters</button>'
  $('.end button').onclick=()=>show('Applications',tab)
 }
 
@@ -851,7 +865,7 @@ function employerRows(j){
  const rows=new Map(),add=(company,fields={})=>{
   if(!company)return null
   const id=fields.id||'org-'+company
-  if(!rows.has(id))rows.set(id,{...fields,id,company,kind:'Employers',positions:[],permit:fields.permit||'Unknown'})
+  if(!rows.has(id))rows.set(id,{...feed['GTA intake']?.profiles?.[company],...fields,id,company,kind:'Employers',positions:[],permit:fields.permit||'Unknown'})
   return rows.get(id)
  }
  for(const job of j)add(job.company)?.positions.push(job)
@@ -933,7 +947,7 @@ function drawEmployers(){
  })
  $('.empty').hidden=!!visible.length
  $('.empty').textContent=!ready?'Loading employers…':'No employers match these filters.'
- $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span><button>'+icon('reset',15)+'Reset filters</button>'
+ $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span>'+feedStatus()+'<button>'+icon('reset',15)+'Reset filters</button>'
  $('.end button').onclick=()=>show('Employers',tab)
 }
 
@@ -1032,7 +1046,7 @@ function drawAgencies(){
  })
  $('.empty').hidden=!!visible.length
  $('.empty').textContent=!ready?'Loading agencies…':'No agencies match these filters.'
- $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span><button>'+icon('reset',15)+'Reset filters</button>'
+ $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span>'+feedStatus()+'<button>'+icon('reset',15)+'Reset filters</button>'
  $('.end button').onclick=()=>show('Agencies',tab)
 }
 
@@ -1057,7 +1071,7 @@ function jobSource(x){
  return line(label,hosts[label]||host)+(x.linkedin&&label!=='LinkedIn'?'<div class="sub">'+line('LinkedIn',hosts.LinkedIn)+'</div>':'');
 }
 function showJobs(j){
- const rows=j.filter(x=>['Active','Verify'].includes(life(x))&&status(x)!=='Ignored')
+ const rows=j.filter(x=>['Active','Verify'].includes(life(x))&&status(x)!=='Ignored'&&!['Restricted','Declined'].includes(info(x).permit||x.permit))
  const groups=[rows,rows.filter(x=>status(x)==='Unreviewed'&&!info(x).saved),rows.filter(x=>['Required','Preferred','Asset'].includes(jobFrench(x))),rows.filter(jobC16),j.filter(x=>info(x).saved)]
  tab=Math.min(Math.max(tab,0),jobTabs.length-1)
  all=groups[tab]
@@ -1092,7 +1106,7 @@ function drawJobs(){
  labelDashboardCells()
  $('tbody').querySelectorAll('tr').forEach((row,i)=>{const x=visible[i];row.querySelector('.app-save').onclick=()=>{update(x,{saved:!info(x).saved});refresh()};row.querySelector('.app-move').onchange=e=>{if(e.target.value)moveApplication(x,e.target.value)}})
  $('.empty').hidden=!!visible.length;$('.empty').textContent=!ready?'Loading listings…':'No jobs match these filters.'
- $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown · '+(!ready?'Loading…':errors.length?'Unavailable: '+esc(errors.join(', ')):'Latest feed · '+esc(Object.values(feed).map(x=>x.date||'').sort().pop()||'—')+' · '+Object.values(feed).filter(x=>x.error).length+' source errors')+'</span><button>'+icon('reset',15)+'Reset filters</button>'
+ $('.end').innerHTML='<span>'+visible.length+' of '+all.length+' shown</span>'+feedStatus()+'<button>'+icon('reset',15)+'Reset filters</button>'
  $('.end button').onclick=()=>show('Jobs',tab)
  if(pendingJobJump){const row=$('tbody').querySelector('.job-jump');if(row){pendingJobJump=false;requestAnimationFrame(()=>{if(page==='Jobs'&&row.isConnected){row.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});row.focus({preventScroll:true})}})}else if(ready){pendingJobJump=false;$('.end span').insertAdjacentText('beforeend',' · The linked posting is no longer available.')}}
 }
@@ -1324,6 +1338,45 @@ panel('Local backup','<p>Notes, saved jobs and outreach are stored in this brows
 $('#export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'}));a.download='c16-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
 $('input[type=file]').onchange=async e=>{try{let b=JSON.parse(await e.target.files[0].text());if(!Array.isArray(b.custom)||!b.records||typeof b.records!=='object')throw Error();if(confirm('Replace local tracking data?')){db=b;packets=db.packets||{};persist();modal.close();show()}}catch{alert('Invalid backup')}}
 }
+let lastRun=null,runUnavailable=false
+function ago(iso){
+ const minutes=Math.floor((Date.now()-Date.parse(iso))/60000)
+ if(!Number.isFinite(minutes)||minutes < -2)return 'unknown'
+ return minutes<1?'just now':minutes<60?minutes+'m ago':minutes<1440?Math.floor(minutes/60)+'h '+minutes%60+'m ago':Math.floor(minutes/1440)+'d ago'
+}
+function feedStatus(){
+ const intake=feed['GTA intake']||{},stamp=intake.generated
+ const problems=Object.entries(feed).filter(([,v])=>v.error).map(([k,v])=>k+' · '+v.error)
+ const detail=feed['Job Bank checks']?.unconfirmed||0
+ const ageM=(Date.now()-Date.parse(stamp))/60000
+ const stale=!Number.isFinite(ageM)||ageM>90||ageM < -2
+ const failed=lastRun?.conclusion&& !['success','skipped'].includes(lastRun.conclusion)
+ const pending=lastRun&&lastRun.status!=='completed'
+ const agency=page==='Agencies'
+ const agencyOld=agency&&(!intake.agencySuccess||age(intake.agencySuccess)>1.5/24)
+ const partial=problems.length||errors.length||detail||agencyOld
+ const status=!ready?'Loading':failed?'Run failed':stale?'Stale':partial?'Partial':'Current'
+ const when=stamp?'Feed updated '+ago(stamp):'No published timestamp'
+ const run=lastRun?(pending?'Run '+lastRun.status.replaceAll('_',' '):'Last run '+(lastRun.conclusion||lastRun.status)+' · '+ago(lastRun.created_at)):intake.started?'Last recorded start '+ago(intake.started):'Run status unavailable'
+ const info=[...problems,...errors.map(x=>'Unavailable · '+x),detail?detail+' Job Bank details unconfirmed':'',stamp?'Published '+new Date(stamp).toLocaleString():'',runUnavailable?'Live run history unavailable':'',agency?'Last agency evidence refresh · '+ago(intake.agencySuccess):''].filter(Boolean).join('\n')
+ const msg=[when,problems.length+' source error'+(problems.length===1?'':'s'),detail?detail+' unconfirmed Job Bank checks':'',agency?'Agency evidence '+ago(intake.agencySuccess):'',errors.length?errors.length+' data files unavailable':''].filter(Boolean).join(' · ')
+ return '<span class="feed-health" title="'+esc(info)+'"><b class="'+(status==='Current'?'healthy':'degraded')+'">'+status+'</b> · Hourly target · '+esc(msg)+' · <a target="_blank" rel="noopener" href="https://github.com/hhaitam95/canada-c16-job-finder/actions/workflows/refresh.yml">'+esc(run)+' ↗</a></span>'
+}
+function updateHealth(){
+ const el=$('.feed-health')
+ if(el)el.outerHTML=feedStatus()
+}
+async function readRun(){
+ try{
+  const r=await fetch('https://api.github.com/repos/hhaitam95/canada-c16-job-finder/actions/workflows/refresh.yml/runs?branch=main&per_page=1',{cache:'no-store',signal:AbortSignal.timeout(6000)})
+  if(!r.ok)throw Error()
+  lastRun=(await r.json()).workflow_runs[0]||null
+  runUnavailable=!lastRun
+ }catch{lastRun=null;runUnavailable=true}
+ updateHealth()
+}
+setInterval(updateHealth,60000)
+setInterval(()=>{if(!document.hidden)readRun()},5*60000)
 const start=new URLSearchParams(location.search)
 show('Jobs',0,false,start.get('jobId')||'')
 if(start.get('page')==='applications')show('Applications')
@@ -1332,10 +1385,10 @@ if(start.get('page')==='agencies')show('Agencies')
 if(start.get('view')==='international'){filters.permit='International';filterOpen=true}
 if(start.get('job'))query=start.get('job').toLowerCase().trim()
 document.addEventListener('visibilitychange',()=>{if(!modal.open&&!document.hidden)refresh()})
-setInterval(()=>{if(!modal.open&&document.visibilityState==='visible')loadBoards()},30*60*1000)
+setInterval(()=>{if(!modal.open&&document.visibilityState==='visible')loadBoards()},10*60*1000)
 async function loadBoards(){
-errors=[]
-const files=['feed.json','linkedin.json','agencies.json','employers.json','jobbank.json','evidence.json']
+const failures=[]
+const files=['feed.json','employers.json','evidence.json']
 let remote='https://raw.githubusercontent.com/hhaitam95/canada-c16-job-finder/main/'
 async function load(file){
 if(file==='feed.json'&&location.hostname.endsWith('.github.io')){
@@ -1350,9 +1403,18 @@ if(v.content&&v.encoding==='base64')return JSON.parse(new TextDecoder().decode(U
 for(let base of location.hostname.endsWith('.github.io')?[remote,'']:['']){
 try{let r=await fetch(base+file+(base?'?refresh='+Math.floor(Date.now()/300000):''),{cache:'no-store'});if(r.ok)return await r.json()}catch{}
 }
-errors.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
+failures.push(file);return file==='feed.json'||file==='employers.json'?{}:[]
 }
-;[feed,linkedin,agencies,directory,official,research]=await Promise.all(files.map(load))
+const incoming=await Promise.all(files.map(load))
+errors=failures
+const fresh=incoming[0]?.['GTA intake']
+if(!fresh||!['official','indexed','agencies'].every(k=>Array.isArray(fresh[k]))||Date.parse(fresh.generated)<Date.parse(feed['GTA intake']?.generated)){
+ errors.push('GTA snapshot')
+ ready=true;updateHealth();return
+}
+feed=incoming[0]
+if(!failures.includes('employers.json'))directory=incoming[1]
+if(!failures.includes('evidence.json'))research=incoming[2]
 // Use the same qualified snapshot as the hourly backend for every public source.
 const intake=feed['GTA intake']
 if(intake){
@@ -1366,4 +1428,5 @@ if(intake){
 ready=true;if(!modal.open)refresh()
 }
 loadBoards()
+readRun()
 </script></html>

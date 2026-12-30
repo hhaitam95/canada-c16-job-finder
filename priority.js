@@ -7,12 +7,12 @@ function assess(x){
  x.proof={reason:source.reason||'No explicit hiring policy verified. Check the original listing.',url:source.url,date:source===r?r.date:x.bankEligibilityChecked||x.checked}
  x.check=r.check||''
  x.permit=source.permit||'Unknown'
- const f=x.language&&x.language!=='Unknown'?x.language:r.language
+ const f=x.language&&x.language!=='Unknown'?x.language:recent?r.language:null
  x.lang=f&&f!=='Unknown'?f:({Fluent:'Required',Required:'Required',Preferred:'Preferred','Check French':'Unclear'}[x.lang]||'Unknown')
- let tags=new Set(x.signals?.length?x.signals:r.signals||[])
+ let tags=new Set(x.signals?.length?x.signals:recent?r.signals||[]:[])
  const t=x.title,parts=[]
  const add=(n,s)=>{if(n)parts.push([n,s])}
- const direct=/technical support|product support|application support|software support|support engineer|soutien technique/i.test(t)
+ const direct=x.matchTier==='Direct'||/technical support|product support|application support|software support|support engineer|soutien technique|production support|user support|service desk/i.test(t)
  const vault=tags.has('Vault')||/veeva|vault rim|regulatory information management/i.test(t)
  add(direct||vault?20:tags.has('SaaS')||tags.has('Support')?15:/support|implementation|service desk|analyst|integration/i.test(t)?10:0,'Software / support alignment')
  const skills=['API','Data','Systems','Integration','Diagnosis'].filter(v=>tags.has(v))
@@ -25,7 +25,7 @@ function assess(x){
  add(/toronto|gta|remote canada|mississauga|oakville|brampton|markham|vaughan|concord|etobicoke|richmond hill|scarborough|north york|burlington|waterloo|pickering|ajax/i.test(x.city)?5:0,'Location')
  if(tags.has('Credential'))add(-15,'Check mandatory credential')
  if(/simulation|hardware design|sales engineer|account executive/i.test(t))add(-15,'Specialization gap')
- x.score=Math.max(0,parts.reduce((s,p)=>s+p[0],0))
+ x.score=Math.min(100,Math.max(0,parts.reduce((s,p)=>s+p[0],0)))
  x.parts=parts
  x.fit=x.score>=55||vault&&x.score>=45?'High':x.score>=35?'Medium':'Review'
  x.category=vault?'Vault / RIM':direct?'Technical support':/implementation|integration/i.test(t)?'Implementation':/desk|helpdesk/i.test(t)?'Service desk':'Other'

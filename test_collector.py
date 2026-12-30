@@ -50,7 +50,7 @@ class CollectorTests(unittest.TestCase):
                 self.assertEqual([x['state'] for x in run()['failed']['rows']],['Verify'] if days==2 else [])
 
     @patch.object(c.time, 'sleep')
-    @patch.object(c.requests, 'get')
+    @patch.object(c, 'bank_get')
     def test_bank_feed_id_and_public_number(self,get,sleep):
         get.return_value.status_code=200
         get.return_value.content=b'<main>Source Job Bank #1234567 <p>Who can apply for this job?</p> The employer accepts applications from: other candidates, with or without a valid Canadian work permit <p>How to apply</p> By email jobs@example.org <p>Advertised until 2030-01-02</p></main>'
@@ -89,7 +89,7 @@ class StrictBankTests(unittest.TestCase):
             with self.subTest(change=change):
                 self.assertFalse(c.bank_eligible(dict(self.j,**change)))
     @patch.object(c.time,'sleep')
-    @patch.object(c.requests,'get')
+    @patch.object(c,'bank_get')
     def test_footer_or_syndicated_text_never_qualifies(self,get,sleep):
         get.return_value.status_code=200
         get.return_value.content=b'<main>Source Job Bank #1234567 <p>Advertised until 2030-01-02</p> Footer with or without a valid Canadian work permit</main>'

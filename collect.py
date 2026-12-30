@@ -14,6 +14,13 @@ date = today.isoformat()
 from matching import classify, gta, eligible
 import discovery
 import enrichment
+import threading
+local=threading.local()
+def bank_get(url,**kwargs):
+    if not hasattr(local,'session'):
+        local.session=requests.Session()
+    return local.session.get(url,**kwargs)
+
 now = dt.datetime.now(ZoneInfo('America/Toronto'))
 def smart(board,name):
     return discovery.smart(board,name,get,row,day)
@@ -24,7 +31,7 @@ def get(url):
     bank_request=urlsplit(url).hostname=='www.jobbank.gc.ca'
     for attempt in range(2):
         try:
-            r=requests.get(url,timeout=(6,23) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+            r=(bank_get if bank_request else requests.get)(url,timeout=(20,30) if bank_request else (4,10),headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
             if r.status_code not in (429,502,503,504) or attempt or bank_request:
                 r.raise_for_status()
                 return r
@@ -206,7 +213,14 @@ def detail(job):
         return {'state':'Verify'}
     try:
         time.sleep(.45)
-        r=requests.get(url,timeout=(6,15) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/2.1 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+        for attempt in range(2):
+            try:
+                fetch=bank_get if bank else requests.get
+                r=fetch(url,timeout=(20,25) if bank else (4,9),allow_redirects=False,headers={'User-Agent':'C16JobFinder/3.0 (+https://github.com/hhaitam95/canada-c16-job-finder)'})
+                if not bank or r.status_code not in (502,503,504) or attempt:break
+            except (requests.Timeout,requests.ConnectionError):
+                if not bank or attempt:raise
+            time.sleep(2)
         if r.status_code in (404,410):return {'state':'Closed'}
         if r.status_code!=200:return {'state':'Verify'}
         s=Soup(r.content,'html.parser')
@@ -283,11 +297,17 @@ def verify(output):
         with ThreadPoolExecutor(workers) as pool:
             return dict(zip(items,pool.map(detail,items.values())))
     bank_urls={k:v for k,v in queue.items() if urlsplit(k).hostname in ('www.jobbank.gc.ca','jobbank.gc.ca')}
+    # Bound detail work on a slow source. Rotate unchecked discoveries before older checks.
+    prior_checks=discovery.load('feed.json',{}).get('Job Bank checks',{}).get('checks',{})
+    def priority(url):
+        prev=prior_checks.get(url,{})
+        return (prev.get('until','')!=date,prev.get('attemptedAt') or prev.get('checkedAt',''))
+    selected={u:bank_urls[u] for u in sorted(bank_urls,key=priority)[:30]}
     with ThreadPoolExecutor(2) as pool:
-        slow=pool.submit(check_subset,bank_urls,2)
+        slow=pool.submit(check_subset,selected,2)
         checks=check_subset({k:v for k,v in queue.items() if k not in bank_urls},5)
         checks.update(slow.result())
-    prior_checks=discovery.load('feed.json',{}).get('Job Bank checks',{}).get('checks',{})
+    checks.update({u:{'state':'Verify'} for u in bank_urls if u not in selected})
     failed={url for url,v in checks.items() if v=={'state':'Verify'}}
     for url,v in checks.items():
         prior=prior_checks.get(url,{})
@@ -299,7 +319,7 @@ def verify(output):
                 v.update(prior,state='Verify')
 
         if url in failed:
-            v['attemptedAt']=now
+            if url in selected:v['attemptedAt']=now
         else:v['checkedAt']=now
         if v.get('until','9999')<date:v['state']='Closed'
     for group in output.values():
@@ -351,7 +371,7 @@ def publish(results):
         for j in res['rows']:
             if not gta(j.get('city')) or not classify(j,channel=='bank',pre=True):continue
             if channel=='bank' and (today-dt.date.fromisoformat(j.get('seen',date))).days>10: continue
-            ident=(norm(j['company']),norm(j['title']))
+            ident=(norm(j['company']),norm(j['title']),norm(j['city']))
             if (channel!='bank' and j.get('until','9999')<date) or j['id'] in seen or j['url'] in seen or (channel in ['builtin','eluta'] and ident in seen):continue
             seen.update([j['id'],j['url'],ident])
             rows.append(j)
