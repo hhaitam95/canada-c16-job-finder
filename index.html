@@ -147,16 +147,16 @@ tr.job-jump>td:first-child{box-shadow:inset 3px 0 #d73240,inset 0 1px #e6a8ad,in
 .agencies-view .badge{white-space:normal;line-height:1.35}
 @media(max-width:690px){.agencies-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.agencies-view table{min-width:0}.agencies-view td:first-child{width:100%}.agencies-view .tools select[data-key="permit"],.agencies-view .tools select[data-key="registry"]{max-width:100%;flex:1 1 40%}}
 /* Shared dashboard layout: same typography, spacing and controls on every page. */
-:root{--dashboard-width:1440px;--dashboard-gutter:95%;--table-inline:8px;--table-edge:18px}
+:root{--dashboard-width:1440px;--dashboard-gutter:95%;--table-inline:8px;--table-edge:18px;scrollbar-gutter:stable}
 .wrap{width:min(var(--dashboard-width),var(--dashboard-gutter));margin-inline:auto}
 header .wrap{gap:3%}
 .hero h1{font-size:36px;line-height:1.15;letter-spacing:-1.4px}
 .applications-view .tabs{gap:20px;min-height:55px;flex-wrap:wrap;padding:6px 20px}
 .applications-view .tabs button{font-size:14px;padding:9px 5px}
 .applications-view .tools{padding:15px 20px;gap:10px}
-.applications-view .tools .search{flex:1 1 190px;min-width:190px;height:40px}
+.applications-view .tools .search{flex:1 1 260px;min-width:245px;height:40px}
 .applications-view .tools .search input{font-size:14px;min-width:0}
-.applications-view .tools select{flex:1 1 135px;min-width:125px;max-width:180px;height:40px;padding:0 12px;font-size:13px}
+.applications-view .tools select{flex:1 1 125px;min-width:125px;max-width:180px;height:40px;padding:0 12px;font-size:13px}
 .applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 0 205px;min-width:205px;max-width:235px;padding-right:12px}
 .agencies-view .tools select[data-key="permit"]{flex-basis:174px;max-width:205px}
 .agencies-view .tools select[data-key="registry"]{flex-basis:170px;max-width:190px}
@@ -207,7 +207,7 @@ header .wrap{gap:3%}
 @media(max-width:1100px){
  .applications-view .app-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
  .applications-view .tools select{flex:1 1 145px;max-width:none}
- .applications-view .tools .search{flex:1 1 100%}
+ .applications-view .tools .search{flex:1 1 100%;min-width:0}
 }
 @media(max-width:1050px){
  .applications-view .scroll table,.applications-view tbody{display:block}
