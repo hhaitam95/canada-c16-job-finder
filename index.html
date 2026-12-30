@@ -106,18 +106,30 @@ td{padding:14px 8px;line-height:1.4}.item b{max-width:286px}.item .sub{max-width
 [data-theme=dark] .employers-view .app-stat[data-tab="3"] .app-stat-icon{background:#392f55;color:#d6bbff}
 .employers-view table{min-width:930px}
 .employers-view th:first-child,.employers-view td:first-child{width:26%}
-.employers-view .employer-toggle[aria-expanded=true] svg{transform:rotate(90deg)}
+.employers-view .employer-toggle svg{transition:transform .15s ease}.employers-view .employer-toggle[aria-expanded=true] svg{transform:rotate(90deg)}
 .employers-view .employer-toggle{border-radius:8px;display:inline-flex}
 .employers-view .employer-toggle:hover{background:#8894aa1a}
-.employers-view .employer-detail td{padding:0 22px 16px;width:auto;max-width:none;white-space:normal}
-.employer-positions{border:1px solid #8894aa40;border-radius:10px;padding:4px 14px}
-.employer-position{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:14px;align-items:center;padding:11px 0}
-.employer-position+.employer-position{border-top:1px solid #8894aa30}
-.employer-position a{font-weight:600;overflow-wrap:anywhere}
-.employer-positions .empty-positions{padding:12px 0}
+.employers-view .employer-detail td{padding:0 22px 15px 72px;width:auto;max-width:none;white-space:normal}
+.employers-view .employer-row:has(.employer-toggle[aria-expanded=true]) td{border-bottom-color:transparent}
+.employers-view tbody .employer-detail:hover{background:transparent}
+.employer-positions{border-left:2px solid #8894aa35;padding:0 12px 0 16px}
+.employer-positions-label{color:#768193;font-size:10px;letter-spacing:.7px;text-transform:uppercase;font-weight:600;padding:2px 0 5px}
+.employer-position{display:flex;align-items:center;gap:14px;padding:11px 4px;white-space:normal;overflow-wrap:anywhere;color:inherit}
+.employer-position+.employer-position{border-top:1px solid #8894aa25}
+.employer-position-main{flex:1;min-width:0;display:grid;gap:2px}
+.employer-position-main strong{font-weight:600;font-size:13px}
+.employer-position-main .sub{margin-top:0;max-width:none}
+.employer-position:hover .employer-position-main strong{text-decoration:underline;text-underline-offset:3px}
+.employer-position .position-link-icon{color:#768193;flex-shrink:0}
+.employer-positions .empty-positions{padding:7px 0}
+.sort-header{padding:0;letter-spacing:inherit;text-transform:inherit;font-weight:inherit;font-size:inherit;gap:5px;text-align:left;justify-content:flex-start;white-space:nowrap;color:inherit}
+.sort-header svg{opacity:.42}
+.sort-header.sorted svg,.sort-header:hover svg{opacity:1}
+.sort-header:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+[data-theme=dark] .employer-positions-label,[data-theme=dark] .position-link-icon{color:var(--muted)}
 .app-folder.unlinked{opacity:.40;cursor:default}
 .app-folder.unlinked:hover{background:transparent}
-@media(max-width:690px){.applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 1 200px;min-width:190px;max-width:100%}.employers-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.employers-view table{min-width:0}.employers-view td:first-child{width:100%}.employers-view .employer-detail{padding-top:0}.employers-view .employer-detail td{width:100%;padding:0}.employer-position{grid-template-columns:1fr 1fr;gap:6px}.employer-position a{grid-column:1/-1}}
+@media(max-width:690px){.applications-view:not(.employers-view) .tools select[data-key="salary"]{flex:1 1 200px;min-width:190px;max-width:100%}.employers-view .app-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.employers-view table{min-width:0}.employers-view td:first-child{width:100%}.employers-view .employer-detail{padding-top:0} .employers-view .employer-detail td{width:100%;padding:0 0 5px 15px}.employer-positions{padding-left:12px;padding-right:3px}.employer-position{gap:7px}.employer-position .badge{font-size:10px}}
 </style>
 <header><div class="wrap"><div class="brand"><div class="leaf"><svg width="26" height="26" viewBox="0 0 32 32"><path fill="white" d="M16 1l3 7 3-2-2 10 5-5 1 3 5-1-2 6 2 1-10 6 1 2-6-1 .6 4h-1.3l.7-4-7 1 1-3-9-5 2-1-2-6 5 1 1-3 5 5-2-10 3 2z"/></svg></div>C16 Job Finder</div><nav></nav><div class="line right"><button class="box" id="theme" aria-label="Toggle dark theme"></button><button id="backup" class="box" title="Local data and backup"></button></div></div></header>
 <main class="wrap"><section class="hero"><div class="kicker" id="place"></div><h1></h1><p id="desc"></p><div id="art"></div></section>
@@ -365,7 +377,7 @@ const guidance={
  ]
 }
 const domains={}
-for(const pair of `Numeris:numeris.ca|PointClickCare:pointclickcare.com|Tali AI:tali.ai|ChargeLab:chargelab.co|Air-tek:air-tek.com|Veeva Systems:veeva.com|EQ Bank:eqbank.ca|CapIntel:capintel.com|Geotab:geotab.com|Affirm:affirm.com|Stripe:stripe.com|Airbnb:airbnb.com|Mongodb:mongodb.com|OpenTable:opentable.com|Toast:toasttab.com|GitLab:gitlab.com|Samsara:samsara.com|Dropbox:dropbox.com|Questrade:questrade.com|Unbounce:unbounce.com|Axon:axon.com|Beyond Bilingual:beyondbilingual.net|Bilingual Source:bilingualsource.com|EliseAI:eliseai.com|Capco:capco.com|Morningstar:morningstar.com|BuildOps:buildops.com|iManage:imanage.com|Jonas Software:jonassoftware.com|Moneris:moneris.com|ServiceRocket:servicerocket.com|ERM:erm.com|Loopio:loopio.com|General Motors:gm.com|Harry Rosen:harryrosen.com|Beneva:beneva.ca|Jobber:getjobber.com|Fundserv:fundserv.com|Achievers:achievers.com|7shifts:7shifts.com|Futurpreneur:futurpreneur.ca|Iress:iress.com|Kameleoon:kameleoon.com|Synechron:synechron.com|Factset:factset.com|TMX group:tmx.com|Forma.ai:forma.ai|Proofpoint:proofpoint.com|1Password:1password.com|Meltwater:meltwater.com|TELUS:telus.com|Clio:clio.com|Benevity:benevity.com|Manulife:manulife.ca|Hopper:hopper.com|OLG:olg.ca|Equifax:equifax.ca|Planful:planful.com|Fenergo:fenergo.com|Genesys:genesys.com|Wipro:wipro.com|Siemens:siemens.com|Citi:citigroup.com|EY:ey.com|Scotiabank:scotiabank.com|Xerox:xerox.com|University of Toronto:utoronto.ca|Salesforce:salesforce.com|MaintainX:getmaintainx.com|IMAX:imax.com|Equinix:equinix.com|Deloitte LLP:deloitte.com|Accenture:accenture.com|Paymentus:paymentus.com|Fidelity:fidelity.ca|TD:td.com|Interac:interac.ca|OpenAI:openai.com|CDW:cdw.ca|OX Security:ox.security|Stantec:stantec.com|AGAT Laboratories:agatlabs.com|Daisy Intelligence:daisyintelligence.com|Atlas-Apex Roofing:atlas-apex.com|Connex Telecommunications:connexservice.ca|Frontline Managed Services:frontlinems.com`.split('|')){
+for(const pair of `Numeris:numeris.ca|PointClickCare:pointclickcare.com|Tali AI:tali.ai|ChargeLab:chargelab.co|Air-tek:air-tek.com|Veeva Systems:veeva.com|EQ Bank:eqbank.ca|CapIntel:capintel.com|Geotab:geotab.com|Affirm:affirm.com|Stripe:stripe.com|Airbnb:airbnb.com|Mongodb:mongodb.com|OpenTable:opentable.com|Toast:toasttab.com|GitLab:gitlab.com|Samsara:samsara.com|Dropbox:dropbox.com|Questrade:questrade.com|Unbounce:unbounce.com|Axon:axon.com|Beyond Bilingual:beyondbilingual.net|Bilingual Source:bilingualsource.com|EliseAI:eliseai.com|Capco:capco.com|Morningstar:morningstar.com|BuildOps:buildops.com|iManage:imanage.com|Jonas Software:jonassoftware.com|Moneris:moneris.com|ServiceRocket:servicerocket.com|ERM:erm.com|Loopio:loopio.com|General Motors:gm.com|Harry Rosen:harryrosen.com|Beneva:beneva.ca|Jobber:getjobber.com|Fundserv:fundserv.com|Achievers:achievers.com|7shifts:7shifts.com|Futurpreneur:futurpreneur.ca|Iress:iress.com|Kameleoon:kameleoon.com|Synechron:synechron.com|Factset:factset.com|TMX group:tmx.com|Forma.ai:forma.ai|Proofpoint:proofpoint.com|1Password:1password.com|Meltwater:meltwater.com|TELUS:telus.com|Clio:clio.com|Benevity:benevity.com|Manulife:manulife.ca|Hopper:hopper.com|OLG:olg.ca|Equifax:equifax.ca|Planful:planful.com|Fenergo:fenergo.com|Genesys:genesys.com|Wipro:wipro.com|Siemens:siemens.com|Citi:citigroup.com|EY:ey.com|Scotiabank:scotiabank.com|Xerox:xerox.com|University of Toronto:utoronto.ca|Salesforce:salesforce.com|MaintainX:getmaintainx.com|IMAX:imax.com|Equinix:equinix.com|Deloitte LLP:deloitte.com|Accenture:accenture.com|Paymentus:paymentus.com|Fidelity:fidelity.ca|TD:td.com|Interac:interac.ca|OpenAI:openai.com|CDW:cdw.ca|OX Security:ox.security|Stantec:stantec.com|AGAT Laboratories:agatlabs.com|Daisy Intelligence:daisyintelligence.com|Atlas-Apex Roofing:atlas-apex.com|Connex Telecommunications:connexservice.ca|Frontline Managed Services:frontlinems.com|PagerDuty:pagerduty.com|Expedia Group:expediagroup.com|Capital One:capitalone.com|Movable Ink:movableink.com|Snap Inc.:snap.com|Square:squareup.com|Qualtrics:qualtrics.com|Zynga:zynga.com|ServiceNow:servicenow.com|Cash App:cash.app|Airwallex:airwallex.com|TransUnion:transunion.com|Justworks:justworks.com|Mastercard:mastercard.com|Block:block.xyz|Magna International:magna.com|Rokt:rokt.com|Box:box.com|Identity Digital:identity.digital|Vivid Seats:vividseats.com|SharkNinja:sharkninja.com|McCain Foods:mccain.com|Citadel Securities:citadelsecurities.com|PIMCO:pimco.com|Infrastructure Ontario:infrastructureontario.ca|Fragomen:fragomen.com|IXL Learning:ixl.com|ZS:zs.com|ZoomInfo:zoominfo.com|HiBob:hibob.com|Xero:xero.com|Faire:faire.com|Adyen:adyen.com|NVIDIA:nvidia.com|Prometric:prometric.com|CMC Markets:cmcmarkets.com|EVERSANA:eversana.com|Teneo:teneo.com|Mountain Warehouse:mountainwarehouse.com|dentsu:dentsu.com|CI Financial:ci.com|Chubb:chubb.com|G Adventures:gadventures.com|TransPerfect:transperfect.com|Mitacs:mitacs.ca|Konrad Group:konrad.com|Canadian Tire Corporation:canadiantire.ca|Turo:turo.com|Accord (inaccord.com):inaccord.com|Citylitics:citylitics.com|Affinity.co:affinity.co|CBC/Radio-Canada:cbc.ca|SAP:sap.com|Knix:knix.com|BDC:bdc.ca|Mentimeter AB:mentimeter.com|Law Society of Ontario:lso.ca|The Trade Desk:thetradedesk.com|Guidewire Software:guidewire.com|EF Education First:ef.com|Takeda:takeda.com|League:league.com|SOCAN:socan.com|Ataccama:ataccama.com|RepRisk:reprisk.com|Edelman:edelman.com|PayPal:paypal.com|WestJet:westjet.com|Extendicare:extendicare.com|Fanatics:fanatics.com|Fractal:fractal.ai|Iress:iress.com|Yorkville University:yorkvilleu.ca|Objectway:objectway.com|OpsLevel:opslevel.com|Mackenzie Investments:mackenzieinvestments.com|Bio-Techne:bio-techne.com|Okta:okta.com|Microchip Technology Inc.:microchip.com|Torys LLP:torys.com|GHD:ghd.com|Backbase:backbase.com|FNZ Group:fnz.com|Klue:klue.com|StackAdapt:stackadapt.com|Snowflake:snowflake.com|Rakuten Kobo:kobo.com|Spin Master:spinmaster.com|OPTrust:optrust.com|Banyan Software:banyansoftware.com|Brookfield Asset Management Inc.:brookfield.com|Cerebras Systems:cerebras.ai|Enercare:enercare.ca|Lindt & Sprüngli:lindt-spruengli.com|Postmedia Network Inc.:postmedia.com|Smile Digital Health:smiledigitalhealth.com|ValGenesis:valgenesis.com|IonQ:ionq.com|HUB International:hubinternational.com|SHI International Corp.:shi.com|EcoVadis:ecovadis.com|Murex:murex.com|Aviva plc:aviva.com|University Health Network:uhn.ca|Procore Technologies:procore.com|Rocket Lab:rocketlabusa.com|GFL Environmental Inc.:gflenv.com|AppLovin:applovin.com|Canada Goose:canadagoose.com|AfterShip:aftership.com|OneTrust:onetrust.com|Morgan Stanley:morganstanley.com|Quantiphi:quantiphi.com|Mizuho:mizuhogroup.com|Paddle:paddle.com|Relay Financial:relayfi.com|Pigment:pigment.com|Hootsuite:hootsuite.com|Mejuri:mejuri.com|Teads:teads.com|Sanofi:sanofi.com|EllisDon Corporation:ellisdon.com|Cineplex:cineplex.com|Too Good To Go:toogoodtogo.com|Intel:intel.com|Creyos:creyos.com|Emburse:emburse.com|PolicyMe:policyme.com|RLDatix:rldatix.com|EZRA (helloezra.com):helloezra.com|Caseware:caseware.com|Intact (intactfc.com):intactfc.com|Huron:huronconsultinggroup.com|GoodLife Fitness Centres Inc.:goodlifefitness.com|First National Financial LP:firstnational.ca|Foresters Financial:foresters.com|The Globe and Mail:theglobeandmail.com|Synpulse:synpulse.com|Wavestone:wavestone.com|Passage (passage.com):passage.com|World Education Services:wes.org|Four Seasons Hotels and Resorts:fourseasons.com|Uber:uber.com|Jam City:jamcity.com|Northland Power Inc.:northlandpower.com|Ecolab:ecolab.com|SGS:sgs.com|Sync.com:sync.com|Guidepoint:guidepoint.com|Vanderlande:vanderlande.com|Omni Hotels & Resorts:omnihotels.com|Vena Solutions:venasolutions.com|CoStar Group:costargroup.com|Tailscale:tailscale.com|Payments Canada:payments.ca|Gorgias:gorgias.com|Altera (altera.com):altera.com|Cisco:cisco.com|BioRender:biorender.com|Broadridge:broadridge.com|Women’s College Hospital:womenscollegehospital.ca|Tipalti:tipalti.com|Scribd:scribd.com|Varicent:varicent.com|MaRS Discovery District:marsdd.com|HarperCollins Publishers:harpercollins.com|Sopra Steria:soprasteria.com|Cohere AI:cohere.com|Entertainment Partners:ep.com|Miller Thomson LLP:millerthomson.com|Interac (interac.ca):interac.ca|PocketHealth:pockethealth.com|BrainStation:brainstation.io|Klick Health:klick.com|Chatbase:chatbase.co|Shift Technology:shift-technology.com|Bulk Barn Foods Limited:bulkbarn.ca|Medcan:medcan.com|Mattamy Homes:mattamyhomes.com|Lyft:lyft.com|Bird Construction:bird.ca`.split('|')){
 const [name,host]=pair.split(':');domains[norm(name)]=host
 }
 function applicationIconHost(x){
@@ -635,9 +647,55 @@ function moveApplication(x,next){
  if(next==='Interview'){v.interviewed=true;v.replied=true;}
  update(x,v);refresh();
 }
+
+const tableSortState={Applications:{key:'',direction:1},Employers:{key:'company',direction:1}}
+const applicationColumns=[
+ ['title','Job / Company',x=>x.title],['source','Source',x=>x.channel||'Manual'],['city','Location',x=>x.city],
+ ['salary','Salary (CAD)',x=>applicationPayRange(x.salary)?.min],['date','Applied',x=>{const t=Date.parse(info(x).date||'');return Number.isFinite(t)?t:null}],
+ ['status','Status',applicationStage],['documents','Documents',x=>driveId(packets.jobs?.[x.packetKey||x.id]?.folder||packets.jobs?.[x.id]?.folder)?1:0],
+ ['', 'Actions']
+]
+function employerColumns(){return [
+ ['company','Employer',x=>x.company],['hq','Headquarters',x=>x.hq],['industry','Industry',x=>x.industry],
+ ['permit','C16 Evidence',x=>employerC16(x)==='Unknown'?null:employerC16(x)],['status','Status',employerStage],
+ ['contact','Contact',x=>{const entry=packets.employers?.[x.id]||packets.employers?.[x.company];return driveId(entry?.folder||info(x).folder||x.folder)?1:0}],
+ ['', 'Actions']
+]}
+paths.sortBoth='M8 3V21M5 6L8 3L11 6M16 21V3M13 18L16 21L19 18'
+paths.sortAsc='M12 19V5M5 12L12 5L19 12'
+paths.sortDesc='M12 5V19M5 12L12 19L19 12'
+function sortTableRows(rows,columns,kind){
+ const {key,direction}=tableSortState[kind],get=columns.find(c=>c[0]===key)?.[2]
+ if(!get)return rows
+ const missing=v=>v==null||v===''||v==='—'||(typeof v==='number'&&!Number.isFinite(v))
+ return rows.map((row,i)=>({row,i,value:get(row)})).sort((a,b)=>{
+  const am=missing(a.value),bm=missing(b.value)
+  if(am||bm)return am===bm?a.i-b.i:am?1:-1
+  const compare=typeof a.value==='number'&&typeof b.value==='number'?a.value-b.value:String(a.value).localeCompare(String(b.value),undefined,{numeric:true,sensitivity:'base'})
+  return compare*direction||a.i-b.i
+ }).map(x=>x.row)
+}
+function renderSortableHeader(columns,kind,redraw){
+ const state=tableSortState[kind]
+ $('thead').innerHTML='<tr>'+columns.map(([key,label])=>{
+  if(!key)return '<th scope="col">'+esc(label)+'</th>'
+  const selected=state.key===key,aria=selected?(state.direction===1?'ascending':'descending'):'none'
+  const next=selected&&state.direction===1?'descending':'ascending'
+  return '<th scope="col" aria-sort="'+aria+'"><button type="button" class="sort-header'+(selected?' sorted':'')+'" data-sort="'+key+'" title="Sort '+esc(label)+' '+next+'">'+esc(label)+icon(selected?(state.direction===1?'sortAsc':'sortDesc'):'sortBoth',12)+'</button></th>'
+ }).join('')+'</tr>'
+ $('thead').querySelectorAll('[data-sort]').forEach(btn=>btn.onclick=()=>{
+  const key=btn.dataset.sort
+  state.direction=state.key===key?-state.direction:1
+  state.key=key
+  redraw()
+  $('thead').querySelector('[data-sort="'+key+'"]')?.focus()
+ })
+}
+
 function drawApplications(){
  visible=all.filter(x=>[x.title,x.company,x.city,x.salary,x.channel,x.id,info(x).notes].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||k.startsWith('salary')||(k==='status'?applicationStage(x)===v:k==='channel'?(x.channel||'Manual')===v||v==='LinkedIn'&&x.linkedin:x.city===v))&&applicationSalaryMatches(x))
- $('thead').innerHTML='<tr>'+['Job / Company','Source','Location','Salary (CAD)','Applied','Status','Documents','Actions'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr>'
+ visible=sortTableRows(visible,applicationColumns,'Applications')
+ renderSortableHeader(applicationColumns,'Applications',drawApplications)
  $('tbody').innerHTML=visible.map(x=>{
   const d=info(x),stage=applicationStage(x),original=status(x)
   const detail=stage==='Archived'&&original!=='Archived'?original:original==='Offer'?'Offer':''
@@ -705,12 +763,12 @@ function employerRows(j){
   if(company&&!names.has(norm(company))){add(company,typeof value==='object'?{...value,id:'org-'+company}:{});names.add(norm(company))}
  }
  return [...rows.values()].map(x=>{
-  const d=info(x),locations=[...new Set(x.positions.map(j=>j.city).filter(Boolean))].sort()
-  const hq=d.hq||x.hq||x.headquarters||x.positions.map(j=>j.companyHQ||j.headquarters).find(Boolean)
-  const industry=d.industry||x.industry||x.positions.map(j=>j.companyIndustry||j.industry).find(Boolean)||''
-  const location=hq||d.location||x.location||x.city||locations.join(' · ')
+  const d=info(x)
+  const hq=d.hq||d.headquarters||x.hq||x.headquarters||x.positions.map(j=>j.companyHQ||j.employerHQ||j.companyHeadquarters).find(Boolean)||''
+  const industry=d.industry||x.industry||x.positions.map(j=>j.companyIndustry||j.employerIndustry).find(Boolean)||''
   const website=employerWebsite(x)
-  return {...x,website,location,locations,hq,industry,logo:x.logo||(website?'https://www.google.com/s2/favicons?domain='+encodeURIComponent(new URL(website).hostname)+'&sz=64':'')}
+  const logo=x.logo||x.positions.find(j=>/^https:\/\//.test(j.logo||''))?.logo||(website?'https://www.google.com/s2/favicons?domain='+encodeURIComponent(new URL(website).hostname)+'&sz=64':'')
+  return {...x,website,hq,industry,logo}
  }).sort((a,b)=>a.company.localeCompare(b.company))
 }
 function employerFolder(x){
@@ -732,22 +790,24 @@ function showEmployers(j){
  for(const btn of document.querySelectorAll('.app-stats [data-tab],.tabs [data-tab]'))btn.onclick=()=>show('Employers',Number(btn.dataset.tab))
  $('.queue').hidden=true
  $('.queue').replaceChildren()
- const choices={location:['Location',rows.flatMap(x=>[x.hq,...x.locations,x.locations.length?'':x.location])],industry:['Industry',rows.map(x=>x.industry)],status:['Status',['New','Applied']],permit:['C16 evidence',rows.map(employerC16)]}
- $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search employers…" aria-label="Search employers"></label>'+Object.entries(choices).map(([k,[label,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+(k==='permit'?'All C16 evidence':'All '+(k==='industry'?'industries':label.toLowerCase()+(k==='status'?'es':'s')))+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
+ const choices={hq:['Headquarters',rows.map(x=>x.hq)],industry:['Industry',rows.map(x=>x.industry)],status:['Status',['New','Applied']],permit:['C16 evidence',rows.map(employerC16)]}
+ $('.tools').innerHTML='<label class="box search">'+icon('search',18)+'<input type="search" placeholder="Search employers…" aria-label="Search employers"></label>'+Object.entries(choices).map(([k,[label,values]])=>'<select aria-label="'+label+'" data-key="'+k+'"><option value="">'+(k==='permit'?'All C16 evidence':k==='hq'?'All headquarters':'All '+(k==='industry'?'industries':label.toLowerCase()+(k==='status'?'es':'s')))+'</option>'+options([...new Set(values.filter(Boolean))].sort())+'</select>').join('')
  $('.search input').oninput=e=>{query=e.target.value.toLowerCase().trim();drawEmployers()}
  $('.tools').querySelectorAll('select').forEach(e=>e.onchange=()=>{filters[e.dataset.key]=e.value;drawEmployers()})
  $('footer').innerHTML=icon('lock',14)+(storageOK?'Your changes stay in this browser. Use Backup to transfer them.':'Storage unavailable. Export before closing.')
  drawEmployers()
 }
 function drawEmployers(){
- visible=all.filter(x=>[x.company,x.location,x.industry,x.website,employerC16(x),...x.positions.map(j=>j.title)].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='status'?employerStage(x)===v:k==='permit'?employerC16(x)===v:k==='location'?[x.hq,x.location,...x.locations].includes(v):x[k]===v)))
- $('thead').innerHTML='<tr>'+['Employer','Location / HQ','Industry','C16 Evidence','Status','Contact','Actions'].map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr>'
+ visible=all.filter(x=>[x.company,x.hq,x.industry,x.website,employerC16(x),...x.positions.map(j=>j.title)].join(' ').toLowerCase().includes(query)&&Object.entries(filters).every(([k,v])=>!v||(k==='status'?employerStage(x)===v:k==='permit'?employerC16(x)===v:x[k]===v)))
+ const columns=employerColumns()
+ visible=sortTableRows(visible,columns,'Employers')
+ renderSortableHeader(columns,'Employers',drawEmployers)
  $('tbody').innerHTML=visible.map((x,i)=>{
   const stage=employerStage(x),p=employerC16(x),expanded=employerExpanded.has(x.id)
   const title=x.website?'<a class="app-title" href="'+safe(x.website)+'" target="_blank" rel="noopener noreferrer">'+esc(x.company)+' '+icon('open',12)+'</a>':esc(x.company)
-  const location=x.location?esc(x.location)+(x.hq?'<div class="sub">HQ</div>':x.locations.length?'<div class="sub">Job location'+(x.locations.length>1?'s':'')+'</div>':''):'<span class="muted">—</span>'
+  const location=x.hq?esc(x.hq):'<span class="muted">—</span>'
   const actions='<div class="app-actions"><button type="button" class="icon employer-toggle" aria-label="'+(expanded?'Hide':'Show')+' tracked job postings" aria-expanded="'+expanded+'" '+(expanded?'aria-controls="employer-positions-'+i+'" ':'')+' title="'+(expanded?'Hide':'Show')+' tracked postings">'+icon('chevron',18)+'</button><select class="app-move" aria-label="Change employer status"><option value="">Move to…</option><option>'+ (stage==='Applied'?'New':'Applied')+'</option></select></div>'
-  const positions=x.positions.length?x.positions.map(j=>'<div class="employer-position"><a class="app-title" href="'+safe(j.url)+'" target="_blank" rel="noopener noreferrer">'+esc(j.title)+' '+icon('open',12)+'</a><span>'+esc(j.city||'—')+'</span><span>'+esc(annualApplicationPay(j.salary))+'</span>'+badge(life(j)==='Active'?'Active':life(j),life(j)==='Active'?'green':'')+'</div>').join(''):'<p class="muted empty-positions">No tracked job postings.</p>'
+  const positions=x.positions.length?'<div class="employer-positions-label">Tracked positions</div>'+x.positions.map(j=>'<a class="employer-position" href="'+safe(j.url)+'" target="_blank" rel="noopener noreferrer"><span class="employer-position-main"><strong>'+esc(j.title)+'</strong><span class="sub">'+esc([j.city,annualApplicationPay(j.salary)].filter(Boolean).join(' · '))+'</span></span>'+badge(life(j),life(j)==='Active'?'green':'')+'<span class="position-link-icon">'+icon('open',15)+'</span></a>').join(''):'<p class="muted empty-positions">No tracked job postings.</p>'
   return '<tr class="employer-row" data-index="'+i+'"><td><div class="app-job">'+companyIcon(x)+'<div class="app-job-name"><b>'+title+'</b><div class="sub">'+x.positions.length+' tracked '+(x.positions.length===1?'job':'jobs')+'</div></div></div></td><td>'+location+'</td><td>'+esc(x.industry||'—')+'</td><td>'+badge(p,employerLead(x)?'green':['Restricted','Declined','Screening'].includes(p)?'amber':'')+'</td><td>'+badge(stage,stage==='Applied'?'green':'')+'</td><td>'+employerFolder(x)+'</td><td>'+actions+'</td></tr>'+(expanded?'<tr class="employer-detail" id="employer-positions-'+i+'"><td colspan="7"><div class="employer-positions">'+positions+'</div></td></tr>':'')
  }).join('')
  $('tbody').querySelectorAll('.employer-row').forEach(row=>{
