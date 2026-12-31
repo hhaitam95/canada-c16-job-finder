@@ -176,3 +176,30 @@ class FeedAudit(unittest.TestCase):
             c.bank('BC:22221')
         self.assertEqual(request.call_count,1)
         self.assertEqual(region.call_count,2)
+
+    def test_program_is_not_c16_confirmation(self):
+        check=c.discovery.agency_signals
+        self.assertIsNone(check('International mobility policy for customers'))
+        self.assertIsNone(check('Rejoindre notre équipe au Canada'))
+        self.assertEqual(check('Rejoindre ALTEN Canada. Votre Visa, ainsi que vos frais de voyage sont pris en charge.'),'International')
+        self.assertEqual(check('International mobility. Job offers in Ontario.'),'International')
+
+    def test_indexed_duplicate_fallback_and_restriction(self):
+        row=dict(self.j,company='Interac Corp.',seen=c.date)
+        board=dict(row,company='Interac (interac.ca)',url='https://example.com/vacancy',id='direct')
+        Path('linkedin.json').write_text(json.dumps([row]))
+        for state,n in [('Active',0),('Verify',1)]:
+            group=dict(channel='builtin',rows=[dict(board,state=state)])
+            feed=c.compile_feed({'Built In':group},c.now)
+            self.assertEqual(len(feed['GTA intake']['indexed']),n)
+
+    def test_deadline_before_alphabetical_queue(self):
+        def job(n,days):
+            return dict(self.j,company='Example',id=str(n),title='User Support Technician',
+                        url='https://www.jobbank.gc.ca/jobsearch/jobposting/'+str(n),
+                        until=str(c.today+dt.timedelta(days=days)),seen=c.date)
+        later,urgent=job(1000001,9),job(1000002,1)
+        Path('jobbank.json').write_text(json.dumps([later,urgent]))
+        with patch.object(c,'detail',return_value={'state':'Verify'}) as check:
+            c.verify({})
+        self.assertEqual(check.call_args_list[0].args[0]['id'],urgent['id'])

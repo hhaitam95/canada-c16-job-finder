@@ -70,6 +70,12 @@ def agency_signals(body):
     international=re.search(r'international (?:talent|recruitment|staffing|candidates|workers|hiring)|foreign (?:talent|workers|recruitment)|overseas (?:applicants|recruitment|candidates)|recrutement international|travailleurs [ée]trangers|hiring internationally',body,re.I)
     recruiter=re.search(r'recruit(?:ment|ing|ers?)|staffing|placement agency|recrutement|recruter',body,re.I)
     if recruiter and (route or international):return 'C16 signal' if route else 'International'
+    # French employer mobility pages may describe concrete relocation support
+    # without using the term recruitment. Neither signal is proof of C16.
+    if re.search(r'votre visa.{0,100}pris en charge',body,re.I) and re.search(r'rejoindre.{0,60}canada',body,re.I):
+        return 'International'
+    if re.search('international mobility',body,re.I) and re.search(r'(?:job offers|open positions|vacancies)',body,re.I):
+        return 'International'
 
 # Public office or service evidence. Do not infer either market from a
 # province, a licence, or a national recruiting claim alone.

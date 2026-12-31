@@ -386,6 +386,7 @@ def listing_identity(j):
     company=norm(j['company'])
     if company=='globalrelaycommunications':company='globalrelay'
     if company=='floatfinancialsolutions':company='float'
+    if company=='interacinteracca':company='interac'
     return (company,norm(j['title']),norm(target_city(j.get('city')) or j['city']))
 
 def day(value):
@@ -548,7 +549,11 @@ def verify(output):
         return True
     def priority(u):
         p=prior_checks.get(u,{})
-        return (p.get('state')=='Active',p.get('attemptedAt') or p.get('checkedAt') or '',p.get('until','9999'))
+        # Recheck imminent deadlines first, including newly curated vacancies
+        # without an observation yet. Keep oldest-attempt ordering within tiers.
+        expires=p.get('until') or bank_urls[u].get('until') or '9999'
+        return (expires>str(today+dt.timedelta(days=1)),p.get('state')=='Active',
+                p.get('attemptedAt') or p.get('checkedAt') or '',expires)
     due=[u for u in sorted(bank_urls,key=priority) if needs_check(u)]
     selected=due[:45]
     def check_bank():
@@ -781,7 +786,7 @@ def compile_feed(output,stamp,live=False):
     # A manually indexed mirror can have its own URL. Retain the direct
     # posting on exact company, role and city matches. Never collapse two
     # direct requisitions or different cities.
-    direct={listing_identity(j) for group in output.values() if group.get('channel') in ('ats','smart','bamboohr') for j in group.get('rows',[])}
+    direct={listing_identity(j) for group in output.values() if group.get('channel') in ('ats','smart','bamboohr','builtin','eluta') for j in group.get('rows',[]) if j.get('state')!='Verify' and not group.get('error')}
     indexed=[]
     for j in discovery.load('linkedin.json',[]):
         if not day(j.get('seen')) or not 0<=(today-dt.date.fromisoformat(j['seen'])).days<=14:continue

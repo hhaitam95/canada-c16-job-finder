@@ -700,5 +700,20 @@
   "gtaSource": "https://www.sdecb.com/evenement/entrevues-emploi/",
   "recruitmentSource": "https://www.sdecb.com/recruter/mobilite-francophone/",
   "agencyChecked": "2026-12-31"
+ },
+ {
+  "company": "ALTEN Canada",
+  "id": "https://www.alten.fr/carriere/mobilites-internationales/rejoindre-alten-au-canada/",
+  "title": "alten.fr",
+  "url": "https://www.alten.fr/carriere/mobilites-internationales/rejoindre-alten-au-canada/",
+  "kind": "Agencies",
+  "agencyType": "Technology consulting",
+  "gtaCity": "Toronto",
+  "gtaSource": "https://www.alten.fr/carriere/mobilites-internationales/rejoindre-alten-au-canada/",
+  "recruitmentSource": "https://www.alten.fr/carriere/mobilites-internationales/rejoindre-alten-au-canada/",
+  "agencyChecked": "2026-12-31",
+  "permit": "International",
+  "license": "ON unverified",
+  "notes": "French-language mobility program for consulting roles. The page lists Toronto and describes visa and travel support. Check access from outside France and the exact vacancy. No specific C16 commitment."
  }
 ]
