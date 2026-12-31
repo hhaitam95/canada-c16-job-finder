@@ -9,8 +9,14 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual network troubleshooting and rotating on-call duty.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "Bilingual Source",
@@ -22,8 +28,15 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-30",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual diagnostics, ticket handling and escalation.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "Codan (Canada) Inc",
@@ -35,8 +48,16 @@
   "permit": "Unknown",
   "salary": "$85–105k",
   "fit": "High",
-  "seen": "2026-12-29",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • 12-month contract. Three years of application support, SQL and integration diagnostics.",
+  "board": "LinkedIn",
+  "signals": [
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "Bull Information Technology and Services",
@@ -48,8 +69,13 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Vault RIM operations. Confirm hands-on regulatory processing.",
+  "board": "LinkedIn",
+  "signals": [
+   "Regulated",
+   "Vault"
+  ]
  },
  {
   "company": "OpenAI",
@@ -61,8 +87,17 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Customer incidents, API requests and authentication diagnostics.",
+  "board": "LinkedIn",
+  "signals": [
+   "API",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "AceStack",
@@ -75,7 +110,9 @@
   "salary": "Unlisted",
   "fit": "High",
   "seen": "2026-12-28",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "notes": "Public LinkedIn result • Verify availability and work authorization.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "BULL INFORMATION SYSTEMS LIMITED",
@@ -87,8 +124,13 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-27",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • One to five years. Confirm RIM submission and regulatory event processing experience.",
+  "board": "LinkedIn",
+  "signals": [
+   "Regulated",
+   "Vault"
+  ]
  },
  {
   "company": "Moneris",
@@ -100,8 +142,12 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-27",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual POS troubleshooting and customer calls.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis"
+  ]
  },
  {
   "company": "TD",
@@ -113,8 +159,14 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Application monitoring, log analysis and escalation.",
+  "board": "LinkedIn",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Incidents"
+  ]
  },
  {
   "company": "Interac Corp.",
@@ -123,11 +175,18 @@
   "url": "https://ca.linkedin.com/jobs/view/it-service-desk-coordinator-at-interac-corp-4495342705",
   "id": "li-4495342705",
   "lang": "Review",
-  "permit": "Unknown",
+  "permit": "Screening",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Ticket triage and escalation. Canadian work eligibility listed.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "DAT Freight & Analytics",
@@ -139,8 +198,13 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-26",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Ticketing and customer cases. SaaS experience is an asset.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "Ownership"
+  ]
  },
  {
   "company": "RAPS Consulting Inc",
@@ -152,8 +216,15 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
-  "notes": "Public LinkedIn result • Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • On-site bilingual support for application users.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "Proofpoint",
@@ -165,8 +236,15 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
-  "notes": "Enterprise email archiving, root cause analysis and defect reproduction. Requires 3+ years. Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Enterprise email archiving support, incident isolation and root cause analysis.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "CapIntel",
@@ -178,8 +256,17 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-26",
-  "notes": "English/French product support for a wealth management platform. B2B SaaS experience preferred. Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual B2B SaaS troubleshooting and ticket management.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "API",
+   "Systems",
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "OX Security",
@@ -192,7 +279,9 @@
   "salary": "Unlisted",
   "fit": "High",
   "seen": "2026-12-26",
-  "notes": "SaaS and on-premises troubleshooting with Engineering and DevOps. Requests 4+ years. Verify availability and work authorization."
+  "notes": "SaaS and on-premises troubleshooting with Engineering and DevOps. Requests 4+ years. Verify availability and work authorization.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "Dimensional Tech Inc",
@@ -205,7 +294,9 @@
   "salary": "Unlisted",
   "fit": "High",
   "seen": "2026-12-27",
-  "notes": "On-site English/French help desk and application troubleshooting. Verify availability and work authorization."
+  "notes": "On-site English/French help desk and application troubleshooting. Verify availability and work authorization.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "CDW",
@@ -217,8 +308,10 @@
   "permit": "Unknown",
   "salary": "$56,000–$79,400",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "English and Canadian French service desk support. Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual service desk via phone, email and chat.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "Frontline Managed Services",
@@ -230,8 +323,14 @@
   "permit": "Unknown",
   "salary": "$42,000/year",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Downtown Toronto help desk in English and French. Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Diagnose service issues and escalate unresolved incidents.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership"
+  ]
  },
  {
   "company": "AGAT Laboratories",
@@ -243,21 +342,17 @@
   "permit": "Unknown",
   "salary": "$55,000–$65,000",
   "fit": "Review",
-  "seen": "2026-12-26",
-  "notes": "Microsoft 365 and end-user support. French is an asset. Verify availability and work authorization."
- },
- {
-  "company": "Stantec",
-  "title": "Oracle Technical Analyst",
-  "city": "Toronto",
-  "url": "https://ca.linkedin.com/jobs/view/oracle-technical-analyst-at-stantec-4495552384",
-  "id": "li-4495552384",
-  "lang": "Preferred",
-  "permit": "Unknown",
-  "salary": "Unlisted",
-  "fit": "Review",
-  "seen": "2026-12-26",
-  "notes": "Oracle HR and finance application support and integration. French is an asset. Verify availability and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • Hardware, software and network troubleshooting through a ticketing system.",
+  "board": "LinkedIn",
+  "signals": [
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "Patsnap",
@@ -269,8 +364,17 @@
   "permit": "Screening",
   "salary": "$60,000–$72,000",
   "fit": "High",
-  "seen": "2026-12-29",
-  "notes": "Verify opening. REST APIs, SSO, integrations and AI workflows. Wednesday in Toronto. Form asks about work rights and sponsorship."
+  "seen": "2026-12-31",
+  "notes": "Verify • AI product support, API integration diagnostics and data investigations.",
+  "board": "LinkedIn",
+  "signals": [
+   "API",
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "GHD",
@@ -282,8 +386,19 @@
   "permit": "Unknown",
   "salary": "$70,000–$85,000",
   "fit": "High",
-  "seen": "2026-12-27",
-  "notes": "Verify opening. Tier 2 SaaS support, SQL diagnostics and technical escalations. Hybrid."
+  "seen": "2026-12-31",
+  "notes": "Verify • Tier 2 SaaS application troubleshooting with engineering and QA.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Systems",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "CAAT Pension Plan",
@@ -295,8 +410,16 @@
   "permit": "Unknown",
   "salary": "$73,200–$86,100",
   "fit": "High",
-  "seen": "2026-12-30",
-  "notes": "Verify opening. Production application stability and major incident escalation."
+  "seen": "2026-12-31",
+  "notes": "Verify • Complex production incidents and application diagnostics. Confirm seniority.",
+  "board": "LinkedIn",
+  "signals": [
+   "Data",
+   "Integration",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "YouPotential",
@@ -308,8 +431,16 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-30",
-  "notes": "Verify opening. Q Wealth application support, production SQL and incident ownership. Confirm hiring entity."
+  "seen": "2026-12-31",
+  "notes": "Verify • SaaS application troubleshooting and SQL. Check whether the older matching ad was renewed.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "Data",
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "Jonas Software",
@@ -321,8 +452,19 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "High",
-  "seen": "2026-12-28",
-  "notes": "Verify opening. French and English Tier 1 SaaS support. Check language requirements."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual SaaS support. Two years requested. API and SQL troubleshooting.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "API",
+   "Data",
+   "Systems",
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "CI Financial",
@@ -335,7 +477,9 @@
   "salary": "Unlisted",
   "fit": "Review",
   "seen": "2026-12-27",
-  "notes": "Verify opening. In-office end-user support, connectivity and Microsoft 365."
+  "notes": "Verify opening. In-office end-user support, connectivity and Microsoft 365.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "Systematix",
@@ -347,8 +491,15 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-28",
-  "notes": "Verify opening. On-site service desk in Liberty Village, supporting internal and external users."
+  "seen": "2026-12-31",
+  "notes": "Verify • Windows and OneDrive troubleshooting, user access and tickets.",
+  "board": "LinkedIn",
+  "signals": [
+   "Systems",
+   "Diagnosis",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "Interac Corp.",
@@ -357,11 +508,18 @@
   "url": "https://ca.linkedin.com/jobs/view/end-user-services-analyst-at-interac-corp-4499600408",
   "id": "li-4499600408",
   "lang": "Review",
-  "permit": "Restricted",
+  "permit": "Screening",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Verify opening. Full-time eligibility to work in Canada required."
+  "seen": "2026-12-31",
+  "notes": "Verify • Employee access and connectivity incidents. Canadian full-time eligibility listed.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Ownership",
+   "Support"
+  ]
  },
  {
   "company": "Ontario Teachers' Pension Plan",
@@ -373,8 +531,14 @@
   "permit": "Restricted",
   "salary": "$89,800 starting",
   "fit": "Review",
-  "seen": "2026-12-28",
-  "notes": "Verify opening. Candidates must be legally entitled to work in the country of the role."
+  "seen": "2026-12-31",
+  "notes": "Verify • 12-month service desk contract. Confirm availability due to conflicting secondary status.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "PlanIT Search",
@@ -386,8 +550,14 @@
   "permit": "Restricted",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-28",
-  "notes": "Verify opening. Only applicants eligible to work in Canada without visa sponsorship will be contacted."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual website and application support. One-year contract.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "Pigment",
@@ -399,8 +569,14 @@
   "permit": "Screening",
   "salary": "$65,000–$72,000",
   "fit": "High",
-  "seen": "2026-12-29",
-  "notes": "Public LinkedIn result • Verify availability. Hybrid, three days onsite. Form asks about commuting, residence and visa needs."
+  "seen": "2026-12-31",
+  "notes": "Verify • Toronto hybrid SaaS product support. Check employer form and commuting requirements.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "Diagnosis",
+   "Support"
+  ]
  },
  {
   "company": "TEKsystems",
@@ -412,8 +588,14 @@
   "permit": "Unknown",
   "salary": "$25–$35/hr",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Public LinkedIn result • Verify availability. January 2027 start. Digital service desk, IVR and user guidance."
+  "seen": "2026-12-31",
+  "notes": "Verify • Bilingual digital help desk, escalation and IVR experience. January start.",
+  "board": "LinkedIn",
+  "signals": [
+   "Diagnosis",
+   "Incidents",
+   "Support"
+  ]
  },
  {
   "company": "Stefanini North America and APAC",
@@ -425,8 +607,10 @@
   "permit": "Unknown",
   "salary": "Unlisted",
   "fit": "Review",
-  "seen": "2026-12-29",
-  "notes": "Public LinkedIn result • Verify availability. Incident tracking, browser troubleshooting and French fluency."
+  "seen": "2026-12-31",
+  "notes": "Verify • French Canadian service desk. Confirm current language and scheduling requirements.",
+  "board": "LinkedIn",
+  "signals": []
  },
  {
   "company": "YM INC.",
@@ -438,8 +622,12 @@
   "permit": "Unknown",
   "salary": "From $45,000",
   "fit": "Review",
-  "seen": "2026-12-29",
-  "notes": "Public LinkedIn result • Verify availability. Store hardware, registers and application support. Shift work."
+  "seen": "2026-12-31",
+  "notes": "Verify • Store register and application support. Verify hardware and shift requirements.",
+  "board": "LinkedIn",
+  "signals": [
+   "Support"
+  ]
  },
  {
   "company": "APPLY",
@@ -451,7 +639,31 @@
   "permit": "Screening",
   "salary": "$65,000–$85,000",
   "fit": "Review",
-  "seen": "2026-12-30",
-  "notes": "Verify opening • On-site IT systems support. Employer form asks about Canadian residence and work authorization."
+  "seen": "2026-12-31",
+  "notes": "Verify • On-site IT systems support. Form asks about Canadian residence and work authorization.",
+  "board": "LinkedIn",
+  "signals": [
+   "SaaS",
+   "Ownership"
+  ]
+ },
+ {
+  "id": "wd-td-r-1525731",
+  "board": "Workday",
+  "company": "TD",
+  "title": "Production Support Sr Analyst",
+  "city": "Toronto",
+  "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Production-Support-Sr-Analyst_R_1525731",
+  "signals": [
+   "Data",
+   "Diagnosis",
+   "Incidents"
+  ],
+  "salary": "Unlisted",
+  "fit": "Review",
+  "lang": "Review",
+  "permit": "Unknown",
+  "seen": "2026-12-31",
+  "notes": "Verify • Incident coordination, monitoring, log analysis and read-only SQL. Check Azure and scheduling tools. Four days on site, rotating seven-day coverage."
  }
 ]
