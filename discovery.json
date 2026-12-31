@@ -4220,6 +4220,279 @@
    "industry": "Gaming, News + Entertainment",
    "hq": "Toronto, Ontario, CAN",
    "checked": "2026-12-31"
+  },
+  "MaRS Discovery District": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/mars-discovery-district",
+   "website": "https://www.marsdd.com",
+   "industry": "Business Intelligence",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "HarperCollins Publishers": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/harpercollins-publishers",
+   "website": "https://harpercollins.com",
+   "industry": "Other, Retail",
+   "checked": "2026-12-31"
+  },
+  "Fenergo": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/fenergo",
+   "website": "https://www.fenergo.com",
+   "industry": "Fintech, Financial Services",
+   "checked": "2026-12-31"
+  },
+  "Sopra Steria": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/sopra-steria",
+   "website": "https://www.soprasteria.com",
+   "industry": "Information Technology, Consulting",
+   "checked": "2026-12-31"
+  },
+  "iGaming Ontario": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/igaming-ontario",
+   "website": "https://www.igamingontario.ca",
+   "industry": "Gaming",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Genesys": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/genesys",
+   "website": "https://www.genesys.com",
+   "industry": "Artificial Intelligence, Big Data, Cloud",
+   "checked": "2026-12-31"
+  },
+  "Ehvert Mission Critical": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/ehvert-mission-critical",
+   "website": "https://ehvert.com",
+   "industry": "Professional Services, Industrial, Infrastructure as a Service (IaaS)",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Cohere AI": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/cohere-ai",
+   "website": "https://cohere.ai",
+   "industry": "Artificial Intelligence, Machine Learning, Natural Language Processing",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Entertainment Partners": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/entertainment-partners",
+   "website": "https://www.ep.com",
+   "industry": "Digital Media, News + Entertainment, Software",
+   "checked": "2026-12-31"
+  },
+  "Ripley's Believe It or Not! World Entertainment": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/ripley-s-believe-it-or-not-world-entertainment",
+   "website": "https://www.ripleys.com",
+   "industry": "News + Entertainment",
+   "checked": "2026-12-31"
+  },
+  "Enable": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/enable",
+   "website": "https://enable.com",
+   "industry": "Software",
+   "checked": "2026-12-31"
+  },
+  "Miller Thomson LLP": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/miller-thomson-llp",
+   "website": "https://www.millerthomson.com",
+   "industry": "Professional Services",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "MetCap Living Management Inc.": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/metcap-living-management-inc",
+   "website": "https://www.metcap.com",
+   "industry": "Professional Services, Real Estate",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Scribd, Inc.": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/scribd-inc",
+   "website": "https://www.scribdinc.com",
+   "industry": "Artificial Intelligence, Consumer Web, Digital Media",
+   "checked": "2026-12-31"
+  },
+  "Paladin Technologies": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/paladin-technologies",
+   "website": "https://paladintechnologies.com",
+   "industry": "Information Technology",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Voiant": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/voiant",
+   "website": "https://www.voiantgroup.com",
+   "industry": "Professional Services, Consulting",
+   "checked": "2026-12-31"
+  },
+  "Cmg Marketing": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/cmg-marketing",
+   "website": "https://www.cmgmarketing.com",
+   "industry": "Marketing Tech, Professional Services",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "MCW Consultants Ltd": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/mcw-consultants-ltd",
+   "website": "https://mcw.com",
+   "industry": "Professional Services, Consulting",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "PocketHealth": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/pockethealth",
+   "website": "https://www.pockethealth.com",
+   "industry": "Cloud, Healthtech",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Choice Properties": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/choice-properties",
+   "website": "https://www.choicereit.ca",
+   "industry": "Real Estate",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Crawford & Company": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/crawford-company",
+   "website": "https://www.crawco.com",
+   "industry": "Fintech, Insurance",
+   "checked": "2026-12-31"
+  },
+  "BrainStation": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/brainstation",
+   "website": "https://brainstation.io",
+   "industry": "Artificial Intelligence, Professional Services, Consulting",
+   "checked": "2026-12-31"
+  },
+  "Klick Health": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/klick-health",
+   "website": "https://www.klick.com",
+   "industry": "Marketing Tech",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Richardson Wealth": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/richardson-wealth",
+   "website": "https://richardsonwealth.com",
+   "industry": "Financial Services",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Chatbase": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/chatbase",
+   "website": "https://www.chatbase.co",
+   "industry": "Artificial Intelligence, Information Technology, Software",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Shift Technology": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/shift-technologies",
+   "website": "https://www.shift-technology.com",
+   "industry": "Artificial Intelligence, Information Technology, Insurance",
+   "checked": "2026-12-31"
+  },
+  "Bulk Barn Foods Limited": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/bulk-barn-foods-limited",
+   "website": "https://www.bulkbarn.ca",
+   "industry": "Food, Retail",
+   "hq": "Aurora, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Medcan": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/medcan",
+   "website": "https://medcan.com",
+   "industry": "Fitness, Healthtech, Professional Services",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Mattamy Homes": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/mattamy-homes",
+   "website": "https://www.mattamyhomes.com",
+   "industry": "Real Estate",
+   "hq": "Toronto, Ontario, CAN",
+   "checked": "2026-12-31"
+  },
+  "Lyft": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtintoronto.com/company/lyft",
+   "website": "https://www.lyft.com",
+   "industry": "Transportation",
+   "checked": "2026-12-31"
+  },
+  "SRAM, LLC": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/sram-llc",
+   "website": "https://www.sram.com",
+   "industry": "Fitness, Hardware, Mobile",
+   "checked": "2026-12-31"
+  },
+  "Apryse": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/apryse",
+   "website": "https://www.apryse.com",
+   "industry": "Productivity, Software, App development",
+   "checked": "2026-12-31"
   }
  },
  "icons": {
@@ -6890,6 +7163,202 @@
    "attempt": "2026-12-31T08:02:50.590173-05:00",
    "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAdVBMVEXcBgb////cAADbAADna2v/+fn86en63d3eERH+9fXYAADeJSX98vL2x8f75ub87Oz51tbeKir4z8/fHh7od3feFxfulZXztrbkTU3iR0fxpKTysLDpgYHxqKjhOzvkW1vmYmLtjIzkU1P2vr7vnZ3hMzPpcnI9h8NxAAADoklEQVRYhe1W27aiMAwlieV+swiKIIgX/v8TJ21ROVjnMHOeZq3JkwLZzWVnp47z3/7G6Kf+Jf4Igi6XDf7E39/tNocfhMAA7fhHAISIRCZoVL/r/rw+BeOKx2arzqStsmgb+WsiYF/27od9InMAryAHSxeMbVYAoDPktyYWkwsjIPopgOAn4rwCgFqYm3usyaEExs1mFB6uKAJ5XwAGrgVGcR5yXkf4FMGMYVi4c/+Yz3eoCzwGCAeo7ADojK/fdRLPANJCNaPM4Nq2FcDODkC30/MFlf5hBpDdUX8wFdReA6xj//WCMNzParhFneKQC3Cb6EMAO/HlBZ1mKRjoqOj6vi6ikmwh0C0OZwHwcS8ATwfg566xvLIlwRmax4qDWG7vxxfAkTRA+nxwsmTB1GlJO/fVNZFeNiui6RsTqW3bEzQnyMr3EOggRI39LYV3S3QERaaJFLhhLiwTjSjBlcLiPrWR6kABhKko9jYA/sDqrK0lHQEcx/EIAcqgswAgeh8BdBWpMX/2oZf6tjbsPkcgTRtuzO/g5CPZ2ojl5wAgM23A+qKI5NuJdP7sD6BT6BJPW2/lMu2/AXjVaLQBEGa/A1Bt7GK4tco6awa1nQKzCO5xoIhE1go8RDCOrf6proEE/A2Amp1s9xCNhTW6jSPInbK7NQWuYVCTUgHxnowSsdc0WvcCx6fUlicOTrVc+GtFYgChLbADpHrmKANREC5ImarpJb+PykiZdbVRoOWeI+DhxzB4Oqt8UtSqnMqzKqH1goGOEVtuhlIPs1faw6XTwXi6hg4/zKqO7Dzsp4nrxDVEXQqIO9WzXkyz5OCl4t8ur2pLI7kJRiP4bNmhluQUNX0ytdnMR0TjlTGS8S0LlqNAa7+jxHggLclXHThy8yb94TG+G57IaBEDa4GcZhzvNfNtA0aGdHtiwxyMBtXf9LSHpSKpRB8AKlCWLz738sgp981e4CIKb4wID81inrC+Ju2XR+wmzEeUQ4JGkGJozlr436uob1JfAHLwTJ4MdTVNKHeFcj6MywIYj8VfCblZHlyD/QRQqVN43NbckZgI0nkAyEcKPAVI1ToAOVWVVBulGSa+tTT+WoBH6RythANNAOCeh3UA3hOgrvaViSBzNzEIdw2AUuDkxQsyPMjcsEs+CcoiAL5K5YsVrgAYigdqDYASgiXbnDxmjlKfWvfCIgUZiGux4Mu0Egm3399U0b/07wv0eev/1v9x0f9v/4b9AtFDLslHr+hNAAAAAElFTkSuQmCC",
    "checked": "2026-12-31"
+  },
+  "www.marsdd.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAOVBMVEVHcEwAPaUAPaUAPaUAPaUAPaUAPaUAPaX///8ANaMAKaDT2uxYc7qzvd00WbDp7fcAF5xwhsOQoc8cH1epAAAAB3RSTlMAyaBsRibqlUILOQAAAo5JREFUWIWlV+2igyAIXa1yYGr6/g97EbT0bm6V50f5xQkOZPZ4tDBPz3EcCOP4nJqrWpiGRVVYxgsk06A+YpzPmS+fzSOG327MX8yZ4ocX43dzDqTj8YKl6cTzjHlEQ4nT9ko9b4b/leGS/QeGC/4L/ukwX7VXqs7FdXu1dAggKGSY7tiXQZwqwHcMtzOQMfU5sLtwU4EIUaGx/5zBeLOGDtyVEAjcmFIEuU8tBR+XEzaUKUBYvV8hdmMMCvyLIJPoqGmwtF5fGTrECbBaui5ArOc5LZFJbrYIiAKqvgMVJUhD0QXUOwGkOCuCVwBwR48WTvQepSXkENg8jmA9xanyE40xzO1wlWBilxygN2oncGRmMoFJz/EosxZx40kI8YobotWeVRx2J6mfPcPdzzURgEI2FcVfxivkpJQEeguZgJ7jjJGM8OxqrXXspt0F9VGqgd6kXSbrdm2U3bbNMmstIqYwmaIkiBK5dCcPONf6jSDKhuFgQCJIITgh1oYJ7LGmJDBcbQg+a2wLAhHQMwELrk3hQQg5NlqOBGVE4jGn0W16vxq+Uq0fBFaSSMmgNGhKgQxXBNHtUBCsmy8IpMYoaPHUSQyxkFIpO4xlLBpLCJUGFqTK1yIJqZTnTEC3IMtKEV0myC6s+iAH3lGIQGsd65/yCoHa9MbENGoZt3TVlsQ33AC0RruYtlhIC28owLKmtxe5RHlIxvdZTA3gkVzJHV+FvKV1b6rd23pPDNPtw4Egf127P67dn/f+A8a9RFSH5hv21SHrThD/jty9B83+o27/YfsSw0f7Czo07M/mov3L8zhVUd9+uh7f/xp/Pv63Eksz+pqiEciJ/9aM+Z1jOPfwioT+/pf0/9+O/A9+3WGDfKByewAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "harpercollins.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAsVBMVEX///83e781er7x9vrOOCgwdrzi7PZYkcnNNCTWWUzQNir6///MOCfLLx7NNynNKhvso5wqcrr8+PfmoprvwLr12dXEDwD67u3gi3/GIRHhjIbux8HmnpXkl5DGKRbINCDTXk7z3NvpqKPntLHPQDHVV1DVUUH76enQKSLy0Mzba2HkkYnPNS/QQjP34d/deG3ts63g9f15qtCPtdm90ujK2OTm6vBrnsypx+NJh8Q8eMKZVHweAAABN0lEQVQ4ja2RD0/CMBDF29rCoe1GqQwLMkD+yFBQEcXx/T+Y1y3BlrEQE97Su5e9X27NjZDrq3MJMPcXgG5yVze7V7QH26/5zODR1WE6GpNs6OwkzLPkiZDpLOUwJ5l1Exd+3Jvb+HkgLcxg2SctOyUd2fJvZhUssgQ4l9wSk6oVUcoDOmuQ6mWBOedxO0tH0Fop8IAuyFcYK5fDemMjyQFuA0DKKILIAcrMCiMDYIPDo6gE3hTeowJwwBwnu6hUCEyUipdxIRXHaeq6st4eesaY9lHO4wvzHm7yw5W6/4TJ9tO1HM/WGYpn9xc3mNYINKj++t6j2+W6+bPPfYBRvc81Y0IIJrQWFEszBA4HRrGhDhQNo+IEQLHiKVJUFShPmZ4FTvRPQLCKAkCckfb2QG7Oqnbv19UvMuAXedixZagAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.fenergo.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAwFBMVEX///8hz7IALjMAy6sAJy0i07UAGyIAJCoi1rgAAAwAICcAKzEAGyYABhIAChUAJCy0vL1J1bwAFx/I8egAFSMAAAby9fa+xcZ3hYcGNzsAQjwAfGoArpQA07Jo2sWj59rh+POCj5EXl4QGRkUewKbr+vdneHoYn4tEXF8ADR+z6+AbrJZkfX2ap6eosrKKnJyuwL53kpEOaWDU2dpNa2spUlOK4tEKVlE3XF3h6OiPrqsnZGCz0c0UinqcxsBglo/N/AlCAAAB60lEQVRYhe1VW1uCQBBlYYNguSihRlaamnbxQoRp9///r0JmEXYdkq9eOU/KN+dw5szuoCgNGjRoUI1ut/t3cu88NB3XcS/6l1faAcj1YPjrq29c32DqDswLwtEpOYCmtc8q+S3fUktg9nhycihBtPYtzp86qgQWzBATqQRq4k6X+SnusTZShQfk/Xu+oesW3Ss8Yl0gHlrcP/P1+WK52pp5HDbGTxVkARfKKYv4QJ5MeOLFaBPkWuSvoAE6Lo5Qjyvco6Mg2lAQYNn0mVEeUASuvD4qIFp4hlo/ElSTLEoW4j0IKSx0KBX74rLBBBcoD2Jq7CqtlZQsBGPjkySDUuVdZlaPJAHowRodD2GdZej3JIF5Zsz7xAXapcotRTLMBaoclAUgA30pCYAxa3a8hafs4NJEEoCjZF+ifPJSqowgb1NcZUt4GuB84UZ2O3AP54IAheO5qThIwlqBFFWzPIfEgA5qZJjeHH4bO8UgEmiAeThf3ghrvkLc7XPW09LgC6GeAUV57fAFQn13nYSmzvjfWglkg8gVUteU5T+pWmMEHG+FglrwK27i4JCvKB+OIfHtTf337zB8d2jBZp5dsdPJEOfvTMSub9EUnhWEnwTJP/0+Vrw+d/H1HcebuD+aXP3h49qgQYMG/8EPZLAinZFu8x0AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.soprasteria.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "www.igamingontario.ca": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAbFBMVEVHcEyLxT/UwCT9uRKGvkL8uBP9uRH9uRH8uBP8uBOLxT+LxT/8uBOLxT4AN3z8uBP///8ALH//vgaMf1GSzEAAIXRyhqtupFHa5ONThV8wWncgSIBHcGe+y9GYp8JJY5cPPn2ahUvAnTaljkZ0DmpIAAAADXRSTlMA+h99fTzon81d6ba2bPZh8wAAAlRJREFUWIWll9l6gjAQhVFAFmUJJiwiatv3f8eibJNkJgntua3zf3MmJxPqeZ53PKcHF6XnwMMUZIdD5qj0iNXr4pxTCI1wRMqzpuuaDGecVcBZ/82dvZXfG7QPtYVU+0XP8kmi7zKNcVAHqc6P35b6UYzdNCsWAG9A/QehWrEB7jLgw5Cs2AB9LjSEZMUIaMtRw1NohHGiixUDgJezaowwWzEA1vqyfOouVis0oN0ALdrCZOUahQSgBOpJALtWRexjAA4BNeFhAoy6hP8EjIqOBgs3o4VF0V+GCAFFTB0j7UAGFL4UpGGpf9ANKIBC6qB7fly0eBBxQAIBLyb6ur4hl4kG+OAYP5uAGavNAH0TOABCYMGpXgGctiGqu2yWeIsGgGPkWPhE/2jb9vESFOAIjhE5O1HrG4ZKIu+QTVgj0ZQACQAgG6AHtwvvAFwmZITigd1v4jZiIRDgepaDQAAh6EA3YAectoWChsAK8AEADYFtBnCloRf4BQDIMcbbUsVCkIMcwZdmAyQA8MLqAeGJJXFb67yhVhDL62EYargkVkAEAIZNwMbLKP11BYQbwHETyIATeJnwTWABrM9jSp0BBfiqQAi893fiTsD39Liur3Ow00JewRBMHvYMkf1U0gi998fyDg/iXkkhmMcwfp26Kf+pCnmEcxNBcHXQ13dVFYXqYGH4p8oq+BwgCqPCVcj/LZOS2Kn+QtVPVuyAxABwsYKMcJ+VyA4wWwnt5ZOVC14fO9aTVvAQ7LBChoCSYmVfA7OAFVOITFqsWDJkVOj7yAH+AkJDtGRkDX5MAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.genesys.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEVHcEz/RRr/RBn/RRr/RRr/RBn/RRv/RRr/RRr/RBn/RRrfPOvhAAAACnRSTlMAiboqGuoLaUfXYgwVWQAAAbhJREFUWIXFV9m2wyAIrIqg/f8PvpBma+IC5Jxe0oc+lAkgM05frx8FAgeiHwBKoZLcAJgKhRCogA8CE8Vac43BhyD5+S1RGcEBIO9f8t+5Bs8cSljzOSKZm0Aocc/3NIFARwHvHOgfAB628MKyHuICQI5jSKFuCDl6Vgn2c8zRtQfrJmfeZXJtosyRuRSZTMnJJp5DISJ/ulVQ+NfpHvrXi3yIfgTaPvJdLUjLxGIjghICOF3O7BaVTzFp3n/s3SVyVqjBIF+YEKdcTCH280XSyrAE/GJeK+KYjbz1dZg/0wM462e7ibEizQEmY1RU8Bhg3MLjIYoCPzpGLmG0iDLDMhEFptKgCQWdpIkuQp41sNXQpXOY0/kQlHoWk8qPVlB2R3QJMlxq2NLU5HN5yAqNn8eXD6lsYb9WJJuOadgvNqYWX6pHRJs7EX3+JoYooqGGW/6CYKhht6eXGtQXbJPYOjYs+Xj2Zic+al1aT5vUANABUBvNXgWPAfQz6A1RT+rmFWFxqtBaJItTxXJDyNHi1RGvy5yt/9pAPPJJlU3v32oIXzbPrEmLJH1CnKbdqeNZn8Hl9KfxBwrPKgYzj7VXAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "ehvert.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "cohere.ai": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAP1BMVEVHcEw1UUbfg641UUY1UUbRjuL/d1k1UUb/d1k1UUY1UUbRjuLRjuI1UUbRjuLRjuL/d1n/d1nRjuI1UUb/d1kJTl1kAAAAEnRSTlMAHBZruL9s7uCP15TpPURwrDEfgvRsAAABy0lEQVRYhaVW1wKDIAxEEEWxDuT/v7U4GQYNcK/1LsllUEJcVKzr2/ULfc0qAoH1n9wb9VOCfYf20Pn0KiH6lYTL/yXTfYUsvlNFJn9dTyerXP5VRLp/fgosn7+yTSCx/x7qwgTWtswBg5IWnAJFFWwCXRG/L7WgLmviPgdFfGNBmUBXOIdt4SYdq1Tn83+kaBfbquwa2aOc5aL7LGTMcv3zXoQyenIKwJuW4ELbga8qthE9g9joWXiUnqTQRoOjqngNfiL+vLvGjZPknMuRgmWAzXCCU6lu8BGUCDezd4Nz5YGDWRDW1e1Fdv5JUTmoB6aoH7TyxyUM/q3gYQKCQwp0aZrlWdcYpxtYKxuhd4jG58s3ulLD+dmiLcSC519FNNqDTWL64h8pBHyrQD/5uwtLyNf69DLSPQ+SEPEUmNEJKA4loPWCcnDD8HTgdgFTgVJkhgTEJoDiKwLxEwQGWEBjPTQmRgVwGcgXgdc1ujBCY3B6gGojgbuwT9KIquBlDjAmbEMfswCzjPs2AzVc6/hlIz8+e9go7oOA4hMa8u1lpG85cPuZiPDNT/GN8k6y40NwVWNXXYYHvJlNGmIO6fs8SO6JDOZ1tb/+AeEg6l5tSRf8AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.ep.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAQlBMVEVHcEwJdMbm8PsTdtcVeNsTddcSctIScc8WedwTdNUSc9ITdNT+//8WeNoFcNMAatFSld6pye41hdnN4PZ5q+SUu+nG95w6AAAAC3RSTlMAAfyd53QxCslLGIFKWSQAAANtSURBVFiFpVeLlqMgDEUsWmUIqPj/v7pJeIgVabvNnDNtgXvJi0CEuJFuHCalehSlpmHsuruFFyCu7OZBPR9amyT68VTDPIbZt/gR0YTVhdBP5BjfMeB0N/WPF3QmefRTmwKnBoJX0Jli4GV3+FE9b9GR46nGO4ZOzP2jDWcKVKLK0Inh3fZJiSpDJ6bHR3hkeEw1ho/x5MwLwxf7VxnQ/m/wZMXJD+j/z/xXMJSexPTrv8RTNI986IT6IP4XBlUmwPd4rQ8j/sMAVgGNSBnwP3itMZ9YxpMCAMiN/+FlNUQpx/qZCcojANr5BWX362ktwOr8vntXDhtWoetUgXeL/GOR274eS2HdN3kdNmpENx45BHqPcJbN2bS9345h6bMS5kk2DHkbs0Rk2I2Whpn97yTLYRrZoPIvXrf51Wjj+Lt0xAABLxfv96DJnlVQRRaD5zlradbaldZuaxqXzrI4Vi6pZp6jGNMxZIS3OvGZjfnC+Gas4RlrEnGIwyjmqI31J+vAOFopVx7Hj8hrIG0UZBBTgizJZvZ7iKfcVlgKlfNOW3LCJFIWGAQs4TvYNXhr8wZofHMFAasgkw0qEcCavWt1CLuknOHx5XzNka7x+JhexCBYlzQFF2K1cNby+KJPQgQx+yoEIWroZwt5/EwATPCqQTbB7iGLo5srBHUTtN5CeJFA7jpFqUIAlEvSZIIUBVYMbQC/RO3vNCAVF7gSOLYcqJoEKMmVwHpKkBRXDGNOJD6LvDtRgnU7ypoIjCa1wAZ8jismUkrlYBvlDG9t9rAwEuDZcgYwv0OCHok1HIcJrQ/ZuzssazLEUmeCPymxTshTncDDNJc1PabAUZLQIwfBUZKO/ek4i6IkhiKQ1u1FJhYEaFYGUEE5Shp73pGa+CdjMCMBlkucQCtOMSYfipeLGUuR8947E1Mxh9HCumJRt7ZYzEX1VNbZExyFtE2RB2Dt6VpJZb39tqqdxowPd1s3tu7WFkG82rrm5doiSJerEA0VWgTpem8+MBoE5Svp/okDKwW1NnM8cdqPLLCX6AV88cj6+Zn3+0Pz96dueGp9zmCmWuPz63P/zaEo8PWG44uWZ75vmjr15tFL3eNt05XaPn1rCHawzbYvKDHddY4fNJ5BiWbr29w+k1Sb72luGH9heG3/Zyx+dd3/AZZOkya8qQFwAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.ripleys.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "enable.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAulBMVEX///8Rt3X3/PkA9EwAqlUApUUG5V8K2WgL12oN0m4Py3MSwnkUvX4Uun0PtXADqlMD8FcE61sH4mIJ3WUOznERxHcTv3xEvX2H+J8Ar2GHy57E6tbo/PDL7t570qvp+PNfvYHd8ufL9t7K/NgA6FG5+slX9nxf84Rf74Zg6olg5oxg4Y9h3ZJh2ZRi1Jdiz5pjzJ5hxJGU1rG44slx9ZF47Zt56aJ54KN62qV72ayi27uN+KcAozkA9D3F/6sOAAABZElEQVRYhe2W21LCMBCG26ZpS0PpubQUBKQKAnJSEQTe/7XcpC12ZIJeMCNqvqtc7H4Xf2Z3VpIEggtzdz8cjkYP4/F4MplOH2ez+XxBWS6WQJeWrHqUJ44gRo7juprm+b5u1ILADMMoqstyg5KktKRpA7h1XuB5tL8WmGZIorplyUxRCFT16gXZMQMwhITUrTyDRP1GBoPnOI5fgPX6FdhsttubD9gvvNH/WKYcgUDwR1D6FIW9u59oV1E4gtYeY9tuMhdJCGkQWEgRCU0zqBm67nua5joA2vEE0K6qhQBGGBaBZZUGUPiep7mgQPHvFfhfCSBEjHNBmCR0k8nRMUTWnmUOQgeeQEkpbHVJ/U6F25JBTpsjEAgEF6Kdz1oxeWw003Ig0w4r6VcG9pT4gJCTZfTG0Q2DnjghaRQXTnniYBvj/XVfaT8r2EGI2UmIeYaJ2slDBPYrjkBSzlGp4PUL/i/vy+E9nYpZ1asAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.millerthomson.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAG1BMVEVHcEzwUkDwUkDvUT/wU0HvUkDwUkDvUkDwU0HMIpkGAAAACHRSTlMAcZoX4E2/MHh8KvkAAAIdSURBVFiFrVfRtq0gCDwgIv//xTdEDVNrZ5eXViYDMoPp39+Nhe6xYbF7bBh0j/cW0J68DVA8aRcgFQDZBYgWOmwDgHmmrwBRdoWAFSBtArCFBtlVEltolF0lkYVGwU0AsdD8CLAqcgEgWWg5NMc4XWQQC00y1XJAR06iSZapAMgMIPHF46jUdSVRLHeRQYqJRmqPeNwLJlroMADERVXwAgEGcCB3WgaSlbKOkELnN7TQOnrigs5Z9wbr50pJAVCXghp06F6XOrtOYcsd6oC500NnBcoQSglZ7mgAie3DvXvNPEOI5a7vmAz3t75MchrYSor9vD2jB6D28mJbiNUHsxCz3ZA3M25Jn7m8sUKGA3i3qYBbdi3IkwB8eO6iJn6ZRK1gXjVo6QO+qaNNto6IlfwK8VxKU1HpSfT8w09ayi5lV0hNQmXxQE9yyuTVTaUxoVbGIt3WUl3qzhhIOqteCrEilE/3PnwvA2V1Vsvoh7kwkRkdGDh0MhLKzj02JjInLaHTK1x/uJHcuzGRi62bCrk1+VnskgBHTXJE5k6qzGcGvAyg1dKvBx0TPUCBcLEmwlbyul8c9bQrA3ctBQNBdB1RSlZ9fYQf+OVRumF1YgGaqByn2seJFgNMm2SVMAy5LrYKkNUp88c9Oo6Hi3f2GSDMD1hvALavK8W+A+wec6vR9pXtfwHw/q3TDHdvKw1g/+JsBl8Bvpbguen+AcELEx4miAH+AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.metcap.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAkFBMVEX8/vyrrKsAlwAAAFEAAFztmADPzNEroy/r7exJrUvi8OKsr7gAAEfe28rsr07g0rbz2rLptWjgv5LWwZ/IvKz06tfIxLnz4sPqwIHwpyfxrz/L0czB3MJ6vHuWx5elzaVftGCvxbSBu4SgxKa0v7ilqL+NkKUZG2Rvbo5XWYd6fppISoEyN3InK2sQF2ljZ5FpKrcOAAAC8UlEQVRYhe1X2XbiMAx160QRiE4pnS7Ugaa0MYlNyP//3Uh2SKHDUAqPgw44i6Wrq80c1NWZoi7yPwieC5DeKPXr9kTj8R2qdILj9P5EHuP0Fm9/48PEnMgA7x/xYfyEp/kfp88McZdOp9PTAPCZc/eSTox5hJMAFBrzlN7BWXV8/sx/PsuywfxYtOFrUeQBYBJNhoPrINlRCHkRlBnhKX0JFq/BOOOl+B4BF9HZ9QIVTgPCjJ9mb2AEp8iH+UGQnP1ki1deF5z82ym3MhPK3iSZaAK3waG+motrAMwjgLq5EqMCOht8m8/fDxWGyWZBgQFiypFfzbdM8GBfcq6Lj9A2ww0A278f3UgD4d3Vje3krvihfR8fRgaFpO94+21lfsrzwfXg4yf228p56IXZx9GjUOzac/cNsuJgxXZl9newxvxgEufBHqDvMYCvsWNpbfkvRG5ytscyWXYIdlTRjjJWtS3LOtnfxXmwZ3EjG9sv0T19IHmxtIZ7EGvaZy9dFwk7HylYq/sItFBZ1aZD2xPEMItzw1KRtnL1JAzAcRxWtw5Ab6LnC1QOkVqg1pmOf9+sFdSeVUpLmlTpiS+UWAKre8/YWmq8cbq2dh1SIuO3IVMDjThKzy4JE75rWqPJKPcJAB6UXRpW4HstKXvfKhhvNh7JyX6ZtDV7MwnbbjHgeQbfRADlazlmttLijSpH0BLyvl2bkHjxQtr2Why66wHcl7KuDBes4be8TyPoq4BNEwFAsoPUhaCaL0XBhgFDvJL2ZQPIZWPnqExSYSyPFNh1AGW1267gk5r7uTKKfLIqqdFrjqbVtSC2K0t25cEs15XTLejGVfbLsCAPAL8y/JE7Y4j4EYkkUDRkw7PhBaRMBN/+6sf8brKM3XkaFtD7evIHci4A1uv9c7XZ79eOd/ftQ+Kf/oPHTWwbJ5otSqkqYe2x5AvBEQdVnL2wujJgiWfwwrpVR0RvS9jwiOeJALBnATP0z4PtIhe5yFly7t//P6HEO9yXFIytAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.scribdinc.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAkFBMVEUNCgf28uwAAAD59e/++vT//ff9VxwFAAAAAAXy7ugJBgD/Wh3p5d9OTEmwraiTkIza1tGZlpJkYl9xb2uNioZTUU6Bf3vLx8K2s669urXSzsmHhIBraWXg3deppqF3dXG5QRYtKykdGhg+PDk3NTM+GAprJw4ZDQjTSRisPBSJMRHeTRmhnppOHQz0VBsgEAgBV9ZvAAACxklEQVRYhe2Xa5eiMAyGbZoKCCriFRxB0b3MDLv7///dtqXIpaXFPWe/Tb541PQhCc2bdjb7sv9m0LPF66v36zSOKGMkitNNIiCvLF+eCENKKeHGPxBZvLlNRSxgGTOxVKxjiJLCv7BsOwkBsJLLCYt3+3J23+YBkprBorubALNI+lMi8vY8kfwhqKMgbOsEwKxxLltfgGMdBB7cgEu9HnvP8uAkCbhxASBX+UYDT0jFH7RyAODGVL1OQ08ZGl25AKkqgP4ouPEQaGoHLEAlQGiuecIGCc3sANg+AUfdEwJCYwdgpTLg9QZP+/eMdFjboUv2BJjKBYRRB+DyBJg2HSzfHDsRohZA2FlrHWdLdyPghGOpF8IByLoA3sGr8hUZ6b2FpoHT5StyBgUSMkRcdi+oGdAhQOqSCGMiINdCqMOIp6kZbwZDCCqTZNIrgYSZCRyRlZMk9TBG4PKeTCIUOJIG31puSRSEe2SspCQU0wZDNRoEe0x6GVCuRhAuRWnMgzKnRgabVEiJgF3EdIRJ60ZsAZBkOsKhSX0DuKdDBFu+1uDwyPo7C22qJsax/ltBu0HgeRwAVRCUesfALegQcG0DIOoTSYz8qRGskaBnaFrYt3Ww1QAOHGAKoau2ts0sRyO7mZI4tP1lewkJjux2uD+nrm3Awx5HyryApgjWXoCHdGN7zccrm5OLdTw3blSrk0yuhY8qtAqUkiEBTursJo9O/rfvP3wbQMpnd57J8xFpCgw/wzB8NxKg7bm80xagxj5exG/+NZzP5+GHiQCtnCJZP+8KRd0L7CiZvlg/n3+aQ6haIUPMqsPbdneqz9pIizotK4BHu7uwhiHuCfVpn4ouU4X1P8X68GoGCCG7V7G4JSgVkLeN7NyWBH7xGoa/zctVFFwNN6c4IozRKD5Wb/07E/x5v374riOr7cYFvj8S/5f9q/0FpQAe1QfTAr4AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "paladintechnologies.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEX///8AAACYmJiMjIxeXl5ERERaWlqfn5/39/f7+/vz8/Ovr698fHzMzMzf398+Pj4lJSW+vr4wMDAODg7X19cVFRVMTEweHh62trapqanr6+t0dHRoaGjGxsY5OTmSkpJQWamSAAACoUlEQVRYhe1WyXKDMAy1MGEJ+2YgLPn/v6wkM50Cckh67PQdiIPR0y5bqX/8fcRRFP9W9r5ovyi7rix8Xd0/1pwEsIMZP7Ek1iwU6HHJsiXRlky/bcZIn6fZz1dZSu/Ct8Qfhj6NTlaNHUCRX8tnpP0kzhTk2HIlXwE0mWuz7QGSS/lVVG8RmQsGtP/2WgMmpHLvPlA/L/SZx4eUf9EGdyQNNNGmRiAAQ5txvykRgPnn+N1AJoCaGFoAT5aPwVqJ+meJwN9oMZtyTT4BIvuThRLBMweYaNlv4TjClipaOCpPItAqsYWUWE1HbK9XCJSLAB89rRuxKwI2DCvhQQRGJMA8D0rMMs4Pm4KA3fSg84Md/J4IVAoFPnPWcsACYGlaJhCgrWjO4RpOBJp8VwOUignq0NshLJhA1RhipWYhD+yjmuyOK4jkw6zEGKmCqY1tNjfBwIVcQX3cj0tOcWmL2U2QQRPz81gJUUeicccxfEHQcrW052reCJpfE1gX4jddaM8uYBApfJdBTFxBfD+NPj5DIY22kBJLjYU0hjuM34UUsp7pRFBxKT9sqV6X8nk2b81k2AdsJnPbwXRbM63K0Uyb6HLVzqT6Kc5VHCgxOzm7gzhDQ+teHKsxcDdk1KrukUanyuCYqhq6mN2E3DlUqRWxYc45IEQ20HT2uMb6lmMphITQjqNodR0sPVmOdjxleSrnnko8uskEK3te26ElArNk02dn5w6B9Z/OrRfXFKyCgBf3U7NFNvCTNE9/ABNlXt3ngsubFjL0rWszr9+4qVVb2wigFntp/6YGs9gLF6GhxDpwGnfS1Ojdt/kTL2ju/B9x53spzF6VtW1WhRP/nRz1J1PgUbbD6n18YX8MqakbdKY2afKJ8h2i+7mk/vEH8QXHSR0IqS+bAAAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "www.voiantgroup.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAe1BMVEVHcExasWtetmocUWVKmmwTPWNHlWwIMWJMnmwZRWQcS2VTqGs/jG0ALWIwaGlctGo+jW0oUGUALWJKnWxGmG1Sp2xOomxWrGtDlG0waGkycGo+jW5AkG08im43fGw0dmsuYWg4gm0sXGcqV2YnTGQ6h24pUmUkRGMhO2HrBRTIAAAAEnRSTlMA/v4LYFgqro0yisC13Mzg3eIN6MKSAAACg0lEQVRYhZWW2YKCMAxFQRYBHZdhkU0WUfH/v3DaFJC2qWbCk4M5cxIvVcuilrs72qI29maqo0tu9y82v+R+VmTChZdmwIrYv7tMZc+Q/wH8VO7fLIQjDRCkaSo5LISABuD9/NI34ZP63VTURR1kY9MEdulMUCWIE2RZmioS0yoc2gRZ9kZMEiJUO+IEWSYhJgJD0HLoZJlCWCRoAkGcaQhBIE4Qs8IlaCHwWXuMS1AnEKUTiCFIRLuOIE7gJkk8I2QC8UHcJ0mCSxAPoyRZCIoErd+FdkyCGIJTniS4BG0CP2clI2YJmkCQI4SME4ghqPIcQzACMcZ1bSDE8hsdrcTf93WtIQRjNcH2Fy1AVLVGiPkVx863/i2/51YVguCQVQjw/l8PJqhMBPcrADZzvVYGxGp/+AhigquJsF8BPBQQ8lun69WAkEJgnMB/PB44IZcygM0Q8RtBPxE0hBzjEAHAp9z0fY9LKDH+0fp/YIUNJ/SIxEnutyINIELQzARVQjsJ0BVabdM0uITar61RhKBtF4QssdcA6hphgkO7IkgSyFmGhaAsyxaX0PuVNcIEUakQFoQ+AXtqJADEuChLFTER0LNsvUYIQViwQiUeWL/0REGMD8VMUCUMp/EKADHuuqLAJQy/yyJ5Aq/rJoQqocZYX6MIwW0hyBKN8QttWSO8urHCJUz9yxohBN4wrAlviRYLgbxGCMF5AAIiEZoB3nuFzvM5DLiEuX86V+A/RM8nIHSJ6BPAmT8C636fCJrEl69kT4TEu98XhCxx+Nw/13lcEdYSnyd4e4wjEBAJmsAIhUh0tAm2r/E14hKkXzXeixUuQdpA+ILCJP7Tr0uct6YQ/wEa/rswVJ8diwAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "www.cmgmarketing.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJFBMVEVHcEwZHiYZHiUZHiYZHiYZHiYZHiYZHiYZHiYZHiYZHiYZHiZGqNnBAAAAC3RSTlMA7g0+i7efXB9w0tbwjngAAAGzSURBVFiF7VdJksQgDGNf///fmZB0DbLNkqLm1rp1ExtbEsRR6ov/hLHZBe+Dy9a8j7ZB1w462Fd7O4h+crjdOozj0TfcVnwchV+I63g/i6/VL8KT0DyhIs3i7Sr8wkSPrfhJhrQXX+uoi2X/H2g5XuBfu8vFKRbyv6gF11//qU7ZEfxgWPy9TfTFCfzwBMy/zbe3LzQvkLmaFZD7yjN/gJ4sWoCDzgvXiJZAlgtWVXgFRErKskFdnSAS+jFMCKiX9QxzWZh0oOl/UTil0ANpkBYgo9fBCkuLmwVJyLDiRWMw5KELmtGnV2ND7wQUIQm6COhlgH5veukJ5vCjBEWy5qICqHeTQ0gAJO4m6EkEGXcT9DKCkXY56I0E+2nO61OzhaxwpcBKko1UMCteCCBDlkkweLPicRZIwPPRWi7k97AHK3jRErHp20la7JJ6Q1mhlyq27JGZkjirbGDCE/3kNzkEFw1fl8YlfMDjDokeTh7PhO+cmtjlIA5bzHvherf/zqv8ahiMWqcDxvmIczxknY9554OmOh511fmwrYRx6YO9cV8df3A0nH3yPHUcfXR98QI/lq1UWQJM9jAAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "mcw.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAACE0lEQVRIie3VP0hVYRgG8J8aIWI3KbhU2IVKyCHC7lpDU0OBELSkEA3OQUsNQVEQLUIQNDS1RFtDUdgQFITWojVk2B8iIvpjgSYmVwhs+N5Tn6Jp4FDgAx/neznved7neb8/hxWs4F9H3TJy7cWeBd614BLeLVexCvow84fRs1zFGnE1SD/GGA4BwxHPRNz4t+SlGDl6grgXXajOIa5mgip18bJsdn9L2ISRiCvoiHkzmnALnZiKvPeoYSI49+ExRoPvEfrqsRpX0J4VPIKLMS9H3IynQV7kHo/nEE7gWPbNwYxvIgx114eaDhzKEg5k805pl13HeDg5F8r7sDXL3Z3x9UdO0bEK7tajFeexLZRXcQefMpLxUN0Waifi3e0QUw1BhbsyXmdCTmMdThYFaxgMl+3S+myI5MEo2ornkVvgDdZjfxS4gbPh7EHWoW4cxmh9qIF7QUzqd0e0YSCeVWm9SzEvZy1rCdfXcDQT1IkLuFwIaIiPR8PJGJ7hKzbiC7bgITZje4xduB9uv+El3uIH1uAm1obbAemW+V6oKJn/QDaGwt4sLta4PE/+XJQifxb3Kr83wFzUsFNaoyIeWSC3OMs1v9ucb65faFhE5STO4BVezFOkDTukDTWNz1JbF8RS/hZdOCVtpH5pZzZJN8yk5GLIwp2ahcUcktxNSedoTHIyhQ94It2j00sptoIV/B/4CbyVhDi+dc10AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.pockethealth.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJFBMVEVHcEwAZv8AZf8AZP8AZv8AZv8AZv8AZf8AZv8AZv8AZf8AZv/l5TWJAAAAC3RSTlMA6icRndG6RXWJXJw/ETIAAAH9SURBVFiFtVfteoYgCE1JTb3/+93eloCBitsz/mlBfBwOdBz/KOkMrlYXzvQr9etbuYm79r/O1G8Tm17kKmTLiVPq15rt+pemv+GD1/Vr9UYDYWQg2PQTT36MvBy2UsRX7VhFo0UfpMcUE2xFQHdbMWANWd0RV5ZKIohY0bCwp8EA5pDFi3mxZPHPHmjxankZSkEU0B0ioRgMUCegv9Scpm5gwLvzCARNWzNwMog5R3a0RDDpZp6VqcSRASsvjlxYgAAIeSol8gyCF235gU/EImn6hGIfpDtPxzcLSeoTBr1wiNDnmmdvXibnDmg44TXFvKMFPllC9tq7UbskCyyRgWeM7qN6q0dBHhS65J0JVXnbK2zMs9tVsnALCDh0rGWcQ+zVFx128Jl/kvNwC7AhI2DZ7QP0FLKjI5t5sq/6BgicEEHqa8zyQp+YAH45JF9bieuz1GFzwK1vHnAFK1W6kT+cDnIxiFfyqZz9xjVmRnDCgiJuMqKVNpYyZVadizpZENvawGLHGGx4ZgfWLiyXnEUW1sNtUQjDjjPHgmFNm8ZgGc/TGCxbGswMmBaM4XC2LhhlbMD2z9HF4LqiGH8YiBZO+NAqWbPps364O5fKYlkzP0IEnZTjVgx3zJgTawRUh4c8GzY3/vt+VBr5QeDmbJKiC3zZDi7Ylsx9+QIyCUJUxw1JfgAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "www.choicereit.ca": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAHlBMVEVHcEzmDwDoCwDmDQDnDgDmDgDmDgDnDgDnDQDmDwCg2ed3AAAACXRSTlMA7xI/adO1kibe1cYmAAABpklEQVRYhc1X7ZLDIAisomjf/4XPm6Q5Pg2amZtu/zVBlxVh83p9MXKH0nCgFcjL0b1gehPUtrJIb/VtACEYjlb0wSOwRG5ueGgJSNP4gTbVYr79SaL79E3tFJKXRr+l/0Gx9w/H2ysE+Z8wsvBP30JSZ2Hrn+qAmRqKeDCCr/IfF0M/FjIoAUThGwXKkihydy1zl3s0+lSkaRebzINQEASkQI7QhCVnV514yeHvvc7zn1wWnuqlM6dmF/qZa6K4ZGQZ+An4xMIEHLAqTOvxXIJ2/74CPsyAN4L1GSQOdz2eH8KOhl+wwGMNni7Ar4J/FX2wStwoJN6PvG40A79Mj0txJweMU4BOf59/eVOeXehmv8lbkjV5T/DuS46ct2s/Cbf9i9HquSAxmqjcYu6ZLiiLeEZUTXdt5oq0CVxsZQASXwLU/BdKWQ6tFuh5QBrvAzJL6RCujRzvpqslYlIJO+OoV2yaOcFXjKJdrOEVXLMczGJi192zoMD5fb9LwzCAksTUtM+/Vw5kfwmMNn2w1Kxlpd9maEhsesWyM3F+P34HAHaC/w0/5FQ4Wisf5mwAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.crawco.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAclBMVEUDMIj///8AJoRrfK8ALocAG4EAKoYAL4r3+PsALIcsSZQAGIFKX563wdgAEX8AHYI2U5oAI4NUa6bL0eEVOIxmeK3m6/NccKiOm8Hw9Pnb3+vDy9/V2uikrcuapsh0hLQACX5BV5qqtM9/jbcAAH0hQpGm3JxBAAACCUlEQVRYhc2XaY+DIBCGBYGWalWs2mrv7u7//4t7JjJHUUPS7PuVmUedyyFJ/qGUtcZIKmOsUtPeMnNNlddtitXWedW4TIYZskh3nXiubpcWMuCf7dcB71/1dfbUv7hMun/rUDx7/mGWvxBXx/qbfKa/EI3lALdQ9KC2mktAO9tfiIR5hWy3AHCgUVCrBf7iRFMpr0sAvSUFWW6BxdDW1WbUvU4HcF6RIGTAYL1yxvoyToMibXFBqwacb+k36odvcMFRtBV4wzcaZZn6Bo8SH+8BYEPzDB9BSsnBPkiYri99gyP+xvIMAI4BvPsGOwzQIIt9yQCK3rMYcEtnRx8wcM1S+M3WEcDJBzCV+gXwK2WNHwHwPMDec08oTUoDAAnRL8GMwmlWrp8GBCVjAQYASJlMSq0AgJ15YUACAbhVpgGwm0mvvQAQ/QmxQcRpXA6QsXUQXcpzmsnpUSTKM9rZXbajHvh08UDBPxa9dKSFh2o3OVTJTJwx1m/BMLs3AGBWUqV9A1KrsgYA7te28Q1Iu8FjcaXrKNyhzhigEtjPNA0l2ELp7xsuGL2W9ms3H2XNOyi13JAHgP1BHPNNsxrVfFRwBfogQYL7w7fWvtBZR/OsJAaExPX7okWTyRKuhLDYe8ttmHb8Ez+1zX02gF/3Ex154Zh/5Xk+MWMvXfHXvviL5w8j6ur7en0CGmshagD78NUAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "brainstation.io": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "www.klick.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAP1BMVEVHcEwHN/8HN/8HN/8HN/8HN/8HN/8HN/8HN/8HN/////8AIv8AM//1+f/a4f8FPP/J0/8VQ/+hsf9yiP9IZv+IFbC1AAAACXRSTlMAkBTlsWF40UCT3CBYAAAB4klEQVRYhaWXbbuCIAyGBYyXJDPr///WslQGg23m86nLc3YL23wYXdeQ9rZ3JnxkXG+9bv1fXV59Q6GM8tJobVH0yrCidah69E+KDb9Q4Ysu9OodFx+CI/bBvp5ZBLl7qEYmeml8CD0THzcdIcD3PzYdIID9x/t11Ti0d1HkAeY/3m8CQF4LDf8iBATYD1n/SAGuvgE5AGwify4GhEYHygGqksFDgHUJ9n+A/QJK/zkAMEu8L58WgDgkodb2OIUlIMZp3PUqCaqygwIwTNddT7QCg2tQAIYZxFdSonEKMsDwTPFzLaUeFTEHvJj4TyGxkSXAtP/6/K6XtO+wkYMVjCm+4W8OFwEAksbQcDfT4WcVwK3tjjIA4a4iAGrAg4BaAyUAn0Qy3pBlpDpolSMbSbCEnmxlAcGSH5OgDJ78nPc+ajeSJg0laWx8Coa2NABqfIyKNtWJs5OvqZK2PtMEwx4smaVigmWPthiTp1SKqfnDNT5SJlEx9zGHAIQIfLUspmzAgM4+ZocbmJLIEQeWArYDGHGKPN6nVfPvfcO8PZhGcLplQ3e+if00XoHV87kYucWD9iY0cB8YtRcxw/I/8efH/fMXjvNXnvOXLski6Gsfmwn+4rno5NV30bnL90/S6/8bdXx4792I4/4AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "richardsonwealth.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAbFBMVEUBIz////8AID0AHDoSMEpCVGcAHjwAAC0AFTYAEDQAACsABTAAEzUAGzosQlkAAC/d4eTJztTR1tv09vdyf40ySF28wsmvt74NK0YoPVOEjpqSnKVNXW9seYdjcoFdbHycprBUZXXq7vAcNk6R5YR5AAABo0lEQVRYhe2U3ZKDIAyFCatgQFYUFbX2T9//HZe6VtF22t7t7AznrjXnS0IIhAQFBQUF/R/R/R8slZzj18f+pt38Vvy7q/P6EGfsMz8WvZeMZn0OoPMCIG/Tj/w5xCsgbWrQRyK4wKOBOHnvz1y+FSBOMJxFQicy0ebxfPZ+mZtqAVB+AYtLVtWClR/4yR3AsIaSezm5heRlCVP/GM0ApnLoNxnVFXr1zp/SGcBU4WjbgBG6F4Nw9UOPZAYwqaHaRbtPB3xunvIXcEUyAxhq0+6HpmIoVybddsNc/SdJZoCr33w/DB0PUC23kZKzX41yHR/lXGec0AIe/TQZhmwteGp4YY8aSnlvNMbCVKv/PjlhoVssbsQAZ/H7jYqzgdMMd4Cq8M6PNRHSW8bsAnqdKmvddoBtRJqkwt33deIOMHj9M6ZNGcksKjWY0Ts3xjvjEHV3Ki1AsS6aA/jnF2kXBeYWq3djQXIYYJLpvNeCjr6fNhZmXZL9LaSIcWdre6To3/Bou7SydTG1Lcene6RQcrlfkN3DMz1oMn23yEFBQUFBf6Qf0rIUcv/03Z8AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.chatbase.co": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAXVBMVEUJCQv////w8PBRUVJWVldvb3F/f4B1dXb6+vrW1tZycnMmJija2tsVFRft7e1gYGKurq/Hx8g9PT7n5+cwMDKfn6CPj5C3t7cQEBLNzc0rKy3CwsM1NTeIiIlCQkRgryT4AAAAq0lEQVRIie3UwQ6CMBBF0WkVWkSQtqgIyv9/pi6MRPJanDi64i7JHEjopERrP67zm2ho3g+hjgbm271KBMAxNY+A5oLkvCwoTvnU2S4Bbd6emiVg844HQks8UNB/QHXInjUWvmcOytleXXoecB7MJ4Ar0bwkUMOVCfA3vvqtU/InHXomYK+3qjMmeCzOzexeNR8AmARgX2Tsq5J9GdPogo6GAFXjNhoEa2LdAZCzCwy+DvOJAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.shift-technology.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00"
+  },
+  "www.bulkbarn.ca": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00"
+  },
+  "medcan.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAZlBMVEX///8PNVrNkTvv8vRZc43euIHjwpL8+PLcs3dlfZX19/ghRGZDYX7H0Nn9+vfozqjr1bSKna9feJGks8B7kKXk6OyrucYpS2wUOV2Dl6rT2uGaqroZPmE0VHOUpba9x9JNaoVyiJ7X85zIAAABAUlEQVRIie2Uba+CMAyFW7erbjIU8GUXEfX//0lbXpQPoMdvmniSJTsNT5d2HUSfrXT9N6J1OgkslrMRLRffBKSb+Yg200X/BMkb0TCg3j/5PrPW5gPC5BLIpgljWVQ8AoV6a14AyT2jTyBgde79eQUBcdsd4bcRAvi0a+3uxBgQ963dRxDgpLUJowAHdYFxIJeyff4GcCiJygMKSPNjTZTFZgsA/7Iuxly67WuglLxVCJUcUEKA0Wqd09oNBNBRkle6joQBfX+kVxhA3Q04QoFwv28QaKdIJwoFiv6pooC+hOZVoIC/Ml/9GwAF55oRh4Fe3wf42omGEfX1k7/xR+gGAvsNDYvFHRUAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.mattamyhomes.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAeFBMVEUAQoL///8AP4ACQ4MAQIGpv9QRTYegq7aDlqymvNNehq+huNDDwsJji7Jag60HRoSOnrBphqRvkrcOS4gnW475+vy3ur7z9vk/b6DP2ucfWJEwZZlFdKMaUorh6PCQq8d7kaqOnbA2ZJOyt7ylrbgmXZRGb5hVeJ1OmdI6AAAAsElEQVQ4jeXSyw6CMBBA0el0KO83BYGCWFH+/w8FEUwMgZ0bZnEXnbNokwKcZ4iAEHHpfDJm2Vd1HabKVym+C8CrTABvsmbec7doA1syea2NsW4KIspjCK284zMwmGxlwVgxV6EwvZjCyLNWwMrgUi51toCDZDPmI7lTN0CA3J4YrAD5bRdYWpu7IB9nF9z7fh90ojm45OEr/gxUkjwAvqXwOWTE9aD5578g/paWnGVe0q0Q08KKtdAAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.lyft.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEVHcEz/AL//AL//AL//AL//AL//AL//AL//AL//AL//AL8yzr1DAAAACnRSTlMAKhDCe1uk1PY/0WnUvAAAAVRJREFUWIXtltGShSAIhjEFkfd/4LWmFE3Xo52Z3Yv+m0aDLwSiAF69enXIy6ltZBnIs4gHc3nQsW0/BITzSXYRQJfZIiBZLQKcPANs8hBACrBUhVRqITQLgOQhoVh+DMDSow/YzKmdlRaqBu5YZ8BuowHJEKFocVXEogqHhgB+CliO4Nr/uwj+Zw6qPrBmtg9w0InDHFQA+xHglwj8YgQbZ5cOYD+cNPaxGg9sNEBPPsJsdAeosrLPAJPf+0J3gB6Rqg9C1SH9CIrOygMz3mVpqAFQQ1Jy3BaaZ2hFAFsmgE6C+gBJvw/K6kda6npQXwC6omlGEBXsBYiR270ezhz7FBPBFkFhkU6FcloH54g6kxxCOkrPoi13XnM6u49oKxbDITpVpjB2KgGVJk9wB0wGcAPYSf8aMO0PT/2L14lxbH9X/Jv0zOy9m02f1vCn9dWrb+sHRxk3zsLcOw8AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.sram.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAZlBMVEXjGDb////sYnboR17+8fPjDC7iACj//P3iBCvvfI3pTmL73eHrW3D+9PXvhpPjFTTtc4Pwipj96+7kIDz85Oj7193kKUPmNEznQVj0pbH5zNP3vsb1t77qTmbxnajrZ3j0r7foOFT6IUGRAAABTElEQVRYhe2U3ZaDIAyE8QfRqg2KFpWt2vd/yXr2asVJZW97/O4nJMMkQlxcXHwxRCTP4eVSPOyQnDEY7vVBj1PZpifU/YOgXhSTikJwcAYyTR0kj6J7BvsP1kcJ6kDGXai+E8ACMj9h8284NIGs/AZcwfEEExDNXgPtknEgB8g6r4HpBv+aQ1alV2DFYeGgIt3r6+Zfi0DmYEGT3DAJWoSjBaorMd1oUQqqPjQE0YjMoSI4xnUBYzgGN1BWqIB1qmbwA+5esIC+MxRuX0HNBuWDKMdkYt0XSJEFH5DD5FvAX1RYYPGW1KEUfMA/U2pGx0RIxoE8M+u+gVbDXU4qDu0ldIIxlH2kOPb6bUfRAC8mdEcmiwrkOlTfxfAP89BF2ByEKTT+NcMot0C9kM/zVVZpv2pLOENk41OqwRr8/G8FLkZ/kMzrFxcXX8Ib+8kdqwLqGuUAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "www.apryse.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAh1BMVEX///8CBqgAAKMAAKQAAKjBwub5+v6ztOAAAKBHSbkKDqyOj9Kgodjf4PPd3fJ7fMru7vmSk9Pq6viBgs2HiM/Oz+xmZ8Nqa8Snp9s5O7X29v3JyupOT7tCRLjl5fW7u+QUF61TVbxgYcAtLrEyNrmbnNkgIq9zdMfV1u+trt5gY8hLTsNZW75hHBw4AAAC1ElEQVRYhe1XW5uaMBANMwMEFBREuYva9dbu//99nbAuoIIm7WN7XswXnZPM5MxFIf5jEkVpr7/XW9sOTe1XCCCpaM0PwOv8YmTvAVm4U8c6CaLFIFy/teoRgWVhvuSV6yNZLcjXt18iEWx4sa7hZs6ASJsgRYIZ86QDc74CLd+bXrJ5Ji5A6LIfX84PGPbZfD63nWnzIAeEg8iRQtF0zg8YkAE0n7LfEpug68q8CD14Mu9olHujqJUNhpTGi+fT7xjGZRWC+rKerTJ6ac+HLEYJ3Jagqn5IeAFiP6keJbiqoOPMfo164wN8TBOAOxXiGz4OZRhtxl3QIsAjpROCOmoRkNdIikbEFG9a3b0nADcD2DWP+7Obbt8TEDkLIKjvtdAJT4OAVeAhy7oc7CbwrRGdG2DonFgM1AfCITIgYLGJgD+gT6p1dwEtAgtsUXLNSbtN25CAdkJkQL2cAkMCC45ct+UgpXKjGNyqmzco06XJK7QJfebQD7c/0YyA8KHPbFFfSF9VyXvYn6EZwdMPnR2ZEZD/kJEumBFw7RrsropbTTYgIOzrylLuuSmBGYGFfa8sARaqI5oRDHKBdcSptVRP+WcEMbBHNndTMxcGUWQhEgWCy4RBEGHb78aqTOxEAwY6uJ83gg+eCTxRkS4B4mOTv1oI5wA10xlGmkuRoJwnUqsi+eMz3/YgM9IiyEe/WjdOWf/8C4KrxCpiAuclXhC4XKkR20FqAiBPv9oYTrjQ1+ZREO6On23hofH5QPgvJyPC5JInqzbjnnrzF5rp0Y5fvtqGPhUnNQlWUxHOOAQKI+Ynm2sWXLeSEKrpWTWOPqtqXz+OuEjciRLJsWvq/dmeNO+Q0739uRDOgRNN+x/D8D3YedZtnKOFE7EfwwG7008q4hd+IMJYn2DZJe1MBazhYkeqI+sjOAFrEjbtoZFUKjSyV6ee0+Q2iBXZOT0a3P+fw28EGiSOIBbrIgAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "servicenow.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAASFBMVEVHcEwGMkgZQGglTIIlS4MWP2YFMkhi2U4ELkU1Q5MKM08PQF8VN2ILOVUeXIEsP4UZVHQUSmkjZY4hOnRBlVtZxlExdl9MrVVneYczAAAAB3RSTlMAhRmPfDbfAUjzqQAAA6pJREFUWIWNlwlygzAMRZ1mgXgBOxi4/02rxYtsIK2cplM37+tLFjBRSqnn7TWW0CksxUIxp3i3cf9RGD83LXBcQONCnhRmUnj3PMQDJW6jDM0WGj6lPwjA1gMM9PzYVTAvlwZg79kZSHwqQTo4E4DNu3qd8MkB89yCUwMYajxxUHr43QBZUCd87aEtLbgy0AnoPAe9g/dVE3sHtYn9HP3Xgazhr0P424EYxH8K6JNJnJdvFg4Ouia0fTwxcOEAB0Fbv8UdIm6ffwvUURxDXIcSa5xOFJA/OuBR3Pahi3XrZoHwgwOaJMje4xj7R07DnBTUER+39YxHE7mOTJ+UAK8rHiK+ZyIrvxxL2C5xVJAw8ocSRv+NH4YtzUTmpQO6t4bv/DBMMj0MmRI4nuDh+PpYBS4EGO8bAEO4bTG2onFJ8ExjrooBXE5+dveBL4fQjNU6LXPlQUDnBSMgB2hz5bZiF/mPuIiwql5D0MGaad20c9aeKew+ZwceHeT0WnYgOm2dJYnFgILQHrZEG+CtKnhTwRrQACkYfC1WzGesuAUBDgc/pmaJGmCqwfD93dr6zz0gyzwKjFki1CReI04mDC2wIOwxa5MAZXfwJgRGl+DSSCtm3GdXpQRHq35kBQEDy0FycoCFtAIcGgQcZoeEjYAmGsMmiTMBmBPNAhyNAOJQA/5i/iiAd16tXA1RJeEmw/QrNAIO79z4pkp+40QTN/afAyWaU9AoIRxgNmfEtEUraVpyDrBjXAEJGMd2jZhEb9poJpHGPE2gqrgx4lrYgwmSb64FOnQ2oJUR1XpxP47wd0CV0JnjC5WmjwVS0Geby57pAz/sTvBYQsGDaR4J++aJDr7ZJgOdA8YhTPtMW2OEW2JsHzTFgKO7gGI+x3T9VCrnwwaqg1B5H0L3XFoh2p3IY5dwdJB5j8vL44rb5CEmeVPey+AnBVWze4499yrQDrWmdHeni7xzQHjh/bTDh9edktMuVmY8tXLHAW0tqCa7n8hyRPNT3qPaoDuwG+giZZwPgUrIPEITh6dXVeFCOFiBx3lEB4LvwieF4FOjeC6TQiqh2D/yk/SQNNiD6IJiAwL5pNVKJBPCQjnGJj+Q/OK3g4JpLHAJvhpgMIWwIWqQFlx1IPI3cSpRLWQHk3Tf8R9RRLVQTlK/1L2UcMgvPXQWykDf1DMbOOU/spEJD7kGnCX47vsoLbyKzoKcxht++X5c+q8OhAXZhVv6/n7/fMmfRIqDMgqv2xPgXwvJu9l6iNOAAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "airwallex.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "transunion.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "mastercard.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAArlBMVEX////rABv3nhv/XwDqAAD3mAD/WwD/YwDrABb3mgD3oRz3mwz3nRbsGy370aL4pjLrAA74pzn/+vv0kJf5jRX96dH//Pf+7vD5t2X84OL2oqjxbHTuM0PtIjXtKjvwXGb60NP+7dr5u274t7v71qr3rLH948X1mqH3b0f6x4vyeYD2PA/9cQv8dw35w8fxKBX7gxL6v3n6Swv4sFP+9Or4lBf7zJb3kXnvTlnyg4gYnm0/AAABlUlEQVRYhe2V3XKCMBCFA0mACApIERRUQMXaH21ra+v7v1gBLYPZQOGiM73gu4CZzJwzm5PdBKGenp6eP2M6C8L5cLF0onIpHiW2adrJKP5dvgoJsbQMi5ChM86X1jZlupGhM2qvm+VRSDSpRCPSBqUmNeQSg5ppg35LLOkGjdyzivxisavVPxCJ5xE/DWQO6tfoHYFexcozdEiE+j3UH1SMsfICHURRjiUNGCg4R/ngDWT63nYDhQGMgb22KgBfaVXCqiaBwkCQ44g3CCxg8PZTAVaBgX7kDeZ1ERYlgC0YxuRW70G9pOIOIUxhBFrF4A4auP/NwNNgCJ0yQIuOpzDgTkE0yt36oG4Wcet5bOgkxeD1MuN3gNCmfhoFo3ACeoRCOA3XEmCEhkAvbIVLE8AC3Fh0s4onWpSgaAM5MwKCPHTRZ2epcUVY5JPpXAewpsfJC7J3rSIPIxQfacVCp77gPr2JMsgeRWLlH/K1L5Zcn1HGdJ1lv8RtlueMo+15uTw7e69cmqSnne/vTilsn56enp6Sb3FCIE6rpuI+AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "magna.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAk1BMVEX////+/v4zMTE3NTUxLy8vLS0sKipCQEA6ODgoJibOAQDk5ORUUlI7OTl3dXVubGyMi4tMSkqKiYn66efhaGTcS0jwr67xcW7cBgHiIh3/5OPZOjXRDwnxtrXzoJ3hRED/9fXj4uLtu7rvp6fk1NSkrq7g7e1FSUm1tbXJycldW1ucm5vY2NiAf3+gn58iICCrqqqnj5nUAAAAr0lEQVQYlU3O2RKDIAwFUEgARahC933fBLX9/69rpM609ylzIAvjKZPpbP6tGGd9Fsvlap2qATbFttj9w74oDscfmJM5X67G8AGMzfLb/ZHlzwFqLVSIGnT1BV57gRgzgNEpQVO2ClVbKdRdgg5ijsI6iSrwHsLLBYkQPSA0BIYeHPWUJfU4gk5j3k/0EVBa2kHf00TprEDZsHokQFmn6IqWThmzse3zrrwPb2t9+QFWDAusAk1F8QAAAABJRU5ErkJggg==",
+   "checked": "2026-12-31"
+  },
+  "rokt.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEVHcEzCAHXBAHTCAHXCAHXCAHXCAHXCAHXCAHXCAHXCAHW+LnUYAAAACnRSTlMA7w2vzjuRcSRTEp9zGQAAAZpJREFUWIXtlsuigyAMRA0PA/n/D74JJIBYW29ZdOMsrRMnJ5G6bY8ePbotpLTk32mtAPv3RT+s+D0RxUV/WPSTW/QvEAwEfoVgYHxHgnfWwYExY/8G5PtP8U47uUFnv8ORIAqQT/4+dfE7Imw/7Seg8dSRAwKFBvLsMBAMNE2Usw7l7VIMlJsfO0EuTYeVcrXgFN8zJ2h+bsAIJqpqE0G9cIwfJSgWP7g6hZ5WZA1FmAvKPb4+qZJwxYUDPt9adl7tw4Q5fqqkdvNv7YHl/uQtsKUPwwySjqcEUL+3gBIXZKLliZYexgVF0GISgKo/asKk8CVA0jTz/LxtB9+c1L9p4Ki9ulLG0k8L3ZbDU9D8wg2tX1SOGJTd1fngSm9Os4DhixrI2F2fb775BVyq21svYPPnS3sJoIND6btsr+6uLc7bt7kf31Kq4lNDPi/OC/VN5eg5j8Py8+K8FJifGwj7YdM5DbxpflJh0XkWpft2Ozm+/zfJN3i/1cdxf1B9W77/HIg04fuvYAXfVgkufY1wgu/xPXr06Lf6A8qDEmdIfwieAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "box.com": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAV1BMVEUCX9FOiM6jzvABULHs//8OZLpHcEzN7/13qN3A4fVflNA0dMXk+f7a/P+PvOcCYdcBYNgNX70AYdUAYtUBYtf+//71//8BW8wCX9wBWMD++/4CY8sBZdp89Z2TAAAAEnRSTlP/9/H++/gA8+3y8vT09+25YzChgWBZAAAEK0lEQVRYhe2X22LjKAyGMZgan1NzNrz/c+4vcFo77cxsMt275aY1oE8SOgTYG8Zt1XVsz4z1RrLs7e19DeEVgMnrOwHecwjmFQAJvAOwhlw/ngWQ1PrGbiFs7CUABHO+sTWYwnpSOYYJmzEr04/Kn2R9B3gK8T/gPwI8If5zgNPMS4CkQ/DplXy+A6IQ/qWCqIDNLzMf/wLAxta2yn8L+FOZF4Af3G55/AtAUwC/Ev8t4wBY+y1APwK+gu6AkwXmBNiuAG3M46YrgDG2ZfM5fNZe5wOQGcv6Ywl7y8fFBeZpsI0WymouM8WVC12bDfsuAFggYqMWvqhGQmvO0BHHYeF8GcYI9b5RatyyJkdyGpZBnAEUhYZP1jpr576JieXsJe92mGb3bvGMydk6LnIx3SskTsPOALe3zu57EYA7MrHYdJZmMJzthjiAbZdIamPjrHOLvwCqpC1/XcuTHyd757l9n0Y5YbFVYjNs7GjPgwWkbO7VoPjsMHiRd/2i1NLBONuNw4T5tvFMdtjtFvEQBWhpcORRNFi3e7/bveUyMpYkJwIXCnpdP4qFDIWX5gLYbYfTx//BCyJgwimRkDAsCQWfW0jCl73n5FovaekKUKwANhOHtrjei5SMRviT6KBbRdkfp2q7xpt8AexuEpRzKSXmY0/y7SB8KvnDIkywfWSyHuzejj6ERwAHAATKr8gJgCNJqciz0CBFerCHqdiAaLIvFqAfQN7gV/8AzA3TiZ0B2lQnJmRa1ukTwEaKk2BQwUJg0fdwGS4gBJ4qYAtDi3PzKXJXfOhE0riWfAIE1uEX6cKNyTczAeAUC9UCEqRiUfd84+jB2ydAi34nH3AyIeeAcJVde9qAC8iNccZMI4YZNTNNdMCLYEcYS1dA4GDyEiOsjJKi7kr2ka+ZqgI52IlxhvnzMJZEG+J2AiTZU6rwUQgxcmSB61FvEFJSCKkmKN4V9sDORaKsQJhGfQKgdGdS6+ZucjVR5FIKrJ2mUqZIfUoO10dkiqJEm2UtpqPF+WJmLUb42SR0g1OBoioacqqXniWd+F7KGTfUD0CIks+2FjBKEYmSIsqPygeTHZKSANPIsOBTsUaVQBwAnH6SDe/mtu24kqWTpjiqbsbo1ejRYJa5H2ImGXQUPveypkA1wFD8NkRASoQCN9Bcu6KgCUGJT4UecQCmNltM1nZ/ByDfUAol8z2lGMmHLcVE9eXRIVGTCWbWvo7k2HAnOANqUKljUwc3VFfU/NHQ603e4Efm3uyPhbMFH+LHAgnVz+P7OkjJrwD6KqD17wCnPLgDDpHr5i8Ac8L+HKAiHn+N9fX7+htf/p4ANRZPX/O+zLxwT3xK4OcBKzxHJ35hHI+uWwG89mrT9Ox7W0n4MVL/amidV3r60t3rFQD1jPf6+H4NcH98fz7/nwTU5/8/kuQZ/WiLh88AAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
+  },
+  "identity.digital": {
+   "attempt": "2026-12-31T08:20:51.753085-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAIVBMVEUAYnEAYnH///8AXW0AVGVrl6Da4+VEf4u5zdCRsLfp8PGze/1NAAAAAXRSTlPA24Ia1gAAAZxJREFUWIXt18mWgyAQBVCRYvz/D24CMj8MwyaLrlX04A2UUMJ1saO4Dp93wo8AHEZowclFvBgBNwxL7nHx+aGNcsgYIAzoCIQrBYkAWAgYXgKuIwIQHuAGAqoBPIEBNUpBA7iBtOkMSSQNAMEB4PpFAEDvQfqGPXAbAkA/CBu6CoBaiD1oBRunEQAqIU1lzmTRRMcmEAjpaQCXSREJzdJfYMC/4Q74zHolhHCztriHAUsIYM+qqm5gII/x6p+fAtIg6iEoo7URrJjyQ0BSC/C8IoopPwRiFxJAVUvJ3uZBmYUIULsg1XgmPlENAbT71gNfLlJNBOvZjhZTjJDGZzlL0MDg5ZwjA7ig3KiglOHTFGoiqieopIEurhTVNnQGcANJXwBKOdgD5D9wnsT8GjcBcwqoU6BYTFuAPAWKgrIHFEV1CyiL6hagDntQfVh2gOrTtgHUH9d1oPm8rwPNBmMZaLc4q0C3yVoE+m3eGgA2mksA2uouABJutqeB4XZ/Dng5cMwAb0eeATB/6Boc+55t1syx7yB+ADg9/v8BvAEfLbqEm7wAAAAASUVORK5CYII=",
+   "checked": "2026-12-31"
   }
  },
  "vancouver_directory": "2026-12-30T13:58:25.158039-05:00",
@@ -7280,23 +7749,10 @@
    "id": "https://www.seo-ont.ca/recrutenord",
    "title": "Regional program",
    "url": "https://www.seo-ont.ca/recrutenord",
-   "permit": "International",
+   "permit": "C16 signal",
    "kind": "Agencies",
    "license": "ON unverified",
-   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Northern Ontario talent pool for future needs. Separate from Toronto. Confirm candidate fees and whether a role uses C16. https://www.seo-ont.ca/article/destination-canada-la-soci%C3%A9t%C3%A9-%C3%A9conomique-de-l-ontario-%C3%A0-paris-et-rabat-pour-recruter-des-talents",
-   "gtaSource": "https://www.seo-ont.ca/recrutenord",
-   "recruitmentSource": "https://www.seo-ont.ca/recrutenord",
-   "agencyChecked": "2026-12-31",
-   "gtaCity": "TORONTO",
-   "regions": [
-    "Toronto"
-   ],
-   "regionCities": {
-    "Toronto": "TORONTO"
-   },
-   "regionSources": {
-    "Toronto": "https://www.seo-ont.ca/recrutenord"
-   }
+   "notes": "Hold • Ontario recruiter status or applicable exemption unverified • Ontario snapshot 2026-12-21. Northern Ontario talent pool for future needs. Separate from Toronto. Confirm candidate fees and whether a role uses C16. https://www.seo-ont.ca/article/destination-canada-la-soci%C3%A9t%C3%A9-%C3%A9conomique-de-l-ontario-%C3%A0-paris-et-rabat-pour-recruter-des-talents"
   },
   {
    "company": "MRSInc International Placement",
