@@ -593,7 +593,7 @@
   "language": "Unknown"
  },
  "e768495b3a74a26891de": {
-  "date": "2026-12-26",
+  "date": "2026-12-31",
   "url": "https://builtintoronto.com/job/analyst-application-support-maintenance/12928957",
   "signals": [
    "Data",
@@ -601,7 +601,9 @@
    "Ownership",
    "Support"
   ],
-  "language": "Unknown"
+  "language": "Unknown",
+  "reason": "Employer requires authorization and is not sponsoring work permit applications.",
+  "permit": "Restricted"
  },
  "b2dc897f68e3d2095c96": {
   "date": "2026-12-26",
@@ -2329,5 +2331,19 @@
   "url": "https://interac.wd3.myworkdayjobs.com/Interac/job/Toronto/IT-Service-Desk--Coordinator_REQ-2437",
   "permit": "Screening",
   "reason": "Employer lists eligibility to work full-time in Canada."
+ },
+ "3674300": {
+  "date": "2026-12-31",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902",
+  "reason": "Job Bank lists Microsoft SQL Certification under credentials.",
+  "signals": [
+   "Credential"
+  ]
+ },
+ "35e25cc1ecd1ab19c48c": {
+  "date": "2026-12-31",
+  "url": "https://www.eluta.ca/spl/dental-software-technical-support-77036e2a175b041bfdae517082b9b87a",
+  "reason": "Employer only accepts candidates already living in Canada and eligible to work there.",
+  "permit": "Restricted"
  }
 }

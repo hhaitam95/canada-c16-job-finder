@@ -109,6 +109,13 @@ def check_agency(x,get,now):
     signal=signal_url=None
     root='https://'+urlsplit(url).hostname+'/'
     pages=list(dict.fromkeys([url,root]))
+    # Revisit the precise office and recruitment evidence even when a redesign
+    # removes internal links. Never follow a seed to an unrelated host.
+    for field in ('gtaSource','recruitmentSource'):
+        candidate=x.get(field) or ''
+        dest=urlsplit(candidate)
+        if dest.scheme=='https' and dest.netloc.removeprefix('www.')==host and candidate not in pages:
+            pages.append(candidate)
     # Bound follow-up requests. One office page for each market and one
     # shared directory and recruitment page can supplement the landing page.
     links={}

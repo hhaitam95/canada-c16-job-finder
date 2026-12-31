@@ -1,6 +1,7 @@
 """Public role criteria only. Location must come from the vacancy location field."""
 import re
 from urllib.parse import urlsplit
+from signals import stretch
 
 PLACES = """Toronto|North York|Etobicoke|Scarborough|East York|York Region|Greater Toronto Area|GTA|Mississauga|Brampton|Caledon|Bolton|Oakville|Burlington|Milton|Halton Hills|Georgetown|Acton|Vaughan|Woodbridge|Concord|Thornhill|Maple|Markham|Unionville|Richmond Hill|Aurora|Newmarket|King City|King Township|East Gwillimbury|Georgina|Whitchurch[- ]Stouffville|Stouffville|Pickering|Ajax|Whitby|Oshawa|Clarington|Bowmanville|Uxbridge|Scugog|Port Perry|Brock Township"""
 VANCOUVER_PLACES = """Metro Vancouver|Greater Vancouver Area|Greater Vancouver|Vancouver|Burnaby|Surrey|Richmond|New Westminster|North Vancouver|West Vancouver|Coquitlam|Port Coquitlam|Port Moody|Pitt Meadows|Maple Ridge|Langley|Langley Township|Township of Langley|Delta|White Rock|Anmore|Belcarra|Bowen Island|Lions Bay|Tsawwassen|Ladner|Aldergrove|Cloverdale|Fort Langley|GVRD"""
@@ -45,10 +46,10 @@ def target_city(value):
 def regions(value):
     return list(dict.fromkeys(metro for metro,_ in _locations(value)))
 
-direct=re.compile(r'\b(?:(?:product|platform|production|application[s]?|software|saas|technical|IT|user|systems?|technology|desktop|network|enterprise|integration|customer technical) support|support (?:engineer|analyst|technician)|help ?desk|service desk|technical help|soutien technique|assistance technique)\b',re.I)
-related=re.compile(r'\b(?:technical (?:account manager|consultant|services|customer success)|implementation (?:specialist|consultant|analyst|engineer)|integration (?:consultant|specialist|engineer)|(?:business systems?|information systems?|IT|applications?|IT application|regulatory systems?) (?:technical )?(?:specialist|analyst|consultant)|customer (?:support|success)|client support|veeva|vault rim|pharmacovigilance systems|solutions? support)\b',re.I)
+direct=re.compile(r'\b(?:(?:product|platform|production|application[s]?|software|saas|technical|IT|user|systems?|technology|desktop|network|enterprise|integration|customer technical|developer|API|cloud) support|support (?:engineer|analyst|technician)|help ?desk|service desk|technical help|soutien technique|assistance technique)\b',re.I)
+related=re.compile(r'\b(?:technical (?:account manager|consultant|services|customer success)|implementation (?:specialist|consultant|analyst|engineer)|integration (?:consultant|specialist|engineer)|(?:business systems?|information systems?|IT|applications?|IT application|regulatory systems?) (?:technical )?(?:specialist|analyst|consultant)|customer (?:support|success)|client support|veeva|vault rim|pharmacovigilance systems|solutions? support|(?:technical|software|saas) onboarding (?:specialist|consultant)|(?:incident|problem) management (?:analyst|specialist)|(?:application|software|product|platform) (?:services|operations) (?:specialist|analyst)|support (?:specialist|consultant)|regulatory information management)\b',re.I)
 bridge=re.compile(r'\b(?:information technology (?:\(IT\) )?(?:specialist|analyst|technician)|network administrator|computer network technician|systems testing technician|software tester|database analyst|data warehouse analyst|data analyst\s*[-–—]\s*informatics and systems|IT technician)\b',re.I)
-reject=re.compile(r'\b(?:team lead|lead, technical|crypto|derivatives|director|principal|staff engineer|head of|vp|vice president|intern(?:ship)?|co-op|architect|sales|product manager|field service|caregiver|personal support|family support|community support|support worker|operations support|trading support|investment support|hardware repair|executive support|administrative support|medical device|retail|nursing|construction|mortgage|legal support|decision support|customer success manager|clinical research associate|account executive|developer|scientist|VIE)\b|^\(US\)|support engineer in test',re.I)
+reject=re.compile(r'\b(?:future opportunit(?:ies|y)|talent (?:community|pool|network)|expression of interest|team lead|lead, technical|support lead|lead (?:support|technical support)|staff (?:technical |customer )?support engineer|equipment parts|auto parts (?:specialist|technician)|mainframe|crypto|derivatives|director|principal|staff engineer|head of|vp|vice president|intern(?:ship)?|co-op|architect|sales|product manager|field service|caregiver|personal support|family support|community support|support worker|operations support|trading support|investment support|hardware repair|executive support|administrative support|medical device|retail|nursing|construction|mortgage|legal support|decision support|customer success manager|clinical research associate|account executive|developer(?! support)|scientist|VIE)\b|^\(US\)|support engineer in test',re.I)
 tech={'SaaS','API','Data','Systems','Integration','Vault','Regulated'}
 work={'Incidents','Diagnosis','Ownership'}
 def classify(job,bank=False,body='',pre=False):
@@ -57,14 +58,18 @@ def classify(job,bank=False,body='',pre=False):
     if reject.search(title) or re.search(r'\bmanager\b',title,re.I) and not re.search('technical account manager',title,re.I):return
     if re.search(r'\b(?:mandarin|cantonese|spanish|japanese|korean|german|portuguese|italian)\b',title,re.I):return
     if job.get('permit') in ('Restricted','Declined') or tags & {'Stretch','Credential'}:return
-    if re.search(r'\b(?:minimum(?: of)?|at least|must have|requires?)\s+(?:[5-9]|1\d)\+? years|\b[5-9]\+ years (?:of )?(?:professional |relevant |technical )?experience|(?:fluen\w*|proficien\w*) in (?:Mandarin|Spanish|German|Japanese) (?:required|mandatory)',body,re.I):return
+    if stretch(body) or re.search(r'(?:fluen\w*|proficien\w*) in (?:Mandarin|Spanish|German|Japanese) (?:required|mandatory)',body,re.I):return
     if bank and re.search(r'\bmercor\b',job.get('company',''),re.I):return
     if not bank and re.search(r'\b(?:technical account manager|field engineer|hardware support|desktop deployment|field technician)\b',title,re.I) and not (tags & {'Vault','API','SaaS','Integration'}):return
     if not bank and not pre and re.search(r'\b(?:customer success|customer support|client support)\b',title,re.I) and not (tags & {'Vault','API','SaaS','Integration','Data'} and tags & work):return
     if direct.search(title):
         if not bank and not pre and not (tags & (work|tech)):return
         return 'Direct'
-    if related.search(title) and (pre or bank or (tags & tech and (tags & work or len(tags & tech)>=2))):return 'Transferable'
+    if related.search(title):
+        # Generic support and operations titles need evidence of technical work
+        # even on Job Bank. Let the collector inspect details before deciding.
+        generic = re.search(r'\b(?:support (?:specialist|consultant)|(?:product|platform) operations (?:specialist|analyst))\b', title, re.I)
+        if pre or (bank and not generic) or (tags & tech and (tags & work or len(tags & tech)>=2)):return 'Transferable'
     if bank and bridge.search(title):return 'IT bridge'
 
 def eligible(j,bank=False):
