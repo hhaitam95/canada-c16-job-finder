@@ -612,5 +612,33 @@
   "recruitmentSource": "https://globallinkrecruitment.com/",
   "agencyChecked": "2026-12-30",
   "gtaCity": "Toronto"
+ },
+ {
+  "company": "Keller Executive Search",
+  "id": "https://www.kellerexecutivesearch.com/recruitment/recruiting-agency-toronto/",
+  "title": "International recruitment · Toronto",
+  "kind": "Agencies",
+  "url": "https://www.kellerexecutivesearch.com/recruitment/recruiting-agency-toronto/",
+  "permit": "International",
+  "license": "ON unverified",
+  "gtaSource": "https://www.kellerexecutivesearch.com/recruitment/recruiting-agency-toronto/",
+  "gtaCity": "Toronto",
+  "recruitmentSource": "https://www.kellerexecutivesearch.com/industry/fintech-recruitment-headhunters/",
+  "agencyChecked": "2026-12-31",
+  "notes": "Hold. Toronto recruiting page states candidates pay no fees. Fintech team describes cross-border searches. Executive focus. No exact Ontario recruiter name match in the December 21 snapshot. Current licence unconfirmed. No C16 commitment established."
+ },
+ {
+  "company": "Goldbeck Recruiting Inc.",
+  "id": "https://goldbeck.com/information-technology-jobs/",
+  "title": "International recruitment · Toronto",
+  "kind": "Agencies",
+  "url": "https://goldbeck.com/information-technology-jobs/",
+  "permit": "International",
+  "license": "ON unverified",
+  "gtaSource": "https://goldbeck.com/blog/case-study-menard-canada/",
+  "gtaCity": "Toronto",
+  "recruitmentSource": "https://goldbeck.com/engineering-jobs/",
+  "agencyChecked": "2026-12-31",
+  "notes": "Hold. Toronto recruitment case study and IT practice. Employer reports Canadian placements of international candidates are rare. Candidate support described as free at https://goldbeck.com/human-resources-jobs/. Ontario snapshot December 21 shows REC-0000004383 expired. Verify renewal before contact. Current licence unconfirmed. No C16 commitment established."
  }
 ]
