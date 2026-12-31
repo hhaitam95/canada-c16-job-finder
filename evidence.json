@@ -2351,5 +2351,29 @@
   "url": "https://ca.linkedin.com/jobs/view/product-support-engineer-at-proofpoint-4503236280",
   "permit": "Restricted",
   "reason": "The Product Support Engineer posting requires legal authorization to work in Canada."
+ },
+ "sr-744000148787721": {
+  "date": "2026-12-31",
+  "url": "https://jobs.smartrecruiters.com/MUFGInvestorServices/744000148787721-senior-associate-it-application-support-analyst-core-banking-",
+  "signals": [
+   "Stretch"
+  ],
+  "reason": "The role asks for at least five years in a team supporting financial applications."
+ },
+ "sr-744000166372039": {
+  "date": "2026-12-31",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166372039-senior-support-engineer",
+  "signals": [
+   "Stretch"
+  ],
+  "reason": "Requires deep expertise across multiple SAP SuccessFactors modules."
+ },
+ "d42a80219bbaed3db577": {
+  "date": "2026-12-31",
+  "url": "https://jobs.lever.co/invinity/f25a37bf-3ca3-4470-8250-45f3f34b3c1a",
+  "signals": [
+   "Stretch"
+  ],
+  "reason": "Matching Invinity Vancouver role requires electrical engineering and transformer integration experience."
  }
 }

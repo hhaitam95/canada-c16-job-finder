@@ -26,9 +26,16 @@ _EXPERIENCE = re.compile(
     r'(?P<experience> (?:of )?(?:relevant |professional |technical |related |industry |work |IT |support )*experience)?', re.I)
 
 def stretch(body):
+    # These are specialist prerequisites, not a passing mention of an ERP
+    # or electrical client. Do not penalize common tools or a customer's sector.
+    if re.search(r'\b(?:expert depth in (?:at least )?(?:two|[2-9]) SuccessFactors modules|'
+                 r'extensive electrical engineering experience on (?:PCS|transformer))\b',body,re.I):
+        return True
     for match in _EXPERIENCE.finditer(body):
         years = int(match['lo'])
-        if years >= 5 and (match['mandatory'] or
+        in_role=match['plus'] and re.match(r' in (?:a |an )?(?:team responsible for|technical support role|support role|similar role)\b',
+                                             body[match.end():],re.I)
+        if years >= 5 and (match['mandatory'] or in_role or
                 (match['experience'] and (match['plus'] or years >= 6))):
             return True
     return False

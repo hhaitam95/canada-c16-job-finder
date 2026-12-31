@@ -203,3 +203,15 @@ class FeedAudit(unittest.TestCase):
         with patch.object(c,'detail',return_value={'state':'Verify'}) as check:
             c.verify({})
         self.assertEqual(check.call_args_list[0].args[0]['id'],urgent['id'])
+
+    def test_domain_and_experience_requirements(self):
+        for body in ['5+ years in a team responsible for IT support',
+                     'Expert depth in at least two SuccessFactors modules',
+                     'Extensive electrical engineering experience on PCS and transformer specification']:
+            self.assertIn('Stretch',signals('Support Engineer',body)['signals'])
+        for body in ['1+ years with Python for software used by electrical contractors',
+                     'For 25+ years in business, we have helped customers. Experience with SAP is a plus.',
+                     '2-5 years in a similar role', 'Five employees in a team responsible for support']:
+            self.assertNotIn('Stretch',signals('Support Engineer',body)['signals'])
+        for title in ['Assembly Technical Support','SAP Integration Specialist (SAP PO)']:
+            self.assertFalse(classify({'title':title,'signals':['Support','API','Diagnosis','Integration']}))
