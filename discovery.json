@@ -1,7 +1,7 @@
 {
  "directory": "2026-12-31T08:02:50.590173-05:00",
  "next": 10,
- "agencyRun": "2026-12-31T10:43:51.311636-05:00",
+ "agencyRun": "2026-12-31T16:38:15.698138-05:00",
  "agencyMatches": 25,
  "agencies": [
   {
@@ -612,7 +612,7 @@
    }
   }
  ],
- "agencySuccess": "2026-12-31T10:43:51.311636-05:00",
+ "agencySuccess": "2026-12-31T16:38:15.698138-05:00",
  "profiles": {
   "EliseAI": {
    "attempt": "2026-12-30T12:55:59.156748-05:00",
@@ -4764,6 +4764,283 @@
    "industry": "Fintech, Payments, Financial Services",
    "hq": "Vancouver, British Columbia, CAN",
    "checked": "2026-12-31"
+  },
+  "Zymeworks": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/zymeworks",
+   "website": "https://www.zymeworks.com",
+   "industry": "Biotech",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Intiveo": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/intiveo",
+   "website": "https://www.intiveo.com",
+   "industry": "Healthtech, Software",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Xylem Inc.": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/xylem-inc",
+   "website": "https://www.xylem.com",
+   "industry": "Information Technology, Other, Biotech",
+   "checked": "2026-12-31"
+  },
+  "Earnin": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/earnin",
+   "website": "https://earnin.com",
+   "industry": "Fintech, Payments, Financial Services",
+   "checked": "2026-12-31"
+  },
+  "Stellar Creative Lab": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/stellar-creative-lab",
+   "website": "https://www.stellarcreativelab.com",
+   "industry": "Digital Media, News + Entertainment, Virtual Reality",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Invinity Energy Systems plc": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/invinity-energy-systems-plc",
+   "website": "https://invinity.com",
+   "industry": "Energy, Utilities, Manufacturing",
+   "checked": "2026-12-31"
+  },
+  "Parallel Domain": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/parallel-domain",
+   "website": "https://www.paralleldomain.com",
+   "industry": "Artificial Intelligence, Computer Vision, Machine Learning",
+   "checked": "2026-12-31"
+  },
+  "Elk Valley Resources": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/elk-valley-resources",
+   "website": "https://www.glencore.ca",
+   "industry": "Energy, Industrial, Manufacturing",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Kabam": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/kabam",
+   "website": "https://www.kabam.com",
+   "industry": "Gaming",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Ipsos": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/ipsos",
+   "website": "https://www.ipsos.com",
+   "industry": "Marketing Tech",
+   "checked": "2026-12-31"
+  },
+  "Davidson & Company": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/davidson-company",
+   "website": "https://www.davidsonco.com",
+   "industry": "AdTech, Artificial Intelligence, Information Technology",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Armanino LLP": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/armanino-llp",
+   "website": "https://www.armanino.com",
+   "industry": "Financial Services",
+   "checked": "2026-12-31"
+  },
+  "Clark Wilson LLP": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/clark-wilson-llp",
+   "website": "https://www.cwilson.com",
+   "industry": "Information Technology, Professional Services, Real Estate",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Sultans": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/sultans",
+   "website": "https://www.sultans.co",
+   "industry": "Software",
+   "checked": "2026-12-31"
+  },
+  "Salesforce": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/salesforce",
+   "website": "https://salesforce.com",
+   "industry": "Cloud, Software",
+   "checked": "2026-12-31"
+  },
+  "Pantheon Platform": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/pantheon-platform",
+   "website": "https://pantheon.io",
+   "industry": "Marketing Tech",
+   "checked": "2026-12-31"
+  },
+  "Beedie": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/beedie",
+   "website": "https://www.beedie.ca",
+   "industry": "Real Estate",
+   "hq": "Burnaby, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Fortinet": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/fortinet",
+   "website": "https://www.fortinet.com",
+   "industry": "Security, Software, Cybersecurity",
+   "checked": "2026-12-31"
+  },
+  "PenderFund Capital Management": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/penderfund-capital-management",
+   "website": "https://www.penderfund.com",
+   "industry": "Fintech, Software, Financial Services",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Quandri": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/quandri",
+   "website": "https://www.quandri.io",
+   "industry": "Insurance, Software",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "McElhanney": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/mcelhanney",
+   "website": "https://www.mcelhanney.com",
+   "industry": "Professional Services, Consulting, Design",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Frontage Laboratories, Inc": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/frontage-laboratories-inc",
+   "website": "https://www.frontagelab.com",
+   "industry": "Healthtech, Biotech, Pharmaceutical",
+   "checked": "2026-12-31"
+  },
+  "Architecture49": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/architecture49",
+   "website": "https://architecture49.com",
+   "industry": "Professional Services, Design",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "WELLSTAR Technologies": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/wellstar-technologies",
+   "website": "https://wellstar.health",
+   "industry": "Healthtech",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Roper Greyell LLP": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/roper-greyell-llp",
+   "website": "https://ropergreyell.com",
+   "industry": "Professional Services",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "EviSmart": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/evismart",
+   "website": "https://www.evismart.com",
+   "industry": "Healthtech, Software",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Enkel Backoffice Solutions Inc.": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/enkel-backoffice-solutions-inc",
+   "website": "https://www.enkel.ca",
+   "industry": "Professional Services, Consulting, Financial Services",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Eminence Organic Skin Care": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/eminence-organic-skin-care",
+   "website": "https://eminenceorganics.com",
+   "industry": "Biotech",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Sanctuary AI": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/sanctuary-ai",
+   "website": "https://www.sanctuary.ai",
+   "industry": "Robotics",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Musqueam Indian Band": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/musqueam-indian-band",
+   "website": "https://www.musqueam.bc.ca",
+   "industry": "Social Impact",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Push Operations": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/push-operations",
+   "website": "https://pushoperations.com",
+   "industry": "HR Tech, Productivity, Software",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
+  },
+  "Spring Financial": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "version": 2,
+   "profileSource": "https://builtinvancouver.org/company/spring-financial",
+   "website": "https://linktr.ee",
+   "industry": "Fintech, Software, Financial Services",
+   "hq": "Vancouver, British Columbia, CAN",
+   "checked": "2026-12-31"
   }
  },
  "icons": {
@@ -4848,7 +5125,7 @@
    "checked": "2026-12-30"
   },
   "allo-canada.ca": {
-   "attempt": "2026-12-30T12:18:27.963703-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "rcinternational.net": {
    "attempt": "2026-12-30T12:18:27.963703-05:00",
@@ -4891,7 +5168,7 @@
    "checked": "2026-12-30"
   },
   "www.aviso.ca": {
-   "attempt": "2026-12-30T12:18:27.963703-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.interac.ca": {
    "attempt": "2026-12-30T12:18:27.963703-05:00",
@@ -4959,7 +5236,7 @@
    "checked": "2026-12-30"
   },
   "www.qualtrics.com": {
-   "attempt": "2026-12-30T12:18:27.963703-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.zynga.com": {
    "attempt": "2026-12-30T12:22:06.276980-05:00",
@@ -5067,7 +5344,7 @@
    "checked": "2026-12-30"
   },
   "teragonia.com": {
-   "attempt": "2026-12-30T12:22:06.276980-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.vividseats.com": {
    "attempt": "2026-12-30T12:22:06.276980-05:00",
@@ -5175,7 +5452,7 @@
    "checked": "2026-12-30"
   },
   "www.snappay.ca": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.ott.ca": {
    "attempt": "2026-12-30T12:51:58.902547-05:00",
@@ -5238,7 +5515,7 @@
    "checked": "2026-12-30"
   },
   "mitchinsurance.com": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.erm.com": {
    "attempt": "2026-12-30T12:51:58.902547-05:00",
@@ -5286,7 +5563,7 @@
    "checked": "2026-12-30"
   },
   "www.reverainc.com": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.teneo.com": {
    "attempt": "2026-12-30T12:51:58.902547-05:00",
@@ -5299,7 +5576,7 @@
    "checked": "2026-12-30"
   },
   "www.keymedia.com": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.taosolutions.ca": {
    "attempt": "2026-12-30T12:51:58.902547-05:00",
@@ -5312,10 +5589,10 @@
    "checked": "2026-12-30"
   },
   "tfo.org": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.dvtrading.co": {
-   "attempt": "2026-12-30T12:51:58.902547-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "fulfillmentiq.com": {
    "attempt": "2026-12-30T12:51:58.902547-05:00",
@@ -5328,10 +5605,10 @@
    "checked": "2026-12-30"
   },
   "www.shabadtransport.com": {
-   "attempt": "2026-12-30T12:55:59.156748-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.miratechgroup.com": {
-   "attempt": "2026-12-30T12:55:59.156748-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.promiserobotics.com": {
    "attempt": "2026-12-30T12:55:59.156748-05:00",
@@ -5339,7 +5616,7 @@
    "checked": "2026-12-30"
   },
   "www.dentsu.com": {
-   "attempt": "2026-12-30T12:55:59.156748-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.proresp.com": {
    "attempt": "2026-12-30T12:55:59.156748-05:00",
@@ -5412,7 +5689,7 @@
    "checked": "2026-12-30"
   },
   "www.harrisonst.com": {
-   "attempt": "2026-12-30T12:55:59.156748-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "getjobber.com": {
    "attempt": "2026-12-30T12:55:59.156748-05:00",
@@ -5523,7 +5800,7 @@
    "checked": "2026-12-30"
   },
   "placementpros.ca": {
-   "attempt": "2026-12-30T13:58:25.158039-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "vvsglobal.com": {
    "attempt": "2026-12-30T13:58:25.158039-05:00",
@@ -5566,7 +5843,7 @@
    "checked": "2026-12-30"
   },
   "www.heabc.bc.ca": {
-   "attempt": "2026-12-30T13:58:25.158039-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.clarius.com": {
    "attempt": "2026-12-30T13:58:25.158039-05:00",
@@ -5674,7 +5951,7 @@
    "checked": "2026-12-30"
   },
   "isacybersecurity.com": {
-   "attempt": "2026-12-30T13:58:25.158039-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.sapsol.com": {
    "attempt": "2026-12-30T13:58:25.158039-05:00",
@@ -5687,7 +5964,7 @@
    "checked": "2026-12-30"
   },
   "www.sofinafoods.com": {
-   "attempt": "2026-12-30T13:58:25.158039-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "getstream.io": {
    "attempt": "2026-12-30T13:58:25.158039-05:00",
@@ -5710,7 +5987,7 @@
    "checked": "2026-12-30"
   },
   "vicuna.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "cbc.radio-canada.ca": {
    "attempt": "2026-12-30T14:05:57.854266-05:00",
@@ -5738,7 +6015,7 @@
    "checked": "2026-12-30"
   },
   "vaultcredit.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.knix.com": {
    "attempt": "2026-12-30T14:05:57.854266-05:00",
@@ -5746,7 +6023,7 @@
    "checked": "2026-12-30"
   },
   "www.rmsi.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.sunwing.ca": {
    "attempt": "2026-12-30T14:05:57.854266-05:00",
@@ -5809,7 +6086,7 @@
    "checked": "2026-12-30"
   },
   "www.ef.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "rednucleus.com": {
    "attempt": "2026-12-30T14:05:57.854266-05:00",
@@ -5852,10 +6129,10 @@
    "checked": "2026-12-30"
   },
   "www.socan.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "d1g1t.com": {
-   "attempt": "2026-12-30T14:05:57.854266-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.thebrandpowercompany.com": {
    "attempt": "2026-12-30T14:05:57.854266-05:00",
@@ -5913,7 +6190,7 @@
    "checked": "2026-12-30"
   },
   "www.stan.ai": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "sgggfsi.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5926,7 +6203,7 @@
    "checked": "2026-12-30"
   },
   "www.ontariotransitgroup.ca": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.reprisk.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5934,7 +6211,7 @@
    "checked": "2026-12-30"
   },
   "www.ielfreight.com": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.edelman.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5942,7 +6219,7 @@
    "checked": "2026-12-30"
   },
   "www.entuitive.com": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.tripstack.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5960,7 +6237,7 @@
    "checked": "2026-12-30"
   },
   "www.clscatering.com": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.westjet.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5968,7 +6245,7 @@
    "checked": "2026-12-30"
   },
   "www.extendicare.com": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.sunwingvacationsgroup.com": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -5996,7 +6273,7 @@
    "checked": "2026-12-30"
   },
   "mmfs.com": {
-   "attempt": "2026-12-30T14:37:54.114998-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "fractal.ai": {
    "attempt": "2026-12-30T14:37:54.114998-05:00",
@@ -6094,13 +6371,13 @@
    "checked": "2026-12-30"
   },
   "www.singlekey.com": {
-   "attempt": "2026-12-30T14:51:15.635431-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.opslevel.com": {
-   "attempt": "2026-12-30T14:51:15.635431-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.casalova.com": {
-   "attempt": "2026-12-30T14:51:15.635431-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.company3.com": {
    "attempt": "2026-12-30T14:51:15.635431-05:00",
@@ -6113,7 +6390,7 @@
    "checked": "2026-12-30"
   },
   "www.fullerllp.com": {
-   "attempt": "2026-12-30T14:51:15.635431-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.mackenzieinvestments.com": {
    "attempt": "2026-12-30T14:51:15.635431-05:00",
@@ -6121,7 +6398,7 @@
    "checked": "2026-12-30"
   },
   "www.bio-techne.com": {
-   "attempt": "2026-12-30T14:51:15.635431-05:00"
+   "attempt": "2026-12-31T16:38:15.698138-05:00"
   },
   "www.synechron.com": {
    "attempt": "2026-12-30T14:51:15.635431-05:00",
@@ -7828,10 +8105,30 @@
    "attempt": "2026-12-31T10:43:51.311636-05:00",
    "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAflBMVEX///+y5RX4wwGw5ADM7X34wwAAp9T4wQB6xeL978wApNP72XAAn9H524D4vwD7xQHL5vL168zYsAHluAD//vjo0H/88cf++eb61nqq2OttwOD76rH52nvv1X/+99v4yz775pr4xh386KT834r51Fv4yC/vvQP512Xb7vb++u0kL/N5AAABrElEQVRYhe2X21KDMBCG19WYYm2qgEULcipt7fu/oJvDBlqZAYYLdYaPXiRL+PfPYZkCdzOBReAvCNzPBB5mAgsLC56PlWUPkGYbJtv5ATb4+UboRnorsHqyPAPkhZIOVSTufmljURiGkb5x/inwaCAByFGiRci1vR1Upr8lgQgFIsf7BWBXSRqlL1S1DlyENH0SiHBLrQEBSBUyxxwgXrs+CdDzOOgAoNb+zSWrGDY2Pzk4mfzDDvSisQVV7rgtseDWoABslMtKP7cisgoOzssIAZq3cFvhvdSwlqMdADQ8c+dElkACox0AJA120c9PcwAH1XWAAUx0UEpx5eAYTHOQXuenrCKZ4kAfZ7sJiitDNXE22gEVlMuFdcGVoZpsrINLobgeS6j5JNJRFmKUg/jI51Blcbv2VI1Rez4NmPUJ+OqjedDzkBTSV+Np65y5Ae99AmfOj1XgVoQdhFqhsze9AlSJzp99nZiQCWgBUhAtXmD/7N+JbSVL/+aL7QkSWiA88b52V/PrxUF+A8/FL3JiA6+GoEN+ux0LC/+Y2X/3Z39w/P430yIwX+Abv5cn9Gz5Hn4AAAAASUVORK5CYII=",
    "checked": "2026-12-31"
+  },
+  "www.zymeworks.com": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAmVBMVEX///+a2VwhWZj8/vnS7rbM7K2g22b0++7+//zJ6qet4Hyc2V+z4oTF6aHv+eXT7rjq997i9NDm9tb4/fTc5e/G1OXy+upEc6iOq8ve88mx4YGh22ir33fk6/O95pTB6JvB0eJqj7re6eqCosUrYJySw4xiiban3nFdiqo7bKS1yN2JqMRik5pSfq/Z8cHQ3OnG4cC53KuhudT7yfBIAAAB70lEQVRYhe1V21KDMBAlQCgQaJFLq6VNW62iqFT9/48TSbKkwLYz+OI4nLfs5WRv2RjGhAkT/jYiSu9+4T7jpIYfjfbPSQM2liEkEsFIAkcRkNko/wT8yQ1uFMcJqmwJYsTCoowQx3YR9Vr5Mwu5fiP0PqK/UQQhcsNOGdCu5pSlNb/vMNEE5AKLKYL8XLFfmaZ5uPfz+czb5Dzv8UtEbZHO2vRgNjg+zsV5wZAuzluCuSbOTImVFLgFtyld9glcSMHR+3BQBGYmJaJWYb8SniLwdOkKCG5lCthAWwEZamOXIIFA4WGnT3WCZbJ24mrtkGJxPkhtCvvmXEGluLS4FernfPiVQhFfxJkCQSEEpTJ4HfQ3qjfZRllDGwg2QvCuCI6dktA6nV1SkbCsy3A8bKW8HRc50ZCiedL9o0IMZdOSra5Sb4qJadm2BKVm5RZDM9FgKd6co5bCCxCkeuYQaNWrirsIgoDDuD50R7UBvEyy6xEI+GqQPlQIma7mQIBt0JjQIAijOtbPp+b+sxJq3ca2RyQmkv9UeVt+pR11+zSRT2CmdjQf1kMRMD18Eg6ynwz75wp8w24gRHTHW7EdY+yGkQOBjdpcRBvByO8atg/Df6KLgC54122HETVJMA+r8nW4dyG3B5bzhAkT/he+AauAFwGGPmJGAAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.intiveo.com": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJ1BMVEVHcEwAvOgAvOgAvOgAvOgAvOgAvOgAvOgAvOgAvOgAvOgAvOgAvOhOLstDAAAADHRSTlMA8loOl7LP4zuEdR48/oU7AAABsElEQVRYhaVXWwLDIAjz/b7/eafdurU1KM781lAICCgEhZCMdbLCWaMCeQwjJ1cecCmz6co/2R8bikVPEtMb/NwE9XemCW3H9AY74IeB9z9IMiWRQ29ImG+4/FIM4jPCH1pY+D+0wI7/xEMHtcov5ZYLvc4v5W8BT9itABq+Va1ZBdjDMzJY+8ncBUpBaVXrITorSiI/UkBGPS+TtwuwA7grvSJ3Pa7hSERAX7i1ngnv2Lct4Qgc4gsBonAwB1JjAxm4ACWImA+jDSKxHajoDSggDVSQ0tEAZQZzsK85K/papyMAMrregKT5Ap0GNjcN+CUDfj+EbRG307hdSKCUST7ovgo1NGJ6E5cJtVS+A+0oaCjEFgMaSisa1OtgR6AOwqYKLJBNFbf1ZxQatnVPadtwXQh1xBPufYYcbSYcVa2DIQbkee9Gw9X5wXQ9C+av/aRcL/7uggFLZI5rotDMmeE+PnbXvOVFFdTq4qYH7tuSkPC+LvhA3He2DuT8Z+Zi8O7Cu9gdz/1t0Yn5y1EPlYjj339MJOLx6RWHfiCYzoaPiy94rVJ9/Vem9M6kQP77Beead2MJ6qH6AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
+  },
+  "www.xylem.com": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "png": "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",
+   "checked": "2026-12-31"
+  },
+  "earnin.com": {
+   "attempt": "2026-12-31T16:38:15.698138-05:00",
+   "png": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAclBMVEX+4zoAAAD/////5TvUvS8pJAby2Df74Tnp0DTXwDC9qCnMti4WFARdUhLv7+8xLAl6bBlLQg4lIAMsJgUcHB0wMDEhISMLCwpAQECamprR0dHk5OTY2NiqqqtTU1Rubm6Ojo4UFBaFhYW6urpRRxBBOQz4+hHsAAAAwElEQVRIie2U2Q7CIBBFW6pAaVna2lK71+X/f9FEo8EyMZkYEx84z/fADAxEUSDwExKAD2nG051HyhnsJFSYotpvKMuqMIJCSibz2MMe6rqxucz8vNB+PG6PXd8P42S18NYH8nbuyR21rHqzB5XA+rMiTxYr6VvDAqi/Hl55oqZcuI0zA2xwIg6jNcyt6OLn17MrDE3BHYFffaHpXEG1Ok2+ENAloZtGHyv64vCjgR8+/HjjHxD6iT4c1CcQCPw3N/m+EPkeaQL0AAAAAElFTkSuQmCC",
+   "checked": "2026-12-31"
   }
  },
- "vancouver_directory": "2026-12-30T13:58:25.158039-05:00",
- "vancouver_next": 6,
+ "vancouver_directory": "2026-12-31T16:38:15.698138-05:00",
+ "vancouver_next": 10,
  "agencyHistory": [
   {
    "company": "Brunel Canada",
