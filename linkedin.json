@@ -665,27 +665,5 @@
   "permit": "Unknown",
   "seen": "2027-01-01",
   "notes": "Verify • Incident coordination, monitoring, log analysis and read-only SQL. Check Azure and scheduling tools. Four days on site, rotating seven-day coverage."
- },
- {
-  "id": "lever-magnetforensics-12b14267-06c2-4f35-916a-7684426c31c9",
-  "board": "Lever",
-  "company": "Magnet Forensics",
-  "title": "Technical Support Engineer",
-  "city": "Toronto",
-  "url": "https://jobs.lever.co/magnetforensics/12b14267-06c2-4f35-916a-7684426c31c9",
-  "signals": [
-   "API",
-   "Diagnosis",
-   "Incidents",
-   "Integration",
-   "Support",
-   "Systems"
-  ],
-  "salary": "$77,000–$90,000",
-  "fit": "High",
-  "lang": "Review",
-  "permit": "Unknown",
-  "seen": "2027-01-01",
-  "notes": "Verify • Toronto hybrid option. 2–4+ years in customer-facing technical support. Reproduce software issues using logs, APIs and test environments. Confirm office and permit requirements."
  }
 ]
