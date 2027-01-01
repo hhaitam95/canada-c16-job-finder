@@ -2381,5 +2381,17 @@
   "url": "https://jobs.lever.co/applydigital/91a08f35-bf9e-4149-a788-4cb5818af9de/apply",
   "permit": "Screening",
   "reason": "The application asks about current Canadian residence and permission to work for any Canadian employer."
+ },
+ "lever-magnetforensics-12b14267-06c2-4f35-916a-7684426c31c9": {
+  "date": "2027-01-01",
+  "url": "https://jobs.lever.co/magnetforensics/12b14267-06c2-4f35-916a-7684426c31c9",
+  "permit": "Restricted",
+  "reason": "The posting requires candidates to reside in Canada to be considered."
+ },
+ "lever-flynncompanies-a0ca0d3b-b204-4d17-887d-9321814241d5": {
+  "date": "2027-01-01",
+  "url": "https://jobs.lever.co/flynncompanies/a0ca0d3b-b204-4d17-887d-9321814241d5/apply",
+  "permit": "Restricted",
+  "reason": "The Mississauga application requires Canadian work authorization and excludes sponsorship."
  }
 }
