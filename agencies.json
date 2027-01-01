@@ -715,5 +715,20 @@
   "permit": "International",
   "license": "ON unverified",
   "notes": "French-language mobility program for consulting roles. The page lists Toronto and describes visa and travel support. Check access from outside France and the exact vacancy. No specific C16 commitment."
+ },
+ {
+  "company": "Recruit Without Borders",
+  "id": "https://www.careers-page.com/recruitwithoutborders",
+  "title": "careers-page.com",
+  "url": "https://www.careers-page.com/recruitwithoutborders",
+  "kind": "Agencies",
+  "agencyType": "International recruitment",
+  "gtaCity": "Toronto",
+  "gtaSource": "https://www.careers-page.com/recruitwithoutborders?page=1",
+  "recruitmentSource": "https://www.careers-page.com/recruitwithoutborders",
+  "agencyChecked": "2027-01-01",
+  "permit": "International",
+  "license": "ON unverified",
+  "notes": "Hold pending Ontario licence verification. Agency states no candidate placement fees. Indexed Toronto machining vacancy establishes local recruitment only. No GTA IT vacancy or C16 commitment verified."
  }
 ]
