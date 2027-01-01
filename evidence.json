@@ -20,16 +20,24 @@
   "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
  },
  "3668985": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50259998",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3673315": {
   "date": "2026-12-30",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50295353",
   "permit": "International",
   "reason": "Indexed Job Bank eligibility section accepts applicants with or without a valid Canadian work permit."
+ },
+ "3674300": {
+  "date": "2026-12-31",
+  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902",
+  "reason": "Job Bank lists Microsoft SQL Certification under credentials.",
+  "signals": [
+   "Credential"
+  ]
  },
  "3676380": {
   "date": "2026-12-30",
@@ -38,24 +46,24 @@
   "reason": "Indexed Job Bank eligibility section accepts applicants with or without a valid Canadian work permit."
  },
  "3677552": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50331472",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3678619": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341288",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3679518": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348610",
   "signals": [],
   "language": "Unknown",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3682110": {
   "date": "2026-12-28",
@@ -78,40 +86,40 @@
   "reason": "Job Bank instructs candidates without Canadian work authorization not to apply."
  },
  "3694671": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50484556",
   "signals": [
    "Support"
   ],
   "language": "Unknown",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3698168": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50514570",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3710169": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637237",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3710172": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50637241",
   "signals": [],
   "language": "Unknown",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3717129": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50704327",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3722749": {
   "date": "2026-12-30",
@@ -120,10 +128,10 @@
   "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
  },
  "3730693": {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50814029",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3731220": {
   "date": "2026-12-30",
@@ -156,10 +164,10 @@
   "reason": "Job Bank explicitly accepts candidates with or without a valid Canadian work permit."
  },
  "3740911": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3740928": {
   "date": "2026-12-30",
@@ -186,10 +194,10 @@
   "reason": "Indexed Job Bank eligibility section accepts applicants with or without a valid Canadian work permit."
  },
  "3746087": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50959969",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3746328": {
   "date": "2026-12-30",
@@ -198,22 +206,22 @@
   "reason": "Indexed Job Bank eligibility section accepts applicants with or without a valid Canadian work permit."
  },
  "3748198": {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50971655",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3748330": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972577",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3749533": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "3751095": {
   "date": "2026-12-30",
@@ -224,10 +232,10 @@
   "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
  },
  "3752016": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51009601",
   "permit": "International",
-  "reason": "The vacancy’s Job Bank eligibility section accepts candidates with or without a valid Canadian work permit."
+  "reason": "The indexed Job Bank posting accepts applicants with or without a valid Canadian work permit."
  },
  "6852954": {
   "date": "2026-12-26",
@@ -2332,14 +2340,6 @@
   "permit": "Screening",
   "reason": "Employer lists eligibility to work full-time in Canada."
  },
- "3674300": {
-  "date": "2026-12-31",
-  "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50302902",
-  "reason": "Job Bank lists Microsoft SQL Certification under credentials.",
-  "signals": [
-   "Credential"
-  ]
- },
  "35e25cc1ecd1ab19c48c": {
   "date": "2026-12-31",
   "url": "https://www.eluta.ca/spl/dental-software-technical-support-77036e2a175b041bfdae517082b9b87a",
@@ -2375,5 +2375,11 @@
    "Stretch"
   ],
   "reason": "Matching Invinity Vancouver role requires electrical engineering and transformer integration experience."
+ },
+ "91a08f35-bf9e-4149-a788-4cb5818af9de": {
+  "date": "2027-01-01",
+  "url": "https://jobs.lever.co/applydigital/91a08f35-bf9e-4149-a788-4cb5818af9de/apply",
+  "permit": "Screening",
+  "reason": "The application asks about current Canadian residence and permission to work for any Canadian employer."
  }
 }
